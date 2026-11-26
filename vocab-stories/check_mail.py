@@ -1,5 +1,5 @@
-import json, re, sys, collections
-p = "mail/prompts.json"
+import json, re, sys, os, collections
+p = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "mail", "prompts.json")
 P = json.load(open(p, encoding="utf-8"))
 err = []
 ids = set()

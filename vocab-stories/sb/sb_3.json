@@ -1,0 +1,666 @@
+[
+ {
+  "id": "S15",
+  "kind": "sb1",
+  "theme": "Hochzeit",
+  "title": "E-Mail an eine Freundin",
+  "text": "Liebe Jana,\n\nendlich habe ich Zeit, dir von der Hochzeit von Selin und Marco zu erzählen. Schade, dass du krank warst!\n\n{21} wir am Samstag in Konstanz ankamen, regnete es noch. Aber bei der Trauung schien zum Glück schon die Sonne. Sie fand in einer kleinen Kirche statt, {22} direkt am See liegt. Selin sah in ihrem Kleid wunderschön aus, und Marco war sehr nervös.\n\nNach der Trauung sind alle Gäste in {23} Garten eines Restaurants gegangen. Das Essen war toll, und die Torte war sogar größer {24} die Torte bei der Hochzeit meiner Schwester. Um Mitternacht hat Selin mit {25} Vater getanzt, und viele Gäste haben dabei geweint. Wir {26} bis drei Uhr morgens geblieben!\n\nÜbrigens ist dein Paket pünktlich angekommen. Die beiden haben es noch am Abend geöffnet und sich sehr {27} die schönen Gläser gefreut. Am nächsten Morgen {28} ich leider schon um acht Uhr am Bahnhof sein, deshalb habe ich das Frühstück verpasst.\n\nNächstes Jahr feiern sie ihren ersten Hochzeitstag mit einem Grillfest. Es {29} toll, wenn du dann dabei sein könntest! Selin will dich bald anrufen, {30} dich persönlich einzuladen.\n\nLiebe Grüße\nAnna",
+  "gaps": [
+   {
+    "n": 21,
+    "o": [
+     "als",
+     "wenn",
+     "wann"
+    ],
+    "a": 0,
+    "why": "als is for one single event in the past: als wir ankamen. wenn is for the present, the future or events that happened again and again, and wann is a question word."
+   },
+   {
+    "n": 22,
+    "o": [
+     "der",
+     "die",
+     "deren"
+    ],
+    "a": 1,
+    "why": "Relative pronoun for die Kirche. In its own clause it is the subject (the church lies by the lake), so it is nominative: die. der would be dative, and deren is genitive."
+   },
+   {
+    "n": 23,
+    "o": [
+     "dem",
+     "der",
+     "den"
+    ],
+    "a": 2,
+    "why": "in + Akkusativ for a direction (where to?): in den Garten gehen. dem is dative and shows a place (where?). der does not fit, because Garten is masculine."
+   },
+   {
+    "n": 24,
+    "o": [
+     "als",
+     "wie",
+     "dann"
+    ],
+    "a": 0,
+    "why": "After a comparative like größer you need als: größer als. wie is for two things that are the same (so groß wie), and dann means then."
+   },
+   {
+    "n": 25,
+    "o": [
+     "ihren",
+     "ihrer",
+     "ihrem"
+    ],
+    "a": 2,
+    "why": "mit always takes the dative. Vater is masculine and it is Selin's father, so ihr + -em: ihrem Vater. ihren is accusative, and ihrer is for feminine nouns."
+   },
+   {
+    "n": 26,
+    "o": [
+     "haben",
+     "sind",
+     "werden"
+    ],
+    "a": 1,
+    "why": "bleiben forms the Perfekt with sein: wir sind geblieben. haben is wrong for bleiben, and werden + Partizip would make a passive."
+   },
+   {
+    "n": 27,
+    "o": [
+     "über",
+     "auf",
+     "für"
+    ],
+    "a": 0,
+    "why": "sich freuen über = be happy about something you already have. They have opened the parcel, so über. sich freuen auf is for something still to come, and sich freuen für does not go with a thing."
+   },
+   {
+    "n": 28,
+    "o": [
+     "gemusst",
+     "müsste",
+     "musste"
+    ],
+    "a": 2,
+    "why": "A real event in the past needs the Präteritum: ich musste. müsste is Konjunktiv II (I would have to), and gemusst cannot stand without habe."
+   },
+   {
+    "n": 29,
+    "o": [
+     "würde",
+     "wäre",
+     "hätte"
+    ],
+    "a": 1,
+    "why": "Konjunktiv II of sein for a wish: Es wäre toll, wenn ... würde needs a second verb at the end (würde toll sein), and hätte does not go with toll."
+   },
+   {
+    "n": 30,
+    "o": [
+     "um",
+     "damit",
+     "weil"
+    ],
+    "a": 0,
+    "why": "um ... zu + infinitive shows a purpose when the subject stays the same: um dich einzuladen. damit and weil need their own subject and the verb at the end."
+   }
+  ]
+ },
+ {
+  "id": "S16",
+  "kind": "sb2",
+  "theme": "Bürgeramt",
+  "title": "Brief vom Bürgeramt",
+  "text": "Sehr geehrte Frau Petrović,\n\nam 1. September sind Sie in die Wohnung im Gartenweg 7 in Kassel eingezogen. Nach dem Gesetz müssen Sie sich {31} von zwei Wochen bei uns anmelden. Wir haben {32} bis heute keine Anmeldung von Ihnen erhalten.\n\nBitte kommen Sie {33} bis zum 20. Oktober in unser Bürgeramt. Einen Termin können Sie online oder telefonisch vereinbaren. Bringen Sie bitte Ihren Reisepass {34} die Wohnungsgeberbestätigung mit. Das ist ein Formular, {35} Sie von Ihrem Vermieter bekommen. {36} er es Ihnen noch nicht gegeben hat, finden Sie es auch auf unserer Internetseite.\n\nNach der Anmeldung erhalten Sie sofort eine Meldebescheinigung. {37} dieser Bescheinigung können Sie zum Beispiel ein Bankkonto eröffnen. Die Anmeldung selbst ist kostenlos.\n\nKönnen Sie bis zu diesem Datum nicht kommen? Dann geben Sie uns bitte kurz {38}. Bei Fragen stehen wir Ihnen gern {39} Verfügung.\n\nVielen Dank {40} Voraus!\n\nMit freundlichen Grüßen\nIhr Bürgeramt",
+  "words": [
+   "Bescheid",
+   "das",
+   "dass",
+   "deren",
+   "falls",
+   "im",
+   "innerhalb",
+   "leider",
+   "mit",
+   "ob",
+   "Ordnung",
+   "sowie",
+   "spätestens",
+   "um",
+   "zur"
+  ],
+  "gaps": [
+   {
+    "n": 31,
+    "a": 6,
+    "why": "innerhalb von + a time span = within: innerhalb von zwei Wochen. No other word in the box can stand before von zwei Wochen."
+   },
+   {
+    "n": 32,
+    "a": 7,
+    "why": "leider (unfortunately) fits the middle of a main clause and shows that the missing registration is a problem. dass and ob would need the verb at the end."
+   },
+   {
+    "n": 33,
+    "a": 12,
+    "why": "spätestens bis zum ... = by ... at the latest. It names the last possible day: spätestens bis zum 20. Oktober."
+   },
+   {
+    "n": 34,
+    "a": 11,
+    "why": "sowie (and also) joins two nouns: Ihren Reisepass sowie die Bestätigung. mit would need the dative (mit der Bestätigung), but the text has die."
+   },
+   {
+    "n": 35,
+    "a": 1,
+    "why": "Relative pronoun for das Formular (neuter, object of bekommen): ein Formular, das Sie bekommen. dass with ss is a conjunction and cannot stand for a noun. deren is genitive."
+   },
+   {
+    "n": 36,
+    "a": 4,
+    "why": "falls (in case) starts a condition and sends the verb to the end: Falls er es nicht gegeben hat. ob is only for indirect questions (Ich weiß nicht, ob ...)."
+   },
+   {
+    "n": 37,
+    "a": 8,
+    "why": "mit + Dativ: mit dieser Bescheinigung = with this certificate. um would need the accusative (um diese), and zur means zu der."
+   },
+   {
+    "n": 38,
+    "a": 0,
+    "why": "Fixed phrase: jemandem Bescheid geben = to let someone know. Ordnung belongs to in Ordnung and does not go with geben."
+   },
+   {
+    "n": 39,
+    "a": 14,
+    "why": "Fixed phrase: jemandem zur Verfügung stehen = to be available to someone. zur = zu der, because Verfügung is feminine."
+   },
+   {
+    "n": 40,
+    "a": 5,
+    "why": "Fixed phrase: im Voraus = in advance, as in Vielen Dank im Voraus. um and zur do not go with Voraus."
+   }
+  ]
+ },
+ {
+  "id": "S17",
+  "kind": "sb1",
+  "theme": "Schule",
+  "title": "E-Mail an die Klassenlehrerin",
+  "text": "Liebe Frau Hartmann,\n\nmein Sohn Jonas aus der Klasse 4b fehlt seit Montag, weil er krank ist. Am Wochenende {21} er hohes Fieber und starke Halsschmerzen. Jetzt geht es ihm schon etwas besser, aber der Arzt hat gesagt, {22} er bis Freitag zu Hause bleiben soll.\n\n{23} seiner Erkältung ist Jonas ganz munter und hat keine Lust, den ganzen Tag nur {24}. Gestern hat er schon allein ein ganzes Buch gelesen. Er möchte im Unterricht nichts verpassen. {25} bitte ich Sie um die Hausaufgaben für diese Woche. Leider liegt sein Mathebuch noch auf {26} Fensterbank im Klassenzimmer. Vielleicht kann Paul es mitbringen. Das ist ein Junge aus seiner Klasse, {27} Familie direkt neben uns wohnt.\n\nJonas hat ein bisschen Angst {28} dem Mathetest am nächsten Dienstag. Er hat in den letzten Wochen viel geübt und möchte eine gute Note bekommen. {29} Sie mir bitte sagen, welche Seiten er dafür lernen soll? Oder kann der Test für ihn später geschrieben {30}?\n\nVielen Dank für Ihre Hilfe!\n\nViele Grüße\nKatrin Albers",
+  "gaps": [
+   {
+    "n": 21,
+    "o": [
+     "hatte",
+     "hat",
+     "hätte"
+    ],
+    "a": 0,
+    "why": "Präteritum of haben for a past state: Am Wochenende hatte er Fieber. hat is present tense and does not fit the past weekend, and hätte is Konjunktiv II (would have)."
+   },
+   {
+    "n": 22,
+    "o": [
+     "ob",
+     "dass",
+     "wenn"
+    ],
+    "a": 1,
+    "why": "sagen, dass ... reports what someone said, with the verb at the end. ob is for a yes or no question (fragen, ob ...), and wenn gives a condition or a time."
+   },
+   {
+    "n": 23,
+    "o": [
+     "Wegen",
+     "Ohne",
+     "Trotz"
+    ],
+    "a": 2,
+    "why": "trotz + Genitiv = despite: trotz seiner Erkältung (he is sick but still lively). wegen gives a reason and makes no sense here, and ohne needs the accusative."
+   },
+   {
+    "n": 24,
+    "o": [
+     "fernzusehen",
+     "fernsehen",
+     "ferngesehen"
+    ],
+    "a": 0,
+    "why": "Lust haben needs zu + infinitive. With a separable verb, zu goes between the two parts: fernzusehen. fernsehen has no zu, and ferngesehen is the Partizip."
+   },
+   {
+    "n": 25,
+    "o": [
+     "Obwohl",
+     "Trotzdem",
+     "Deshalb"
+    ],
+    "a": 2,
+    "why": "deshalb (that is why) is followed directly by the verb: Deshalb bitte ich Sie. obwohl would send the verb to the end, and trotzdem gives the opposite meaning."
+   },
+   {
+    "n": 26,
+    "o": [
+     "die",
+     "der",
+     "den"
+    ],
+    "a": 1,
+    "why": "auf + Dativ for a place (where?): Das Buch liegt auf der Fensterbank. liegen is a position, not a movement, so die (accusative) is wrong. den does not fit, because Fensterbank is feminine."
+   },
+   {
+    "n": 27,
+    "o": [
+     "dessen",
+     "deren",
+     "dem"
+    ],
+    "a": 0,
+    "why": "Genitive relative pronoun for a masculine noun (der Junge): ein Junge, dessen Familie neben uns wohnt = whose family. deren is for feminine and plural nouns, and dem is dative."
+   },
+   {
+    "n": 28,
+    "o": [
+     "über",
+     "vor",
+     "an"
+    ],
+    "a": 1,
+    "why": "Angst haben vor + Dativ = to be afraid of: Angst vor dem Test. Angst über and Angst an do not exist in German."
+   },
+   {
+    "n": 29,
+    "o": [
+     "Konnten",
+     "Hätten",
+     "Könnten"
+    ],
+    "a": 2,
+    "why": "Konjunktiv II könnten makes a polite request: Könnten Sie mir bitte sagen ...? Konnten is the past tense, and hätten does not go with sagen."
+   },
+   {
+    "n": 30,
+    "o": [
+     "worden",
+     "werden",
+     "wurde"
+    ],
+    "a": 1,
+    "why": "Passiv with a modal verb: kann ... geschrieben werden (Partizip + werden at the end). worden is only for the Perfekt passive, and wurde would be a second conjugated verb."
+   }
+  ]
+ },
+ {
+  "id": "S18",
+  "kind": "sb2",
+  "theme": "Kita",
+  "title": "Brief der Kita an die Eltern",
+  "text": "Liebe Eltern,\n\nam Freitag, dem 14. Juni, feiern wir unser Sommerfest, und dazu laden wir Sie und Ihre Kinder herzlich ein. Das Fest beginnt um 15 Uhr und dauert {31} etwa 18 Uhr. {32} schlechtem Wetter feiern wir in der Turnhalle.\n\nDie Kinder üben schon {33} drei Wochen ein kleines Theaterstück und freuen sich sehr {34}, es Ihnen zu zeigen. Danach gibt es Spiele, eine Hüpfburg und {35} ein Kinderschminken. Am {36} des Festes singen alle Kinder zusammen ein Lied.\n\nWie jedes Jahr gibt es ein Buffet. Bitte bringen Sie einen Kuchen oder einen Salat mit, {37} genug für alle da ist. In diesem Jahr machen wir außerdem {38} ersten Mal einen Flohmarkt mit Kinderkleidung. Eltern, {39} Kinder aus ihren Sachen herausgewachsen sind, können dort gern einen Tisch aufbauen.\n\nBitte tragen Sie {40} bis Mittwoch in die Liste an der Gruppentür ein. So wissen wir, wie viele Gäste kommen.\n\nWir freuen uns auf einen schönen Nachmittag mit Ihnen!\n\nHerzliche Grüße\nIhr Team der Kita Sonnenblume",
+  "words": [
+   "bei",
+   "bis",
+   "damit",
+   "darauf",
+   "deren",
+   "dessen",
+   "Ende",
+   "ihnen",
+   "ob",
+   "seit",
+   "sich",
+   "sogar",
+   "worauf",
+   "zum",
+   "zwischen"
+  ],
+  "gaps": [
+   {
+    "n": 31,
+    "a": 1,
+    "why": "bis + a time = until: Das Fest dauert bis etwa 18 Uhr. zwischen would need two points in time (zwischen 15 und 18 Uhr)."
+   },
+   {
+    "n": 32,
+    "a": 0,
+    "why": "bei + Dativ can name a condition: bei schlechtem Wetter = if the weather is bad. seit is for time and makes no sense here."
+   },
+   {
+    "n": 33,
+    "a": 9,
+    "why": "seit + Präsens for something that started in the past and still goes on: Sie üben schon seit drei Wochen. bis would name an end point, not a start."
+   },
+   {
+    "n": 34,
+    "a": 3,
+    "why": "sich freuen auf etwas. If a zu-infinitive follows, auf becomes darauf: Sie freuen sich darauf, es zu zeigen. worauf is for questions and relative clauses."
+   },
+   {
+    "n": 35,
+    "a": 11,
+    "why": "sogar (even) adds a surprising extra: eine Hüpfburg und sogar ein Kinderschminken. No other word in the box fits between und and ein."
+   },
+   {
+    "n": 36,
+    "a": 6,
+    "why": "Fixed phrase: am Ende + Genitiv = at the end of: am Ende des Festes. Ende is the only noun in the box."
+   },
+   {
+    "n": 37,
+    "a": 2,
+    "why": "damit starts a purpose clause with its own subject and the verb at the end: damit genug für alle da ist. ob is only for indirect questions."
+   },
+   {
+    "n": 38,
+    "a": 13,
+    "why": "Fixed phrase: zum ersten Mal = for the first time. zum = zu dem, because Mal is neuter."
+   },
+   {
+    "n": 39,
+    "a": 4,
+    "why": "Genitive relative pronoun for a plural noun: Eltern, deren Kinder = parents whose children. dessen is only for der and das nouns, and ihnen is not a relative pronoun."
+   },
+   {
+    "n": 40,
+    "a": 10,
+    "why": "sich eintragen is reflexive, and with Sie the reflexive pronoun is sich: Tragen Sie sich ein. ihnen means them and does not fit."
+   }
+  ]
+ },
+ {
+  "id": "S19",
+  "kind": "sb1",
+  "theme": "Verein",
+  "title": "E-Mail an einen Freund",
+  "text": "Hallo Tobias,\n\nwie geht es dir? Ich habe tolle Neuigkeiten: Seit drei Wochen bin ich Mitglied in einem Ruderverein in Würzburg! Du weißt ja, dass ich mich schon lange {21} Wassersport interessiere. Eigentlich {22} ich schon letzten Sommer anfangen, aber dann hatte ich zu viel Arbeit.\n\nDas Training findet zweimal pro Woche am Main statt. Mein Trainer, {23} alle nur „Kalle“ nennen, ist sehr geduldig. {24} ich am Anfang sehr nervös war, hat mir das erste Training viel Spaß gemacht. Ich {25} zwar fast ins Wasser gefallen, aber alle haben nur gelacht. Nach dem Training trinken wir oft zusammen einen {26} Tee im Vereinshaus.\n\nRudern ist fast so anstrengend {27} Joggen, aber viel schöner, weil man auf dem Wasser ist. Letzte Woche habe ich {28} sogar eine Sporthose mit dem Logo des Vereins gekauft.\n\n{29} du nicht auch Lust, mal mitzukommen? Ich frage Kalle morgen, {30} du einmal kostenlos mittrainieren darfst.\n\nSchreib mir bald!\n\nViele Grüße\nMerve",
+  "gaps": [
+   {
+    "n": 21,
+    "o": [
+     "an",
+     "für",
+     "auf"
+    ],
+    "a": 1,
+    "why": "sich interessieren für + Akkusativ: Ich interessiere mich für Wassersport. an is used with the noun (Interesse an), not with the verb."
+   },
+   {
+    "n": 22,
+    "o": [
+     "wollte",
+     "will",
+     "gewollt"
+    ],
+    "a": 0,
+    "why": "Präteritum of wollen for a past plan: Eigentlich wollte ich letzten Sommer anfangen. will is present tense, and gewollt cannot stand without habe."
+   },
+   {
+    "n": 23,
+    "o": [
+     "der",
+     "dem",
+     "den"
+    ],
+    "a": 2,
+    "why": "Relative pronoun for der Trainer. In its clause he is the object (alle nennen ihn Kalle), so accusative: den. der would make him the subject, but the subject is alle."
+   },
+   {
+    "n": 24,
+    "o": [
+     "Weil",
+     "Obwohl",
+     "Trotzdem"
+    ],
+    "a": 1,
+    "why": "obwohl (although) shows a contrast, verb at the end: Obwohl ich nervös war, hat es Spaß gemacht. weil gives a reason, which makes no sense, and trotzdem needs the verb right after it."
+   },
+   {
+    "n": 25,
+    "o": [
+     "habe",
+     "wurde",
+     "bin"
+    ],
+    "a": 2,
+    "why": "fallen is a movement to a new place, so the Perfekt uses sein: Ich bin gefallen. habe is wrong for fallen, and fallen has no passive with wurde."
+   },
+   {
+    "n": 26,
+    "o": [
+     "heißen",
+     "heißer",
+     "heißes"
+    ],
+    "a": 0,
+    "why": "Masculine accusative after ein-: einen heißen Tee (der Tee, ending -en). heißer is the nominative ending (ein heißer Tee), and heißes is neuter."
+   },
+   {
+    "n": 27,
+    "o": [
+     "als",
+     "wie",
+     "dass"
+    ],
+    "a": 1,
+    "why": "so + adjective + wie compares two things that are (almost) the same: so anstrengend wie Joggen. als is only used after a comparative (anstrengender als)."
+   },
+   {
+    "n": 28,
+    "o": [
+     "mich",
+     "sich",
+     "mir"
+    ],
+    "a": 2,
+    "why": "sich etwas kaufen: when there is also an accusative object (eine Sporthose), the reflexive pronoun is dative: Ich habe mir eine Hose gekauft. mich is accusative, and sich is not for ich."
+   },
+   {
+    "n": 29,
+    "o": [
+     "Hättest",
+     "Würdest",
+     "Wärst"
+    ],
+    "a": 0,
+    "why": "Lust haben in the polite Konjunktiv II: Hättest du Lust ...? würdest would need an infinitive at the end, and wärst does not go with Lust."
+   },
+   {
+    "n": 30,
+    "o": [
+     "dass",
+     "ob",
+     "wenn"
+    ],
+    "a": 1,
+    "why": "ob starts an indirect yes or no question: Ich frage, ob du mittrainieren darfst. dass does not go with fragen, and wenn gives a condition."
+   }
+  ]
+ },
+ {
+  "id": "S20",
+  "kind": "sb2",
+  "theme": "Theater",
+  "title": "Brief an die Abonnenten",
+  "text": "Liebe Abonnentinnen und Abonnenten,\n\nunsere neue Spielzeit beginnt {31} 2. Oktober mit der Komödie „Ein Sommer am See“. Danach folgen sechs weitere Stücke. {32} Bauarbeiten im großen Saal spielen wir im Oktober und November auf der Studiobühne. Diese hat {33} nur 120 Plätze. Bitte reservieren Sie Ihre Plätze deshalb {34} früh wie möglich.\n\n{35} Sie an Ihrem Termin keine Zeit haben, können Sie ihn {36} zusätzliche Kosten tauschen. Das ist bis 24 Stunden vor der Vorstellung möglich. Rufen Sie dazu einfach unsere Theaterkasse an.\n\nIm Dezember zeigen wir wieder unser Weihnachtsmärchen. Es ist vor {37} für Kinder ab sechs Jahren geeignet. Karten für Kinder kosten nur die Hälfte.\n\nUnser Foyer, {38} Sie vor der Vorstellung Getränke und kleine Speisen bekommen, ist ab 18 Uhr geöffnet. Bitte kommen Sie mindestens 15 Minuten, {39} die Vorstellung beginnt.\n\nWir freuen {40} auf Ihren Besuch!\n\nMit freundlichen Grüßen\nIhr Team vom Stadttheater",
+  "words": [
+   "allem",
+   "am",
+   "bevor",
+   "dass",
+   "deren",
+   "falls",
+   "Ihnen",
+   "leider",
+   "ohne",
+   "sich",
+   "so",
+   "uns",
+   "wann",
+   "wegen",
+   "wo"
+  ],
+  "gaps": [
+   {
+    "n": 31,
+    "a": 1,
+    "why": "am + date for the day something happens: am 2. Oktober (am = an dem). No other word in the box goes before a date like this."
+   },
+   {
+    "n": 32,
+    "a": 13,
+    "why": "wegen gives a reason: wegen Bauarbeiten = because of building work. ohne would mean without building work, which makes no sense here."
+   },
+   {
+    "n": 33,
+    "a": 7,
+    "why": "leider (unfortunately) shows that only 120 seats is a problem for the guests. No other word in the box fits before nur here."
+   },
+   {
+    "n": 34,
+    "a": 10,
+    "why": "Fixed phrase: so früh wie möglich = as early as possible. so ... wie is the pattern, and no other word in the box goes with wie möglich."
+   },
+   {
+    "n": 35,
+    "a": 5,
+    "why": "falls (in case) starts a condition with the verb at the end: Falls Sie keine Zeit haben. wann is a question word, and bevor (before) makes no sense here."
+   },
+   {
+    "n": 36,
+    "a": 8,
+    "why": "ohne + Akkusativ: ohne zusätzliche Kosten = at no extra cost. wegen would give a reason and needs a different case."
+   },
+   {
+    "n": 37,
+    "a": 0,
+    "why": "Fixed phrase: vor allem = above all, mainly. It is the only word in the box that fits after vor here."
+   },
+   {
+    "n": 38,
+    "a": 14,
+    "why": "wo can start a relative clause about a place: Unser Foyer, wo Sie Getränke bekommen. dass is a conjunction, not a relative word, and deren is for feminine or plural nouns."
+   },
+   {
+    "n": 39,
+    "a": 2,
+    "why": "bevor (before) sends the verb to the end: 15 Minuten, bevor die Vorstellung beginnt. falls would make a condition, and wann is a question word."
+   },
+   {
+    "n": 40,
+    "a": 11,
+    "why": "sich freuen auf is reflexive. For wir the reflexive pronoun is uns: Wir freuen uns. sich is only for er, sie, es and Sie."
+   }
+  ]
+ },
+ {
+  "id": "S21",
+  "kind": "sb1",
+  "theme": "Kochkurs",
+  "title": "E-Mail an einen Schulfreund",
+  "text": "Hallo Lukas,\n\nstell dir vor: Ich mache seit September einen Kochkurs in einer kleinen Kochschule in Bremen! {21} der Kurs angefangen hat, konnte ich nur Nudeln mit Tomatensoße kochen. Jetzt koche ich jeden Donnerstag mit zehn anderen Leuten Gerichte aus aller Welt.\n\nWir kochen dort nicht nur, {22} lernen auch viel über die Länder. Unsere Kursleiterin Giulia ist eine Frau, {23} man stundenlang zuhören kann. Giulia {24} uns alles selbst machen, auch das Schneiden und Würzen. Letzten Donnerstag {25} wir eine Paella mit {26} Kräutern gekocht. Das war super lecker! Nächste Woche {27} wir indisch kochen. Ich bin schon sehr gespannt, denn ich habe noch nie mit so vielen Gewürzen gekocht.\n\nInzwischen koche ich viel {28} als früher, sogar für meine Mitbewohnerin. Gestern habe ich zum ersten Mal Brot gebacken. Ich freue mich schon {29}, auch dir mal etwas zu kochen. Wenn du Lust hast, {30} wir am Samstag zusammen einkaufen und dann bei mir kochen.\n\nMelde dich!\n\nViele Grüße\nAylin",
+  "gaps": [
+   {
+    "n": 21,
+    "o": [
+     "Nachdem",
+     "Bevor",
+     "Damit"
+    ],
+    "a": 1,
+    "why": "bevor (before) sends the verb to the end: Bevor der Kurs angefangen hat, konnte ich nur Nudeln kochen. nachdem (after) gives the wrong meaning, and damit shows a purpose."
+   },
+   {
+    "n": 22,
+    "o": [
+     "sondern",
+     "aber",
+     "oder"
+    ],
+    "a": 0,
+    "why": "nicht nur ..., sondern auch = not only ..., but also. aber does not go with nicht nur in this pattern, and oder means or."
+   },
+   {
+    "n": 23,
+    "o": [
+     "die",
+     "deren",
+     "der"
+    ],
+    "a": 2,
+    "why": "zuhören takes the dative (jemandem zuhören), and Frau is feminine, so the relative pronoun is der: eine Frau, der man zuhört. die is accusative, and deren is genitive."
+   },
+   {
+    "n": 24,
+    "o": [
+     "macht",
+     "lässt",
+     "bringt"
+    ],
+    "a": 1,
+    "why": "lassen + infinitive = to let someone do something: Giulia lässt uns alles selbst machen. machen and bringen cannot be used like this with a second infinitive."
+   },
+   {
+    "n": 25,
+    "o": [
+     "sind",
+     "waren",
+     "haben"
+    ],
+    "a": 2,
+    "why": "kochen has an accusative object (eine Paella), so the Perfekt uses haben: wir haben gekocht. sind is for movement or change of state, and waren gekocht is not the Perfekt."
+   },
+   {
+    "n": 26,
+    "o": [
+     "frischen",
+     "frische",
+     "frischem"
+    ],
+    "a": 0,
+    "why": "Dative plural without an article: mit frischen Kräutern (ending -en). frische is nominative or accusative plural, and frischem is a singular ending."
+   },
+   {
+    "n": 27,
+    "o": [
+     "wurden",
+     "werden",
+     "worden"
+    ],
+    "a": 1,
+    "why": "werden + infinitive for the future: Nächste Woche werden wir indisch kochen. wurden is the past tense, and worden is only used in the passive."
+   },
+   {
+    "n": 28,
+    "o": [
+     "gerner",
+     "am liebsten",
+     "lieber"
+    ],
+    "a": 2,
+    "why": "gern has an irregular comparison: gern, lieber, am liebsten. Before als you need the comparative lieber. gerner does not exist, and am liebsten cannot go with als."
+   },
+   {
+    "n": 29,
+    "o": [
+     "darauf",
+     "worauf",
+     "dafür"
+    ],
+    "a": 0,
+    "why": "sich freuen auf. If a zu-infinitive follows, auf becomes darauf: Ich freue mich darauf, dir etwas zu kochen. worauf is for questions, and dafür has the wrong preposition."
+   },
+   {
+    "n": 30,
+    "o": [
+     "konnten",
+     "könnten",
+     "gekonnt"
+    ],
+    "a": 1,
+    "why": "Konjunktiv II könnten for a friendly suggestion: Wenn du Lust hast, könnten wir einkaufen. konnten is the past tense, and gekonnt is the Partizip."
+   }
+  ]
+ }
+]

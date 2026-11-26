@@ -1,0 +1,898 @@
+[
+ {
+  "id": "NW67",
+  "intro": "Otto, den Inge als Jacques kennt, steht vor ihrer Wohnungstür. Er erzählt ihr von seinem Leben.",
+  "from": "00:00",
+  "to": "02:02",
+  "items": [
+   {
+    "s": "Otto sagt, er hat nur ein Jahr lang gelogen.",
+    "a": false,
+    "at": "00:24",
+    "ev": "die ganze Lügerei so viele Jahre lang",
+    "why": "He talks about all the lying for so many years, not one year. The trap is the length of time.",
+    "trap": "number",
+    "w": [
+     [
+      "die Lügerei",
+      "(endless) lying"
+     ],
+     [
+      "rückgängig machen",
+      "to undo"
+     ]
+    ]
+   },
+   {
+    "s": "Otto hat wie sein Vater in der Stahlindustrie gearbeitet.",
+    "a": true,
+    "at": "00:41",
+    "ev": "Mein Vater war Arbeiter in der Stahlindustrie … und ich später auch.",
+    "why": "His father was a steelworker, and Otto adds that he was one too later (und ich später auch).",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Stahlindustrie",
+      "steel industry"
+     ],
+     [
+      "der Arbeiter",
+      "worker"
+     ]
+    ]
+   },
+   {
+    "s": "Wenn Otto mit einer Frau ausging, wollte sie für ihn bezahlen.",
+    "a": true,
+    "at": "01:07",
+    "ev": "wenn ich mit einer ausgegangen war, bestand sie darauf, mich einzuladen",
+    "why": "The woman always insisted on paying for him. Here einladen means to pay for someone, which is easy to miss.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "darauf bestehen",
+      "to insist on"
+     ],
+     [
+      "jemanden einladen",
+      "here: to pay for someone"
+     ]
+    ]
+   },
+   {
+    "s": "Seine Miete haben ihm die Frauen bezahlt.",
+    "a": false,
+    "at": "01:30",
+    "ev": "Meine Miete zahlte ich mit Gebrauchtwagenhandel, Fahrrädern, allem möglichen Kram.",
+    "why": "He paid the rent himself by trading used cars, bikes and other stuff. The women paid for the nice life, not the rent.",
+    "trap": "who",
+    "w": [
+     [
+      "der Gebrauchtwagenhandel",
+      "used-car trade"
+     ],
+     [
+      "der Kram",
+      "stuff, junk"
+     ]
+    ]
+   },
+   {
+    "s": "Ein schönes Leben bedeutet für ihn heute immer noch viel Geld.",
+    "a": false,
+    "at": "01:48",
+    "ev": "das bedeutet jetzt nur noch, mit dir zusammen zu sein",
+    "why": "In the past the women paid for his nice life. Now a nice life only means being with Inge.",
+    "trap": "when",
+    "w": [
+     [
+      "ermöglichen",
+      "to make possible"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW68",
+  "intro": "Lisa besucht Selmas Eltern Aya und Ibrahim. Danach spricht sie allein mit Selma.",
+  "from": "00:00",
+  "to": "01:26",
+  "items": [
+   {
+    "s": "Lisa hat die Tickets schon vor langer Zeit bekommen.",
+    "a": false,
+    "at": "00:20",
+    "ev": "Ich habe kurzfristig zwei Tickets",
+    "why": "She got the two tickets at short notice (kurzfristig), not a long time ago.",
+    "trap": "when",
+    "w": [
+     [
+      "kurzfristig",
+      "at short notice"
+     ]
+    ]
+   },
+   {
+    "s": "Nach der Ausstellung und dem Theaterstück gibt es noch einen Film.",
+    "a": true,
+    "at": "00:31",
+    "ev": "Danach gibt es noch einen tollen Film im Kino.",
+    "why": "Lisa lists an exhibition and a new play, and after that a film in the cinema.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Ausstellung",
+      "exhibition"
+     ],
+     [
+      "aufführen",
+      "to perform (a play)"
+     ]
+    ]
+   },
+   {
+    "s": "Lisa möchte die Veranstaltung mit Selmas Eltern besuchen.",
+    "a": false,
+    "at": "00:48",
+    "ev": "es wäre vielleicht schön, wenn Selma mich begleitet",
+    "why": "Lisa asks for Selma to come with her, not the parents. The parents are only asked for permission.",
+    "trap": "who",
+    "w": [
+     [
+      "begleiten",
+      "to go along with someone"
+     ]
+    ]
+   },
+   {
+    "s": "Selmas Eltern sagen beide, dass Selma keine Zeit hat.",
+    "a": false,
+    "at": "01:00",
+    "ev": "Ibrahim, du solltest Selma gehen lassen.",
+    "why": "One parent says Selma has no time, but the other tells Ibrahim to let her go. They do not agree.",
+    "trap": "overstate",
+    "w": [
+     [
+      "gehen lassen",
+      "to let someone go"
+     ]
+    ]
+   },
+   {
+    "s": "Eigentlich will Selma nicht zur Veranstaltung, sondern zu Nico.",
+    "a": true,
+    "at": "01:16",
+    "ev": "es war eine Notlüge! Ich muss zu Nico!",
+    "why": "The event was only a white lie for the parents. Selma says she has to go to Nico.",
+    "trap": "change",
+    "w": [
+     [
+      "die Notlüge",
+      "white lie"
+     ],
+     [
+      "eiskalt anlügen",
+      "to lie to someone coldly"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW69",
+  "intro": "Lisa und Selma suchen Nico bei seiner Sprachprüfung. Dann sprechen Nico und Selma allein.",
+  "from": "00:00",
+  "to": "01:32",
+  "items": [
+   {
+    "s": "Als Lisa und Selma kommen, ist Nicos Prüfung schon vorbei.",
+    "a": true,
+    "at": "00:21",
+    "ev": "Ja, ich bin gerade fertig geworden.",
+    "why": "Selma asks if the exam is over, and Nico says he has just finished. She feared they were too late.",
+    "trap": "when",
+    "w": [
+     [
+      "vorbei sein",
+      "to be over"
+     ]
+    ]
+   },
+   {
+    "s": "Selma meint, Nico ist allein schuld an der Situation.",
+    "a": false,
+    "at": "00:47",
+    "ev": "Das warst nicht allein du.",
+    "why": "Nico blames himself, but Selma answers that it was not him alone (nicht allein du), and he agrees. The statement reuses allein with the opposite meaning.",
+    "trap": "same-word",
+    "w": [
+     [
+      "jemanden in eine Situation bringen",
+      "to put someone in a situation"
+     ],
+     [
+      "sich entscheiden",
+      "to decide, to choose"
+     ]
+    ]
+   },
+   {
+    "s": "Nico wünscht sich auch, dass er und Selma zusammen sein können.",
+    "a": true,
+    "at": "00:52",
+    "ev": "Und ich wünsch mir auch, dass wir einfach so zusammen sein können.",
+    "why": "He says he wishes it too. Right after that he says they cannot, which is the trap.",
+    "trap": "flip",
+    "w": [
+     [
+      "sich etwas wünschen",
+      "to wish for something"
+     ]
+    ]
+   },
+   {
+    "s": "Nico hat Angst, dass Selma ihre Entscheidung für ihn später bereut.",
+    "a": true,
+    "at": "01:06",
+    "ev": "ich hab Angst, dass du es bereuen würdest",
+    "why": "He fears she would regret it if she chose him now.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "bereuen",
+      "to regret"
+     ]
+    ]
+   },
+   {
+    "s": "Nico sagt, dass er und Selma lange ein Paar waren.",
+    "a": false,
+    "at": "01:26",
+    "ev": "Wir waren nie zusammen, Selma. Nie.",
+    "why": "Nico says they were never together. He says it twice.",
+    "trap": "none",
+    "w": [
+     [
+      "Schluss machen",
+      "to break up"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW70",
+  "intro": "Nico trinkt mit Pepe und Max ein Glas Champagner auf seine Deutschprüfung.",
+  "from": "00:00",
+  "to": "00:52",
+  "items": [
+   {
+    "s": "Nico weiß schon, dass er die Prüfung bestanden hat.",
+    "a": false,
+    "at": "00:10",
+    "ev": "Ich weiß doch noch gar nicht, ob ich die Prüfung bestanden habe.",
+    "why": "Nico does not know his result yet. Only the others are sure he passed.",
+    "trap": "negation",
+    "w": [
+     [
+      "bestehen",
+      "to pass (an exam)"
+     ]
+    ]
+   },
+   {
+    "s": "Nico ist sich wegen des Briefs, den er schreiben musste, unsicher.",
+    "a": true,
+    "at": "00:19",
+    "ev": "Ich bin mir wegen des Briefs, den ich schreiben musste, nicht sicher.",
+    "why": "He says he is not sure about the letter he had to write.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich sicher sein",
+      "to be sure"
+     ]
+    ]
+   },
+   {
+    "s": "Nico glaubt, dass er im mündlichen Teil zu viele Fehler gemacht hat.",
+    "a": false,
+    "at": "00:22",
+    "ev": "dass ich im schriftlichen Teil meines Tests zu viele Fehler gemacht habe",
+    "why": "He is worried about the written part (schriftlich), not the oral part.",
+    "trap": "same-word",
+    "w": [
+     [
+      "schriftlich",
+      "written"
+     ],
+     [
+      "der Fehler",
+      "mistake"
+     ]
+    ]
+   },
+   {
+    "s": "Jemand meint, nach drei weiteren Gläsern ist Nicos Problem gelöst.",
+    "a": true,
+    "at": "00:33",
+    "ev": "Noch drei Gläser davon und das Problem ist gelöst.",
+    "why": "Nico says he does not know how to stop worrying. The joke is that three more glasses will solve that problem, so the number decides it.",
+    "trap": "number",
+    "w": [
+     [
+      "lösen",
+      "to solve"
+     ],
+     [
+      "sich Sorgen machen",
+      "to worry"
+     ]
+    ]
+   },
+   {
+    "s": "Die Prüfung ist der letzte Schritt auf Nicos neuem Weg.",
+    "a": false,
+    "at": "00:45",
+    "ev": "Diese Prüfung ist der erste Schritt auf deinem neuen Weg.",
+    "why": "The exam is called the first step on his new path, not the last one.",
+    "trap": "number",
+    "w": [
+     [
+      "der Schritt",
+      "step"
+     ],
+     [
+      "gespannt sein auf",
+      "to be eager to see"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW71",
+  "intro": "Pepe trifft Selmas Vater Ibrahim. Sie sprechen über Ibrahims Pläne in Deutschland.",
+  "from": "00:00",
+  "to": "01:48",
+  "items": [
+   {
+    "s": "Ibrahim lebt schon seit über einem Jahr in diesem Land.",
+    "a": true,
+    "at": "00:10",
+    "ev": "Wir leben hier seit mehr als einem Jahr.",
+    "why": "He says they have lived here for more than a year. Über einem Jahr means the same.",
+    "trap": "number",
+    "w": [
+     [
+      "die Heimat",
+      "home country"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahims Frau gefällt es in diesem Land sehr gut.",
+    "a": true,
+    "at": "00:15",
+    "ev": "Meine Frau liebt dieses Land",
+    "why": "Ibrahim says his wife loves this country. The trap is the daughter in the same sentence: she is the one with the chance to study here.",
+    "trap": "who",
+    "w": [
+     [
+      "die Chance",
+      "chance, opportunity"
+     ],
+     [
+      "eine Zukunft planen",
+      "to plan a future"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim möchte sofort eine eigene Praxis eröffnen.",
+    "a": false,
+    "at": "00:37",
+    "ev": "Nicht sofort, vielleicht in ein paar Jahren.",
+    "why": "He wants his own practice, but not right away. Maybe in a few years.",
+    "trap": "when",
+    "w": [
+     [
+      "die Praxis",
+      "doctor's office"
+     ],
+     [
+      "anerkennen",
+      "to recognize (a degree)"
+     ]
+    ]
+   },
+   {
+    "s": "Als Hausarzt hätte Ibrahim mehr Zeit für seine Familie.",
+    "a": true,
+    "at": "01:02",
+    "ev": "Und ich hätte Zeit für meine Familie.",
+    "why": "With his own practice as a family doctor he would have time for his family. Hospital doctors work overtime and night shifts.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Hausarzt",
+      "family doctor"
+     ],
+     [
+      "die Nachtschicht",
+      "night shift"
+     ]
+    ]
+   },
+   {
+    "s": "Während der Prüfungen kann Ibrahim voll arbeiten und Geld verdienen.",
+    "a": false,
+    "at": "01:30",
+    "ev": "Und in dieser Zeit, da kann ich nicht voll arbeiten",
+    "why": "He says that during this time he cannot work full time. That is why money is a problem.",
+    "trap": "negation",
+    "w": [
+     [
+      "eine Prüfung ablegen",
+      "to take an exam"
+     ],
+     [
+      "der Kredit",
+      "loan"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW72",
+  "intro": "Pepe und Ibrahim sprechen darüber, wie Ibrahim Geld von einer Bank bekommen kann.",
+  "from": "00:00",
+  "to": "01:44",
+  "items": [
+   {
+    "s": "Ibrahim versteht sofort, warum es mit dem Kredit schwierig wird.",
+    "a": false,
+    "at": "00:10",
+    "ev": "Das versteh ich nicht.",
+    "why": "Pepe warns that a loan will not be easy, and Ibrahim answers Das versteh ich nicht. The statement keeps verstehen but drops the nicht.",
+    "trap": "same-word",
+    "w": [
+     [
+      "der Kredit",
+      "loan"
+     ],
+     [
+      "die Möglichkeit",
+      "possibility, way"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim ist mit den Konditionen für einen Kredit einverstanden.",
+    "a": true,
+    "at": "00:24",
+    "ev": "Die Konditionen sind mir bekannt und damit bin ich einverstanden.",
+    "why": "Ibrahim knows the conditions and agrees. Pepe then says the bank must agree with him, which is the trap.",
+    "trap": "flip",
+    "w": [
+     [
+      "die Kondition",
+      "condition, term"
+     ],
+     [
+      "einverstanden sein",
+      "to agree"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim hat seine Unterlagen aus Syrien mitgebracht.",
+    "a": false,
+    "at": "00:46",
+    "ev": "Die Unterlagen haben wir nicht mitgenommen.",
+    "why": "The family fled and did not take the documents. They are still in Syria.",
+    "trap": "negation",
+    "w": [
+     [
+      "die Unterlagen",
+      "documents"
+     ],
+     [
+      "fliehen",
+      "to flee"
+     ]
+    ]
+   },
+   {
+    "s": "Die Bank will sicher sein, dass Ibrahim lange genug in Deutschland bleibt.",
+    "a": true,
+    "at": "01:04",
+    "ev": "Die Bank braucht eine Versicherung, dass du lange genug in Deutschland bleibst",
+    "why": "The bank needs a guarantee that he stays long enough to pay the loan back.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Versicherung",
+      "here: guarantee"
+     ],
+     [
+      "zurückzahlen",
+      "to pay back"
+     ]
+    ]
+   },
+   {
+    "s": "Wenn Ibrahim nicht zahlt, trägt die Bank das Risiko.",
+    "a": false,
+    "at": "01:22",
+    "ev": "wenn du nicht zahlst, trage ich die Verantwortung.",
+    "why": "Pepe will be the guarantor. If Ibrahim does not pay, Pepe is responsible, not the bank.",
+    "trap": "who",
+    "w": [
+     [
+      "bürgen für",
+      "to act as guarantor for"
+     ],
+     [
+      "die Verantwortung",
+      "responsibility"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW73",
+  "intro": "Lisa spricht in ihrem Kurs mit ihren Schülerinnen und Schülern über Migration.",
+  "from": "00:00",
+  "to": "01:49",
+  "items": [
+   {
+    "s": "Die erste Antwort im Kurs nennt politische Gründe.",
+    "a": false,
+    "at": "00:11",
+    "ev": "weil sie in ihrem eigenen Land keine Perspektive mehr sehen.",
+    "why": "The first answer is that people see no future in their own country. Political reasons come only later, after Lisa asks for the cause and a student mentions the government.",
+    "trap": "when",
+    "w": [
+     [
+      "die Perspektive",
+      "prospects, a future"
+     ],
+     [
+      "die Regierung",
+      "government"
+     ]
+    ]
+   },
+   {
+    "s": "Neben Menschen aus Kriegsgebieten werden auch sehr arme Menschen genannt.",
+    "a": true,
+    "at": "00:39",
+    "ev": "Menschen, die in Kriegsgebieten leben, oder Menschen, die extrem arm sind.",
+    "why": "The answer names people in war zones or people who are extremely poor.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "das Kriegsgebiet",
+      "war zone"
+     ],
+     [
+      "um sein Leben fürchten",
+      "to fear for one's life"
+     ]
+    ]
+   },
+   {
+    "s": "Als größtes Problem wird im Kurs die Bürokratie genannt.",
+    "a": false,
+    "at": "00:59",
+    "ev": "das größte Problem ist wahrscheinlich, dass man die Sprache nicht kann",
+    "why": "Bureaucracy is named first, but the reply is that the biggest problem is not knowing the language.",
+    "trap": "flip",
+    "w": [
+     [
+      "die Bürokratie",
+      "bureaucracy, red tape"
+     ],
+     [
+      "der Papierkram",
+      "paperwork"
+     ]
+    ]
+   },
+   {
+    "s": "Alle Schülerinnen und Schüler im Kurs haben einen Migrationshintergrund.",
+    "a": true,
+    "at": "01:15",
+    "ev": "Ihr habt alle einen Migrationshintergrund.",
+    "why": "Lisa tells the students that all of them have a migrant background.",
+    "trap": "none",
+    "w": [
+     [
+      "der Migrationshintergrund",
+      "migrant background"
+     ]
+    ]
+   },
+   {
+    "s": "Ein Schüler sagt, sie lernen hier zusammen, weil sie es müssen.",
+    "a": false,
+    "at": "01:27",
+    "ev": "Weil wir zusammen lernen wollen, Probleme zu lösen.",
+    "why": "The student gives wanting as the reason (lernen wollen), not having to. The statement keeps zusammen lernen and swaps the verb.",
+    "trap": "same-word",
+    "w": [
+     [
+      "Probleme lösen",
+      "to solve problems"
+     ],
+     [
+      "trotz der ganzen Schwierigkeiten",
+      "despite all the difficulties"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW74",
+  "intro": "Max und Tarek drehen in ihrem Restaurant ein Kochvideo. Dann kommt Otto herein.",
+  "from": "00:00",
+  "to": "01:56",
+  "items": [
+   {
+    "s": "Max und Tarek kochen heute zum ersten Mal ein verrückt klingendes Gericht.",
+    "a": true,
+    "at": "00:16",
+    "ev": "unser erstes verrückt klingendes Gericht kochen",
+    "why": "Max says that today they cook their first crazy-sounding dish (unser erstes). So it is the first time, not something they often do.",
+    "trap": "number",
+    "w": [
+     [
+      "verrückt klingend",
+      "crazy-sounding"
+     ],
+     [
+      "die Anregung",
+      "suggestion, idea"
+     ]
+    ]
+   },
+   {
+    "s": "Zuerst werden die Kartoffeln gewaschen und danach geschält.",
+    "a": false,
+    "at": "00:42",
+    "ev": "werden zuerst die Kartoffeln geschält, gewaschen",
+    "why": "The potatoes are peeled first, then washed and cut. The order is the other way round.",
+    "trap": "when",
+    "w": [
+     [
+      "schälen",
+      "to peel"
+     ]
+    ]
+   },
+   {
+    "s": "Im Video heißt es, das Gericht ist gar nicht so alt.",
+    "a": true,
+    "at": "00:51",
+    "ev": "So alt und traditionell kann das Gericht gar nicht sein.",
+    "why": "They say the dish cannot be that old, because the potato did not come from Germany at first.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Ursprung",
+      "origin"
+     ],
+     [
+      "das Gewächshaus",
+      "greenhouse"
+     ]
+    ]
+   },
+   {
+    "s": "Otto sagt, er hat Max und Tarek belogen.",
+    "a": false,
+    "at": "01:28",
+    "ev": "Sie mögen mich nicht, weil ich Inge belogen habe.",
+    "why": "Otto lied to Inge, not to Max and Tarek. They just do not like him because of it.",
+    "trap": "who",
+    "w": [
+     [
+      "wiedergutmachen",
+      "to make up for something"
+     ]
+    ]
+   },
+   {
+    "s": "Max und Tarek filmen die ganze Zeit weiter.",
+    "a": true,
+    "at": "01:43",
+    "ev": "Wir lassen die ganze Zeit laufen.",
+    "why": "They tell Otto they have kept the camera running the whole time, so everything is on the video.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "laufen lassen",
+      "to keep (a camera) running"
+     ],
+     [
+      "anflehen",
+      "to beg"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW75",
+  "intro": "Selma hat eine gute Nachricht für ihre Eltern Aya und Ibrahim. Danach erzählt Ibrahim von seinen Plänen.",
+  "from": "00:00",
+  "to": "01:14",
+  "items": [
+   {
+    "s": "Im Wettbewerb war Selma die Favoritin.",
+    "a": false,
+    "at": "00:20",
+    "ev": "Du hast dich gegen den Favoriten durchgesetzt.",
+    "why": "Selma won against the favorite, so she was not the favorite herself.",
+    "trap": "same-word",
+    "w": [
+     [
+      "sich durchsetzen gegen",
+      "to win against"
+     ],
+     [
+      "der Wettbewerb",
+      "competition"
+     ]
+    ]
+   },
+   {
+    "s": "Laut Ibrahim hat Selmas Chef eine hohe Stimme.",
+    "a": false,
+    "at": "00:27",
+    "ev": "Ja, diesem Herrn mit der tiefen Stimme.",
+    "why": "Ibrahim calls the boss the gentleman with the deep voice (tiefe Stimme), so not a high one. The statement reuses Stimme with the wrong detail.",
+    "trap": "same-word",
+    "w": [
+     [
+      "die tiefe Stimme",
+      "deep voice"
+     ],
+     [
+      "der Zulassungsbescheid",
+      "letter of admission"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim will einen Kredit aufnehmen und eine eigene Praxis eröffnen.",
+    "a": true,
+    "at": "00:42",
+    "ev": "Und ich werde einen Kredit bekommen und meine eigene Praxis eröffnen.",
+    "why": "He says he will get a loan and open his own practice.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "einen Kredit aufnehmen",
+      "to take out a loan"
+     ]
+    ]
+   },
+   {
+    "s": "Selma bürgt für den Kredit ihres Vaters.",
+    "a": false,
+    "at": "00:48",
+    "ev": "Ja. Pepe bürgt für mich.",
+    "why": "Pepe is the guarantor for the loan, not Selma.",
+    "trap": "who",
+    "w": [
+     [
+      "bürgen für",
+      "to act as guarantor for"
+     ]
+    ]
+   },
+   {
+    "s": "Laut Selmas Mutter wird das Leben der Familie besser als je zuvor.",
+    "a": true,
+    "at": "01:00",
+    "ev": "Unser Leben geht weiter, Schatz. Und es wird besser als jemals zuvor!",
+    "why": "Selma's mother Aya says their life goes on and will be better than ever before. The trap is to give this line to Ibrahim, who talks about his plans just before.",
+    "trap": "who",
+    "w": [
+     [
+      "die Schande",
+      "disgrace"
+     ],
+     [
+      "sich etwas aufbauen",
+      "to build something up"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW76",
+  "intro": "Inge sitzt allein im Restaurant von Max und Tarek. Dann kommt Otto zu ihr.",
+  "from": "00:00",
+  "to": "03:26",
+  "items": [
+   {
+    "s": "Inge möchte mit dem Champagner etwas Besonderes feiern.",
+    "a": false,
+    "at": "00:23",
+    "ev": "Nein. Ich hab mich nur gerade an eine besondere … Begegnung erinnert.",
+    "why": "Asked if there is something to celebrate, Inge says no. She is only remembering a special meeting.",
+    "trap": "same-word",
+    "w": [
+     [
+      "die Begegnung",
+      "encounter, meeting"
+     ]
+    ]
+   },
+   {
+    "s": "Jemand möchte auch Champagner, soll aber Orangensaft trinken.",
+    "a": true,
+    "at": "00:29",
+    "ev": "ich würd auch gerne ’n Champagner trinken. Du trinkst Orangensaft!",
+    "why": "Someone would like champagne too, but is told to drink orange juice.",
+    "trap": "flip",
+    "w": [
+     [
+      "der Orangensaft",
+      "orange juice"
+     ]
+    ]
+   },
+   {
+    "s": "Otto hat damals seine Arbeit verloren, aber nicht sich selbst.",
+    "a": false,
+    "at": "01:16",
+    "ev": "Ich habe nicht nur meine Arbeit verloren, ich habe mich verloren.",
+    "why": "He lost not only his job but also himself. The statement keeps the job and drops the rest.",
+    "trap": "same-word",
+    "w": [
+     [
+      "sich verlieren",
+      "to lose oneself"
+     ]
+    ]
+   },
+   {
+    "s": "Otto wusste immer, dass er Jacques irgendwann nicht mehr braucht.",
+    "a": false,
+    "at": "01:42",
+    "ev": "Ich hätte nicht gedacht, dass ich Jacques mal nicht mehr brauche.",
+    "why": "He says he would not have thought he would one day stop needing Jacques. So he did not expect it.",
+    "trap": "negation",
+    "w": [
+     [
+      "heimkehren",
+      "to return home"
+     ]
+    ]
+   },
+   {
+    "s": "Der Champagner ist schon bezahlt.",
+    "a": true,
+    "at": "02:31",
+    "ev": "Ist der Champagner … bezahlt? Ja.",
+    "why": "Inge asks if the champagne is paid for, and the answer is yes.",
+    "trap": "none",
+    "w": [
+     [
+      "die Unwahrheit",
+      "untruth, lie"
+     ]
+    ]
+   }
+  ]
+ }
+]

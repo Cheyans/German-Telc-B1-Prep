@@ -1,0 +1,500 @@
+[
+ {
+  "id": "L08",
+  "kind": "lv2",
+  "theme": "Enkelbetreuung",
+  "title": "Wenn Oma und Opa die Enkel betreuen",
+  "text": "Ohne Oma und Opa geht es in vielen Familien nicht. Das zeigt eine neue Umfrage des Familienzentrums Kassel. Im Sommer hat das Zentrum 600 Familien mit Kindern unter zwölf Jahren befragt. In zwei von drei Familien passen die Großeltern mindestens einmal pro Woche auf die Enkel auf. Fast jede zweite Familie sagt, dass beide Eltern ohne diese Hilfe nicht Vollzeit arbeiten könnten.\n\nRenate Albers ist 67 Jahre alt und war früher Lehrerin. Lange hat sie ihre beiden Enkel an vier Nachmittagen pro Woche von der Schule abgeholt, für sie gekocht und bei den Hausaufgaben geholfen. Seit sie im Chor singt und öfter mit ihrem Mann verreist, kommt sie nur noch dienstags und donnerstags. „Die Kinder sind nicht das Problem, ich bin sehr gern mit ihnen zusammen“, sagt sie. „Aber ich möchte meinen Ruhestand auch selbst genießen.“ Ihre Tochter arbeitet weiter Vollzeit. Für die anderen Tage hat die Tochter Plätze in der Nachmittagsbetreuung der Schule gefunden.\n\nNicht alle Familien haben die Großeltern in der Nähe. Olga und Daniel Petrenko leben mit ihrer Tochter Mila ebenfalls in Kassel, die Großeltern wohnen über 400 Kilometer entfernt bei Rostock. Sie helfen vor allem in den Schulferien: Im Sommer kommen sie für zwei Wochen nach Kassel, und manchmal fährt Mila auch allein zu ihnen. „Im Alltag müssen wir alles selbst organisieren“, sagt Olga Petrenko. Weil die Großeltern so weit weg wohnen, arbeitet sie nur 25 Stunden pro Woche.\n\nWenn Großeltern oft helfen, gibt es manchmal auch Streit. „Meistens geht es um Süßigkeiten, Fernsehen oder die Zeit zum Schlafengehen“, erklärt Miriam Okafor, Beraterin im Familienzentrum. Sie rät Eltern und Großeltern, die wichtigsten Regeln gemeinsam festzulegen. Aber nicht alles muss gleich sein: „Bei Oma darf es ruhig mal ein Eis mehr geben. Bei Medikamenten oder im Straßenverkehr sollten aber alle dieselben Regeln haben.“ Wichtig ist ihr auch, dass Großeltern Nein sagen dürfen, wenn sie müde sind oder eigene Pläne haben.\n\nDas Familienzentrum bietet ab Januar einen kostenlosen Abendkurs für Großeltern an. Dort geht es um Erziehung heute, aber auch um die eigenen Grenzen. Am Ende ist klar: Die Hilfe von Oma und Opa ist sehr wertvoll, aber sie klappt nur, wenn alle offen miteinander reden.",
+  "items": [
+   {
+    "q": "Die Umfrage des Familienzentrums zeigt, dass …",
+    "o": [
+     "die Großeltern in zwei von drei Familien jeden Tag helfen.",
+     "viele Eltern dank der Großeltern mehr arbeiten können.",
+     "die Hälfte der Großeltern selbst noch Vollzeit arbeitet."
+    ],
+    "a": 1,
+    "why": "Almost every second family says both parents could not work full time without the grandparents. Option a is wrong: the text says at least once a week, not every day.",
+    "ev": "Fast jede zweite Familie sagt, dass beide Eltern ohne diese Hilfe nicht Vollzeit arbeiten könnten."
+   },
+   {
+    "q": "Renate Albers betreut ihre Enkel heute seltener, weil …",
+    "o": [
+     "ihre Tochter jetzt weniger arbeitet.",
+     "die Kinder ihr zu viel Arbeit machen.",
+     "sie mehr Zeit für eigene Hobbys und Reisen haben möchte."
+    ],
+    "a": 2,
+    "why": "She comes less often since she sings in a choir and travels more with her husband. Option b is wrong: she says the children are not the problem.",
+    "ev": "Seit sie im Chor singt und öfter mit ihrem Mann verreist, kommt sie nur noch dienstags und donnerstags."
+   },
+   {
+    "q": "Bei Familie Petrenko …",
+    "o": [
+     "helfen die Großeltern jede Woche.",
+     "arbeitet die Mutter in Teilzeit, weil die Großeltern weit weg leben.",
+     "verbringt Mila alle Ferien bei den Großeltern."
+    ],
+    "a": 1,
+    "why": "Olga Petrenko works only 25 hours a week because the grandparents live far away. Option c is wrong: Mila only sometimes goes to them, and in summer they come to Kassel.",
+    "ev": "Weil die Großeltern so weit weg wohnen, arbeitet sie nur 25 Stunden pro Woche."
+   },
+   {
+    "q": "Was empfiehlt Miriam Okafor?",
+    "o": [
+     "Eltern und Großeltern sollten wichtige Regeln zusammen besprechen.",
+     "Die Großeltern sollten in allen Fragen die Regeln der Eltern übernehmen.",
+     "Bei den Großeltern sollten die Kinder keine Süßigkeiten bekommen."
+    ],
+    "a": 0,
+    "why": "She advises parents and grandparents to agree on the most important rules together. Option b is wrong: she says not everything has to be the same, for example one more ice cream.",
+    "ev": "Sie rät Eltern und Großeltern, die wichtigsten Regeln gemeinsam festzulegen."
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Großeltern haben heute weniger Zeit für ihre Enkel als früher.",
+     "Ohne Großeltern in der Nähe finden Familien keine Betreuung.",
+     "Die Unterstützung der Großeltern ist wichtig, braucht aber gute Gespräche."
+    ],
+    "a": 2,
+    "why": "The text ends with its main message: the grandparents' help is very valuable, but it only works when everyone talks openly. Renate Albers is only one example, so a is not the main point.",
+    "ev": "Die Hilfe von Oma und Opa ist sehr wertvoll, aber sie klappt nur, wenn alle offen miteinander reden."
+   }
+  ]
+ },
+ {
+  "id": "L09",
+  "kind": "lv3",
+  "theme": "Wohnungssuche",
+  "title": "Wohnungen und Zimmer: Anzeigen aus Freiburg",
+  "ads": [
+   {
+    "t": "Wohnungstausch",
+    "text": "Wir tauschen unsere 2-Zimmer-Wohnung, 55 m², in der Innenstadt gegen eine größere Wohnung mit drei oder vier Zimmern. Wir bekommen ein Baby! Eine Wohnung am Stadtrand ist für uns kein Problem."
+   },
+   {
+    "t": "Barrierefrei wohnen",
+    "text": "Kleine 2-Zimmer-Wohnung im Erdgeschoss in Zähringen: breite Türen, Dusche ohne Stufe. Supermarkt und Arztpraxis sind im selben Haus. 780 Euro warm, frei ab 1. Dezember. Haustiere sind leider nicht erlaubt."
+   },
+   {
+    "t": "Möbliertes Apartment",
+    "text": "Möbliertes 1-Zimmer-Apartment mit eigener Küche und Bad, 35 m², im Stadtteil Stühlinger. Frei ab 1. März, 640 Euro warm. Wir vermieten nur für mindestens ein Jahr."
+   },
+   {
+    "t": "WG-Zimmer nahe der Uni",
+    "text": "Wir sind zwei Studentinnen und ein Student und vermieten ab 1. Oktober ein Zimmer, 14 m², fünf Minuten zu Fuß zur Universität. 390 Euro warm. Küche und Bad teilen wir. Bitte nur Studierende."
+   },
+   {
+    "t": "Reihenhaus am Stadtrand",
+    "text": "Reihenhaus in Gundelfingen: 5 Zimmer, 130 m², kleiner Garten und Garage. Schule und Bushaltestelle sind ganz in der Nähe. Ideal für Familien. 1.690 Euro Miete plus Nebenkosten. Frei ab 1. März."
+   },
+   {
+    "t": "Tiere willkommen",
+    "text": "Helle 2-Zimmer-Wohnung in Haslach, 58 m², mit Balkon, 2. Stock ohne Aufzug. Ein großer Park ist nur 200 Meter entfernt. 890 Euro warm. Hunde und Katzen sind erlaubt. Frei ab sofort."
+   },
+   {
+    "t": "Wohnheim für Auszubildende",
+    "text": "Für junge Leute von 16 bis 25 Jahren in der Ausbildung: möblierte Einzelzimmer mit eigenem Bad, 330 Euro im Monat mit Strom und Internet. Gemeinschaftsküche, fünf Minuten vom Hauptbahnhof. Einzug immer zum 1. September."
+   },
+   {
+    "t": "Ferienwohnung am Titisee",
+    "text": "Ferienwohnung für 2 bis 4 Personen direkt am See: zwei Schlafzimmer, Küche und Balkon mit Seeblick. 110 Euro pro Nacht, mindestens drei Nächte. Im Juli und August noch frei. Haustiere sind nicht erlaubt."
+   },
+   {
+    "t": "Zimmer zur Zwischenmiete",
+    "text": "Ich bin von März bis Mai im Ausland und vermiete in dieser Zeit mein möbliertes Zimmer in einer WG in der Wiehre. 420 Euro warm, Internet inklusive. Ideal für Praktikanten. Die Straßenbahn hält direkt vor dem Haus."
+   },
+   {
+    "t": "Platz für die ganze Familie",
+    "text": "4-Zimmer-Wohnung, 105 m², im Erdgeschoss mit eigenem Garten. Kindergarten und Grundschule sind in der Nähe. 1.350 Euro warm, frei ab 1. Februar. Wir freuen uns auf eine Familie mit Kindern."
+   },
+   {
+    "t": "Wohnen für Hilfe",
+    "text": "Ältere Dame (82) bietet ein helles Zimmer in ihrem Haus in Herdern. Statt Miete wünscht sie sich Hilfe im Garten und beim Einkaufen, etwa 15 Stunden im Monat. Sie zahlen nur 80 Euro Nebenkosten."
+   },
+   {
+    "t": "Wohnen über den Dächern",
+    "text": "Renovierte 2-Zimmer-Wohnung, 62 m², im 4. Stock ohne Aufzug. Schöner Blick über die Altstadt, Geschäfte und Restaurants direkt vor der Tür. 950 Euro warm. Keine Haustiere."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie studieren ab Oktober in Freiburg und suchen ein Zimmer nahe der Uni. Sie können höchstens 400 Euro zahlen.",
+    "a": 3,
+    "why": "Ad d: a room in a student flat share from 1 October, five minutes from the university, for 390 euros. Ad g is cheaper, but it is only for young people in vocational training."
+   },
+   {
+    "s": "Sie und Ihr Partner haben einen großen Hund. Sie suchen eine Wohnung mit zwei Zimmern, gern mit Balkon.",
+    "a": 5,
+    "why": "Ad f: a two-room flat with a balcony where dogs are allowed. Ad l also has two rooms, but pets are not allowed there."
+   },
+   {
+    "s": "Ihre Mutter ist 78 und kann keine Treppen mehr steigen. Sie sucht eine kleine Wohnung mit Geschäften ganz in der Nähe.",
+    "a": 1,
+    "why": "Ad b: a small ground-floor flat with no steps and a supermarket in the building. Ad l has shops at the door, but it is on the fourth floor without a lift."
+   },
+   {
+    "s": "Sie machen von März bis Mai ein Praktikum in Freiburg und brauchen für diese Zeit ein möbliertes Zimmer.",
+    "a": 8,
+    "why": "Ad i: a furnished room that is free from March to May, ideal for interns. Ad c is also furnished and free from March, but you must rent it for at least one year."
+   },
+   {
+    "s": "Sie möchten fast keine Miete zahlen. Dafür helfen Sie gern im Garten oder gehen für jemanden einkaufen.",
+    "a": 10,
+    "why": "Ad k: instead of rent, you help an older lady in the garden and with shopping and pay only 80 euros for costs. All the other ads ask for normal rent."
+   },
+   {
+    "s": "Sie haben zwei kleine Kinder und suchen eine Wohnung oder ein Haus mit Garten. Sie können höchstens 1.400 Euro warm zahlen.",
+    "a": 9,
+    "why": "Ad j: four rooms with a garden for 1,350 euros including costs. The house in ad e also has a garden, but it costs 1,690 euros plus extra costs."
+   },
+   {
+    "s": "Sie möchten im August mit Ihrem Mann, Ihren zwei Kindern und Ihrem Hund eine Woche an einem See verbringen.",
+    "a": -1,
+    "why": "No ad fits: the holiday flat in ad h is at a lake, free in August and big enough for four people, but pets are not allowed. So the answer is x."
+   },
+   {
+    "s": "Ihre Kinder sind ausgezogen. Sie möchten Ihre 4-Zimmer-Wohnung am Stadtrand gegen eine kleinere Wohnung im Zentrum tauschen.",
+    "a": 0,
+    "why": "Ad a: a couple wants to swap their small flat in the city centre for one with three or four rooms, also on the edge of town. Ad l is in the old town, but it is only for rent."
+   },
+   {
+    "s": "Ihr Sohn (17) beginnt im September eine Ausbildung in Freiburg. Er sucht ein Zimmer mit eigenem Bad für höchstens 350 Euro.",
+    "a": 6,
+    "why": "Ad g: rooms with their own bathroom for 330 euros for young people in training, and you move in on 1 September. Ad d costs 390 euros and the bathroom is shared."
+   },
+   {
+    "s": "Sie arbeiten ab März für sechs Monate in Freiburg und suchen eine möblierte Wohnung mit eigener Küche.",
+    "a": -1,
+    "why": "No ad fits: the furnished apartment in ad c has its own kitchen and is free from March, but you must rent it for at least one year. So the answer is x."
+   }
+  ]
+ },
+ {
+  "id": "L10",
+  "kind": "lv1",
+  "theme": "Kulturveranstaltungen",
+  "title": "Kulturnachrichten aus Deutschland und Österreich",
+  "heads": [
+   "Museum ab März für alle kostenlos",
+   "Stadtteilfest zieht wegen Bauarbeiten um",
+   "Theater sucht Kinder für ein Weihnachtsmärchen",
+   "Bibliothek testet Öffnung am Sonntag",
+   "Regen hält Besucher vom Sommerkino fern",
+   "Mitspieler ohne Erfahrung für neues Stück gesucht",
+   "Flohmarkt für Kinder auf dem Marktplatz",
+   "Donnerstags freier Eintritt für junge Leute",
+   "Bibliothek sucht neue Mitarbeiter für das Wochenende",
+   "Rekord beim Kino unter freiem Himmel"
+  ],
+  "texts": [
+   {
+    "text": "Ab Januar öffnet die Stadtbibliothek Linz an jedem ersten und dritten Sonntag im Monat, zunächst für sechs Monate als Versuch. Von 11 bis 17 Uhr können die Besucher Bücher ausleihen, Zeitung lesen oder Brettspiele ausprobieren. Am Nachmittag gibt es kleine Konzerte für Familien. Neue Mitarbeiter stellt die Stadt dafür nicht ein: Am Sonntag helfen Studierende an der Information. Kommen genug Gäste, öffnet die Bibliothek ab Juli an jedem Sonntag.",
+    "a": 3,
+    "why": "The library opens on some Sundays as a six-month test: headline d. Headline i is wrong: the city hires no new staff, students help instead."
+   },
+   {
+    "text": "So viele Gäste wie noch nie: 38.000 Menschen haben in diesem Sommer das Freiluftkino am Rheinufer in Düsseldorf besucht. Dabei war das Wetter oft schlecht. An drei Abenden mussten die Veranstalter die Filme wegen Gewitter absagen, an vielen anderen saßen die Besucher mit Regenjacken vor der Leinwand. Besonders beliebt waren Filme in Originalsprache mit deutschen Untertiteln. Im nächsten Jahr soll es deshalb mehr davon geben.",
+    "a": 9,
+    "why": "The open-air cinema had more visitors than ever: headline j. Headline e is wrong: the weather was often bad, but people still came, some in rain jackets."
+   },
+   {
+    "text": "Das Stadtmuseum Graz möchte mehr junge Besucher gewinnen. Ab März ist der Eintritt für alle unter 26 Jahren deshalb frei, aber nur am Donnerstagabend von 17 bis 21 Uhr. An diesen Abenden gibt es auch Führungen, die Schülerinnen und Schüler selbst vorbereitet haben. Alle anderen Besucher zahlen weiter 9 Euro. Die Museumsleitung hofft, dass so auch junge Leute kommen, die noch nie in einem Museum waren.",
+    "a": 7,
+    "why": "People under 26 get in free on Thursday evenings: headline h. Headline a is wrong: all other visitors still pay 9 euros."
+   },
+   {
+    "text": "Das Sommerfest im Bremer Stadtteil Gröpelingen findet in diesem Jahr nicht auf dem Marktplatz statt. Dort wird gerade eine neue Straßenbahnlinie gebaut. Die Veranstalter haben deshalb einen neuen Platz gefunden: den Sportplatz der Grundschule in der Bergstraße. Das Programm bleibt gleich: Bands aus dem Viertel spielen, es gibt Essen aus vielen Ländern und einen Flohmarkt für Kinder. Das Fest beginnt am Samstag, 14. Juni, um 12 Uhr.",
+    "a": 1,
+    "why": "The festival moves to a new place because of building work: headline b. Headline g is wrong: there is a flea market for children, but not on the market square."
+   },
+   {
+    "text": "Das Theater Münster plant ein Stück über die Geschichte der Stadt und sucht dafür Menschen ohne Bühnenerfahrung. Mitmachen können Frauen und Männer zwischen 18 und 80 Jahren, die gern von ihrem Leben in Münster erzählen. Geprobt wird ab September zweimal pro Woche am Abend. Geld gibt es nicht, aber alle Mitspieler bekommen zwei Freikarten für die Premiere. Anmeldungen nimmt das Theater bis zum 31. Juli an.",
+    "a": 5,
+    "why": "The theatre looks for adults without stage experience for a play about the city: headline f. Headline c is wrong: it wants people aged 18 to 80, not children."
+   }
+  ]
+ },
+ {
+  "id": "L11",
+  "kind": "lv2",
+  "theme": "Kantinenessen",
+  "title": "Drei Tage ohne Fleisch: Eine Kantine stellt um",
+  "text": "Mittags ist es in der Kantine eines Maschinenbauunternehmens in Mannheim voll. Jeden Tag gehen hier etwa 1.200 Essen über die Theke. Seit April gibt es aber nur noch an zwei Tagen pro Woche Fleisch oder Fisch: am Dienstag und am Donnerstag. An den anderen Tagen kocht die Küche nur vegetarisch. „Die Idee kam von den Mitarbeitern selbst, mit den Fleischpreisen hat das nichts zu tun“, erzählt Küchenchef Kemal Aydin. Bei einer Umfrage hatten sich viele gesünderes und leichteres Essen gewünscht.\n\nGanz einfach war der Anfang nicht. Vor allem Kollegen aus der Produktion, die körperlich schwer arbeiten, haben sich beschwert. Im ersten Monat kamen fast zehn Prozent weniger Gäste in die Kantine. Die Küche hat deshalb die Rezepte geändert: Die vegetarischen Gerichte sind jetzt größer und machen länger satt, zum Beispiel Linseneintopf oder Nudeln mit Bohnen und Käse. Inzwischen essen wieder genauso viele Menschen in der Kantine wie vor der Umstellung, auch aus der Produktion.\n\nGleichzeitig wollte die Kantine weniger Essen wegwerfen. Früher landeten jeden Tag rund 80 Kilo im Müll. Heute können die Mitarbeiter ihr Mittagessen bis 10 Uhr über eine App bestellen. Wer das macht, zahlt 50 Cent weniger. Natürlich kann man auch weiter spontan kommen und an der Theke wählen. Weil die Küche jetzt besser planen kann, sind es nur noch 30 Kilo am Tag. Die Reste sollen ab nächstem Jahr an eine Hilfsorganisation gehen.\n\nDie Ernährungswissenschaftlerin Lena Hoffmann von der Hochschule Fulda findet das Beispiel gut. Sie warnt aber: „Für kleine Kantinen mit wenig Personal ist so eine Umstellung schwer.“ Frisches vegetarisches Essen braucht mehr Zeit und Köche, die neue Rezepte lernen. Trotzdem sieht Hoffmann einen klaren Trend: Immer mehr Betriebe bieten jeden Tag mindestens ein Gericht ohne Fleisch an.\n\nFür Küchenchef Aydin ist das Wichtigste, dass die Mitarbeiter von Anfang an mitreden durften. „Wenn man den Leuten etwas wegnimmt, braucht man Geduld und gute Ideen“, sagt er. Das Beispiel aus Mannheim zeigt: Eine Kantine kann die Essgewohnheiten verändern, wenn sie die Wünsche der Gäste ernst nimmt und sich Zeit lässt.",
+  "items": [
+   {
+    "q": "Die Kantine bietet seit April weniger Fleisch an, weil …",
+    "o": [
+     "die Preise für Fleisch stark gestiegen sind.",
+     "viele Beschäftigte gesünder essen wollten.",
+     "die Küche nur noch zwei Tage pro Woche kochen möchte."
+    ],
+    "a": 1,
+    "why": "In a survey many employees asked for healthier, lighter food. Option a is wrong: the chef says the change has nothing to do with meat prices.",
+    "ev": "Bei einer Umfrage hatten sich viele gesünderes und leichteres Essen gewünscht."
+   },
+   {
+    "q": "Was ist nach der Umstellung passiert?",
+    "o": [
+     "Die Kollegen aus der Produktion essen nicht mehr in der Kantine.",
+     "Die Kantine kocht jetzt wieder öfter Fleisch.",
+     "Erst kamen weniger Gäste, heute sind es wieder so viele wie früher."
+    ],
+    "a": 2,
+    "why": "At first almost ten percent fewer people came, but now as many eat there as before. Option a is wrong: the text says people from production eat there again too.",
+    "ev": "Inzwischen essen wieder genauso viele Menschen in der Kantine wie vor der Umstellung, auch aus der Produktion."
+   },
+   {
+    "q": "Damit weniger Essen im Müll landet, …",
+    "o": [
+     "zahlen Mitarbeiter, die vorher bestellen, weniger für ihr Essen.",
+     "dürfen nur noch Mitarbeiter mit Bestellung in die Kantine kommen.",
+     "gibt die Kantine schon jetzt alle Reste an eine Hilfsorganisation."
+    ],
+    "a": 0,
+    "why": "Employees who order by app before 10 a.m. pay 50 cents less. Option c is wrong: the leftovers will only go to an aid organisation from next year.",
+    "ev": "Wer das macht, zahlt 50 Cent weniger."
+   },
+   {
+    "q": "Was sagt Lena Hoffmann?",
+    "o": [
+     "Alle Kantinen sollten nur noch vegetarisch kochen.",
+     "Kantinen mit wenigen Mitarbeitern schaffen so eine Änderung nicht so leicht.",
+     "Immer mehr Betriebe kochen an drei Tagen pro Woche ohne Fleisch."
+    ],
+    "a": 1,
+    "why": "She warns that such a change is hard for small canteens with few staff. Option c is wrong: the trend she sees is at least one meat-free dish every day, not three days without meat.",
+    "ev": "Für kleine Kantinen mit wenig Personal ist so eine Umstellung schwer."
+   },
+   {
+    "q": "Was möchte der Text vor allem zeigen?",
+    "o": [
+     "Eine Kantine kann sich erfolgreich verändern, wenn sie auf ihre Gäste hört und geduldig ist.",
+     "Mitarbeiter wollen in der Kantine am liebsten jeden Tag Fleisch essen.",
+     "Mit einer App lassen sich alle Probleme einer Kantine lösen."
+    ],
+    "a": 0,
+    "why": "The last sentence gives the main point: a canteen can change eating habits if it listens to its guests and takes its time. The app is only one part of the story, so c is wrong.",
+    "ev": "Eine Kantine kann die Essgewohnheiten verändern, wenn sie die Wünsche der Gäste ernst nimmt und sich Zeit lässt."
+   }
+  ]
+ },
+ {
+  "id": "L12",
+  "kind": "lv3",
+  "theme": "Vereinsleben",
+  "title": "Vereine und Freizeit: Angebote in Leipzig",
+  "ads": [
+   {
+    "t": "Gospelchor Lindenau",
+    "text": "Singen Sie gern? Unser Gospelchor probt jeden Samstag von 10 bis 12 Uhr im Gemeindehaus Lindenau. Noten lesen müssen Sie nicht können, wir lernen alle Lieder nach Gehör. Beitrag: 5 Euro im Monat."
+   },
+   {
+    "t": "Lauftreff am Morgen",
+    "text": "Gemeinsam laufen vor der Arbeit: dienstags und donnerstags um 6.30 Uhr, Treffpunkt am Parkeingang Waldstraße. Wir laufen etwa 45 Minuten in ruhigem Tempo. Kostenlos und ohne Anmeldung, kommen Sie einfach vorbei!"
+   },
+   {
+    "t": "Schwimmkurs für die Kleinen",
+    "text": "Schwimmkurs für Kinder von 5 bis 7 Jahren im Hallenbad Grünau, samstags um 9 Uhr, zehn Termine, 80 Euro. Am Ende können die Kinder ihr erstes Schwimmabzeichen machen."
+   },
+   {
+    "t": "Frauenfußball beim SV Gohlis",
+    "text": "Lust auf Fußball? Unsere neue Frauenmannschaft sucht Spielerinnen ab 16 Jahren. Erfahrung brauchen Sie nicht, wir fangen alle neu an. Training montags und donnerstags um 18.30 Uhr auf dem Sportplatz Gohlis."
+   },
+   {
+    "t": "Spieleabend im Café am Markt",
+    "text": "Jeden Donnerstag ab 19 Uhr: Brett- und Kartenspiele für alle ab 18 Jahren. Wir haben über 100 Spiele, auch Schach. Der Eintritt ist frei, Getränke bitte im Café kaufen."
+   },
+   {
+    "t": "Kleingärten frei",
+    "text": "Im Kleingartenverein Sonnenblume sind zwei Gärten frei, je 300 m² groß, mit kleiner Hütte. Pacht: 250 Euro im Jahr. Bedingung: Auf mindestens einem Drittel der Fläche müssen Obst oder Gemüse wachsen."
+   },
+   {
+    "t": "Kammerchor sucht Männerstimmen",
+    "text": "Der Kammerchor Leipzig Süd sucht Tenöre und Bässe. Wir proben mittwochs von 19.30 bis 21.30 Uhr. Sie sollten Noten lesen können und schon in einem Chor gesungen haben. Kein Beitrag."
+   },
+   {
+    "t": "Fahrradwerkstatt",
+    "text": "Im Jugendhaus Plagwitz können Sie Ihr Fahrrad selbst reparieren. Werkzeug ist da, und Helfer zeigen Ihnen, wie es geht. Mittwochs von 16 bis 19 Uhr, für alle Altersgruppen. Ersatzteile gibt es zum Einkaufspreis."
+   },
+   {
+    "t": "Spielerinnen für die Landesliga",
+    "text": "Unsere Frauenmannschaft spielt in der Landesliga und sucht erfahrene Spielerinnen. Training dreimal pro Woche am Abend, Spiele am Wochenende. Ein Probetraining ist nach Absprache möglich."
+   },
+   {
+    "t": "Schwimmen lernen beim SV Delphin",
+    "text": "Für Kinder von 8 bis 12 Jahren, die noch nicht sicher schwimmen können. Dienstags um 17 Uhr im Hallenbad Mitte, zwölf Termine. Für Vereinsmitglieder kostenlos, für alle anderen 60 Euro."
+   },
+   {
+    "t": "Schach am Nachmittag",
+    "text": "Der Schachverein Connewitz lädt Seniorinnen und Senioren ein: jeden Dienstag und Freitag von 14 bis 17 Uhr im Bürgerhaus. Anfänger sind willkommen, wir erklären die Regeln. Kaffee und Kuchen für 2 Euro."
+   },
+   {
+    "t": "Laufgruppe des Leipziger Sportvereins",
+    "text": "Unsere Laufgruppe trainiert montags und mittwochs um 18 Uhr im Auenwald, für Anfänger und Fortgeschrittene. Mitlaufen können nur Vereinsmitglieder, der Beitrag beträgt 8 Euro im Monat."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie möchten in einem Chor singen, können aber keine Noten lesen. Zeit haben Sie nur am Wochenende.",
+    "a": 0,
+    "why": "Ad a: the choir practises on Saturdays and you do not need to read music. Ad g is also a choir, but it practises on Wednesdays and you must read music."
+   },
+   {
+    "s": "Ihre Tochter ist acht und kann noch nicht richtig schwimmen. Sie hat nur nachmittags unter der Woche Zeit.",
+    "a": 9,
+    "why": "Ad j: a swimming course for children aged 8 to 12 on Tuesday afternoons. Ad c is also a swimming course, but only for children aged 5 to 7 and on Saturdays."
+   },
+   {
+    "s": "Sie haben noch nie in einem Verein Fußball gespielt, möchten es aber jetzt in einer Frauenmannschaft ausprobieren.",
+    "a": 3,
+    "why": "Ad d: a new women's team where you need no experience. Ad i is also a women's team, but it is looking for experienced players."
+   },
+   {
+    "s": "Ihr Vater (72) ist seit Kurzem Rentner. Er möchte nachmittags andere Menschen treffen und gern Schach lernen.",
+    "a": 10,
+    "why": "Ad k: chess for older people on Tuesday and Friday afternoons, and beginners are welcome. Ad e also has chess, but only in the evening from 7 p.m."
+   },
+   {
+    "s": "Sie wohnen in einer Wohnung ohne Balkon und möchten gern eigenes Gemüse anbauen.",
+    "a": 5,
+    "why": "Ad f: a small garden, and at least a third of it must be used for fruit or vegetables. So you can grow your own vegetables there."
+   },
+   {
+    "s": "Sie möchten vor der Arbeit zusammen mit anderen laufen. Geld möchten Sie dafür aber nicht ausgeben.",
+    "a": 1,
+    "why": "Ad b: a free running group at 6.30 in the morning, so before work. The group in ad l runs at 6 p.m. and you must pay a club fee."
+   },
+   {
+    "s": "Ihr Fahrrad ist kaputt. Sie möchten lernen, wie man es selbst repariert, haben aber kein Werkzeug.",
+    "a": 7,
+    "why": "Ad h: in the youth centre you can repair your bike yourself. There are tools, and helpers show you how to do it."
+   },
+   {
+    "s": "Sie möchten nach der Arbeit gegen 18 Uhr in einer Gruppe laufen, aber nicht Mitglied in einem Verein werden.",
+    "a": -1,
+    "why": "No ad fits: the group in ad l runs at 6 p.m., but it is only for club members. Ad b is free, but it runs early in the morning. So the answer is x."
+   },
+   {
+    "s": "Sie singen seit Jahren Tenor in einem Chor und können Noten lesen. Jetzt suchen Sie einen Chor, der unter der Woche probt.",
+    "a": 6,
+    "why": "Ad g: this choir is looking for tenors who can read music, and it practises on Wednesday evenings. The choir in ad a practises only on Saturdays."
+   },
+   {
+    "s": "Ihr Sohn ist sechs und soll schwimmen lernen. Unter der Woche hat er keine Zeit, nur am Wochenende.",
+    "a": 2,
+    "why": "Ad c: a swimming course for children aged 5 to 7 on Saturdays. Ad j is on Tuesdays and only for children from 8 years."
+   }
+  ]
+ },
+ {
+  "id": "L13",
+  "kind": "lv1",
+  "theme": "Schule, Bildung",
+  "title": "Meldungen aus Schulen in Deutschland und Österreich",
+  "heads": [
+   "Eltern müssen für das Schulfrühstück zahlen",
+   "Morgens keine Autos mehr vor der Schule",
+   "Senioren helfen Kindern beim Lesen",
+   "Alle Schulen im Land bekommen ein neues Fach",
+   "Immer mehr Erwachsene holen den Schulabschluss nach",
+   "Neue Bushaltestelle direkt vor der Grundschule",
+   "Kostenloses Frühstück an zehn Grundschulen",
+   "Schüler lesen im Seniorenheim vor",
+   "Neues Schulfach für das tägliche Leben im Test",
+   "Abendschule gibt es nur noch online"
+  ],
+  "texts": [
+   {
+    "text": "Was steht in einem Vertrag? Wie koche ich ein günstiges Mittagessen? Solche Fragen sollen Schülerinnen und Schüler in Thüringen bald im Unterricht besprechen. Ab dem neuen Schuljahr testen zwölf Schulen das Fach „Alltag und Leben“ in den Klassen 8 und 9. Eine Stunde pro Woche geht es um Geld, Ernährung, Verträge und kleine Reparaturen. Nach zwei Jahren will das Bildungsministerium entscheiden, ob alle Schulen im Land das Fach bekommen.",
+    "a": 8,
+    "why": "Twelve schools test a new subject about everyday life: headline i. Headline d is wrong: only after two years will the ministry decide whether all schools get it."
+   },
+   {
+    "text": "In Wien kommen seit drei Jahren ältere Freiwillige in die Volksschulen und lesen einmal pro Woche mit Kindern, die beim Lesen Hilfe brauchen. Die meisten Lesepaten sind über 60 Jahre alt, viele waren früher selbst Lehrer. Inzwischen machen 140 Frauen und Männer mit, aber an vielen Schulen warten noch Kinder auf einen Paten. Wer mitmachen möchte, braucht keine Ausbildung: Ein kostenloser Kurs an zwei Nachmittagen bereitet auf die Aufgabe vor.",
+    "a": 2,
+    "why": "Older volunteers read with children who need help: headline c. Headline h turns it around: here older people help children, it is not pupils reading in a care home."
+   },
+   {
+    "text": "Seit Montag bekommen die Kinder an zehn Dortmunder Grundschulen vor dem Unterricht ein Frühstück, und zwar kostenlos. Es gibt Brot, Obst, Joghurt und Tee. Das Geld kommt von einer Stiftung, die das Projekt zunächst für zwei Jahre bezahlt. Eltern helfen beim Vorbereiten, jeden Morgen ab 7 Uhr. Die Schulen hoffen, dass die Kinder so besser lernen können. Lehrerinnen berichten, dass viele Kinder bisher ohne Frühstück in die Schule kamen.",
+    "a": 6,
+    "why": "Ten primary schools give children a free breakfast: headline g. Headline a is wrong: a foundation pays, and parents only help to prepare it."
+   },
+   {
+    "text": "So viele Anmeldungen wie noch nie: Am Abendgymnasium in Hamburg lernen in diesem Herbst über 600 Erwachsene für das Abitur, den höchsten Schulabschluss in Deutschland. Die meisten sind zwischen 25 und 40 Jahre alt und arbeiten tagsüber. Der Unterricht findet an vier Abenden pro Woche statt. Einen Teil davon können die Teilnehmer seit diesem Jahr auch online besuchen. Das macht es vor allem für Eltern leichter, sagt die Schulleiterin.",
+    "a": 4,
+    "why": "More adults than ever study for the Abitur at an evening school: headline e. Headline j is wrong: only part of the lessons can be taken online."
+   },
+   {
+    "text": "Vor der Grundschule in der Lindenstraße in Köln ist es morgens jetzt ruhiger. Zwischen 7.30 und 8.15 Uhr dürfen dort keine Autos mehr fahren. Eltern, die ihre Kinder mit dem Auto bringen, müssen an einer neuen „Elternhaltestelle“ 300 Meter vor der Schule halten. Den Rest des Weges gehen die Kinder zu Fuß. Die Stadt will so für mehr Sicherheit sorgen. Wenn der Versuch gut läuft, sollen weitere Schulen folgen.",
+    "a": 1,
+    "why": "In the morning, cars may no longer drive in front of the school: headline b. Headline f is wrong: the new stop 300 metres away is for parents' cars, not for a bus."
+   }
+  ]
+ },
+ {
+  "id": "L14",
+  "kind": "lv2",
+  "theme": "Kinder, Smartphones",
+  "title": "Das erste Smartphone erst mit 13: Eltern schließen einen Pakt",
+  "text": "Viele Kinder bekommen schon mit neun oder zehn Jahren ihr erstes Smartphone. Viele Eltern finden das zu früh. Trotzdem kaufen sie oft eins, denn ihr Kind soll nicht das einzige in der Klasse ohne Smartphone sein. In Rosenheim haben Eltern an einer Grundschule deshalb einen Pakt geschlossen. Die Familien von drei vierten Klassen versprechen sich gegenseitig, ihren Kindern erst mit 13 Jahren ein eigenes Smartphone zu kaufen. So muss kein Kind allein warten. Die Idee kam von zwei Müttern, die Schule selbst ist an dem Pakt nicht beteiligt.\n\n„Allein hätten wir das nicht geschafft“, sagt Anna Kowalski, Mutter von zwei Kindern. „Mein Sohn hätte sonst jeden Tag gefragt, warum alle anderen eins haben.“ Inzwischen haben die Eltern von 70 der 80 Kinder unterschrieben. Damit die Kinder trotzdem erreichbar sind, bekommen viele ein einfaches Handy, mit dem man nur telefonieren und Nachrichten schreiben kann.\n\nNicht alle Kinder sind begeistert. „Am Anfang fand ich das total unfair“, erzählt der zehnjährige Elias. „Aber jetzt ist es okay, weil meine Freunde auch keins haben.“ Seine Mutter hat beobachtet, dass er nachmittags wieder öfter draußen spielt. Auch die Lehrerinnen berichten, dass es in den Pausen weniger Streit über Fotos und Chats gibt.\n\nDie Medienpädagogin Sevgi Arslan von einer Beratungsstelle in München findet die Idee gut, warnt aber vor zu hohen Erwartungen. „Ein späteres Smartphone allein löst keine Probleme“, sagt sie. Kinder müssen lernen, mit dem Gerät umzugehen, und dabei brauchen sie die Hilfe ihrer Eltern. Am wichtigsten ist für sie das Vorbild der Erwachsenen: „Wer beim Abendessen selbst ständig aufs Handy schaut, kann vom Kind nicht verlangen, dass es das Handy weglegt.“\n\nIm nächsten Schuljahr sollen an der Schule auch die neuen vierten Klassen mitmachen. Die Eltern wollen außerdem einen Abend organisieren, an dem Familien gemeinsame Regeln für Handy und Computer besprechen. Denn eines zeigt das Beispiel: Es geht nicht nur um das richtige Alter, sondern vor allem um gemeinsame Regeln, auch für die Erwachsenen.",
+  "items": [
+   {
+    "q": "Mit dem Pakt wollen die Eltern erreichen, dass …",
+    "o": [
+     "die Schule Smartphones im Unterricht verbietet.",
+     "die Kinder schon mit neun Jahren lernen, wie ein Smartphone funktioniert.",
+     "alle Kinder ihr Smartphone später, aber zur gleichen Zeit bekommen."
+    ],
+    "a": 2,
+    "why": "The families promise each other to buy the first smartphone only at 13, so no child has to wait alone. Option a is wrong: the school is not part of the pact.",
+    "ev": "Die Familien von drei vierten Klassen versprechen sich gegenseitig, ihren Kindern erst mit 13 Jahren ein eigenes Smartphone zu kaufen."
+   },
+   {
+    "q": "Was erfährt man über den Pakt?",
+    "o": [
+     "Viele Kinder haben ein einfaches Telefon, damit man sie anrufen kann.",
+     "Alle Familien der drei Klassen haben unterschrieben.",
+     "Die Kinder haben den Pakt selbst unterschrieben."
+    ],
+    "a": 0,
+    "why": "Many children get a simple phone for calls and messages, so they can still be reached. Option b is wrong: the parents of 70 of the 80 children signed, not all.",
+    "ev": "Damit die Kinder trotzdem erreichbar sind, bekommen viele ein einfaches Handy, mit dem man nur telefonieren und Nachrichten schreiben kann."
+   },
+   {
+    "q": "Wie findet Elias den Pakt heute?",
+    "o": [
+     "Er findet ihn immer noch ungerecht.",
+     "Er akzeptiert ihn, weil es seinen Freunden genauso geht.",
+     "Er möchte jetzt gar kein Smartphone mehr haben."
+    ],
+    "a": 1,
+    "why": "He says it is okay now because his friends do not have one either. Option a is wrong: he only found it unfair at the beginning.",
+    "ev": "Aber jetzt ist es okay, weil meine Freunde auch keins haben."
+   },
+   {
+    "q": "Was meint Sevgi Arslan?",
+    "o": [
+     "Wenn Kinder ihr Smartphone später bekommen, sind die Probleme gelöst.",
+     "Der Pakt ist keine gute Idee.",
+     "Eltern sollten mit ihrem eigenen Verhalten ein Beispiel geben."
+    ],
+    "a": 2,
+    "why": "For her the most important thing is that adults set an example, for example no phone at dinner. Option a is wrong: she says a later smartphone alone solves no problems.",
+    "ev": "Wer beim Abendessen selbst ständig aufs Handy schaut, kann vom Kind nicht verlangen, dass es das Handy weglegt."
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Gemeinsame Regeln für Kinder und Erwachsene sind wichtiger als das genaue Alter.",
+     "Kinder unter 13 Jahren sollten überhaupt kein Telefon haben.",
+     "Im nächsten Jahr machen alle Schulen in Rosenheim bei dem Pakt mit."
+    ],
+    "a": 0,
+    "why": "The text ends with its main point: shared rules that adults follow too matter more than the right age. Option c is wrong: only the new fourth classes of this school will join.",
+    "ev": "Es geht nicht nur um das richtige Alter, sondern vor allem um gemeinsame Regeln, auch für die Erwachsenen."
+   }
+  ]
+ }
+]

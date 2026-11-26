@@ -64,7 +64,9 @@ async page => {
   const n1 = await p.evaluate(() => window.__persist);
   await p.click("#bDay");
   await p.click('.task[data-t="h"]');
-  await p.click("#ldone");
+  const nq = await p.$$eval("#hq .qq", l => l.length);
+  for (let i = 0; i < nq; i++) await p.click(`#hq .qq[data-k="${i}"] .opt[data-rf="1"]`);
+  await p.click("#hcheck");
   const n2 = await p.evaluate(() => window.__persist);
   ok(web ? "on a website, the first finished task asks the browser once to keep the data, the second does not ask again" : "for a file, it never asks the browser to keep the data", web ? n1 === 1 && n2 === 1 : n1 === 0 && n2 === 0, "asked " + n1 + " then " + n2);
   await p.close();

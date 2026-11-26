@@ -1,0 +1,633 @@
+[
+ {
+  "id": "S22",
+  "kind": "sb2",
+  "theme": "Restaurant",
+  "title": "E-Mail an ein Restaurant",
+  "text": "Sehr geehrte Damen und Herren,\n\nim Juni feiern meine Frau und ich unsere Silberhochzeit. Wir möchten das Fest gern bei Ihnen feiern, {31} wir uns vor 25 Jahren in Ihrem Restaurant kennengelernt haben.\n\nIst Ihr Saal im ersten Stock {32} Samstag, dem 13. Juni, noch frei? Wir erwarten etwa 40 Gäste. Um 18 Uhr möchten wir mit einem Glas Sekt anstoßen. {33} soll es ein Buffet mit warmen und kalten Speisen geben. Bitte schicken Sie mir zwei oder drei Angebote mit Preisen. Einige Gäste essen kein Fleisch, deshalb brauchen wir auch ein paar Gerichte {34} Fleisch und Fisch.\n\nSpäter möchten wir gern tanzen. Gibt es im Saal genug Platz {35} Tanzen? Ein Freund von uns, {36} in einer Band spielt, bringt seine Gitarre mit. Ist {37} möglich, dass Sie uns einen Verstärker zur {38} stellen?\n\n{39} Sie noch Fragen haben, erreichen Sie mich unter 0176 4482193. Vielen Dank im {40}.\n\nMit freundlichen Grüßen\nMarkus Lindner",
+  "words": [
+   "am",
+   "Bescheid",
+   "danach",
+   "der",
+   "dessen",
+   "es",
+   "ob",
+   "ohne",
+   "trotz",
+   "um",
+   "Verfügung",
+   "Voraus",
+   "weil",
+   "wenn",
+   "zum"
+  ],
+  "gaps": [
+   {
+    "n": 31,
+    "a": 12,
+    "why": "The verb haben is at the end, so the gap needs a subordinating conjunction. weil gives the reason: they met there. wenn makes a condition, which does not fit a fact from the past, and ob only follows verbs like fragen or wissen."
+   },
+   {
+    "n": 32,
+    "a": 0,
+    "why": "Days and dates take am (an + dem): am Samstag, dem 13. Juni. um is for clock times (um 18 Uhr), not for days."
+   },
+   {
+    "n": 33,
+    "a": 2,
+    "why": "danach means after that: first the Sekt at 18 Uhr, then the buffet. It fills position 1, so the verb soll comes next. es cannot go here, because es already comes after soll."
+   },
+   {
+    "n": 34,
+    "a": 7,
+    "why": "ohne + Akkusativ means without. Some guests eat no meat, so they need dishes without meat and fish. trotz needs the Genitiv and means despite, which makes no sense here."
+   },
+   {
+    "n": 35,
+    "a": 14,
+    "why": "Fixed pattern: Platz zum Tanzen (zu + dem + a verb used as a noun) = room for dancing. um would need um zu tanzen, and am Tanzen means busy dancing."
+   },
+   {
+    "n": 36,
+    "a": 3,
+    "why": "Relative pronoun for ein Freund (masculine). It is the subject of spielt, so Nominativ: der. dessen means whose and must be followed by a noun (dessen Bruder)."
+   },
+   {
+    "n": 37,
+    "a": 5,
+    "why": "Ist es möglich, dass ...? The dass clause is the real subject, and es holds its place. Without es the question does not work, and no other word in the box can do this job."
+   },
+   {
+    "n": 38,
+    "a": 10,
+    "why": "Fixed phrase: jemandem etwas zur Verfügung stellen (to provide something). Bescheid goes with geben or sagen, and Voraus only goes with im."
+   },
+   {
+    "n": 39,
+    "a": 13,
+    "why": "wenn introduces a condition: if you have any questions. ob only follows verbs like fragen or wissen, and weil would say the reader already has questions."
+   },
+   {
+    "n": 40,
+    "a": 11,
+    "why": "Fixed phrase at the end of a request: Vielen Dank im Voraus (thanks in advance)."
+   }
+  ]
+ },
+ {
+  "id": "S23",
+  "kind": "sb1",
+  "theme": "Mülltrennung",
+  "title": "E-Mail an einen Nachbarn",
+  "text": "Hallo Jonas,\n\nschön, dass du jetzt bei uns im Haus wohnst! Gestern wolltest du wissen, wie die Mülltrennung hier funktioniert. Eigentlich ist es ganz einfach.\n\nPapier kommt in die blaue Tonne, {21} im Hof neben den Fahrrädern steht. Verpackungen aus Plastik und Metall wirfst du in {22} Gelben Sack. Die Säcke bekommst du kostenlos im Bürgeramt. Für Glas gibt es einen Container am Supermarkt. Der Weg ist ein bisschen weit, {23} solltest du die Flaschen nicht in den Restmüll werfen.\n\nLeider halten sich nicht alle Nachbarn an die Regeln. Letzte Woche {24} unser Hausmeister sehr wütend, weil jemand ein altes Sofa in den Hof gestellt hatte. Sperrmüll {25} nur zweimal im Jahr abgeholt. Den nächsten Termin findest du auf der Webseite der Stadt.\n\nIch kümmere mich übrigens {26} die Biotonne und stelle sie jeden Dienstag an die Straße. Wenn du etwas nicht weißt, kannst du {27} jederzeit fragen. Am Samstag fahre ich zum Wertstoffhof, weil ich alte Elektrogeräte abgeben muss. Wenn du Lust hast, {28} du mitkommen. Ich nehme das Auto, {29} die schweren Sachen nicht tragen zu müssen. Das System ist hier in Kassel viel einfacher {30} in meiner alten Stadt.\n\nLiebe Grüße\nSvetlana",
+  "gaps": [
+   {
+    "n": 21,
+    "o": [
+     "der",
+     "die",
+     "den"
+    ],
+    "a": 1,
+    "why": "Relative pronoun for die Tonne (feminine). It is the subject of steht, so Nominativ: die. der would be masculine, and den is masculine Akkusativ."
+   },
+   {
+    "n": 22,
+    "o": [
+     "den",
+     "dem",
+     "der"
+    ],
+    "a": 0,
+    "why": "in + movement (wohin? you throw it in) takes the Akkusativ. Sack is masculine, so in den Gelben Sack. dem is Dativ for a place (wo?), and der would be feminine."
+   },
+   {
+    "n": 23,
+    "o": [
+     "obwohl",
+     "aber",
+     "trotzdem"
+    ],
+    "a": 2,
+    "why": "trotzdem (even so) takes position 1, so the verb solltest comes right after it. obwohl would send the verb to the end, and aber keeps normal order (aber du solltest)."
+   },
+   {
+    "n": 24,
+    "o": [
+     "ist",
+     "war",
+     "hat"
+    ],
+    "a": 1,
+    "why": "Letzte Woche is in the past, and sein uses its Präteritum: war. ist is present tense, and hat does not combine with an adjective like wütend."
+   },
+   {
+    "n": 25,
+    "o": [
+     "wird",
+     "hat",
+     "werden"
+    ],
+    "a": 0,
+    "why": "Passiv = werden + Partizip II: wird abgeholt (is collected). Sperrmüll is singular, so wird, not werden. hat abgeholt is active and would need a person who collects."
+   },
+   {
+    "n": 26,
+    "o": [
+     "für",
+     "auf",
+     "um"
+    ],
+    "a": 2,
+    "why": "Fixed verb + preposition: sich kümmern um + Akkusativ (to take care of). für goes with sorgen (sorgen für), and auf does not go with kümmern."
+   },
+   {
+    "n": 27,
+    "o": [
+     "mir",
+     "mich",
+     "ich"
+    ],
+    "a": 1,
+    "why": "fragen takes the Akkusativ (jemanden fragen), so mich. mir is Dativ, a very common mistake, and ich is the subject form."
+   },
+   {
+    "n": 28,
+    "o": [
+     "konntest",
+     "hättest",
+     "könntest"
+    ],
+    "a": 2,
+    "why": "A friendly suggestion uses Konjunktiv II: du könntest mitkommen (you could come along). konntest is past tense, and hättest would need a past participle."
+   },
+   {
+    "n": 29,
+    "o": [
+     "um",
+     "damit",
+     "dass"
+    ],
+    "a": 0,
+    "why": "um ... zu + infinitive states a purpose when the subject stays the same (ich). damit and dass need a full clause with its own subject and a verb at the end."
+   },
+   {
+    "n": 30,
+    "o": [
+     "wie",
+     "als",
+     "wenn"
+    ],
+    "a": 1,
+    "why": "After a comparative (einfacher) German uses als. wie is for equal things (so einfach wie), and wenn is a conjunction for conditions or time."
+   }
+  ]
+ },
+ {
+  "id": "S24",
+  "kind": "sb2",
+  "theme": "Energiesparen",
+  "title": "Brief der Hausverwaltung",
+  "text": "Liebe Mieterinnen und Mieter,\n\ndie Kosten für Heizung und Strom sind {31} letzten Jahr stark gestiegen. Viele von Ihnen haben uns gefragt, {32} man im Alltag Energie sparen kann. Hier sind einige Tipps.\n\nLüften Sie mehrmals am Tag für fünf Minuten, {33} die Fenster stundenlang gekippt zu lassen. Stellen Sie keine Möbel direkt vor die Heizung, {34} die warme Luft sonst nicht in den Raum kommt. In der Nacht reicht es, wenn die Temperatur im Schlafzimmer {35} 17 Grad liegt.\n\n{36} Dienstag, dem 6. Oktober, bauen wir in allen Wohnungen neue Thermostate ein. Die Arbeit dauert pro Wohnung nicht länger {37} 30 Minuten. Wenn Sie an diesem Tag nicht zu Hause sind, geben Sie uns bitte bis Ende September {38}. Außerdem bekommt das Treppenhaus neue Lampen, {39} nach zwei Minuten automatisch ausgehen.\n\nBei Fragen stehen wir Ihnen gern zur {40}.\n\nMit freundlichen Grüßen\nIhre Hausverwaltung Brandt",
+  "words": [
+   "als",
+   "am",
+   "bei",
+   "Bescheid",
+   "denn",
+   "deren",
+   "die",
+   "im",
+   "obwohl",
+   "Ordnung",
+   "statt",
+   "trotz",
+   "Verfügung",
+   "weil",
+   "wie"
+  ],
+  "gaps": [
+   {
+    "n": 31,
+    "a": 7,
+    "why": "im = in dem, used for a period of time: im letzten Jahr (last year). am is for days and dates, and bei does not express time like this."
+   },
+   {
+    "n": 32,
+    "a": 14,
+    "why": "After fragen, a question word starts the indirect question: gefragt, wie man Energie sparen kann (how). weil gives a reason instead of a question, and denn would need normal word order."
+   },
+   {
+    "n": 33,
+    "a": 10,
+    "why": "(an)statt ... zu + infinitive = instead of doing something: air the room briefly instead of leaving the windows tilted for hours. weil and obwohl need a full clause with a subject and a verb at the end."
+   },
+   {
+    "n": 34,
+    "a": 13,
+    "why": "The verb kommt is at the end, so the gap needs a subordinating conjunction: weil gives the reason. denn would need normal word order (denn die Luft kommt ...), and obwohl makes no sense here."
+   },
+   {
+    "n": 35,
+    "a": 2,
+    "why": "bei + a value: die Temperatur liegt bei 17 Grad (is at 17 degrees). im and am do not go with numbers like this."
+   },
+   {
+    "n": 36,
+    "a": 1,
+    "why": "Days and dates take am (an + dem): am Dienstag, dem 6. Oktober. im is for months and years, like im Oktober."
+   },
+   {
+    "n": 37,
+    "a": 0,
+    "why": "After a comparative (länger) German uses als: nicht länger als 30 Minuten. wie is for equal comparisons (so lang wie)."
+   },
+   {
+    "n": 38,
+    "a": 3,
+    "why": "Fixed phrase: jemandem Bescheid geben (to let someone know). Ordnung goes with in (in Ordnung), not with geben."
+   },
+   {
+    "n": 39,
+    "a": 6,
+    "why": "Relative pronoun for Lampen (plural), the subject of ausgehen, so die. deren means whose and needs a noun after it (deren Licht)."
+   },
+   {
+    "n": 40,
+    "a": 12,
+    "why": "Fixed phrase in formal letters: Wir stehen Ihnen zur Verfügung (we are available to help you). Ordnung and Bescheid do not go with zur here."
+   }
+  ]
+ },
+ {
+  "id": "S25",
+  "kind": "sb1",
+  "theme": "Handy",
+  "title": "E-Mail an einen Freund",
+  "text": "Hallo Kemal,\n\nstell dir vor, ich habe {21} endlich ein neues Handy gekauft! Mein altes Handy {22} mir letzte Woche aus der Tasche gefallen, und danach war das Display kaputt. Ich wollte es zuerst reparieren {23}, aber das hätte fast 200 Euro gekostet.\n\nIm Laden hat mir ein Verkäufer, {24} ich schon lange kenne, drei Modelle gezeigt. Beim teuersten Modell war die Kamera viel {25} als bei den anderen. Deshalb habe ich es genommen, {26} ich eigentlich sparen wollte.\n\nMeinen Handyvertrag habe ich {27} vier Jahren bei derselben Firma. Ich bin damit sehr zufrieden und habe ihn nicht gewechselt. Die alte SIM-Karte habe ich einfach {28} neue Handy gesteckt, und alles hat sofort funktioniert. Nur meine Fotos sind noch auf dem alten Gerät. Ich möchte sie nicht verlieren, denn es sind viele Bilder von unserer Reise nach Wien dabei. Jetzt warte ich nur noch {29} ein Kabel, das ich im Internet bestellt habe.\n\nHast du am Wochenende Zeit? Ich {30} dir gern zeigen, was die Kamera alles kann.\n\nLiebe Grüße\nLena",
+  "gaps": [
+   {
+    "n": 21,
+    "o": [
+     "mich",
+     "mir",
+     "sich"
+    ],
+    "a": 1,
+    "why": "sich etwas kaufen: when the sentence already has an Akkusativ object (ein neues Handy), the reflexive pronoun is Dativ: mir. mich is Akkusativ, and sich is only for er, sie, es or plural sie."
+   },
+   {
+    "n": 22,
+    "o": [
+     "hat",
+     "wird",
+     "ist"
+    ],
+    "a": 2,
+    "why": "fallen describes movement from one place to another, so the Perfekt uses sein: ist gefallen. hat gefallen would mean liked (from gefallen), and wird does not form the Perfekt."
+   },
+   {
+    "n": 23,
+    "o": [
+     "lassen",
+     "machen",
+     "werden"
+    ],
+    "a": 0,
+    "why": "etwas reparieren lassen = to have something repaired by someone else. machen cannot be used with an infinitive like this, and werden would make a future or Passiv."
+   },
+   {
+    "n": 24,
+    "o": [
+     "der",
+     "dem",
+     "den"
+    ],
+    "a": 2,
+    "why": "Relative pronoun for ein Verkäufer (masculine). In its clause ich is the subject and kennen needs an Akkusativ object, so den. der is Nominativ and dem is Dativ."
+   },
+   {
+    "n": 25,
+    "o": [
+     "besser",
+     "gut",
+     "am besten"
+    ],
+    "a": 0,
+    "why": "als after a comparison needs the comparative: besser als (better than). gut is the base form (so gut wie), and am besten is the superlative, which never comes before als."
+   },
+   {
+    "n": 26,
+    "o": [
+     "trotzdem",
+     "obwohl",
+     "weil"
+    ],
+    "a": 1,
+    "why": "obwohl (although) starts a clause with the verb at the end and shows a contrast: she took the expensive one although she wanted to save. trotzdem cannot send the verb to the end, and weil gives no contrast."
+   },
+   {
+    "n": 27,
+    "o": [
+     "vor",
+     "seit",
+     "für"
+    ],
+    "a": 1,
+    "why": "seit + Dativ for something that started in the past and still goes on: seit vier Jahren, with the verb in the present. vor vier Jahren means four years ago and needs a past tense, and für would need the Akkusativ."
+   },
+   {
+    "n": 28,
+    "o": [
+     "im",
+     "ins",
+     "in"
+    ],
+    "a": 1,
+    "why": "stecken here is a movement (wohin?), so in + Akkusativ: in das = ins neue Handy. im (in dem) answers wo? and is Dativ, and in alone would still need an article (in das)."
+   },
+   {
+    "n": 29,
+    "o": [
+     "für",
+     "an",
+     "auf"
+    ],
+    "a": 2,
+    "why": "Fixed verb + preposition: warten auf + Akkusativ (to wait for). für is the English trap (wait for), and an does not go with warten."
+   },
+   {
+    "n": 30,
+    "o": [
+     "würde",
+     "wurde",
+     "wäre"
+    ],
+    "a": 0,
+    "why": "würde + infinitive (Konjunktiv II) makes a polite offer: ich würde dir gern zeigen. wurde is the Präteritum of werden, and wäre does not combine with an infinitive."
+   }
+  ]
+ },
+ {
+  "id": "S26",
+  "kind": "sb2",
+  "theme": "Reparatur",
+  "title": "E-Mail an einen Kundenservice",
+  "text": "Sehr geehrte Damen und Herren,\n\nvor einem Monat habe ich in Ihrem Onlineshop eine Kaffeemaschine bestellt. Ich habe sie also erst {31} drei Wochen, aber sie funktioniert schon nicht mehr richtig. Das Wasser läuft {32} durch, aber der Kaffee bleibt kalt. Dabei habe ich die Maschine immer genau {33} der Anleitung benutzt.\n\nDa das Gerät noch Garantie hat, bitte ich Sie, es kostenlos zu reparieren. Die Rechnung finden Sie {34} Anhang. Ich habe gestern versucht, Ihre Hotline anzurufen, {35} leider hat niemand geantwortet.\n\nBitte teilen Sie mir mit, {36} ich die Maschine an Sie schicken soll oder ob ein Techniker zu mir kommt. Wenn ich sie schicken muss, brauche ich einen Paketaufkleber von Ihnen, {37} der Versand für mich kostenlos ist. {38} der Reparatur habe ich leider keine Kaffeemaschine. Bitte geben Sie mir deshalb möglichst bald {39}.\n\nIch hoffe, Sie können das Problem schnell in {40} bringen.\n\nMit freundlichen Grüßen\nAylin Demir",
+  "words": [
+   "aber",
+   "Bescheid",
+   "bis",
+   "damit",
+   "dessen",
+   "im",
+   "nach",
+   "ob",
+   "Ordnung",
+   "seit",
+   "um",
+   "Verfügung",
+   "Voraus",
+   "während",
+   "zwar"
+  ],
+  "gaps": [
+   {
+    "n": 31,
+    "a": 9,
+    "why": "seit + Dativ for a time that started in the past and still goes on: erst seit drei Wochen (only for three weeks). bis means until, and während needs a Genitiv noun (während der Reparatur)."
+   },
+   {
+    "n": 32,
+    "a": 14,
+    "why": "zwar ... aber is a fixed pair: it does one thing, but ... . The aber comes later in the same sentence. No other word in the box fits between läuft and durch."
+   },
+   {
+    "n": 33,
+    "a": 6,
+    "why": "nach + Dativ can mean according to: genau nach der Anleitung (exactly as the instructions say). seit and während are about time and make no sense here."
+   },
+   {
+    "n": 34,
+    "a": 5,
+    "why": "Fixed phrase in emails and letters: im Anhang (in the attachment). im = in dem. um and bis do not go with Anhang."
+   },
+   {
+    "n": 35,
+    "a": 0,
+    "why": "aber joins two main clauses and does not change the word order: aber leider hat niemand geantwortet. zwar would need an aber later, and damit would send the verb to the end."
+   },
+   {
+    "n": 36,
+    "a": 7,
+    "why": "ob starts an indirect yes or no question (whether). The second half repeats it: oder ob ein Techniker kommt. damit would mean so that, which makes no sense after mitteilen."
+   },
+   {
+    "n": 37,
+    "a": 3,
+    "why": "damit + a full clause with its own subject (der Versand) says what something is for (so that). um ... zu cannot be used, because the subject changes and there is no infinitive."
+   },
+   {
+    "n": 38,
+    "a": 13,
+    "why": "während + Genitiv means during: während der Reparatur. seit (since) does not fit a repair that has not started yet, and bis would need zur (bis zur Reparatur)."
+   },
+   {
+    "n": 39,
+    "a": 1,
+    "why": "Fixed phrase: jemandem Bescheid geben (to let someone know). Verfügung and Voraus never go with geben."
+   },
+   {
+    "n": 40,
+    "a": 8,
+    "why": "Fixed phrase: etwas in Ordnung bringen (to fix something, put it right). The phrases with Voraus and Verfügung are im Voraus and zur Verfügung, never in."
+   }
+  ]
+ },
+ {
+  "id": "S27",
+  "kind": "sb1",
+  "theme": "Ehrenamt",
+  "title": "E-Mail an ein Seniorenheim",
+  "text": "Liebe Frau Schulte,\n\nvielen Dank für Ihre schnelle Antwort. Ich interessiere mich schon lange {21} ehrenamtliche Arbeit, und Ihr Projekt im Seniorenheim „Lindenhof“ gefällt mir sehr.\n\nLetztes Jahr {22} ich leider wenig Zeit, weil ich eine neue Stelle angefangen habe. Jetzt arbeite ich nur noch vier Tage in der Woche, {23} habe ich freitags frei. Ich {24} gern jeden Freitagnachmittag kommen und mit den Bewohnern spielen, lesen oder spazieren gehen.\n\nSie haben geschrieben, dass Sie noch jemanden suchen, {25} Gitarre spielen kann. Das passt sehr gut, denn ich spiele seit zwanzig Jahren. Während {26} Studiums habe ich außerdem zwei Jahre in einem Jugendzentrum Musikkurse gegeben.\n\nLeider ist es mir nicht möglich, am Montag zum Treffen für neue Helfer {27} kommen. Ich bin an diesem Tag auf einer Dienstreise. Das Anmeldeformular schicke ich {28} morgen per Post. Beim ersten Besuch bringe ich gern meine {29} Gitarre mit. Ich freue mich schon sehr {30}, die Bewohner bald kennenzulernen.\n\nViele Grüße\nDaniel Petrović",
+  "gaps": [
+   {
+    "n": 21,
+    "o": [
+     "für",
+     "über",
+     "an"
+    ],
+    "a": 0,
+    "why": "Fixed verb + preposition: sich interessieren für + Akkusativ. The noun Interesse goes with an (Interesse an), but the verb always takes für. über is wrong here."
+   },
+   {
+    "n": 22,
+    "o": [
+     "habe",
+     "hatte",
+     "hätte"
+    ],
+    "a": 1,
+    "why": "Letztes Jahr is in the past, and haben uses its Präteritum: hatte. habe is present tense, and hätte is Konjunktiv II (would have), not a real past."
+   },
+   {
+    "n": 23,
+    "o": [
+     "weil",
+     "denn",
+     "deshalb"
+    ],
+    "a": 2,
+    "why": "deshalb (that is why) takes position 1, so the verb habe comes right after it. weil would send the verb to the end, and denn needs the subject first (denn ich habe)."
+   },
+   {
+    "n": 24,
+    "o": [
+     "wäre",
+     "würde",
+     "hätte"
+    ],
+    "a": 1,
+    "why": "würde + infinitive (Konjunktiv II) makes a polite offer: ich würde gern kommen (I would like to come). wäre and hätte do not combine with an infinitive like kommen."
+   },
+   {
+    "n": 25,
+    "o": [
+     "den",
+     "der",
+     "dem"
+    ],
+    "a": 1,
+    "why": "The relative pronoun takes its case from its own clause. There it is the subject of kann, so Nominativ: der. den only matches jemanden in the main clause, a common trap."
+   },
+   {
+    "n": 26,
+    "o": [
+     "meinem",
+     "meinen",
+     "meines"
+    ],
+    "a": 2,
+    "why": "während takes the Genitiv: während meines Studiums (note the -s on Studiums). meinem is Dativ and meinen is Akkusativ."
+   },
+   {
+    "n": 27,
+    "o": [
+     "zu",
+     "um",
+     "ohne"
+    ],
+    "a": 0,
+    "why": "After es ist (nicht) möglich comes zu + infinitive: zu kommen. um and ohne cannot stand alone before an infinitive, they always need zu as well (um zu, ohne zu)."
+   },
+   {
+    "n": 28,
+    "o": [
+     "Ihnen",
+     "Sie",
+     "Ihr"
+    ],
+    "a": 0,
+    "why": "schicken takes a Dativ for the person who gets something: jemandem etwas schicken, so Ihnen (formal, Dativ). Sie is Nominativ or Akkusativ, and Ihr means your."
+   },
+   {
+    "n": 29,
+    "o": [
+     "alten",
+     "alte",
+     "alter"
+    ],
+    "a": 1,
+    "why": "Gitarre is feminine, and here it is Akkusativ. After meine the adjective ends in -e: meine alte Gitarre. alten is for Dativ or plural, and alter is for a masculine noun after ein (ein alter Freund)."
+   },
+   {
+    "n": 30,
+    "o": [
+     "darüber",
+     "dafür",
+     "darauf"
+    ],
+    "a": 2,
+    "why": "sich freuen auf = to look forward to something in the future (bald), so darauf. darüber is for something that is happening or has happened, and sich freuen never goes with für."
+   }
+  ]
+ },
+ {
+  "id": "S28",
+  "kind": "sb2",
+  "theme": "Ausflug",
+  "title": "Bericht in der Lokalzeitung",
+  "text": "Viele Gäste beim Herbstwandertag\n\nAm vergangenen Sonntag hat der Wanderverein Bad Harzburg zum zehnten Mal seinen Herbstwandertag veranstaltet. {31} des Regens kamen mehr als 200 Wanderer, {32} viele Familien mit Kindern. Treffpunkt war um 9 Uhr am Bahnhof.\n\nDie Teilnehmer konnten zwischen zwei Strecken wählen. Die kurze Strecke war {33} acht Kilometer lang und auch für Kinder gut geeignet. Die lange Strecke führte {34} den Burgberg bis zu einer alten Hütte. {35} der Hütte aus hatte man einen herrlichen Blick über das Tal. Mittags gab es dort Suppe und Kuchen, {36} Mitglieder des Vereins selbst gekocht und gebacken hatten.\n\n{37} die letzten Gruppen gegen 16 Uhr wieder im Ort ankamen, spielte auf dem Marktplatz eine Band. „So viele Gäste hatten wir noch {38}“, sagte die Vorsitzende Monika Seidel.\n\nDer nächste Wandertag findet im Mai statt. Wer mitmachen möchte, kann sich {39} sofort auf der Webseite des Vereins anmelden. Anmeldungen sind bis {40} April möglich.",
+  "words": [
+   "ab",
+   "als",
+   "auf",
+   "Bescheid",
+   "darunter",
+   "deren",
+   "die",
+   "Ende",
+   "nie",
+   "nur",
+   "sondern",
+   "trotz",
+   "von",
+   "wenn",
+   "zwischen"
+  ],
+  "gaps": [
+   {
+    "n": 31,
+    "a": 11,
+    "why": "trotz + Genitiv means despite: trotz des Regens. Many people came although it rained. zwischen needs two things, and von never takes the Genitiv."
+   },
+   {
+    "n": 32,
+    "a": 4,
+    "why": "darunter (among them) picks out a part of the number before: 200 hikers, among them many families. sondern needs a negation before it (nicht ..., sondern ...)."
+   },
+   {
+    "n": 33,
+    "a": 9,
+    "why": "nur (only) makes the number sound small: the short route was only eight kilometres long. nie means never and does not fit a length."
+   },
+   {
+    "n": 34,
+    "a": 2,
+    "why": "auf + Akkusativ for movement up onto a mountain (wohin?): auf den Burgberg. von would need the Dativ (von dem Berg), and zwischen needs two places."
+   },
+   {
+    "n": 35,
+    "a": 12,
+    "why": "Fixed pattern: von ... aus = from a place: von der Hütte aus (from the hut). ab and auf do not combine with aus like this."
+   },
+   {
+    "n": 36,
+    "a": 6,
+    "why": "Relative pronoun for Suppe und Kuchen (plural), the object of gekocht und gebacken, so die. deren means whose and needs its own noun after it."
+   },
+   {
+    "n": 37,
+    "a": 1,
+    "why": "als for one single event in the past: als die letzten Gruppen ankamen. wenn in the past means every time (whenever), so it does not fit one day."
+   },
+   {
+    "n": 38,
+    "a": 8,
+    "why": "Fixed phrase: noch nie (never before). So viele Gäste hatten wir noch nie = we have never had so many guests."
+   },
+   {
+    "n": 39,
+    "a": 0,
+    "why": "Fixed phrase: ab sofort (from now on, starting today). von and auf do not combine with sofort."
+   },
+   {
+    "n": 40,
+    "a": 7,
+    "why": "bis Ende April = until the end of April. Ende stands without an article before a month, like Anfang Mai or Mitte Juni."
+   }
+  ]
+ }
+]

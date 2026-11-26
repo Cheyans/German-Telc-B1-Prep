@@ -1,0 +1,500 @@
+[
+ {
+  "id": "L29",
+  "kind": "lv2",
+  "theme": "Reparieren statt wegwerfen",
+  "title": "Kaputt heißt nicht gleich Müll",
+  "text": "Jeden ersten Samstag im Monat wird es im Gemeindehaus der Bamberger Gartenstadt laut. Hier wird geschraubt, gelötet und genäht. Seit drei Jahren gibt es in dem Stadtteil ein Reparatur-Café. Wer einen kaputten Toaster, eine Lampe oder eine zerrissene Jacke hat, kann vorbeikommen und den Gegenstand mit Hilfe von Ehrenamtlichen reparieren.\n\nDie Idee hatte Mehmet Yıldız, ein Elektriker in Rente. „Es hat mich immer geärgert, wenn Nachbarn Geräte weggeworfen haben, die nur einen kleinen Fehler hatten“, erzählt er. Heute helfen ihm zwölf Freiwillige, darunter eine Schneiderin, ein Fahrradmechaniker und zwei Informatikstudenten.\n\nDie Reparatur selbst ist kostenlos. Bezahlen muss man nur Ersatzteile, wenn welche nötig sind. Viele Besucher werfen am Ende trotzdem ein paar Euro in die Spendendose. Von diesem Geld kauft das Team neues Werkzeug. Besonders wichtig ist ihm eine Regel: Niemand gibt sein Gerät einfach ab. „Die Leute bleiben am Tisch und machen mit. So lernen sie etwas für das nächste Mal.“\n\nNicht alles lässt sich retten. Etwa sechs von zehn Reparaturen gelingen, schätzt das Team. Schwierig wird es vor allem bei modernen Geräten, deren Teile verklebt statt verschraubt sind. Bei manchen Handys kann man nicht einmal den Akku wechseln, ohne das Gehäuse zu beschädigen. Außerdem fehlen oft passende Ersatzteile.\n\nDie Stadt unterstützt das Projekt inzwischen und stellt den Raum kostenlos zur Verfügung. Seit diesem Jahr gibt es außerdem einen Reparaturbonus: Wer ein Elektrogerät in einer Fachwerkstatt reparieren lässt, bekommt die Hälfte der Kosten zurück, höchstens 100 Euro im Jahr.\n\nLena Hoffmann ist an diesem Samstag mit einer alten Nähmaschine gekommen. „Die Maschine hat meiner Oma gehört“, sagt sie. „Eine neue wäre billiger gewesen, aber für mich ist das keine Frage des Geldes.“ Nach einer Stunde läuft die Maschine wieder.\n\nAm Abend zählt das Team 31 Gegenstände, die nicht im Müll gelandet sind. Das Beispiel aus Bamberg zeigt, dass Reparieren mehr ist als Sparen: Es schont Rohstoffe, und die Menschen lernen dabei voneinander.",
+  "items": [
+   {
+    "q": "Was müssen die Besucher im Reparatur-Café bezahlen?",
+    "o": [
+     "Nur die Teile, die neu eingebaut werden müssen.",
+     "Einen festen Betrag für jede Reparatur.",
+     "Das Werkzeug, mit dem sie arbeiten."
+    ],
+    "a": 0,
+    "why": "The repair itself is free, and visitors only pay for spare parts when they are needed. The money in the donation box is voluntary, and the team uses it to buy tools.",
+    "ev": "Bezahlen muss man nur Ersatzteile, wenn welche nötig sind."
+   },
+   {
+    "q": "Was erfährt man über schwierige Reparaturen?",
+    "o": [
+     "Ältere Geräte kann man meistens nicht mehr reparieren.",
+     "Bei Handys kann man den Akku grundsätzlich nicht wechseln.",
+     "Geräte mit geklebten Teilen machen oft Probleme."
+    ],
+    "a": 2,
+    "why": "Modern devices whose parts are glued instead of screwed together are the hardest to fix. The text says the battery problem is true for some phones, not for all phones.",
+    "ev": "Schwierig wird es vor allem bei modernen Geräten, deren Teile verklebt statt verschraubt sind."
+   },
+   {
+    "q": "Den Reparaturbonus der Stadt bekommt man, wenn man …",
+    "o": [
+     "ein Gerät im Reparatur-Café reparieren lässt.",
+     "ein Elektrogerät in einem Fachbetrieb reparieren lässt.",
+     "mehr als 100 Euro für eine Reparatur bezahlt."
+    ],
+    "a": 1,
+    "why": "The bonus is for electrical devices repaired in a specialist workshop. The city helps the café with a free room, but the bonus is not for repairs in the café, and 100 euros is the most you get back.",
+    "ev": "Wer ein Elektrogerät in einer Fachwerkstatt reparieren lässt, bekommt die Hälfte der Kosten zurück, höchstens 100 Euro im Jahr."
+   },
+   {
+    "q": "Lena Hoffmann ist mit ihrer Nähmaschine gekommen, weil …",
+    "o": [
+     "eine neue Maschine für sie zu teuer wäre.",
+     "sie dort selbst nähen lernen möchte.",
+     "die Maschine früher ihrer Großmutter gehört hat."
+    ],
+    "a": 2,
+    "why": "Lena says the machine belonged to her grandma. She also says a new one would have been cheaper, so the price is not her reason.",
+    "ev": "Die Maschine hat meiner Oma gehört"
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Fast jedes kaputte Gerät kann man im Reparatur-Café retten.",
+     "Reparieren lohnt sich nicht nur wegen des Geldes.",
+     "Neue Geräte sind heute meistens billiger als eine Reparatur."
+    ],
+    "a": 1,
+    "why": "The last paragraph says repairing is more than saving money: it saves raw materials and people learn from each other. Only about six in ten repairs work, so not almost every device can be saved.",
+    "ev": "Das Beispiel aus Bamberg zeigt, dass Reparieren mehr ist als Sparen"
+   }
+  ]
+ },
+ {
+  "id": "L30",
+  "kind": "lv3",
+  "theme": "Gebrauchtes kaufen und verkaufen",
+  "title": "Anzeigen: Gebraucht kaufen und verkaufen",
+  "ads": [
+   {
+    "t": "Fahrradwerkstatt Berger",
+    "text": "Gebrauchte Fahrräder für Erwachsene und Kinder, geprüft und repariert, ab 120 Euro. Auf jedes Rad geben wir sechs Monate Garantie. Wir kaufen auch Ihr altes Fahrrad an. Montag bis Freitag 10 bis 18 Uhr, Wiener Straße 21."
+   },
+   {
+    "t": "Kinderflohmarkt in der Volksschule Auhof",
+    "text": "Samstag, 14. März, 9 bis 13 Uhr, im Turnsaal. Hier kaufen und verkaufen Eltern Kinderkleidung, Spielzeug, Kinderbücher und Kinderwagen. Ein Tisch kostet 8 Euro. Anmeldung für Verkäufer bis 7. März unter 0732 448812."
+   },
+   {
+    "t": "Schallplatten gesucht",
+    "text": "Sammler kauft Schallplatten aus den 60er- und 70er-Jahren, vor allem Jazz und Rock. Ich komme zu Ihnen nach Hause und zahle sofort bar. Keine Schlager, keine CDs. Anrufe bitte abends: 0699 1450032."
+   },
+   {
+    "t": "Sozialkaufhaus Linz-Mitte",
+    "text": "Gebrauchte Möbel, Teppiche und Geschirr zu kleinen Preisen. Keine Elektrogeräte, keine Klaviere. Wir liefern in ganz Linz für 25 Euro. Gut erhaltene Möbel holen wir kostenlos bei Ihnen ab. Montag bis Samstag 9 bis 18 Uhr, Industriezeile 40."
+   },
+   {
+    "t": "Kleidertausch im Stadtteilzentrum",
+    "text": "Bringen Sie bis zu zehn gut erhaltene Kleidungsstücke mit und suchen Sie sich dafür andere aus. Sonntag, 15. März, 11 bis 16 Uhr. Die Teilnahme ist kostenlos. Nur Kleidung für Erwachsene, keine Schuhe."
+   },
+   {
+    "t": "Waschmaschine abzugeben",
+    "text": "Zwei Jahre alt, wenig benutzt, wegen Umzug zu verkaufen. Preis: 180 Euro. Nur Abholung, dritter Stock ohne Aufzug, bitte zu zweit kommen. Möglich bis Ende März. Bitte nur SMS: 0664 7718204."
+   },
+   {
+    "t": "Musikhaus Aydın",
+    "text": "Gebrauchte Gitarren, Geigen und Flöten, alle geprüft und gestimmt. Für Anfänger: Instrument zuerst ab 15 Euro im Monat mieten und später kaufen, die Miete wird vom Preis abgezogen. Mittwoch bis Samstag 12 bis 18 Uhr."
+   },
+   {
+    "t": "Nachtflohmarkt in der Markthalle",
+    "text": "Freitag, 20. März, 18 bis 23 Uhr. Kleidung, Schallplatten, Bücher, Möbel und Kurioses. Stände nur für Privatpersonen, 15 Euro, Anmeldung online. Eintritt für Besucher 3 Euro. Mit Musik und Essen."
+   },
+   {
+    "t": "Antiquariat Novak",
+    "text": "Wir kaufen gut erhaltene Romane, Kinderbücher und Kochbücher, aber keine Schulbücher und keine Zeitschriften. Ankauf Dienstag bis Samstag von 9 bis 13 Uhr. Sammlungen ab 100 Büchern holen wir kostenlos bei Ihnen zu Hause ab."
+   },
+   {
+    "t": "Kinderfahrrad zu verkaufen",
+    "text": "20 Zoll, blau, mit Licht und Klingel, passt für Kinder von etwa sechs bis neun Jahren. Kleiner Kratzer am Rahmen, sonst wie neu. 45 Euro. Abholung in Urfahr, Anruf ab 17 Uhr: 0676 2290315."
+   },
+   {
+    "t": "Gebrauchte Laptops und Handys",
+    "text": "Geprüfte Geräte mit zwölf Monaten Garantie. Wir kaufen auch Ihr altes Gerät, zahlen sofort bar und löschen alle Ihre Daten sicher. Landstraße 88, Montag bis Freitag 10 bis 19 Uhr."
+   },
+   {
+    "t": "Klavier zu verschenken",
+    "text": "Altes Klavier in gutem Zustand, nur etwas verstimmt. Kostenlos für Selbstabholer: Den Transport müssen Sie selbst organisieren, das Klavier steht im Erdgeschoss. Ab sofort, Tel. 0732 601177."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie möchten Kinderkleidung und Spielzeug verkaufen, die Ihre Kinder nicht mehr brauchen. Sie haben nur vormittags Zeit.",
+    "a": 1,
+    "why": "Ad b: a children's flea market on a Saturday morning where parents can sell. The night flea market in ad h also has clothes, but it is in the evening."
+   },
+   {
+    "s": "Sie brauchen für Ihre Wohnung in Linz eine gebrauchte Waschmaschine. Sie haben kein Auto und möchten sie liefern lassen.",
+    "a": -1,
+    "why": "No ad fits: the washing machine in ad f must be picked up, and ad d delivers but sells no electrical appliances, so the answer is x."
+   },
+   {
+    "s": "Sie haben von Ihrer Tante rund 300 Romane geerbt. Sie möchten sie verkaufen, können sie aber nicht selbst transportieren.",
+    "a": 8,
+    "why": "Ad i buys novels and collects 100 books or more from your home for free. At the night flea market in ad h you would have to bring the books yourself."
+   },
+   {
+    "s": "Ihr Sohn ist sieben Jahre alt und braucht ein Fahrrad. Sie möchten dafür höchstens 50 Euro ausgeben.",
+    "a": 9,
+    "why": "Ad j: a bike for children aged about six to nine for 45 euros. Ad a also has children's bikes, but they start at 120 euros."
+   },
+   {
+    "s": "Sie ziehen in Linz in Ihre erste eigene Wohnung und brauchen günstig einen Tisch und Stühle. Für den Transport haben Sie kein Auto.",
+    "a": 3,
+    "why": "Ad d sells cheap used furniture and delivers anywhere in Linz. The flea market in ad h also has furniture, but it offers no delivery."
+   },
+   {
+    "s": "Sie möchten die alten Schlagerplatten Ihres Vaters selbst verkaufen. Sie arbeiten tagsüber und haben nur abends Zeit.",
+    "a": 7,
+    "why": "Ad h: an evening flea market where private people can sell records at a stand. The collector in ad c takes calls in the evening, but he buys no Schlager."
+   },
+   {
+    "s": "Ihr Sohn möchte Geige lernen. Sie möchten am Anfang nicht gleich den ganzen Preis für ein Instrument bezahlen.",
+    "a": 6,
+    "why": "Ad g: beginners can rent a violin first for 15 euros a month and buy it later. Ad l is free, but it is a piano, not a violin."
+   },
+   {
+    "s": "Ihre Mutter sucht für ihre Enkel ein gebrauchtes Klavier. Den Transport kann sie aber nicht selbst organisieren.",
+    "a": -1,
+    "why": "No ad fits: the free piano in ad l must be moved by the new owner, and ad d delivers but takes no pianos, so the answer is x."
+   },
+   {
+    "s": "Sie möchten Ihren alten Laptop verkaufen. Ihnen ist wichtig, dass Ihre persönlichen Daten danach sicher gelöscht sind.",
+    "a": 10,
+    "why": "Ad k buys old laptops and phones and deletes all your data safely. No other ad buys computers."
+   },
+   {
+    "s": "Sie haben ein paar Pullover und Hosen, die Sie nicht mehr tragen. Sie möchten sie gegen andere Kleidung tauschen, ohne etwas zu bezahlen.",
+    "a": 4,
+    "why": "Ad e: a free clothes swap for adult clothing. At the night flea market in ad h you pay for a stand and sell instead of swapping."
+   }
+  ]
+ },
+ {
+  "id": "L31",
+  "kind": "lv1",
+  "theme": "Feste und Traditionen",
+  "title": "Kurz berichtet: Feste und Bräuche",
+  "heads": [
+   "Weihnachtsmarkt öffnet in diesem Jahr früher als sonst",
+   "Wegen Sturmwarnung: Faschingsumzug eine Woche später",
+   "Gestohlener Maibaum kommt gegen Bier und Essen zurück",
+   "Bauern freuen sich über eine sehr gute Ernte",
+   "Kinder lernen Lichterfeste aus aller Welt kennen",
+   "Neuer Maibaum ist der höchste im ganzen Land",
+   "Spenden vom Erntedankfest helfen Menschen mit wenig Geld",
+   "Karten für den Faschingsumzug schon ausverkauft",
+   "Weihnachtsmarkt bietet ruhige Stunden ohne Musik an",
+   "Laternenumzug fällt wegen Regen aus"
+  ],
+  "texts": [
+   {
+    "text": "Auf dem Weihnachtsmarkt in Wels wird es in diesem Jahr an zwei Nachmittagen pro Woche ruhiger. Jeden Dienstag und Donnerstag von 14 bis 16 Uhr gibt es keine Musik und keine Durchsagen, und die Lichter an den Ständen leuchten schwächer. Die Idee kam von einem Elternverein: Viele Menschen mit Autismus, aber auch ältere Leute fühlen sich im Lärm und Gedränge unwohl. „Jetzt können auch sie den Markt genießen“, sagt Organisatorin Aylin Demir. Geöffnet ist der Markt wie jedes Jahr vom 20. November bis 23. Dezember.",
+    "a": 8,
+    "why": "The text is about two quiet afternoons a week with no music and dimmer lights: headline i. Headline a is wrong because the market opens on the same dates as every year."
+   },
+   {
+    "text": "In der Nacht auf Sonntag haben junge Leute aus Haidbach den Maibaum des Nachbardorfs Lindenau heimlich aus einer Scheune mitgenommen. Nach altem Brauch muss Lindenau den Baum jetzt zurückkaufen. Am Montag haben sich die beiden Dörfer geeinigt: Lindenau bezahlt mit 100 Litern Bier und einem Essen für alle Helfer. Danach bringen die Haidbacher den Baum zurück. Am 1. Mai wird er wie geplant auf dem Dorfplatz aufgestellt. Mit 28 Metern ist er etwas kleiner als der Baum vom letzten Jahr.",
+    "a": 2,
+    "why": "Young people secretly took the neighbouring village's maypole, and it comes back for beer and a meal: headline c. Headline f is wrong because this tree is a bit smaller than last year's."
+   },
+   {
+    "text": "Nach dem Erntedankfest am Sonntag war der Altar der Pfarrkirche in Gersthofen voll mit Äpfeln, Kartoffeln, Kürbissen und Brot. Wie jedes Jahr hatten Familien aus der Gemeinde und Bauern aus der Umgebung die Gaben gebracht. Wegen des trockenen Sommers war die Ernte zwar kleiner als sonst, trotzdem kamen fast 400 Kilo zusammen. Am Montag holte die Tafel alles ab. Dort bekommen Menschen mit wenig Geld Lebensmittel für einen kleinen Betrag. „Gerade jetzt, wo alles teurer wird, ist das eine große Hilfe“, sagt Helfer Jonas Okafor.",
+    "a": 6,
+    "why": "The food from the harvest festival goes to the food bank for people with little money: headline g. Headline d is wrong because the harvest was smaller than usual."
+   },
+   {
+    "text": "Im Kindergarten Regenbogen in Offenbach gibt es im November nicht nur den Martinsumzug mit Laternen. Zum ersten Mal feiern die Kinder eine ganze Woche lang Lichterfeste aus verschiedenen Ländern. Eltern erzählen, wie sie zu Hause feiern: Eine indische Mutter zeigt, wie man zu Diwali kleine Öllampen aufstellt, ein Vater erklärt den Leuchter für Chanukka, und eine Familie aus Schweden bringt Lucia-Brötchen mit. Am Freitag findet dann wie immer der Laternenumzug durch den Park statt.",
+    "a": 4,
+    "why": "The children learn about festivals of light from different countries: headline e. Headline j is wrong because the lantern walk takes place on Friday as always."
+   },
+   {
+    "text": "Der große Faschingsumzug in Villach findet nicht wie geplant am kommenden Samstag statt. Der Wetterdienst warnt für das ganze Wochenende vor Sturm mit bis zu 100 Kilometern pro Stunde. „Die Sicherheit der Zuschauer und der Gruppen geht vor“, sagt Umzugsleiter Marko Petrović. Der Umzug wird um eine Woche verschoben. Strecke und Startzeit bleiben gleich. Wer schon Karten für die Tribüne gekauft hat, kann sie auch am neuen Termin benutzen. Für den neuen Termin gibt es noch Karten.",
+    "a": 1,
+    "why": "Because of the storm warning, the parade moves one week later: headline b. Headline h is wrong because there are still tickets for the new date."
+   }
+  ]
+ },
+ {
+  "id": "L32",
+  "kind": "lv2",
+  "theme": "Schlaf und Stress",
+  "title": "Wenn der Kopf nachts nicht abschaltet",
+  "text": "Fast jeder dritte Berufstätige in Deutschland schläft schlecht. Viele wachen nachts mehrmals auf oder liegen lange wach. Das zeigt eine neue Umfrage einer Krankenkasse, an der 2.000 Menschen teilgenommen haben. Besonders oft betroffen sind Frauen und Männer zwischen 30 und 50 Jahren, also in einer Lebensphase, in der Beruf und Familie gleichzeitig viel Kraft kosten. Als wichtigsten Grund nennen die Befragten Stress bei der Arbeit, an zweiter Stelle stehen Sorgen ums Geld.\n\nSo geht es auch Sandra Kowalski aus Leipzig. Die 41-Jährige leitet ein Team in einer Versicherung und hat zwei kleine Kinder. „Ich schlafe abends schnell ein, aber um drei Uhr bin ich hellwach und denke an meine E-Mails“, erzählt sie. Manchmal liegt sie dann zwei Stunden wach. Am nächsten Tag ist sie müde und kann sich schlechter konzentrieren.\n\nFür Felix Brandt, Arzt in einem Leipziger Schlaflabor, ist das typisch. „Wer tagsüber ständig unter Druck steht, nimmt seine Gedanken mit ins Bett“, erklärt er. Der Körper kommt dann nicht zur Ruhe. Eine schlechte Nacht sei noch kein Grund zur Sorge. Wer aber länger als drei Monate mindestens dreimal pro Woche schlecht schläft, sollte zum Arzt gehen.\n\nSchlaftabletten hält Brandt nur für eine Lösung für kurze Zeit. Wichtiger seien feste Zeiten: jeden Tag zur gleichen Uhrzeit aufstehen, auch am Wochenende. Außerdem rät er, das Handy eine Stunde vor dem Schlafengehen wegzulegen. Auch schweres Essen am Abend ist keine gute Idee. Sport tut gut, aber nicht direkt vor dem Schlafen. Und wer nachts lange wach liegt, sollte lieber aufstehen und etwas Ruhiges tun, zum Beispiel lesen.\n\nSandra Kowalski hat einige dieser Tipps ausprobiert. Ihr Diensthandy bleibt jetzt ab 20 Uhr in der Küche, und abends liest sie wieder Bücher statt Nachrichten. Ganz verschwunden sind ihre Probleme nicht, aber sie wacht seltener auf. Ihre Firma will im nächsten Jahr außerdem einen Kurs zum Umgang mit Stress anbieten.\n\nSchlafprobleme sind also keine Schwäche. Oft hängen sie mit dem Alltag zusammen, und oft kann man selbst etwas dagegen tun.",
+  "items": [
+   {
+    "q": "Die Umfrage zeigt, dass …",
+    "o": [
+     "ältere Menschen am schlechtesten schlafen.",
+     "Geldsorgen der häufigste Grund für schlechten Schlaf sind.",
+     "Stress im Beruf der wichtigste Grund für schlechten Schlaf ist."
+    ],
+    "a": 2,
+    "why": "The people in the survey name stress at work as the most important reason. Money worries come second, not first.",
+    "ev": "Als wichtigsten Grund nennen die Befragten Stress bei der Arbeit, an zweiter Stelle stehen Sorgen ums Geld."
+   },
+   {
+    "q": "Sandra Kowalski …",
+    "o": [
+     "wacht nachts auf und denkt an ihre Arbeit.",
+     "kann abends nur schwer einschlafen.",
+     "schläft wegen ihrer kleinen Kinder schlecht."
+    ],
+    "a": 0,
+    "why": "Sandra falls asleep quickly, but at three she is wide awake and thinks about her e-mails. Her children are mentioned, but she does not say they keep her awake.",
+    "ev": "Ich schlafe abends schnell ein, aber um drei Uhr bin ich hellwach und denke an meine E-Mails"
+   },
+   {
+    "q": "Nach Meinung von Felix Brandt sollte man zum Arzt gehen, wenn man …",
+    "o": [
+     "schon eine Nacht sehr schlecht geschlafen hat.",
+     "mehr als drei Monate lang regelmäßig schlecht schläft.",
+     "tagsüber oft unter Druck steht."
+    ],
+    "a": 1,
+    "why": "Brandt says you should see a doctor if you sleep badly at least three times a week for more than three months. He says one bad night is no reason to worry.",
+    "ev": "Wer aber länger als drei Monate mindestens dreimal pro Woche schlecht schläft, sollte zum Arzt gehen."
+   },
+   {
+    "q": "Felix Brandt empfiehlt, …",
+    "o": [
+     "über längere Zeit Schlaftabletten zu nehmen.",
+     "kurz vor dem Schlafengehen Sport zu machen.",
+     "bei langem Wachliegen aufzustehen, statt im Bett zu bleiben."
+    ],
+    "a": 2,
+    "why": "If you lie awake for a long time, he says it is better to get up and do something calm. For him sleeping pills are only a short-term solution, and sport should not be right before bed.",
+    "ev": "wer nachts lange wach liegt, sollte lieber aufstehen und etwas Ruhiges tun"
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Viele Menschen schlafen schlecht, können aber oft selbst etwas ändern.",
+     "Wer schlecht schläft, braucht fast immer die Hilfe eines Arztes.",
+     "Firmen müssen mehr Kurse gegen Stress anbieten."
+    ],
+    "a": 0,
+    "why": "The end of the text says sleep problems often come from daily life and people can often do something about them themselves. The text does not say you almost always need a doctor.",
+    "ev": "Oft hängen sie mit dem Alltag zusammen, und oft kann man selbst etwas dagegen tun."
+   }
+  ]
+ },
+ {
+  "id": "L33",
+  "kind": "lv3",
+  "theme": "Sprachen lernen",
+  "title": "Anzeigen: Sprachen lernen in Nürnberg",
+  "ads": [
+   {
+    "t": "Sprachcafé im Stadtteilladen",
+    "text": "Jeden Donnerstag ab 19 Uhr treffen sich Menschen aus vielen Ländern und plaudern auf Deutsch, Englisch, Französisch oder Spanisch. Keine Anmeldung nötig, die Teilnahme ist kostenlos. Getränke gegen eine kleine Spende. Stadtteilladen Gostenhof, Fürther Straße 50."
+   },
+   {
+    "t": "Nachhilfe in Französisch",
+    "text": "Studentin (Lehramt Französisch) hilft Schülerinnen und Schülern der 5. bis 10. Klasse bei Grammatik, Wortschatz und Hausaufgaben. Gerne komme ich zu Ihnen nach Hause. 18 Euro für 60 Minuten. Anruf ab 16 Uhr: 0176 55120934."
+   },
+   {
+    "t": "Spanisch sprechen für Fortgeschrittene",
+    "text": "Sie haben schon gute Vorkenntnisse (ab Niveau B1) und möchten freier sprechen? Gesprächskurs mittwochs von 19 bis 20.30 Uhr, acht Abende, 85 Euro. Mit einer Lehrerin aus Kolumbien, Königstraße 12."
+   },
+   {
+    "t": "Englisch-Treff 60 plus",
+    "text": "Für alle ab 60, die in der Schule Englisch gelernt haben und es auffrischen möchten. Wir treffen uns in kleiner Runde dienstags von 10 bis 11.30 Uhr in der Stadtbibliothek. 5 Euro pro Treffen, Neue sind jederzeit willkommen."
+   },
+   {
+    "t": "Japanisch im August",
+    "text": "Intensivkurs für Anfänger ohne Vorkenntnisse: zwei Wochen vom 3. bis 14. August, Montag bis Freitag von 9 bis 13 Uhr. 390 Euro mit Lehrbuch. Anmeldung bis 30. Juni beim Japanischen Kulturverein."
+   },
+   {
+    "t": "Tandempartner gesucht",
+    "text": "Ich heiße Giulia, komme aus Bologna und lebe seit einem Jahr in Nürnberg. Ich möchte besser Deutsch sprechen und biete dafür Italienisch. Treffen am Samstag oder Sonntag in einem Café. Schreib mir: 0157 38820461."
+   },
+   {
+    "t": "Abendkurs: Spanisch für Anfänger",
+    "text": "Kurs ohne Vorkenntnisse, ab 12. Januar immer montags von 18 bis 19.30 Uhr, zwölf Abende. Kleine Gruppen mit höchstens zwölf Personen. 96 Euro mit Kursbuch. Anmeldung im Kulturhaus Süd oder online."
+   },
+   {
+    "t": "Chinesisch für Kinder und Eltern",
+    "text": "Kinder ab sechs Jahren lernen zusammen mit Mama oder Papa erste Wörter und Schriftzeichen. Samstags von 9.30 bis 11 Uhr, 60 Euro im Monat für Kind und Elternteil. Probestunde nach Anmeldung."
+   },
+   {
+    "t": "Business-Englisch online",
+    "text": "Live-Unterricht per Video für Berufstätige mit guten Vorkenntnissen (ab B1): E-Mails, Telefonate, Präsentationen. Dienstag und Donnerstag von 20 bis 21 Uhr, acht Wochen, 240 Euro. Sie brauchen nur einen Computer mit Kamera."
+   },
+   {
+    "t": "Sprachferien auf Malta",
+    "text": "Zwei Wochen Englischunterricht am Vormittag, nachmittags Ausflüge und Sport. Für Jugendliche von 14 bis 17 Jahren, Unterkunft in Gastfamilien. In den Osterferien, 1.290 Euro mit Flug. Infoabend am 20. Februar."
+   },
+   {
+    "t": "Englisch für die Kleinen",
+    "text": "Mit Liedern, Bewegung und Spielen lernen Kinder von vier bis sechs Jahren ihre ersten englischen Wörter. Mittwochs von 15 bis 16 Uhr im Familienzentrum Süd. 10 Euro pro Stunde, die erste Probestunde ist kostenlos."
+   },
+   {
+    "t": "Arabisch lesen und schreiben",
+    "text": "Kurs für Erwachsene im Interkulturellen Zentrum, samstags von 10 bis 12 Uhr. Sie lernen die arabische Schrift Schritt für Schritt. Einstieg jederzeit möglich, keine Anmeldung nötig, 15 Euro pro Termin."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie möchten Spanisch ganz von vorn in einem Kurs lernen. Tagsüber arbeiten Sie, deshalb haben Sie nur abends Zeit.",
+    "a": 6,
+    "why": "Ad g: a Spanish course for complete beginners on Monday evenings. Ad c is also in the evening, but you need good Spanish for it."
+   },
+   {
+    "s": "Ihre Tochter ist fünf Jahre alt. Sie soll spielerisch die ersten Wörter in einer fremden Sprache lernen.",
+    "a": 10,
+    "why": "Ad k: first English words with songs and games for children aged four to six. The Chinese course in ad h is only for children from six."
+   },
+   {
+    "s": "Sie möchten Ihr Englisch für den Beruf verbessern. Sie haben schon gute Vorkenntnisse und möchten von zu Hause aus lernen.",
+    "a": 8,
+    "why": "Ad i: online business English by video for people who already speak good English. Ad d is also English, but it is for people over 60 and meets in the library."
+   },
+   {
+    "s": "Ihr Sohn ist 15 Jahre alt und möchte in den Ferien im Ausland Englisch lernen.",
+    "a": 9,
+    "why": "Ad j: two weeks of English in Malta for teenagers aged 14 to 17 in the Easter holidays. The other English ads are not abroad."
+   },
+   {
+    "s": "Sie möchten sich abends unter der Woche mit Menschen aus vielen Ländern in verschiedenen Sprachen unterhalten, ohne sich anzumelden.",
+    "a": 0,
+    "why": "Ad a: a free language café on Thursday evenings, with several languages and no registration. The tandem in ad f is only at the weekend and with one person."
+   },
+   {
+    "s": "Sie möchten Italienisch lernen und können dafür jemandem beim Deutschsprechen helfen. Sie haben nur am Wochenende Zeit.",
+    "a": 5,
+    "why": "Ad f: Giulia offers Italian, wants help with her German and meets at the weekend. The language café in ad a has no Italian and is on Thursdays."
+   },
+   {
+    "s": "Ihr Sohn ist in der 7. Klasse und hat Probleme in Französisch. Er soll zu Hause Unterricht bekommen.",
+    "a": 1,
+    "why": "Ad b: French tutoring for school years 5 to 10, and the student comes to your home. The language café in ad a has French, but it is a meeting, not lessons at home."
+   },
+   {
+    "s": "Sie möchten im August Japanisch lernen. Sie haben aber nur nachmittags Zeit, weil Sie vormittags arbeiten.",
+    "a": -1,
+    "why": "No ad fits: the Japanese course in ad e is in August, but only in the mornings from 9 to 13 Uhr, so the answer is x."
+   },
+   {
+    "s": "Ihr Mann möchte die arabische Schrift lernen. Er hat nur am Wochenende Zeit und möchte gleich anfangen.",
+    "a": 11,
+    "why": "Ad l: Arabic writing for adults on Saturdays, and you can start at any time. No other ad offers Arabic."
+   },
+   {
+    "s": "Ihre Großmutter ist 68 und möchte ihr Schulenglisch am Vormittag zusammen mit anderen auffrischen.",
+    "a": 3,
+    "why": "Ad d: an English group for people over 60 on Tuesday mornings. Ad i is also English, but it is in the evening and for work."
+   }
+  ]
+ },
+ {
+  "id": "L34",
+  "kind": "lv1",
+  "theme": "Wohnen und Bauen",
+  "title": "Kurz gemeldet: Wohnen und Bauen",
+  "heads": [
+   "Im neuen Viertel ist ein eigenes Auto verboten",
+   "Mieter werden zu Besitzern ihres Hauses",
+   "Neues Wohnheim für Studierende öffnet im Herbst",
+   "Wohnhaus aus Holz in kurzer Zeit gebaut",
+   "Gemeinde plant neues Baugebiet am Ortsrand",
+   "Wohnen ohne Miete: Hilfe im Haushalt statt Geld",
+   "Mieter müssen wegen Hausverkauf ausziehen",
+   "Neues Viertel: Autos bleiben am Rand",
+   "Dorf unterstützt Familien beim Kauf alter Häuser",
+   "Bauen mit Holz wird immer teurer"
+  ],
+  "texts": [
+   {
+    "text": "In Münster sind Zimmer für Studierende knapp und teuer. Ein Projekt der Stadt bringt deshalb Studierende mit älteren Menschen zusammen, die allein in einer großen Wohnung leben. Die jungen Leute zahlen keine Miete, nur die Nebenkosten. Dafür helfen sie im Haushalt, gehen einkaufen oder arbeiten im Garten: pro Quadratmeter Wohnfläche eine Stunde im Monat. Pflege gehört nicht dazu. Im Moment gibt es 35 solche Wohnpartnerschaften und eine lange Warteliste.",
+    "a": 5,
+    "why": "Students pay no rent and help older people at home instead: headline f. Headline c also mentions students, but the text says nothing about a new student residence."
+   },
+   {
+    "text": "In Ulm ist ein Wohnhaus mit sechs Stockwerken und 40 Mietwohnungen fertig, das fast ganz aus Holz besteht. Die Bauzeit betrug nur neun Monate, ein Haus aus Beton braucht meistens doppelt so lange. Der Grund: Wände und Decken wurden in einer Halle vorbereitet und auf der Baustelle nur noch zusammengesetzt. Die Kosten waren nach Angaben der Baufirma ungefähr so hoch wie bei einem normalen Neubau. Im März ziehen die ersten Mieter ein.",
+    "a": 3,
+    "why": "The wooden house was built in only nine months: headline d. Headline j is wrong because the costs were about the same as for a normal new building."
+   },
+   {
+    "text": "Auf dem Gelände eines alten Güterbahnhofs nahe der Innenstadt von Darmstadt entsteht bis 2029 ein neues Wohnviertel für 3.000 Menschen. Das Besondere: Zwischen den Häusern gibt es keine Straßen für Autos, sondern Wege für Fußgänger und Fahrräder, Spielplätze und viele Bäume. Wer ein Auto hat, darf es trotzdem behalten. Er muss es aber in einem Parkhaus am Rand des Viertels abstellen. Ein Platz dort kostet 90 Euro im Monat. Für Einkäufe kann man Lastenräder ausleihen.",
+    "a": 7,
+    "why": "Cars must stay in a car park at the edge of the new district: headline h. Headline a is wrong because people may keep their own car."
+   },
+   {
+    "text": "Im Ortskern von Rothenbach im Westerwald stehen 14 alte Häuser leer. Damit das Dorf nicht nur am Rand wächst, will der Gemeinderat keine neuen Baugebiete mehr planen. Stattdessen bekommen Familien mit Kindern Geld, wenn sie ein altes Haus im Zentrum kaufen und renovieren: 5.000 Euro und zusätzlich 1.000 Euro für jedes Kind. Außerdem bezahlt die Gemeinde eine Beratung durch einen Architekten. Zwei Familien haben das Angebot schon genutzt.",
+    "a": 8,
+    "why": "The village gives families money when they buy and renovate an old house in the centre: headline i. Headline e is wrong because the council wants no new building areas."
+   },
+   {
+    "text": "Ein Altbau im Leipziger Stadtteil Connewitz gehört seit Oktober den Menschen, die darin wohnen. Als die Besitzerin das Haus mit seinen zwölf Wohnungen verkaufen wollte, hatten die Mieter Angst vor viel höheren Mieten. Deshalb gründeten sie eine Genossenschaft und sammelten Geld: Jeder Haushalt zahlte einen Anteil, den Rest gab eine Bank als Kredit. Jetzt bleiben die Mieten stabil, und wichtige Entscheidungen treffen alle Bewohner gemeinsam bei einem Treffen im Monat.",
+    "a": 1,
+    "why": "The tenants founded a cooperative and now own their house together: headline b. Headline g is wrong because nobody has to move out and the rents stay stable."
+   }
+  ]
+ },
+ {
+  "id": "L35",
+  "kind": "lv2",
+  "theme": "Urlaub mit dem Zug",
+  "title": "Der Weg ist das Ziel: Urlaub mit dem Zug",
+  "text": "Immer mehr Menschen in Österreich fahren mit dem Zug in den Urlaub. Das merkt auch Petra Lindner, die in Graz ein kleines Reisebüro für Bahnreisen hat. „Wir haben heute doppelt so viele Buchungen wie vor drei Jahren“, sagt sie. Flüge verkauft sie zwar auch noch, aber nur selten. Viele Kunden wollen das Klima schützen, andere haben einfach keine Lust mehr auf Staus auf der Autobahn und lange Wartezeiten am Flughafen.\n\nZu ihren Kunden gehört Familie Haddad. Im letzten Sommer ist sie mit dem Nachtzug nach Hamburg gefahren und von dort weiter an die Ostsee. Die Kinder, sieben und zehn Jahre alt, waren begeistert. „Für sie hat der Urlaub schon im Schlafwagen angefangen“, erzählt die Mutter, Rania Haddad. Nur ihr Mann hat im Zug kaum geschlafen, weil der Zug in der Nacht oft gehalten hat.\n\nBilliger als mit dem Auto war die Reise nicht. Für vier Personen im Schlafwagen hat die Familie 520 Euro pro Strecke bezahlt, deutlich mehr als für Benzin. „Dafür sparen wir eine Hotelnacht, und niemand muss zwölf Stunden am Steuer sitzen“, sagt Rania Haddad. Lindner rät, früh zu buchen: Wer einen Platz im Schlafwagen möchte, sollte spätestens drei Monate vor der Reise reservieren.\n\nProbleme gibt es trotzdem. Züge haben oft Verspätung, besonders auf langen Strecken durch mehrere Länder. Lindner rät deshalb, zwischen zwei Zügen immer mindestens eine Stunde einzuplanen. Fahrräder kann man nicht in jedem Zug mitnehmen, und wo es möglich ist, braucht man eine Reservierung. Wer viel Gepäck hat, kann es auch vorher mit einem Paketdienst ans Ziel schicken.\n\nFür Petra Lindner ist eine Bahnreise mehr als der Weg von zu Hause zum Hotel. „Man sieht, wie sich die Landschaft verändert, man lernt Leute kennen, und man kommt langsam an“, sagt sie. Wer nur möglichst schnell am Strand liegen will, nimmt vielleicht besser das Flugzeug. Wer aber die Reise selbst als Teil des Urlaubs sieht, wird mit dem Zug glücklich.",
+  "items": [
+   {
+    "q": "Petra Lindner …",
+    "o": [
+     "verkauft in ihrem Reisebüro nur noch Bahnreisen.",
+     "verkauft heute viel mehr Reisen als vor drei Jahren.",
+     "möchte in Zukunft keine Flüge mehr verkaufen."
+    ],
+    "a": 1,
+    "why": "She says she has twice as many bookings as three years ago. She still sells flights, only rarely, so option a is wrong.",
+    "ev": "Wir haben heute doppelt so viele Buchungen wie vor drei Jahren"
+   },
+   {
+    "q": "Die Kinder der Familie Haddad …",
+    "o": [
+     "fanden schon die Fahrt im Schlafwagen toll.",
+     "haben im Zug kaum geschlafen.",
+     "mussten in Hamburg lange auf den nächsten Zug warten."
+    ],
+    "a": 0,
+    "why": "For the children the holiday already started in the sleeping car, so they loved the trip. It was the father who hardly slept, not the children.",
+    "ev": "Für sie hat der Urlaub schon im Schlafwagen angefangen"
+   },
+   {
+    "q": "Rania Haddad findet den höheren Preis in Ordnung, weil …",
+    "o": [
+     "Benzin für die lange Strecke noch teurer gewesen wäre.",
+     "Kinder im Schlafwagen kostenlos mitfahren.",
+     "die Familie unterwegs keine Übernachtung bezahlen musste."
+    ],
+    "a": 2,
+    "why": "Rania says they save a night in a hotel and nobody has to drive for twelve hours. The text says the train cost much more than petrol, so option a is wrong.",
+    "ev": "Dafür sparen wir eine Hotelnacht, und niemand muss zwölf Stunden am Steuer sitzen"
+   },
+   {
+    "q": "Petra Lindner rät, …",
+    "o": [
+     "beim Umsteigen genug Zeit einzuplanen.",
+     "Plätze im Schlafwagen erst kurz vor der Reise zu buchen.",
+     "das Fahrrad ohne Reservierung in den Zug mitzunehmen."
+    ],
+    "a": 0,
+    "why": "Because trains are often late, she advises at least one hour between two trains. She says to book sleeping cars early, and bikes need a reservation.",
+    "ev": "Lindner rät deshalb, zwischen zwei Zügen immer mindestens eine Stunde einzuplanen."
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Mit dem Zug reist man heute schneller und billiger als früher.",
+     "Nachtzüge sind vor allem für Familien mit Kindern das Richtige.",
+     "Eine Zugreise ist vor allem für Menschen richtig, die auch die Fahrt selbst genießen wollen."
+    ],
+    "a": 2,
+    "why": "The end of the text says people who see the journey as part of the holiday will be happy on the train. The text never says the train is faster or cheaper.",
+    "ev": "Wer aber die Reise selbst als Teil des Urlaubs sieht, wird mit dem Zug glücklich."
+   }
+  ]
+ }
+]

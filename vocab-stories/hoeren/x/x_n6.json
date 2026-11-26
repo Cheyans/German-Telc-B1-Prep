@@ -1,0 +1,1080 @@
+[
+ {
+  "id": "NW56",
+  "intro": "Yara und Nico sind bei Familie Al-Pascha zum Essen eingeladen. Am Ende unterhalten sich Yara und Nico.",
+  "from": "00:00",
+  "to": "01:25",
+  "items": [
+   {
+    "s": "Die Gastgeber finden auch die Menschen in Deutschland gastfreundlich.",
+    "a": true,
+    "at": "00:28",
+    "ev": "Aber ... in Deutschland auch.",
+    "why": "To the question if all people in Syria are this hospitable, the answer is „Ja“, then „Aber ... in Deutschland auch“. So the hosts find people in Germany hospitable too.",
+    "trap": "flip",
+    "w": [
+     [
+      "gastfreundlich",
+      "hospitable"
+     ],
+     [
+      "der Nachtisch",
+      "dessert"
+     ]
+    ]
+   },
+   {
+    "s": "Nico hatte gelesen, dass die Frage nach der Familie höflich ist.",
+    "a": true,
+    "at": "00:45",
+    "ev": "Ich habe gelesen, dass es höflich ist, … wie es der Familie geht.",
+    "why": "Nico explains that he read it is polite to ask how the family is doing. That is why he asked the hosts about their family.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "höflich",
+      "polite"
+     ],
+     [
+      "darum",
+      "that is why"
+     ]
+    ]
+   },
+   {
+    "s": "Der Gastgeber findet die Frage auch höflich, wenn man die Familie nicht kennt.",
+    "a": false,
+    "at": "00:50",
+    "ev": "Wenn man die Familie kennt, ja.",
+    "why": "The host answers „Wenn man die Familie kennt, ja“, so the question is polite only when you know the family. The late „nicht“ in the statement is the trap.",
+    "trap": "negation",
+    "w": [
+     [
+      "die Frage nach der Familie",
+      "asking about someone's family"
+     ]
+    ]
+   },
+   {
+    "s": "Die Gastgeber finden es gut, dass Nico sich informiert hat.",
+    "a": true,
+    "at": "00:56",
+    "ev": "Aber es ist toll, dass du dich informiert hast.",
+    "why": "After the small correction, the host adds „Aber es ist toll, dass du dich informiert hast“. The hosts are pleased, not annoyed.",
+    "trap": "flip",
+    "w": [
+     [
+      "sich informieren",
+      "to read up, to find out about something"
+     ]
+    ]
+   },
+   {
+    "s": "Nico sagt, dass zwischen ihm und Selma alles glasklar ist.",
+    "a": false,
+    "at": "01:19",
+    "ev": "Leider nicht. Es ist sogar ziemlich kompliziert …",
+    "why": "Yara says that Nico and Selma are „glasklar“, obvious. Nico answers „Leider nicht“ and says it is quite complicated.",
+    "trap": "who",
+    "w": [
+     [
+      "glasklar",
+      "crystal clear, obvious"
+     ],
+     [
+      "ziemlich",
+      "quite, rather"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW57",
+  "intro": "Nico trifft Selma, und die beiden unterhalten sich.",
+  "from": "00:00",
+  "to": "01:18",
+  "items": [
+   {
+    "s": "Nico besteht darauf, heute Abend mit Yara und Pepe anzustoßen.",
+    "a": false,
+    "at": "00:18",
+    "ev": "Yara besteht darauf, dass Pepe, sie und ich … anstoßen.",
+    "why": "Nico says „Yara besteht darauf“: the toast is Yara's idea, and he only answers „Ja, na ja“. The statement gives her wish to Nico.",
+    "trap": "who",
+    "w": [
+     [
+      "bestehen auf",
+      "to insist on"
+     ],
+     [
+      "anstoßen auf",
+      "to raise a glass to"
+     ],
+     [
+      "der Lebensabschnitt",
+      "stage of life"
+     ]
+    ]
+   },
+   {
+    "s": "Nico hat schon angefangen, in Yaras Laden zu arbeiten.",
+    "a": false,
+    "at": "00:27",
+    "ev": "und ich hoffentlich bald in Yaras Laden anfange zu arbeiten.",
+    "why": "Nico hopes to start in Yara's shop soon („hoffentlich bald“). It is still a plan, and he has not started yet.",
+    "trap": "when",
+    "w": [
+     [
+      "hoffentlich",
+      "hopefully"
+     ],
+     [
+      "der Laden",
+      "shop, store"
+     ]
+    ]
+   },
+   {
+    "s": "Selma sieht es positiv, dass Nico seinen Ausweis zeigen sollte.",
+    "a": true,
+    "at": "00:49",
+    "ev": "Es ist ein Kompliment … Du siehst eben jünger aus, als du bist.",
+    "why": "Selma calls it „ein Kompliment“ that the seller asked for his ID, because he looks younger than he is. Nico was annoyed, but she sees it positively.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Personalausweis",
+      "ID card"
+     ],
+     [
+      "volljährig",
+      "of legal age, an adult"
+     ]
+    ]
+   },
+   {
+    "s": "Der Abend gestern hat beiden gefallen.",
+    "a": true,
+    "at": "00:58",
+    "ev": "Das war ein schöner Abend gestern. Ja, das fand ich auch.",
+    "why": "One of them says yesterday evening was nice, and the other agrees: „Ja, das fand ich auch.“ So both enjoyed it.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "Das fand ich auch.",
+      "I thought so too."
+     ]
+    ]
+   },
+   {
+    "s": "Nico möchte Selma erst nächste Woche wiedersehen.",
+    "a": false,
+    "at": "01:06",
+    "ev": "Dann treffen wir uns morgen. Nur kurz.",
+    "why": "Nico suggests „Dann treffen wir uns morgen“, tomorrow, even if only briefly, and says he must see her. Next week is the wrong time.",
+    "trap": "when",
+    "w": [
+     [
+      "vermissen",
+      "to miss (someone)"
+     ],
+     [
+      "egal wie",
+      "no matter how"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW58",
+  "intro": "Herr Al-Pascha sieht seine Tochter Selma zusammen mit Nico. Er spricht mit den beiden.",
+  "from": "00:00",
+  "to": "01:35",
+  "items": [
+   {
+    "s": "Laut ihrem Vater lügt Selma erst, seit sie Nico trifft.",
+    "a": true,
+    "at": "00:20",
+    "ev": "nie gelogen. Seit du dich mit ihm triffst, tust du das.",
+    "why": "The father says Selma never lied when they lived in Syria, but she does „seit du dich mit ihm triffst“. In his view the lying started with Nico.",
+    "trap": "when",
+    "w": [
+     [
+      "belügen",
+      "to lie to"
+     ],
+     [
+      "die Schande",
+      "disgrace"
+     ]
+    ]
+   },
+   {
+    "s": "Der Vater glaubt Nico, dass das Treffen ein Zufall war.",
+    "a": false,
+    "at": "00:29",
+    "ev": "Glaubst du, ich bin ein Idiot? Dieser Mann lügt mich an.",
+    "why": "Nico says they met „nur zufällig“, by chance, but the father answers „Glaubst du, ich bin ein Idiot?“ and calls him a liar.",
+    "trap": "same-word",
+    "w": [
+     [
+      "zufällig",
+      "by chance"
+     ],
+     [
+      "anlügen",
+      "to lie to (someone)"
+     ]
+    ]
+   },
+   {
+    "s": "Den Vater stört auch, dass die beiden Alkohol kaufen.",
+    "a": true,
+    "at": "00:40",
+    "ev": "Ihr kauft sogar schon Alkohol!",
+    "why": "The father adds „Ihr kauft sogar schon Alkohol!“. „Sogar“ (even) shows that the alcohol is one more thing that upsets him.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sogar",
+      "even"
+     ],
+     [
+      "der Umgang",
+      "company, the people you spend time with"
+     ]
+    ]
+   },
+   {
+    "s": "Nico sagt dem Vater, seit wann er sich mit Selma trifft.",
+    "a": false,
+    "at": "00:49",
+    "ev": "Es geht Sie überhaupt nichts an, wen Ihre Tochter sieht.",
+    "why": "The father asks „Seit wann seht ihr euch schon?“, but Nico does not answer. He says it is none of the father's business whom his daughter sees.",
+    "trap": "none",
+    "w": [
+     [
+      "Es geht Sie nichts an.",
+      "It is none of your business."
+     ]
+    ]
+   },
+   {
+    "s": "Herr Al-Pascha hat nur eine Tochter.",
+    "a": true,
+    "at": "01:15",
+    "ev": "Ich liebe dich auch, Selma. Du bist meine einzige Tochter!",
+    "why": "The father tells Selma „Du bist meine einzige Tochter!“, you are my only daughter. „Nur“ looks like a trap word, but here it is true.",
+    "trap": "number",
+    "w": [
+     [
+      "einzig",
+      "only, single"
+     ],
+     [
+      "verbieten",
+      "to forbid"
+     ],
+     [
+      "zu deinem eigenen Wohl",
+      "for your own good"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW59",
+  "intro": "Jacques und Inge sind im Restaurant von Max und Tarek. Später kommt Yara dazu.",
+  "from": "00:00",
+  "to": "01:50",
+  "items": [
+   {
+    "s": "Wie Jacques haben auch die beiden Restaurantbesitzer früher als Köche gearbeitet.",
+    "a": false,
+    "at": "00:17",
+    "ev": "hatte ich in einer Firma als Elektriker gearbeitet. Und ich war Bankkaufmann.",
+    "why": "Jacques says he worked as a cook, but the owners had other jobs before the restaurant: one was an electrician, the other a bank clerk.",
+    "trap": "who",
+    "w": [
+     [
+      "der Bankkaufmann",
+      "bank clerk"
+     ],
+     [
+      "aufmachen",
+      "to open (a business)"
+     ]
+    ]
+   },
+   {
+    "s": "Trotz der anstrengenden Arbeit hat sich der Berufswechsel für die Besitzer gelohnt.",
+    "a": true,
+    "at": "00:26",
+    "ev": "Aber es hat sich gelohnt. Auch wenn die Gastronomie … anstrengend ist.",
+    "why": "The owners say the change „hat sich gelohnt“, was worth it, even if restaurant work is „ganz schön anstrengend“. Both parts are true together.",
+    "trap": "flip",
+    "w": [
+     [
+      "sich lohnen",
+      "to be worth it"
+     ],
+     [
+      "die Gastronomie",
+      "the restaurant business"
+     ]
+    ]
+   },
+   {
+    "s": "Inge meint, dass sich die Menschen für die Erfahrungen von Jacques interessieren.",
+    "a": false,
+    "at": "00:43",
+    "ev": "Deine Biografie will doch gar keiner lesen.",
+    "why": "Inge teases him: „Deine Biografie will doch gar keiner lesen.“ It is Jacques himself who hopes that people are interested in his experiences.",
+    "trap": "who",
+    "w": [
+     [
+      "gar keiner",
+      "nobody at all"
+     ],
+     [
+      "die Erfahrung",
+      "experience"
+     ]
+    ]
+   },
+   {
+    "s": "Zwei Personen sagen, dass sie das Buch von Jacques lesen würden.",
+    "a": true,
+    "at": "00:52",
+    "ev": "Jacques, wir würden es lesen. Nicht wahr, Max? Ganz sicher!",
+    "why": "Someone says nobody wants to read his life story, but then two people say they would („wir würden es lesen“, „Ganz sicher!“). Jacques jokes that he already has two buyers.",
+    "trap": "number",
+    "w": [
+     [
+      "die Biografie",
+      "biography, life story"
+     ],
+     [
+      "der Käufer",
+      "buyer"
+     ]
+    ]
+   },
+   {
+    "s": "Jacques kauft seit Jahren gebrauchte Fahrräder bei Yara.",
+    "a": false,
+    "at": "01:27",
+    "ev": "Ich kaufe gebrauchte Fahrräder von ihm ab.",
+    "why": "Yara says she buys used bikes from him („von ihm ab“), not the other way round. She knows him as Otto from Duisburg.",
+    "trap": "who",
+    "w": [
+     [
+      "gebraucht",
+      "used, second-hand"
+     ],
+     [
+      "die Verwechslung",
+      "mix-up, mistaken identity"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW60",
+  "intro": "Inge ist wütend auf Jacques. Er möchte mit ihr sprechen.",
+  "from": "00:00",
+  "to": "01:43",
+  "items": [
+   {
+    "s": "Laut Jacques war nur sein Name gelogen.",
+    "a": false,
+    "at": "00:17",
+    "ev": "Ich bin nicht Jacques, ich habe keine Restaurants",
+    "why": "Jacques admits more than his name: he has no restaurants, and he does not come from France either. So „nur“ is wrong.",
+    "trap": "overstate",
+    "w": [
+     [
+      "wütend",
+      "angry"
+     ],
+     [
+      "jedes Recht dazu haben",
+      "to have every right (to feel that way)"
+     ]
+    ]
+   },
+   {
+    "s": "Jacques verspricht Inge, ihr alles zurückzugeben.",
+    "a": true,
+    "at": "00:31",
+    "ev": "Du bekommst alles wieder!",
+    "why": "Jacques says „Du bekommst alles wieder!“, so he promises to give everything back. Right after that, Inge says she wants nothing back.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "wiederbekommen",
+      "to get back"
+     ],
+     [
+      "egal sein",
+      "to not matter (to someone)"
+     ]
+    ]
+   },
+   {
+    "s": "Jacques sagt, dass schon vor dem Urlaub alles wahr war.",
+    "a": false,
+    "at": "01:02",
+    "ev": "aber jetzt, seit unserem Urlaub, ist plötzlich alles wahr geworden.",
+    "why": "Jacques says everything about him was a lie, but since their vacation it has suddenly become true. So before the vacation it was not.",
+    "trap": "when",
+    "w": [
+     [
+      "plötzlich",
+      "suddenly"
+     ],
+     [
+      "der Neuanfang",
+      "fresh start"
+     ]
+    ]
+   },
+   {
+    "s": "Jacques sagt, dass er ein furchtbares Gefühlschaos hat.",
+    "a": false,
+    "at": "01:14",
+    "ev": "Ich weiß, du musst ein furchtbares Gefühlschaos haben",
+    "why": "Jacques says „du musst ein furchtbares Gefühlschaos haben“, so the emotional chaos is Inge's, not his. The „Ich weiß“ at the start can make it sound as if he means himself.",
+    "trap": "who",
+    "w": [
+     [
+      "das Gefühlschaos",
+      "emotional turmoil"
+     ],
+     [
+      "furchtbar",
+      "terrible, awful"
+     ]
+    ]
+   },
+   {
+    "s": "Inge meint, dass Jacques weder Herz noch Verstand hat.",
+    "a": true,
+    "at": "01:27",
+    "ev": "von Herz und Verstand zu sprechen! Beides hast du nicht.",
+    "why": "Jacques starts to talk about his heart and mind, and Inge cuts him off: „Beides hast du nicht“, you have neither. Then she says she won't believe another word.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Verstand",
+      "mind, reason"
+     ],
+     [
+      "beides",
+      "both (things)"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW61",
+  "intro": "Zwei Bekannte von Nico lesen etwas über ein Gericht. Dann kommt Nico dazu.",
+  "from": "00:00",
+  "to": "01:25",
+  "items": [
+   {
+    "s": "Einer der beiden dachte, Oldenburg liegt in Baden-Württemberg.",
+    "a": true,
+    "at": "00:14",
+    "ev": "Ach und Oldenburg liegt in Baden-Württemberg? Ja. Also, dachte ich.",
+    "why": "To the question „Oldenburg liegt in Baden-Württemberg?“ the answer is „Ja. Also, dachte ich.“ That person really thought so and then gets corrected.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "das Gericht",
+      "dish (food)"
+     ],
+     [
+      "die Spezialität",
+      "specialty"
+     ],
+     [
+      "das Bundesland",
+      "German state"
+     ]
+    ]
+   },
+   {
+    "s": "Nico hat sein Vokabelheft zu Hause liegen lassen.",
+    "a": false,
+    "at": "00:37",
+    "ev": "Ja. Im linken Schrank unter der Theke.",
+    "why": "Nico asks if he left his notebook here, and the answer is yes: it is in the left cupboard under the counter. So it is not at home.",
+    "trap": "same-word",
+    "w": [
+     [
+      "das Vokabelheft",
+      "vocabulary notebook"
+     ],
+     [
+      "die Theke",
+      "counter"
+     ],
+     [
+      "liegen lassen",
+      "to leave something behind"
+     ]
+    ]
+   },
+   {
+    "s": "Nico hat seine B1-Prüfung schon gemacht.",
+    "a": false,
+    "at": "00:40",
+    "ev": "weil ich später meine B1-Prüfung habe.",
+    "why": "Nico needs the notebook because he has his B1 exam „später“, later. The exam is still ahead of him.",
+    "trap": "when",
+    "w": [
+     [
+      "nämlich",
+      "you see, because"
+     ]
+    ]
+   },
+   {
+    "s": "Laut Nico hat sich die Sache mit Yara schon geklärt.",
+    "a": true,
+    "at": "00:51",
+    "ev": "Hat sich alles schon geklärt.",
+    "why": "When he hears that Yara was looking for him yesterday, Nico says „Hat sich alles schon geklärt“: it has all been sorted out.",
+    "trap": "none",
+    "w": [
+     [
+      "sich klären",
+      "to get sorted out"
+     ]
+    ]
+   },
+   {
+    "s": "In den Videos geht es nur um die Zubereitung der Gerichte.",
+    "a": false,
+    "at": "01:03",
+    "ev": "Wir erklären die Herkunft des Gerichts und wie man es zubereitet.",
+    "why": "They explain where a dish comes from („die Herkunft“) and how to make it. So the videos are not only about cooking.",
+    "trap": "overstate",
+    "w": [
+     [
+      "die Herkunft",
+      "origin"
+     ],
+     [
+      "zubereiten",
+      "to prepare (food)"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW62",
+  "intro": "Yaras Vermieter spricht mit Yara. Er erzählt ihr, was ihm die Nachbarn berichtet haben.",
+  "from": "00:00",
+  "to": "01:25",
+  "items": [
+   {
+    "s": "Der Vermieter berichtet, dass es nur abends laut war.",
+    "a": false,
+    "at": "00:18",
+    "ev": "Na ja, es war den ganzen Tag über sehr laut",
+    "why": "The landlord reports that it was very loud „den ganzen Tag über“, all day long, and crowded at the door. It was not only in the evening.",
+    "trap": "when",
+    "w": [
+     [
+      "sich beschweren",
+      "to complain"
+     ],
+     [
+      "das Gedränge",
+      "crowd, crush of people"
+     ]
+    ]
+   },
+   {
+    "s": "Laut Yara war während der Ruhezeiten noch alles aufgebaut.",
+    "a": false,
+    "at": "00:41",
+    "ev": "Und zu den Ruhezeiten war alles wieder abgebaut.",
+    "why": "Yara says that by the quiet hours everything was „wieder abgebaut“, taken down again. „Aufgebaut“ means the opposite: still set up.",
+    "trap": "same-word",
+    "w": [
+     [
+      "die Ruhezeit",
+      "quiet hours (no noise allowed)"
+     ],
+     [
+      "abbauen",
+      "to take down"
+     ],
+     [
+      "frei lassen",
+      "to keep clear"
+     ]
+    ]
+   },
+   {
+    "s": "Yara ärgert sich, dass den Vermieter nur der Lärm interessiert.",
+    "a": true,
+    "at": "00:57",
+    "ev": "Wir engagieren uns für Flüchtlinge und Sie interessiert nur der Lärm?",
+    "why": "Yara asks if all he cares about is the noise while they help refugees, right after „Haben Sie nichts Besseres zu tun?“. She is clearly annoyed.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich engagieren für",
+      "to work for (a cause), to volunteer"
+     ],
+     [
+      "der Flüchtling",
+      "refugee"
+     ]
+    ]
+   },
+   {
+    "s": "Yara meint, man sollte die Hilfe für Flüchtlinge den Politikern überlassen.",
+    "a": false,
+    "at": "01:07",
+    "ev": "Ich finde, dass Politiker viel zu wenig tun.",
+    "why": "It is the landlord who says „Überlassen Sie das doch besser den Politikern“. Yara answers that politicians do far too little, so people must get involved themselves.",
+    "trap": "who",
+    "w": [
+     [
+      "überlassen",
+      "to leave (something) to someone"
+     ]
+    ]
+   },
+   {
+    "s": "Yara kann sich vorstellen, selbst in die Politik zu gehen.",
+    "a": true,
+    "at": "01:21",
+    "ev": "Vielleicht mach ich das ja sogar.",
+    "why": "Asked why she doesn't go into politics herself, Yara answers „Vielleicht mach ich das ja sogar“: maybe she will. So she can imagine it.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "Vielleicht mach ich das ja sogar.",
+      "Maybe I will even do that."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW63",
+  "intro": "Nico lernt mit Pepe für seine Sprachprüfung. Dann kommt eine Freundin dazu.",
+  "from": "00:00",
+  "to": "01:45",
+  "items": [
+   {
+    "s": "Nico ist sicher, dass er gut genug für die Prüfung ist.",
+    "a": false,
+    "at": "00:09",
+    "ev": "Ich weiß nicht, ob ich gut genug bin.",
+    "why": "Nico says „Ich weiß nicht, ob ich gut genug bin“: he is not sure. Pepe has to tell him not to be so modest.",
+    "trap": "same-word",
+    "w": [
+     [
+      "die Bescheidenheit",
+      "modesty"
+     ],
+     [
+      "das Bruderherz",
+      "dear brother (a warm nickname)"
+     ]
+    ]
+   },
+   {
+    "s": "Nico sagt, dass er auch allein lernen kann.",
+    "a": true,
+    "at": "00:31",
+    "ev": "Ich komm alleine klar.",
+    "why": "When the friend asks Pepe to look at her tax return, Nico says „Ich komm alleine klar“: he can manage on his own. So Pepe helps her.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "klarkommen",
+      "to manage, to cope"
+     ],
+     [
+      "die Steuererklärung",
+      "tax return"
+     ]
+    ]
+   },
+   {
+    "s": "Die Freundin wusste schon, dass sie ihre Fahrtkosten fürs Ehrenamt absetzen kann.",
+    "a": false,
+    "at": "00:48",
+    "ev": "Ich wusste nicht, dass ich meine Fahrtkosten … absetzen kann.",
+    "why": "The friend says „Ich wusste nicht, dass ich meine Fahrtkosten … absetzen kann“. She learns it only now, after Pepe has looked at her tax return.",
+    "trap": "same-word",
+    "w": [
+     [
+      "absetzen",
+      "to deduct (from taxes)"
+     ],
+     [
+      "ehrenamtlich",
+      "voluntary, unpaid"
+     ],
+     [
+      "die Fahrtkosten",
+      "travel costs"
+     ]
+    ]
+   },
+   {
+    "s": "Die Freundin wollte Boxen schon lange einmal ausprobieren.",
+    "a": true,
+    "at": "01:25",
+    "ev": "um ehrlich zu sein, wollte ich das schon immer mal ausprobieren.",
+    "why": "Pepe thinks boxing may not be right for her, but she says she always wanted to try it („schon immer mal ausprobieren“).",
+    "trap": "flip",
+    "w": [
+     [
+      "sich abreagieren",
+      "to let off steam"
+     ],
+     [
+      "der Ausgleich",
+      "something to balance out stress"
+     ]
+    ]
+   },
+   {
+    "s": "Pepe und die Freundin gehen sofort zusammen zum Boxen.",
+    "a": true,
+    "at": "01:35",
+    "ev": "Jetzt? Okay, dann gehen wir!",
+    "why": "Pepe asks „Wann?“, the friend says „Jetzt?“, and Pepe answers „Okay, dann gehen wir!“. The two of them go right away.",
+    "trap": "when",
+    "w": [
+     [
+      "ausprobieren",
+      "to try out"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW64",
+  "intro": "Nico lernt für seine Prüfung, und Yara ist bei ihm. Dann kommt Sebastian, und es geht um Wahlen in Deutschland.",
+  "from": "00:00",
+  "to": "01:45",
+  "items": [
+   {
+    "s": "Nico will in den nächsten zwei Stunden weiterlernen.",
+    "a": false,
+    "at": "00:11",
+    "ev": "Ich kann nicht mehr lernen.",
+    "why": "Nico says „Ich kann nicht mehr lernen“, and when he is told to rest instead, he agrees („Da hast du recht“). The two hours come up, but not for studying.",
+    "trap": "same-word",
+    "w": [
+     [
+      "hinbekommen",
+      "to manage, to get something done"
+     ],
+     [
+      "sich ausruhen",
+      "to rest"
+     ]
+    ]
+   },
+   {
+    "s": "Die Landtagswahl ist schon nächste Woche.",
+    "a": false,
+    "at": "00:26",
+    "ev": "die Wahlbenachrichtigung für die Landtagswahl im nächsten Monat.",
+    "why": "The voting letter is for the state election „im nächsten Monat“, next month, not next week.",
+    "trap": "when",
+    "w": [
+     [
+      "die Wahlbenachrichtigung",
+      "voting notice (letter)"
+     ],
+     [
+      "die Landtagswahl",
+      "state election"
+     ]
+    ]
+   },
+   {
+    "s": "Yara findet, man sollte nicht konservativ wählen.",
+    "a": false,
+    "at": "00:35",
+    "ev": "Hauptsache, nicht konservativ! Das kann man so auch nicht sagen.",
+    "why": "Sebastian says „Hauptsache, nicht konservativ!“, and the friend answers „Das kann man so auch nicht sagen“. The opinion is his, and she disagrees with it.",
+    "trap": "who",
+    "w": [
+     [
+      "Hauptsache …",
+      "the main thing is …"
+     ],
+     [
+      "Das kann man so auch nicht sagen.",
+      "You can't really put it that way."
+     ],
+     [
+      "sich entscheiden",
+      "to decide"
+     ]
+    ]
+   },
+   {
+    "s": "Sebastian meint, dass er genug versteht, um vernünftig zu wählen.",
+    "a": true,
+    "at": "01:04",
+    "ev": "Also, ich versteh es gut genug, um keinen Quatsch zu wählen.",
+    "why": "Someone says Sebastian doesn't really understand it, but he answers that he understands it well enough not to vote for nonsense („keinen Quatsch“).",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "scheinbar",
+      "apparently"
+     ],
+     [
+      "der Quatsch",
+      "nonsense"
+     ]
+    ]
+   },
+   {
+    "s": "Wer die Überhangmandate erklärt, versteht sie selbst nicht ganz genau.",
+    "a": true,
+    "at": "01:40",
+    "ev": "Aber so genau versteh ich das auch nicht.",
+    "why": "After explaining first and second votes and overhang seats, the speaker admits „so genau versteh ich das auch nicht“. Even the explainer is not sure.",
+    "trap": "negation",
+    "w": [
+     [
+      "die Erststimme",
+      "first vote (for a local candidate)"
+     ],
+     [
+      "der Wahlkreis",
+      "constituency, voting district"
+     ],
+     [
+      "das Überhangmandat",
+      "overhang seat (extra seat)"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW65",
+  "intro": "Pepe geht mit einer Bekannten zum Boxen. Dabei unterhalten sich die beiden.",
+  "from": "00:00",
+  "to": "01:48",
+  "items": [
+   {
+    "s": "Die Frau hat vorher noch nie geboxt.",
+    "a": true,
+    "at": "00:31",
+    "ev": "Ich boxe auch zum ersten Mal.",
+    "why": "Pepe is surprised how hard she hits, but she says „Ich boxe auch zum ersten Mal“. „Nie“ looks like a trap word, but here it is true.",
+    "trap": "overstate",
+    "w": [
+     [
+      "einstecken",
+      "to take (hits)"
+     ],
+     [
+      "zimperlich",
+      "squeamish, easily hurt"
+     ]
+    ]
+   },
+   {
+    "s": "Laut der Frau gab es mit mehr Arbeitern auch mehr freche Jungen.",
+    "a": true,
+    "at": "01:04",
+    "ev": "Und je mehr Arbeiter, desto mehr Arbeiterjungs, die frech werden konnten.",
+    "why": "„Je mehr Arbeiter, desto mehr Arbeiterjungs, die frech werden konnten“: more workers meant more cheeky boys. The statement says the same in other words.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "frech",
+      "cheeky"
+     ],
+     [
+      "das Kraftwerk",
+      "power plant"
+     ]
+    ]
+   },
+   {
+    "s": "Die Frau ist erst nach dem Studium aus dem Ruhrgebiet weggezogen.",
+    "a": false,
+    "at": "01:13",
+    "ev": "Als ich mit dem Studium angefangen habe.",
+    "why": "She moved away „als ich mit dem Studium angefangen habe“, when she started university. „Nach dem Studium“ is the wrong time.",
+    "trap": "when",
+    "w": [
+     [
+      "der Ruhrpott",
+      "the Ruhr area (informal)"
+     ],
+     [
+      "wegziehen",
+      "to move away"
+     ]
+    ]
+   },
+   {
+    "s": "Die Frau findet die Städte im Ruhrgebiet besonders schön.",
+    "a": false,
+    "at": "01:16",
+    "ev": "hat seinen Charme, aber … die sind alle nicht besonders schön.",
+    "why": "She says the Ruhr area has its charm, „aber“ the workers' towns are „nicht besonders schön“, not very pretty. The „aber“ turns it around.",
+    "trap": "flip",
+    "w": [
+     [
+      "der Charme",
+      "charm"
+     ],
+     [
+      "sich beklagen",
+      "to complain"
+     ]
+    ]
+   },
+   {
+    "s": "Keiner der beiden weiß, wie spät es ist.",
+    "a": true,
+    "at": "01:33",
+    "ev": "Wie spät haben wir’s? Keine Ahnung.",
+    "why": "One asks „Wie spät haben wir’s?“ (What time is it?) and the other answers „Keine Ahnung“. So neither of them knows.",
+    "trap": "none",
+    "w": [
+     [
+      "Wie spät haben wir’s?",
+      "What time is it?"
+     ],
+     [
+      "leihen",
+      "to lend"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW66",
+  "intro": "Selma liest zu Hause, als ihre Mutter zu ihr kommt und mit ihr spricht.",
+  "from": "00:00",
+  "to": "01:47",
+  "items": [
+   {
+    "s": "Die neuen Wohnungen sind nur für junge Familien gedacht.",
+    "a": false,
+    "at": "00:21",
+    "ev": "werden ökologische Wohnungen für verschiedene Generationen gebaut.",
+    "why": "The new eco flats are built „für verschiedene Generationen“, for different generations. So they are not only for young families.",
+    "trap": "overstate",
+    "w": [
+     [
+      "der Tagebau",
+      "open-pit mine"
+     ],
+     [
+      "ehemalig",
+      "former"
+     ],
+     [
+      "das Wohnungsbauprojekt",
+      "housing project"
+     ]
+    ]
+   },
+   {
+    "s": "Während des Aufschwungs lebten im Ruhrgebiet fast sechs Millionen Menschen.",
+    "a": true,
+    "at": "00:45",
+    "ev": "Die Region hatte während des Aufschwungs fast sechs Millionen Einwohner.",
+    "why": "Selma says the region had „fast sechs Millionen Einwohner“ during the boom. „Fast“ means almost, so the number matches.",
+    "trap": "number",
+    "w": [
+     [
+      "der Aufschwung",
+      "economic boom"
+     ],
+     [
+      "das Kohlevorkommen",
+      "coal deposit"
+     ],
+     [
+      "der Bergbau",
+      "mining"
+     ]
+    ]
+   },
+   {
+    "s": "Selma fragt ihre Mutter, ob sie jetzt zufrieden ist.",
+    "a": true,
+    "at": "01:02",
+    "ev": "Zufrieden? Selma, achte auf deinen Ton!",
+    "why": "After her long explanation, Selma asks „Zufrieden?“, happy now? Her mother hears the cheeky tone and answers „Selma, achte auf deinen Ton!“",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "zufrieden",
+      "satisfied, happy"
+     ],
+     [
+      "der Schrebergarten",
+      "allotment garden"
+     ],
+     [
+      "das Bergwerk",
+      "mine"
+     ]
+    ]
+   },
+   {
+    "s": "Die Mutter möchte, dass Selma ihre Eltern versteht.",
+    "a": true,
+    "at": "01:07",
+    "ev": "Du musst mich und deinen Vater verstehen.",
+    "why": "Her mother tells her to watch her tone and says „Du musst mich und deinen Vater verstehen“. Selma answers „Und wer versteht mich?“",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "Achte auf deinen Ton!",
+      "Watch your tone!"
+     ]
+    ]
+   },
+   {
+    "s": "Die Mutter fragt: „Und wer versteht mich?“",
+    "a": false,
+    "at": "01:13",
+    "ev": "Und wer versteht mich?",
+    "why": "It is Selma who asks „Und wer versteht mich?“. She answers her mother, who has just said „Du musst mich und deinen Vater verstehen“.",
+    "trap": "who",
+    "w": [
+     [
+      "Und wer versteht mich?",
+      "And who understands me? (a complaint)"
+     ]
+    ]
+   }
+  ]
+ }
+]

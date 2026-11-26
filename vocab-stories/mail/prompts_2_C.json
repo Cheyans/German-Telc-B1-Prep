@@ -1,0 +1,421 @@
+[
+ {
+  "id": "M71",
+  "kind": "mini",
+  "reg": "du",
+  "theme": "Bahnfahrt mit Verspätung",
+  "from": "Nachricht von Ihrem Freund Hannes",
+  "mail": "Hallo! Ich freue mich so, dass du heute endlich kommst! Ich hole dich um 18.10 Uhr am Hauptbahnhof ab, direkt am Gleis. Danach gehen wir mit Nele und Jan essen. Wir haben schon für 19 Uhr einen Tisch reserviert. Bis später, Hannes",
+  "points": [
+   "Berichten Sie, dass Ihr Zug Verspätung hat, und warum.",
+   "Sagen Sie, wann Sie jetzt ankommen.",
+   "Machen Sie einen Vorschlag für das Abendessen."
+  ],
+  "focus": [
+   "Delay: Mein Zug hat eine Stunde Verspätung (not Mein Zug ist spät). The point says Ihr Zug, the email says mein Zug.",
+   "Reason, verb last: weil es eine technische Störung gibt / weil der Zug lange warten musste.",
+   "Separable ankommen: Ich komme erst um 19.30 Uhr an (erst = not until).",
+   "To Hannes and the others, ihr form: Fangt doch schon ohne mich an! (ohne + Akk)"
+  ]
+ },
+ {
+  "id": "M72",
+  "kind": "mini",
+  "reg": "Sie",
+  "theme": "Fundbüro",
+  "from": "Information des Fundbüros der Stadt Augsburg",
+  "mail": "Haben Sie in der Stadt, im Bus oder in der Straßenbahn etwas verloren? Dann schreiben Sie uns eine E-Mail. Beschreiben Sie den Gegenstand bitte genau: Farbe, Größe und Inhalt. Wir melden uns, sobald wir etwas finden. Abholen können Sie Ihre Sachen montags bis freitags von 8 bis 12 Uhr im Rathaus, Zimmer 104.",
+  "points": [
+   "Beschreiben Sie Ihre Tasche und was darin war.",
+   "Schreiben Sie, wann und wo Sie die Tasche verloren haben.",
+   "Fragen Sie, ob Sie die Tasche nachmittags abholen können."
+  ],
+  "focus": [
+   "Formal frame: Sehr geehrte Damen und Herren, then a lowercase first word. Mit freundlichen Grüßen + full name, no comma.",
+   "Subject and verb agree: Die Tasche ist schwarz. Darin waren meine Brille und mein Schlüssel (two things, so waren).",
+   "Time before place: Ich habe sie am Montagmorgen in der Straßenbahn verloren (in + Dat, wo?).",
+   "Indirect question, verb last: Ich würde gern wissen, ob ich die Tasche auch nachmittags abholen kann."
+  ]
+ },
+ {
+  "id": "F27",
+  "kind": "full",
+  "reg": "du",
+  "theme": "Hund eines Freundes betreuen",
+  "from": "E-Mail von Ihrem Freund Tarek",
+  "mail": "Hallo! Ich habe eine große Bitte. Meine Firma schickt mich vom 5. bis 10. Oktober zu einer Schulung nach Hannover, und meine Hündin Lotte kann leider nicht mit. In der Hundepension ist kein Platz mehr frei. Könntest du Lotte in dieser Zeit zu dir nehmen? Sie ist sehr ruhig. Man muss nur dreimal am Tag mit ihr spazieren gehen. Futter und ihre Decke bringe ich natürlich mit. Viele Grüße, Tarek",
+  "points": [
+   "Reagieren Sie auf Tareks Bitte.",
+   "Erklären Sie, warum Sie in dieser Woche Zeit haben.",
+   "Fragen Sie, was Sie bei Problemen mit Lotte machen sollen.",
+   "Schlagen Sie vor, wann Tarek Lotte zu Ihnen bringt."
+  ],
+  "focus": [
+   "Lotte is a she: Ich nehme sie gern (Akk), ich gehe mit ihr spazieren (mit + Dat). Not ihn or ihm.",
+   "Reason, verb last: Das passt gut, weil ich in dieser Woche Urlaub habe.",
+   "werden is become, bekommen is get: Was soll ich machen, wenn sie krank wird? Wie viel Futter bekommt sie?",
+   "The point says zu Ihnen, the email says zu mir: Bring Lotte am Montag um 18 Uhr zu mir! Vary the starts, not every sentence with Ich."
+  ]
+ },
+ {
+  "id": "M73",
+  "kind": "mini",
+  "reg": "du",
+  "theme": "Urlaubsfotos",
+  "from": "Nachricht von Ihrer Freundin Yara",
+  "mail": "Hallo! Ich habe ein Problem: Mein Handy ist ins Wasser gefallen, und alle Fotos von unserem Urlaub an der Nordsee sind weg. Ich bin so traurig! Du hast doch auch viele Fotos gemacht. Könntest du mir ein paar schicken? Ich möchte meiner Oma ein kleines Fotoalbum zum Geburtstag schenken. Liebe Grüße, Yara",
+  "points": [
+   "Reagieren Sie auf Yaras Problem.",
+   "Sagen Sie, wann und wie Sie ihr die Fotos schicken.",
+   "Beschreiben Sie Ihr Lieblingsfoto aus dem Urlaub."
+  ],
+  "focus": [
+   "Sympathy: So ein Pech! / Das tut mir leid für dich (für + Akk).",
+   "Person + thing, Dativ first: Ich schicke dir die Fotos heute Abend per E-Mail. The point says ihr, the email says dir.",
+   "On a photo, Dativ: Auf meinem Lieblingsfoto sitzen wir am Strand (auf + Dat, verb second).",
+   "Plural -s takes no extra -n in the Dativ: mit den Fotos, auf allen Fotos."
+  ]
+ },
+ {
+  "id": "M74",
+  "kind": "mini",
+  "reg": "Sie",
+  "theme": "Musikschule",
+  "from": "E-Mail von Frau Brenner, der Gitarrenlehrerin Ihres Sohnes",
+  "mail": "Guten Tag, ich schreibe Ihnen wegen Leon. Er spielt sehr schön Gitarre, aber in den letzten Wochen hat er kaum geübt. Oft vergisst er auch seine Noten. Am 14. März spielt er beim Frühlingskonzert der Musikschule, und ich möchte, dass er gut vorbereitet ist. Hätten Sie Zeit für ein kurzes Gespräch? Viele Grüße, Ursula Brenner",
+  "points": [
+   "Erklären Sie, warum Leon im Moment wenig übt.",
+   "Schlagen Sie einen Termin für ein Gespräch vor.",
+   "Fragen Sie, wie Sie Leon zu Hause helfen können."
+  ],
+  "focus": [
+   "Semi-formal to a teacher: Liebe Frau Brenner … Viele Grüße. Capital Sie / Ihnen for her to the last line.",
+   "Reason, verb right after deshalb: Leon hat gerade viel Stress in der Schule, deshalb übt er wenig.",
+   "Leon is er / ihn / ihm, lowercase: Wie kann ich ihm helfen? (helfen + Dat). Ihnen means Frau Brenner.",
+   "Time before place: Ich könnte am Donnerstag um 16 Uhr in die Musikschule kommen (in + Akk, wohin?)."
+  ]
+ },
+ {
+  "id": "F28",
+  "kind": "full",
+  "reg": "Sie",
+  "theme": "Hotelbuchung ändern",
+  "from": "E-Mail vom Hotel Stadtgarten in Freiburg",
+  "mail": "Guten Tag, vielen Dank für Ihre Buchung im Hotel Stadtgarten! Hiermit bestätigen wir Ihre Reservierung: ein Doppelzimmer mit Frühstück von Freitag, dem 7. Mai, bis Montag, dem 10. Mai. Der Preis beträgt 96 Euro pro Nacht. Frühstück gibt es von 7 bis 10 Uhr im Wintergarten. Ihr Zimmer ist am Anreisetag ab 15 Uhr für Sie bereit. Wir freuen uns auf Ihren Besuch! Mit freundlichen Grüßen, Ihr Team vom Hotel Stadtgarten",
+  "points": [
+   "Erklären Sie, warum Sie Ihre Buchung ändern müssen.",
+   "Nennen Sie die neuen Reisedaten.",
+   "Fragen Sie, ob die Änderung etwas kostet.",
+   "Schreiben Sie, was Sie sich für das Zimmer wünschen."
+  ],
+  "focus": [
+   "Formal frame, also after Guten Tag: Sehr geehrte Damen und Herren, lowercase start. Mit freundlichen Grüßen + full name, no comma.",
+   "Reason, separable verb last: weil mein Seminar eine Woche später stattfindet.",
+   "Dates: vom 14. bis zum 17. Mai (vom = von dem). Ich würde gern wissen, ob die Änderung etwas kostet (verb last).",
+   "Wish: Ich hätte gern ein ruhiges Zimmer. Wäre es möglich, ein Zimmer mit Balkon zu bekommen? (bekommen = get, not become)"
+  ]
+ },
+ {
+  "id": "M75",
+  "kind": "mini",
+  "reg": "du",
+  "theme": "Führerschein",
+  "from": "Nachricht von Ihrer Freundin Malin",
+  "mail": "Hallo! Heute war meine Fahrprüfung, und ich bin durchgefallen. Ich war so nervös, dass ich an einer Kreuzung ein Stoppschild nicht gesehen habe. Jetzt muss ich sechs Wochen auf einen neuen Termin warten, und die Prüfung kostet noch einmal 120 Euro. Ich bin total frustriert! Wie war das eigentlich bei dir? Liebe Grüße, Malin",
+  "points": [
+   "Reagieren Sie auf Malins Nachricht.",
+   "Erzählen Sie, wie Sie Ihren Führerschein gemacht haben.",
+   "Geben Sie Malin einen Tipp für die nächste Prüfung."
+  ],
+  "focus": [
+   "Sympathy: Das tut mir so leid! Schade, dass du durchgefallen bist (durchfallen with sein, verb last).",
+   "Perfekt, no ge- after be-: Ich habe die Prüfung beim zweiten Mal bestanden.",
+   "One time in the past: Als ich die Prüfung gemacht habe, war ich auch nervös (als, not wenn; verb last, then verb first).",
+   "Advice: Du solltest vorher noch ein paar Fahrstunden nehmen (sollte for advice, infinitive last)."
+  ]
+ },
+ {
+  "id": "M76",
+  "kind": "mini",
+  "reg": "Sie",
+  "theme": "Balkon und Garten",
+  "from": "Nachricht von Ihrer Nachbarin Frau Demir",
+  "mail": "Guten Tag, Ihr Balkon sieht jeden Sommer so schön aus mit den vielen Blumen! Meiner ist leider ganz leer und grau. Das möchte ich dieses Jahr ändern, aber ich habe keine Ahnung von Pflanzen. Außerdem bekommt mein Balkon nur am Vormittag Sonne. Haben Sie vielleicht einen Tipp für mich? Herzliche Grüße, Gisela Demir",
+  "points": [
+   "Bedanken Sie sich für das Kompliment.",
+   "Geben Sie Frau Demir einen Tipp für ihren Balkon.",
+   "Bieten Sie an, zusammen Pflanzen kaufen zu gehen."
+  ],
+  "focus": [
+   "Thanks: Vielen Dank für das nette Kompliment! (für + Akk)",
+   "The point says ihren Balkon, the email says Ihren Balkon: it is her balcony, and you write to her.",
+   "Tip: Sie könnten in einer Gärtnerei nach Pflanzen für wenig Sonne fragen (fragen nach + Dat, infinitive last).",
+   "Offer: Wir könnten am Samstag zusammen in die Gärtnerei gehen (in + Akk, wohin?). Liebe Frau Demir … Herzliche Grüße."
+  ]
+ },
+ {
+  "id": "M77",
+  "kind": "mini",
+  "reg": "du",
+  "theme": "Stadtführung",
+  "from": "Nachricht von Ihrem Freund Konstantin",
+  "mail": "Hallo! Ich freue mich schon, dass du am Wochenende nach Leipzig kommst! Am Samstag möchte ich gern eine Stadtführung mit dir machen. Es gibt zwei Touren: einen Spaziergang durch die Altstadt mit vielen Geschichten oder eine Radtour zu Orten, die nicht jeder Tourist kennt. Beide dauern zwei Stunden. Welche Tour ist dir lieber? Viele Grüße, Konstantin",
+  "points": [
+   "Sagen Sie, welche Tour Sie lieber machen, und warum.",
+   "Schlagen Sie vor, was Sie danach zusammen unternehmen."
+  ],
+  "focus": [
+   "Preference: Ich würde lieber die Radtour machen (lieber, not mehr gern), weil ich gern Fahrrad fahre (verb last).",
+   "Comparison: Den Spaziergang finde ich interessanter als die Radtour (der Spaziergang → den; als, not wie).",
+   "Suggestion: Danach könnten wir in ein Café gehen (in + Akk, wohin?) / Hast du Lust, danach essen zu gehen?"
+  ]
+ },
+ {
+  "id": "F29",
+  "kind": "full",
+  "reg": "Sie",
+  "theme": "Mitglied im Sportverein",
+  "from": "E-Mail von Frau Reuter, der Vorsitzenden Ihres Sportvereins",
+  "mail": "Liebe Mitglieder, leider müssen wir ab Januar den Monatsbeitrag von 15 auf 18 Euro erhöhen. Die Stadt verlangt jetzt mehr Miete für die Sporthalle, und auch Strom und Wasser sind teurer geworden. Es gibt aber auch gute Nachrichten: Im neuen Jahr bieten wir zwei neue Kurse an, Yoga am Montagabend und Rückengymnastik am Samstagvormittag. Wie gefällt Ihnen unser Verein? Was können wir besser machen? Ich freue mich über Ihre Meinung. Viele Grüße, Andrea Reuter",
+  "points": [
+   "Sagen Sie Ihre Meinung zum höheren Beitrag.",
+   "Schreiben Sie, welcher neue Kurs Sie interessiert, und warum.",
+   "Berichten Sie, was Ihnen im Verein besonders gefällt.",
+   "Machen Sie einen Vorschlag, wie der Verein Geld verdienen kann."
+  ],
+  "focus": [
+   "She wrote to all members, you write to her: Liebe Frau Reuter … Viele Grüße, capital Sie / Ihnen to the last line.",
+   "Wrong word: the club erhöht den Beitrag, but der Beitrag steigt. Ich finde es in Ordnung, dass der Beitrag steigt, weil alles teurer geworden ist (verb last).",
+   "sich interessieren für + Akk: Ich interessiere mich für den Yogakurs (der Kurs → den).",
+   "Suggestion: Der Verein könnte einen Flohmarkt organisieren (infinitive last). Vary the starts, not every sentence with Ich."
+  ]
+ },
+ {
+  "id": "M78",
+  "kind": "mini",
+  "reg": "du",
+  "theme": "Ferienwohnung",
+  "from": "Nachricht von Ihrer Freundin Ronja",
+  "mail": "Hallo! Meine Eltern haben doch die kleine Ferienwohnung auf Usedom. Ende August ist sie noch eine Woche frei, und du kannst sie gern haben! Du musst nur 50 Euro für die Endreinigung bezahlen. Die Wohnung hat Platz für drei Personen. Hast du Lust? Sag mir bitte bis Freitag Bescheid. Liebe Grüße, Ronja",
+  "points": [
+   "Reagieren Sie auf Ronjas Angebot.",
+   "Schreiben Sie, mit wem Sie dort Urlaub machen.",
+   "Stellen Sie eine Frage zur Wohnung."
+  ],
+  "focus": [
+   "Thanks: Vielen Dank für das tolle Angebot! Sag deinen Eltern bitte vielen Dank (Dativ plural: deinen Eltern).",
+   "With whom, Dativ: mit meiner Schwester und ihrem Freund (mit + Dat, ihr- for her).",
+   "es gibt + Akk: Gibt es einen Supermarkt in der Nähe? (der Supermarkt → einen)"
+  ]
+ },
+ {
+  "id": "M79",
+  "kind": "mini",
+  "reg": "Sie",
+  "theme": "Carsharing",
+  "from": "E-Mail der Carsharing-Firma StadtAuto",
+  "mail": "Guten Tag, für Ihre Fahrt am Samstag, dem 9. Oktober, müssen Sie leider zusätzlich 40 Euro für die Reinigung des Autos bezahlen. Der Kunde nach Ihnen hat uns gemeldet, dass das Auto innen sehr schmutzig war. Den Betrag buchen wir in den nächsten Tagen von Ihrem Konto ab. Mit freundlichen Grüßen, Ihr Team von StadtAuto",
+  "points": [
+   "Erklären Sie, warum Sie die 40 Euro nicht bezahlen möchten.",
+   "Bitten Sie StadtAuto, den Betrag nicht abzubuchen."
+  ],
+  "focus": [
+   "Formal frame, also after Guten Tag: Sehr geehrte Damen und Herren … Mit freundlichen Grüßen + full name.",
+   "One time in the past: Als ich das Auto abgeholt habe, war es schon schmutzig (als; verb last, then verb first).",
+   "Disagree: Damit bin ich nicht einverstanden (einverstanden sein mit + Dat). Ich habe Fotos gemacht.",
+   "Separable + zu: Ich bitte Sie, das Geld nicht abzubuchen. Or simply: Bitte buchen Sie das Geld nicht ab."
+  ]
+ },
+ {
+  "id": "F30",
+  "kind": "full",
+  "reg": "du",
+  "theme": "Besuch von Oma und Opa",
+  "from": "E-Mail von Ihrer Oma Hilde",
+  "mail": "Hallo, mein Schatz! Opa und ich haben eine Überraschung: Wir kommen dich vom 19. bis 21. Juni besuchen! Wir waren noch nie in deiner Stadt und sind schon sehr gespannt. Aber du weißt ja, dass Opa seit seiner Knieoperation nicht mehr weit laufen kann. Was können wir trotzdem zusammen anschauen? Und wie kommen wir am besten vom Bahnhof zu dir? Wir freuen uns sehr auf dich! Deine Oma Hilde",
+  "points": [
+   "Reagieren Sie auf die Nachricht Ihrer Oma.",
+   "Schlagen Sie ein Programm vor, das für Opa passt.",
+   "Erklären Sie, wie die beiden vom Bahnhof zu Ihnen kommen.",
+   "Sagen Sie, an welchem Tag Sie arbeiten müssen, und warum."
+  ],
+  "focus": [
+   "Liebe Oma, lieber Opa: two people, so ihr / euch. Ich freue mich so auf euch! (sich freuen auf + Akk)",
+   "Plan for Opa: Wir könnten eine Stadtrundfahrt mit dem Bus machen, weil Opa dann nicht weit laufen muss (modal last).",
+   "Directions, ihr imperative: Nehmt die Straßenbahn Linie 4 und steigt am Rathaus aus. The point says zu Ihnen, the email says zu mir.",
+   "Reason, verb right after deshalb: Am Montag habe ich ein wichtiges Meeting, deshalb muss ich arbeiten."
+  ]
+ },
+ {
+  "id": "M80",
+  "kind": "mini",
+  "reg": "Sie",
+  "theme": "Chor",
+  "from": "E-Mail von Herrn Kaiser, dem Leiter Ihres Chors",
+  "mail": "Liebe Sängerinnen und Sänger, unser Weihnachtskonzert ist am Sonntag, dem 12. Dezember, um 17 Uhr in der Lukaskirche. Bis dahin proben wir zusätzlich jeden Samstag von 10 bis 12 Uhr. Außerdem suche ich noch Helferinnen und Helfer für den Kartenverkauf. Bitte antworten Sie mir bis Freitag. Herzliche Grüße, Werner Kaiser",
+  "points": [
+   "Erklären Sie, warum Sie samstags nicht proben können.",
+   "Bieten Sie Ihre Hilfe beim Kartenverkauf an.",
+   "Fragen Sie, was der Chor beim Konzert anziehen soll."
+  ],
+  "focus": [
+   "Semi-formal: Lieber Herr Kaiser … Viele Grüße. Capital Sie / Ihnen for him to the last line.",
+   "Reason with deshalb: Samstags arbeite ich, deshalb kann ich nicht zu den Proben kommen (verb right after deshalb, zu + Dat plural).",
+   "Offer, beim + Dat: Ich helfe gern beim Kartenverkauf (der Verkauf → beim).",
+   "Separable verb with a modal: Was sollen wir beim Konzert anziehen? (infinitive last)"
+  ]
+ },
+ {
+  "id": "M81",
+  "kind": "mini",
+  "reg": "du",
+  "theme": "Tierarzt",
+  "from": "Nachricht von Ihrer Freundin Selin",
+  "mail": "Hallo! Ich mache mir große Sorgen um meine Katze Minka. Sie frisst seit zwei Tagen fast nichts und schläft nur noch. Mein Tierarzt hat leider diese Woche Urlaub. Du warst doch mit deinem Kater bei einer sehr guten Tierärztin, oder? Wie heißt sie, und wo ist ihre Praxis? Liebe Grüße, Selin",
+  "points": [
+   "Reagieren Sie auf Selins Nachricht.",
+   "Berichten Sie von Ihrer Erfahrung mit der Tierärztin.",
+   "Bieten Sie Selin Ihre Hilfe an."
+  ],
+  "focus": [
+   "Worry: Das tut mir leid! Hoffentlich geht es Minka bald besser (es geht + Dat: ihr, not sie).",
+   "Experience: Ich war mit meinem Kater bei Frau Dr. Fuchs (mit + Dat, bei + Dat). Sie hat ihm sehr geholfen (helfen + Dat).",
+   "The point says Ihre Erfahrung, the email says meine: Meine Tierärztin heißt …",
+   "Offer: Soll ich dich mit dem Auto hinbringen? / Ich komme gern mit (separable)."
+  ]
+ },
+ {
+  "id": "F31",
+  "kind": "full",
+  "reg": "Sie",
+  "theme": "Autowerkstatt",
+  "from": "E-Mail der Autowerkstatt Huber",
+  "mail": "Guten Tag, Ihr Auto ist seit Montag bei uns. Die Bremsen haben wir wie besprochen repariert. Dabei haben wir aber noch ein Problem gefunden: Auch der Auspuff ist kaputt. Die Reparatur kostet etwa 450 Euro extra. Leider bekommen wir das Ersatzteil erst am Donnerstag, deshalb ist Ihr Auto frühestens am Freitagnachmittag fertig. Bitte sagen Sie uns, ob wir den Auspuff auch reparieren sollen. Mit freundlichen Grüßen, Ihre Autowerkstatt Huber",
+  "points": [
+   "Sagen Sie, ob die Werkstatt den Auspuff reparieren soll.",
+   "Erklären Sie, warum Sie das Auto schon am Donnerstag brauchen.",
+   "Fragen Sie, ob Sie ein Ersatzauto bekommen können.",
+   "Bitten Sie um einen Anruf, wenn das Auto fertig ist."
+  ],
+  "focus": [
+   "Formal frame, also after Guten Tag: Sehr geehrte Damen und Herren, lowercase start. Mit freundlichen Grüßen + full name.",
+   "Reason, verb last: Ich brauche das Auto am Donnerstag, weil ich nach Passau fahren muss (not weil ich muss fahren).",
+   "bekommen = get, not become: Kann ich für diese Zeit ein Ersatzauto bekommen? (infinitive last)",
+   "anrufen + Akk: Könnten Sie mich bitte anrufen, wenn das Auto fertig ist? (mich, not mir; verb last after wenn)"
+  ]
+ },
+ {
+  "id": "M82",
+  "kind": "mini",
+  "reg": "du",
+  "theme": "Ausflug in die Berge",
+  "from": "Nachricht von Ihrem Freund Benedikt",
+  "mail": "Hallo! Am Samstag soll das Wetter super werden. Hast du Lust auf einen Ausflug in die Berge? Ich kenne eine schöne Wanderung am Tegernsee. Wir fahren um 7 Uhr mit dem Zug los und sind abends zurück. Der Weg ist ziemlich steil, aber oben ist die Aussicht wunderbar! Viele Grüße, Benedikt",
+  "points": [
+   "Reagieren Sie auf Benedikts Vorschlag.",
+   "Erklären Sie, warum Sie lieber einen leichteren Weg möchten.",
+   "Fragen Sie, was Sie mitnehmen sollen."
+  ],
+  "focus": [
+   "Accept: Ich habe große Lust auf den Ausflug (Lust auf + Akk). Ich komme gern mit (separable).",
+   "Reason, Perfekt with sein: weil ich lange nicht gewandert bin (verb last).",
+   "Comparative + ending: Gibt es auch einen leichteren Weg? (der Weg → einen leichteren)",
+   "Question with a modal: Was soll ich mitnehmen? (infinitive last)"
+  ]
+ },
+ {
+  "id": "M83",
+  "kind": "mini",
+  "reg": "Sie",
+  "theme": "Hausaufgabenhilfe",
+  "from": "Nachricht von Ihrem Nachbarn Herrn Popescu",
+  "mail": "Guten Abend, unsere Tochter Ioana hat in Mathe gerade große Probleme, und in drei Wochen schreibt sie eine wichtige Klassenarbeit. Meine Frau und ich arbeiten beide lange und können ihr kaum helfen. Hätten Sie vielleicht einmal pro Woche eine Stunde Zeit für sie? Wir würden Sie natürlich dafür bezahlen. Viele Grüße, Adrian Popescu",
+  "points": [
+   "Sagen Sie, ob und wann Sie Ioana helfen können.",
+   "Schreiben Sie, ob Sie Geld dafür möchten, und warum (nicht).",
+   "Fragen Sie, was Ioana mitbringen soll."
+  ],
+  "focus": [
+   "Ioana is sie / ihr, lowercase: Ich helfe ihr gern (helfen + Dat). Ihre Tochter is his daughter, so capital.",
+   "Time first, verb second: Dienstags habe ich ab 17 Uhr Zeit.",
+   "A polite no to money: Sie müssen mich nicht bezahlen, weil ich gern helfe (verb last).",
+   "Lieber Herr Popescu … Viele Grüße, and no du in the last line."
+  ]
+ },
+ {
+  "id": "F32",
+  "kind": "full",
+  "reg": "du",
+  "theme": "Camping",
+  "from": "E-Mail von Ihrer Freundin Fiona",
+  "mail": "Hallo! Ich habe eine Idee für unseren Sommerurlaub: Wie wäre es mit Camping am Bodensee? Mein Bruder leiht uns sein großes Zelt, und auf dem Campingplatz kann man Fahrräder und Boote mieten. Das ist viel billiger als ein Hotel, und wir sind den ganzen Tag draußen in der Natur. Ich denke an die letzte Juliwoche. Ich weiß aber, dass du noch nie gezeltet hast. Was meinst du? Liebe Grüße, Fiona",
+  "points": [
+   "Reagieren Sie auf Fionas Idee.",
+   "Sagen Sie, warum Sie Camping gut oder schlecht finden.",
+   "Erzählen Sie, wie Sie sonst Urlaub machen.",
+   "Machen Sie einen Vorschlag, wer was mitbringt."
+  ],
+  "focus": [
+   "Opinion with a reason: Ich finde Camping toll, weil man viel draußen ist (verb last) / Meiner Meinung nach ist ein Zelt unbequem (verb second).",
+   "Comparatives: billiger als ein Hotel, bequemer als ein Zelt (als, not wie).",
+   "Habit: Normalerweise fahre ich ans Meer und übernachte in einer Ferienwohnung (an + Akk wohin, in + Dat wo).",
+   "Plan: Du könntest das Zelt mitbringen, und ich kümmere mich um das Essen (sich kümmern um + Akk). Vary the starts."
+  ]
+ },
+ {
+  "id": "M84",
+  "kind": "mini",
+  "reg": "Sie",
+  "theme": "Theaterprojekt",
+  "from": "E-Mail von Herrn Kaya vom Nachbarschaftshaus",
+  "mail": "Hallo zusammen, im Frühling starten wir ein Theaterprojekt für Erwachsene. Wir schreiben zusammen ein kurzes Stück über das Leben in unserem Viertel und spielen es im Juni beim Stadtteilfest. Die Proben sind dienstags von 19 bis 21 Uhr. Erfahrung brauchen Sie nicht! Wer macht mit? Viele Grüße, Deniz Kaya",
+  "points": [
+   "Sagen Sie, ob Sie mitmachen möchten, und warum (nicht).",
+   "Fragen Sie, wie viel Text man lernen muss.",
+   "Bieten Sie Ihre Hilfe bei den Kostümen oder der Musik an."
+  ],
+  "focus": [
+   "Semi-formal reply to a group email: Lieber Herr Kaya … Viele Grüße, capital Sie / Ihnen to the last line.",
+   "Separable mitmachen: Ich mache gern mit, weil ich gern Theater spiele (verb last). Leider habe ich dienstags keine Zeit.",
+   "Indirect question: Ich würde gern wissen, wie viel Text man lernen muss (modal last).",
+   "bei + Dat: bei den Kostümen (plural -n), bei der Musik."
+  ]
+ },
+ {
+  "id": "M85",
+  "kind": "mini",
+  "reg": "du",
+  "theme": "Stadtlauf",
+  "from": "Nachricht von Ihrem Freund Mateo",
+  "mail": "Hallo! Ich habe mich für den Stadtlauf am 19. September angemeldet, 10 Kilometer! Es ist mein erster Lauf, und ich trainiere jetzt dreimal pro Woche. Kommst du zum Zuschauen? Oder noch besser: Läufst du die 5 Kilometer mit? Anmelden kann man sich noch bis Ende August. Liebe Grüße, Mateo",
+  "points": [
+   "Sagen Sie, ob Sie mitlaufen oder zuschauen, und warum.",
+   "Machen Sie einen Vorschlag für die Zeit nach dem Lauf."
+  ],
+  "focus": [
+   "Good news: Wie toll! Ich drücke dir die Daumen! Viel Erfolg beim Lauf! (beim = bei dem)",
+   "Separable mitlaufen: Ich laufe die 5 Kilometer mit, weil … (verb last) / Ich komme zum Zuschauen.",
+   "Suggestion: Nach dem Lauf könnten wir zusammen frühstücken gehen (nach + Dat, infinitive last)."
+  ]
+ },
+ {
+  "id": "F33",
+  "kind": "full",
+  "reg": "Sie",
+  "theme": "Verpasster Flug",
+  "from": "E-Mail von Ihrem Kollegen Herrn Seidel",
+  "mail": "Hallo, ich hoffe, Sie hatten ein schönes Wochenende in Hamburg! Ich möchte Sie nur kurz an unseren Termin morgen erinnern: Um 9 Uhr kommen die Kunden von der Firma Brückner, und Sie stellen ihnen unser neues Produkt vor. Den Besprechungsraum habe ich schon reserviert. Könnten Sie mir die Präsentation heute noch schicken? Dann drucke ich sie für alle aus. Bis morgen! Viele Grüße, Thomas Seidel",
+  "points": [
+   "Berichten Sie, warum Sie Ihren Flug verpasst haben.",
+   "Entschuldigen Sie sich bei Herrn Seidel.",
+   "Machen Sie einen Vorschlag für das Treffen mit den Kunden.",
+   "Sagen Sie, wie Herr Seidel die Präsentation bekommt."
+  ],
+  "focus": [
+   "Perfekt, no ge- after ver-: Ich habe meinen Flug verpasst, weil mein Taxi im Stau stand (verb last).",
+   "Apology to a colleague: Es tut mir sehr leid, dass Sie jetzt mehr Arbeit haben (dass + verb last). Lieber Herr Seidel … Viele Grüße.",
+   "Suggestion: Wir könnten das Treffen auf Mittwoch verschieben (auf + Akk) / Ich könnte die Präsentation per Video halten.",
+   "Ihnen = Herr Seidel, ihnen = the customers: Ich schicke Ihnen die Präsentation. Ich stelle ihnen das Produkt per Video vor."
+  ]
+ }
+]

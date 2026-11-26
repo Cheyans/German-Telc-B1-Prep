@@ -1,0 +1,952 @@
+[
+ {
+  "id": "NW12",
+  "intro": "Nico und Yara sprechen im Fahrradladen über ein altes Klapprad und über deutsche Geschichte.",
+  "from": "00:00",
+  "to": "01:26",
+  "items": [
+   {
+    "s": "Die Firma, die diese Räder gebaut hat, gibt es heute noch.",
+    "a": false,
+    "at": "00:09",
+    "ev": "weil es die Firma nicht mehr gibt.",
+    "why": "The bikes are not built anymore because the company no longer exists. The trap is the late „nicht mehr“.",
+    "trap": "negation",
+    "w": [
+     [
+      "das Klapprad",
+      "folding bike"
+     ]
+    ]
+   },
+   {
+    "s": "Nico glaubt, dass solche Klappräder früher sehr beliebt waren.",
+    "a": true,
+    "at": "00:16",
+    "ev": "Klappräder waren doch sehr beliebt? Ja, in der DDR.",
+    "why": "Nico is the one who thinks these folding bikes were very popular, and Yara agrees: yes, in the DDR. The trap is who says it.",
+    "trap": "who",
+    "w": [
+     [
+      "beliebt",
+      "popular"
+     ],
+     [
+      "die Wende",
+      "the political change of 1989/90"
+     ],
+     [
+      "ehemalig",
+      "former"
+     ]
+    ]
+   },
+   {
+    "s": "Nico weiß schon, dass man in der DDR nicht frei reisen konnte.",
+    "a": true,
+    "at": "00:54",
+    "ev": "Das weiß ich ja alles.",
+    "why": "Nico lists the facts himself (currencies, no trips to the West) and says he knows all that already.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Währung",
+      "currency"
+     ],
+     [
+      "die Verwandten",
+      "relatives"
+     ]
+    ]
+   },
+   {
+    "s": "Die DDR-Produkte verschwanden, weil sie schlecht waren.",
+    "a": false,
+    "at": "01:12",
+    "ev": "Nein. Aber die Menschen wollten eben Veränderung.",
+    "why": "Asked if the products were bad, Yara says no. They disappeared because people wanted change.",
+    "trap": "flip",
+    "w": [
+     [
+      "die Veränderung",
+      "change"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende will Yara das Rad erst später reparieren.",
+    "a": false,
+    "at": "01:18",
+    "ev": "Und jetzt bringen wir das Rad mal wieder so richtig auf Vordermann.",
+    "why": "Yara ends the history talk and says they fix the bike up „jetzt“, so now and not later. „Auf Vordermann bringen“ means to fix something up.",
+    "trap": "when",
+    "w": [
+     [
+      "etwas auf Vordermann bringen",
+      "to fix something up"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW13",
+  "intro": "Max und Tarek sprechen in ihrem Restaurant über neue Ideen. Dann kommt Ibrahim als Gast herein.",
+  "from": "00:00",
+  "to": "01:34",
+  "items": [
+   {
+    "s": "Max und Tarek wollen ihren Betrieb bald vergrößern.",
+    "a": false,
+    "at": "00:10",
+    "ev": "die richtige Entscheidung, den Betrieb nicht zu vergrößern.",
+    "why": "They say it was the right decision not to make the business bigger. The „nicht“ comes late.",
+    "trap": "negation",
+    "w": [
+     [
+      "der Betrieb",
+      "business"
+     ],
+     [
+      "vergrößern",
+      "to expand"
+     ]
+    ]
+   },
+   {
+    "s": "Einer der beiden findet die Idee mit dem Lieferservice immer noch gut.",
+    "a": true,
+    "at": "00:21",
+    "ev": "Ich finde die Idee mit dem Lieferservice immer noch total gut,",
+    "why": "One of them says he still likes the delivery idea. This one is almost word for word.",
+    "trap": "none",
+    "w": [
+     [
+      "der Lieferservice",
+      "delivery service"
+     ]
+    ]
+   },
+   {
+    "s": "Der Lieferservice soll vor allem Privatpersonen beliefern.",
+    "a": false,
+    "at": "00:23",
+    "ev": "aber wir sollten nicht an Privatpersonen liefern, sondern an Institutionen.",
+    "why": "He wants to deliver to institutions like kindergartens, not to private people. „nicht … sondern“ is the trap.",
+    "trap": "change",
+    "w": [
+     [
+      "die Tafel",
+      "food bank"
+     ],
+     [
+      "das Altenheim",
+      "care home"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim findet den Geruch bei seiner Arbeit unangenehm.",
+    "a": true,
+    "at": "00:54",
+    "ev": "Geruch nach Fett … ist ziemlich eklig.",
+    "why": "He says the smell of fat is quite disgusting, so he finds it unpleasant.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "eklig",
+      "disgusting"
+     ],
+     [
+      "sich beklagen",
+      "to complain"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim macht sich große Sorgen um seine Tochter.",
+    "a": true,
+    "at": "01:24",
+    "ev": "Ja und nein. Sie macht mir große Sorgen.",
+    "why": "Tarek says Ibrahim must be proud of his daughter. Ibrahim answers „Ja und nein“, because she worries him a lot.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich Sorgen machen um",
+      "to worry about"
+     ],
+     [
+      "stolz auf",
+      "proud of"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW14",
+  "intro": "Pepe ist bei Yara im Fahrradladen und spricht mit ihr über eine Website. Später kommt Nico dazu.",
+  "from": "00:00",
+  "to": "01:48",
+  "items": [
+   {
+    "s": "Vor ein paar Tagen sagte Pepe, dass er Yara keine neue Website machen kann.",
+    "a": true,
+    "at": "00:12",
+    "ev": "vor ein paar Tagen gesagt, … keine neue Website machen kann.",
+    "why": "Pepe reminds Yara that a few days ago he told her he could not make her a new website. Now he has changed his mind and wants to help.",
+    "trap": "when",
+    "w": [
+     [
+      "seine Meinung ändern",
+      "to change one's mind"
+     ],
+     [
+      "jemanden ernst nehmen",
+      "to take someone seriously"
+     ]
+    ]
+   },
+   {
+    "s": "Yara nimmt Pepes faires Angebot gern an.",
+    "a": false,
+    "at": "00:38",
+    "ev": "Nein! … Ich meine: nein.",
+    "why": "Pepe offers a fair price, but Yara clearly says no. The word „fair“ is from the audio.",
+    "trap": "same-word",
+    "w": [
+     [
+      "das Angebot",
+      "offer"
+     ]
+    ]
+   },
+   {
+    "s": "Yara glaubt, dass Pepe nur wegen eines geplatzten Geschäfts zu ihr kommt.",
+    "a": true,
+    "at": "00:42",
+    "ev": "Das Geschäft mit Max und Tarek ist geplatzt,",
+    "why": "Yara says the deal with Max and Tarek fell through, and that this is why he comes to her now.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "platzen",
+      "to fall through (a deal)"
+     ]
+    ]
+   },
+   {
+    "s": "Nicos Eltern sagen ihm, dass er nicht wie Pepe werden soll.",
+    "a": false,
+    "at": "01:04",
+    "ev": "was unsere Eltern immer sagen? Nimm dir ein Beispiel an Pepe!",
+    "why": "Nico quotes their parents, who always tell him to follow Pepe's example and be as successful as Pepe. The late „nicht“ is the trap.",
+    "trap": "negation",
+    "w": [
+     [
+      "sich ein Beispiel an jemandem nehmen",
+      "to follow someone's example"
+     ],
+     [
+      "erfolgreich",
+      "successful"
+     ],
+     [
+      "die Schulden",
+      "debts"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende bekommt Pepe doch den Auftrag für Yaras Website.",
+    "a": true,
+    "at": "01:38",
+    "ev": "Du bekommst meine Website.",
+    "why": "First Yara says no, but at the end she gives him her website. That is the change of plan.",
+    "trap": "change",
+    "w": [
+     [
+      "Mach was draus.",
+      "Make something of it."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW15",
+  "intro": "Lisa und Nina treffen sich und gehen zusammen zu einem Termin beim Frauenarzt. Unterwegs sprechen sie über ihren Stress.",
+  "from": "00:00",
+  "to": "01:23",
+  "items": [
+   {
+    "s": "Lisa ist gestresst, weil sie selbst krank ist.",
+    "a": false,
+    "at": "00:17",
+    "ev": "weil einige Kollegen krank sind.",
+    "why": "Lisa is stressed because some colleagues are sick, not because she is sick herself.",
+    "trap": "who",
+    "w": [
+     [
+      "in letzter Zeit",
+      "lately"
+     ]
+    ]
+   },
+   {
+    "s": "Nina findet, dass Lisa weniger arbeiten sollte.",
+    "a": true,
+    "at": "00:26",
+    "ev": "du solltest einfach mal weniger arbeiten.",
+    "why": "Nina says Lisa should simply work less and could say no more often. This one is almost word for word.",
+    "trap": "none",
+    "w": [
+     [
+      "Nein sagen",
+      "to say no"
+     ]
+    ]
+   },
+   {
+    "s": "Nina ist noch nicht sicher, ob sie das Kind haben möchte.",
+    "a": true,
+    "at": "00:38",
+    "ev": "Ich weiß immer noch nicht, ob ich das Kind überhaupt will.",
+    "why": "Nina still does not know if she wants the child, so she is not sure yet.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich entscheiden",
+      "to decide"
+     ],
+     [
+      "die Beratung",
+      "counseling"
+     ]
+    ]
+   },
+   {
+    "s": "Nina will die Beratung nur machen, wenn Lisa einen Kurs gegen Stress macht.",
+    "a": true,
+    "at": "00:55",
+    "ev": "Aber nur, wenn du einen Yoga-Kurs machst,",
+    "why": "Nina says okay to the counseling, but only if Lisa takes a yoga class against her stress.",
+    "trap": "flip",
+    "w": [
+     [
+      "der Yoga-Kurs",
+      "yoga class"
+     ]
+    ]
+   },
+   {
+    "s": "Heute soll Lisa beim Arzt untersucht werden.",
+    "a": false,
+    "at": "01:08",
+    "ev": "einer in deinem Bauch, der heute untersucht werden soll.",
+    "why": "Lisa says this to Nina, so the check-up is for the baby in Nina's belly. Lisa only goes with her.",
+    "trap": "who",
+    "w": [
+     [
+      "untersuchen",
+      "to examine"
+     ],
+     [
+      "der Bauch",
+      "belly"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW16",
+  "intro": "Nico trifft seinen Bruder Pepe im Park. Die beiden sprechen über die letzten Jahre.",
+  "from": "00:00",
+  "to": "01:37",
+  "items": [
+   {
+    "s": "Pepe gibt zu, dass er lange nicht für Nico da war.",
+    "a": true,
+    "at": "00:32",
+    "ev": "Ich … ich war nicht für dich da.",
+    "why": "Pepe says he was not a good brother in the last years and was not there for Nico.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "für jemanden da sein",
+      "to be there for someone"
+     ]
+    ]
+   },
+   {
+    "s": "Am Anfang ist Pepes Firma wirklich gut gelaufen.",
+    "a": true,
+    "at": "00:42",
+    "ev": "am Anfang lief die auch wirklich gut.",
+    "why": "Pepe says his company really went well at the start. Only later did it go badly.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "laufen (eine Firma)",
+      "to go, to do (a business)"
+     ]
+    ]
+   },
+   {
+    "s": "Pepe sagt, dass er die ganze Zeit gelogen hat.",
+    "a": false,
+    "at": "00:42",
+    "ev": "Ich … ich hab nicht die ganze Zeit gelogen.",
+    "why": "He says he did not lie the whole time. The „nicht“ sits in the middle of the sentence.",
+    "trap": "negation",
+    "w": [
+     [
+      "lügen",
+      "to lie"
+     ]
+    ]
+   },
+   {
+    "s": "Nico möchte noch einmal genau über die Vergangenheit sprechen.",
+    "a": false,
+    "at": "00:52",
+    "ev": "Ich will nicht mehr zurückschauen.",
+    "why": "Nico says forget it, he does not want to look back anymore. What happened has happened.",
+    "trap": "none",
+    "w": [
+     [
+      "zurückschauen",
+      "to look back"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende versprechen die Brüder, nicht aufzugeben.",
+    "a": true,
+    "at": "01:23",
+    "ev": "Und wir geben nicht auf, versprochen?",
+    "why": "One brother asks for a promise not to give up, and the other says „Versprochen“.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "aufgeben",
+      "to give up"
+     ],
+     [
+      "einander unterstützen",
+      "to support each other"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW17",
+  "intro": "Selma ist mit ihrer Mutter bei einer Berufsberaterin. Sie sprechen über Selmas Zukunft.",
+  "from": "00:00",
+  "to": "01:29",
+  "items": [
+   {
+    "s": "Selma hat ihre Bewerbung schon an eine Firma geschickt.",
+    "a": false,
+    "at": "00:15",
+    "ev": "Nein, der Text war nicht für eine bestimmte Bewerbung,",
+    "why": "The text was only an exercise in her language course. She has not sent it anywhere.",
+    "trap": "when",
+    "w": [
+     [
+      "abschicken",
+      "to send off"
+     ]
+    ]
+   },
+   {
+    "s": "Laut der Beraterin hat Selma die B2-Prüfung schon bestanden.",
+    "a": false,
+    "at": "00:33",
+    "ev": "Sie haben die B1-Prüfung bestanden",
+    "why": "Selma has passed the B1 exam. The adviser only thinks that B2 will be no problem for her later, so B2 is a forecast, not a result.",
+    "trap": "when",
+    "w": [
+     [
+      "die Prüfung bestehen",
+      "to pass the exam"
+     ],
+     [
+      "die Aufenthaltserlaubnis",
+      "residence permit"
+     ]
+    ]
+   },
+   {
+    "s": "Laut ihrer Mutter kann Selma gut mit Zahlen umgehen.",
+    "a": true,
+    "at": "00:47",
+    "ev": "Selma ist sehr gut mit Zahlen.",
+    "why": "Her mother says Selma is very good with numbers. The adviser and Selma say other things.",
+    "trap": "who",
+    "w": [
+     [
+      "gut mit Zahlen sein",
+      "to be good with numbers"
+     ]
+    ]
+   },
+   {
+    "s": "Selma möchte am liebsten in einem technischen Fach arbeiten.",
+    "a": false,
+    "at": "00:54",
+    "ev": "Eigentlich macht mir kreative Arbeit mehr Spaß.",
+    "why": "The adviser asks about a technical subject, but Selma says she enjoys creative work more.",
+    "trap": "flip",
+    "w": [
+     [
+      "das Fach",
+      "subject, field"
+     ]
+    ]
+   },
+   {
+    "s": "Die Beraterin rät Selma, in einer Firma ein Praktikum zu machen.",
+    "a": true,
+    "at": "01:12",
+    "ev": "Bewerben Sie sich für ein Praktikum in einer Firma.",
+    "why": "Her suggestion is an internship, so Selma can see if she likes the work.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Vorschlag",
+      "suggestion"
+     ],
+     [
+      "das Praktikum",
+      "internship"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW18",
+  "intro": "Selma sucht einen Praktikumsplatz und spricht per Videoanruf mit Nico über Stellenanzeigen.",
+  "from": "00:00",
+  "to": "01:36",
+  "items": [
+   {
+    "s": "Selma hat nur wenige Stellenanzeigen für Praktika gefunden.",
+    "a": false,
+    "at": "00:06",
+    "ev": "Das sind so viele Stellenanzeigen für Praktika.",
+    "why": "There are so many ads that she cannot decide. „nur wenige“ is the opposite.",
+    "trap": "overstate",
+    "w": [
+     [
+      "die Stellenanzeige",
+      "job ad"
+     ]
+    ]
+   },
+   {
+    "s": "Selma findet das Praktikum im Grafikdesign uninteressant.",
+    "a": false,
+    "at": "00:38",
+    "ev": "Aber ich finde, dass sich das gut anhört.",
+    "why": "She does not know exactly what you do there, but she thinks it sounds good.",
+    "trap": "flip",
+    "w": [
+     [
+      "sich gut anhören",
+      "to sound good"
+     ]
+    ]
+   },
+   {
+    "s": "Auch ein Architekturbüro sucht Praktikanten.",
+    "a": true,
+    "at": "00:46",
+    "ev": "Die suchen auch Praktikanten.",
+    "why": "The second ad is from an architecture office, and they look for interns too.",
+    "trap": "none",
+    "w": [
+     [
+      "der Praktikant",
+      "intern"
+     ]
+    ]
+   },
+   {
+    "s": "Selma sagt ihrer Mutter, dass sie mit Nico telefoniert.",
+    "a": false,
+    "at": "01:01",
+    "ev": "Ach so, ich übe nur ein paar Sätze für ein Bewerbungsgespräch.",
+    "why": "When her mother asks who she is talking to, Selma says she is only practicing sentences.",
+    "trap": "none",
+    "w": [
+     [
+      "das Bewerbungsgespräch",
+      "job interview"
+     ]
+    ]
+   },
+   {
+    "s": "Selma findet, dass Nico sich an einer Schauspielschule bewerben soll.",
+    "a": true,
+    "at": "01:19",
+    "ev": "Und du schreibst die Bewerbung für die Schauspielschule!",
+    "why": "Selma tells Nico to write the application for the drama school. He should at least try.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Schauspielschule",
+      "drama school"
+     ],
+     [
+      "wenigstens",
+      "at least"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW19",
+  "intro": "Nico arbeitet in Yaras Fahrradladen an einer Bewerbung. Dann kommt sein Bruder Pepe herein.",
+  "from": "00:00",
+  "to": "02:04",
+  "items": [
+   {
+    "s": "Pepe will sein Auto bald verkaufen.",
+    "a": false,
+    "at": "00:17",
+    "ev": "Ich hab grad mein Auto verkauft.",
+    "why": "Pepe has just sold his car. It is already done, not a plan.",
+    "trap": "when",
+    "w": [
+     [
+      "grad (gerade)",
+      "just now"
+     ]
+    ]
+   },
+   {
+    "s": "Nico will es mit der Schauspielschule jetzt doch versuchen.",
+    "a": true,
+    "at": "00:24",
+    "ev": "Er will’s jetzt doch versuchen.",
+    "why": "Yara says Nico wants to try after all. „doch“ shows he changed his mind.",
+    "trap": "change",
+    "w": [
+     [
+      "etwas versuchen",
+      "to try something"
+     ]
+    ]
+   },
+   {
+    "s": "Pepe wundert sich, dass Nico sich für modernes Theater interessiert.",
+    "a": true,
+    "at": "00:51",
+    "ev": "Seit wann interessierst du dich denn für modernes Theater?",
+    "why": "Pepe asks since when Nico has been interested in modern theater, so he is surprised.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Lebenslauf",
+      "CV"
+     ]
+    ]
+   },
+   {
+    "s": "Pepe findet im Lebenslauf viele schwere Fehler.",
+    "a": false,
+    "at": "01:00",
+    "ev": "bis auf ein paar kleine Rechtschreibfehler so schon in Ordnung.",
+    "why": "The CV is fine except for a few small spelling mistakes, not many serious ones.",
+    "trap": "overstate",
+    "w": [
+     [
+      "der Rechtschreibfehler",
+      "spelling mistake"
+     ],
+     [
+      "bis auf",
+      "except for"
+     ]
+    ]
+   },
+   {
+    "s": "Pepe zeigt Yara die fertigen Texte für ihre Website.",
+    "a": false,
+    "at": "01:50",
+    "ev": "Ist nur ’n erster Entwurf,",
+    "why": "Pepe has written a few short texts, but he says they are only a first draft, not finished.",
+    "trap": "same-word",
+    "w": [
+     [
+      "der Entwurf",
+      "draft"
+     ],
+     [
+      "die Struktur",
+      "structure"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW20",
+  "intro": "Nico und Selma gehen zusammen spazieren. Selma hat Neuigkeiten.",
+  "from": "00:00",
+  "to": "01:31",
+  "items": [
+   {
+    "s": "Die letzten Wochen mit dem Bruder waren schwierig.",
+    "a": false,
+    "at": "00:12",
+    "ev": "Die letzten Wochen waren ... großartig mit ihm.",
+    "why": "The brother has changed totally, and the last weeks with him were great, not difficult.",
+    "trap": "none",
+    "w": [
+     [
+      "großartig",
+      "great"
+     ]
+    ]
+   },
+   {
+    "s": "Das Bewerbungsgespräch für das Praktikum ist morgen.",
+    "a": false,
+    "at": "00:39",
+    "ev": "Heute Vormittag.",
+    "why": "Selma already had the interview this morning and has the acceptance. It is not still to come.",
+    "trap": "when",
+    "w": [
+     [
+      "die Zusage",
+      "acceptance, yes"
+     ]
+    ]
+   },
+   {
+    "s": "Selma fand das Bewerbungsgespräch eigentlich ziemlich angenehm.",
+    "a": true,
+    "at": "00:41",
+    "ev": "Es war gar nicht so schlimm, sondern eigentlich sogar ziemlich angenehm.",
+    "why": "She says it was not bad at all, in fact quite pleasant.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "angenehm",
+      "pleasant"
+     ]
+    ]
+   },
+   {
+    "s": "Vor dem Start muss Selma der Firma noch einige Unterlagen schicken.",
+    "a": true,
+    "at": "01:06",
+    "ev": "Ich muss ihnen nur noch ein paar Dokumente schicken,",
+    "why": "They said yes right away. She only has to send a few documents so she can start quickly.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "zusagen",
+      "to say yes, to accept"
+     ]
+    ]
+   },
+   {
+    "s": "Selma feiert die gute Nachricht gleich mit Nico.",
+    "a": false,
+    "at": "01:13",
+    "ev": "Ich würde gerne, aber …",
+    "why": "She would like to celebrate, but she has to go now to be home on time.",
+    "trap": "flip",
+    "w": [
+     [
+      "rechtzeitig",
+      "on time"
+     ],
+     [
+      "kontrollieren",
+      "to keep a close eye on"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW21",
+  "intro": "Yara hat Probleme mit der Webseite ihres Fahrradladens. Pepe kommt in den Laden, um ihr zu helfen.",
+  "from": "00:00",
+  "to": "01:40",
+  "items": [
+   {
+    "s": "Yara hat schon gestern Abend lange an dem Problem gearbeitet.",
+    "a": true,
+    "at": "00:20",
+    "ev": "Ich habe gestern Abend ziemlich lange versucht …",
+    "why": "Yara says she tried for quite a long time yesterday evening.",
+    "trap": "when",
+    "w": [
+     [
+      "ziemlich",
+      "quite"
+     ]
+    ]
+   },
+   {
+    "s": "Pepe meint, dass Frauen und Technik gut zusammenpassen.",
+    "a": false,
+    "at": "00:31",
+    "ev": "Frauen und Technik, das passt eben nicht zusammen.",
+    "why": "Pepe says the opposite: women and technology do not go together. The „nicht“ comes late.",
+    "trap": "negation",
+    "w": [
+     [
+      "das Klischee",
+      "cliché, stereotype"
+     ]
+    ]
+   },
+   {
+    "s": "Yara versteht Pepes Satz über Fahrräder als Kompliment.",
+    "a": false,
+    "at": "00:40",
+    "ev": "Das soll ein Kompliment gewesen sein?",
+    "why": "Pepe calls it a compliment, but Yara does not accept that and calls it a stupid cliché.",
+    "trap": "same-word",
+    "w": [
+     [
+      "das Kompliment",
+      "compliment"
+     ],
+     [
+      "keine Ahnung haben",
+      "to have no idea"
+     ]
+    ]
+   },
+   {
+    "s": "Yara glaubt, dass viele Frauen besser programmieren als Pepe.",
+    "a": true,
+    "at": "01:04",
+    "ev": "Es gibt bestimmt jede Menge Frauen, die besser programmieren können als du!",
+    "why": "She says there are surely lots of women who can program better than he can.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "jede Menge",
+      "lots of"
+     ]
+    ]
+   },
+   {
+    "s": "Yara meint, dass nicht nur Frauen alles komplizierter machen.",
+    "a": true,
+    "at": "01:24",
+    "ev": "Männer auch. Ich finde nicht, dass das typisch weiblich ist.",
+    "why": "Pepe says most women make things complicated. Yara answers that men do too.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "typisch weiblich",
+      "typically female"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW22",
+  "intro": "Im Restaurant von Max und Tarek erzählt Inge von ihrem Bekannten Jacques. Später kommt Nico herein.",
+  "from": "00:00",
+  "to": "01:22",
+  "items": [
+   {
+    "s": "Inge will bald mit Jacques in den Urlaub fahren.",
+    "a": true,
+    "at": "00:07",
+    "ev": "Und bald fahren wir gemeinsam in den Urlaub!",
+    "why": "Inge says they will soon go on holiday together. It is a plan, not a past trip.",
+    "trap": "when",
+    "w": [
+     [
+      "gemeinsam",
+      "together"
+     ]
+    ]
+   },
+   {
+    "s": "Inge findet, dass die meisten Männer sehr sensibel sind.",
+    "a": false,
+    "at": "00:24",
+    "ev": "Na, viele Männer sind unsensibel",
+    "why": "Inge says many men are insensitive. Only Jacques is different, in her view.",
+    "trap": "same-word",
+    "w": [
+     [
+      "rücksichtsvoll",
+      "considerate"
+     ],
+     [
+      "unsensibel",
+      "insensitive"
+     ]
+    ]
+   },
+   {
+    "s": "Laut Inge ist Jacques groß und schlank.",
+    "a": true,
+    "at": "00:48",
+    "ev": "Er ist groß und schlank,",
+    "why": "Inge describes Jacques as tall and slim with nice eyes. This one is almost word for word.",
+    "trap": "none",
+    "w": [
+     [
+      "schlank",
+      "slim"
+     ]
+    ]
+   },
+   {
+    "s": "Inge glaubt, dass der Mann auf dem Foto ein Fahrradhändler ist.",
+    "a": false,
+    "at": "01:04",
+    "ev": "Wie bitte? Ein Fahrradhändler? So ein Quatsch! Das ist Jacques!",
+    "why": "Nico says the man on the photo is Otto, Yara's bike dealer. Inge repeats „Fahrradhändler“ only to call it nonsense, because for her it is Jacques.",
+    "trap": "who",
+    "w": [
+     [
+      "der Fahrradhändler",
+      "bike dealer"
+     ],
+     [
+      "Wie bitte?",
+      "Pardon? What?"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende sagt Nico nur noch, dass der Mann wie Otto aussieht.",
+    "a": true,
+    "at": "01:09",
+    "ev": "Ich sag ja nur, dass er so aussieht.",
+    "why": "When Inge gets angry, Nico backs down. He now only says the man looks like Otto.",
+    "trap": "change",
+    "w": [
+     [
+      "frech",
+      "cheeky"
+     ],
+     [
+      "So ein Quatsch!",
+      "What nonsense!"
+     ]
+    ]
+   }
+  ]
+ }
+]

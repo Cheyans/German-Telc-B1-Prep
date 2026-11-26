@@ -1,0 +1,481 @@
+[
+ {
+  "id": "L22",
+  "kind": "lv1",
+  "theme": "Alltagstechnik",
+  "title": "Kurze Meldungen: Technik im Alltag",
+  "heads": [
+   "Bibliothek leiht Senioren jetzt Tablets aus",
+   "Freiwillige reparieren kaputte Geräte zusammen mit den Besitzern",
+   "Neue Regel: Keine Handys in der Schulkantine",
+   "Bagger beschädigt Kabel: Zwei Tage kein Internet",
+   "Jugendliche erklären Älteren ihr Smartphone",
+   "Miete steigt wegen neuer Heiztechnik",
+   "Beim Abendessen stört oft das Handy der Eltern",
+   "Elektrogeschäft nimmt alte Geräte kostenlos zurück",
+   "Mit dem Handy heizen und dabei Energie sparen",
+   "Baufirma bringt schnelles Internet in den Stadtteil"
+  ],
+  "texts": [
+   {
+    "text": "Viele ältere Menschen haben inzwischen ein Smartphone, wissen aber nicht genau, wie es funktioniert. Die Stadtbibliothek Kassel bietet deshalb ab November einen kostenlosen Kurs für Menschen ab 65 an. Jeden Donnerstagnachmittag erklären Schülerinnen und Schüler eines Gymnasiums, wie man Fotos verschickt, Videoanrufe macht oder eine Busfahrkarte online kauft. Die Teilnehmer bringen ihr eigenes Gerät mit. „Die jungen Leute sind sehr geduldig“, sagt eine 72-jährige Teilnehmerin. Eine Anmeldung ist nicht nötig.",
+    "a": 4,
+    "why": "High school students show people over 65 how to use their smartphones: headline e. Headline a is wrong because the library lends no tablets, people bring their own phones."
+   },
+   {
+    "text": "Eine Umfrage unter 1.500 Familien in Österreich zeigt: In fast jeder zweiten Familie liegt beim Abendessen ein Handy auf dem Tisch. Vor allem die Eltern schauen oft auf ihr Gerät, sobald eine Nachricht kommt. Viele Kinder finden das störend und wünschen sich, dass beim Essen mehr miteinander gesprochen wird. Fachleute empfehlen deshalb feste Regeln für die ganze Familie, zum Beispiel eine Kiste im Flur, in die alle vor dem Essen ihr Handy legen.",
+    "a": 6,
+    "why": "The survey says parents often look at their phones at dinner, and many children find that annoying: headline g. Headline c is about a rule in a school canteen, but the text is about families at home."
+   },
+   {
+    "text": "Der Toaster ist kaputt, das Radio macht keinen Ton mehr? In Graz muss man solche Geräte nicht mehr sofort wegwerfen. Jeden ersten Samstag im Monat treffen sich im Nachbarschaftszentrum in der Annenstraße Freiwillige, die sich mit Elektrik auskennen. Sie reparieren die Geräte gemeinsam mit ihren Besitzern und erklären dabei, was kaputt ist. Die Hilfe ist kostenlos, nur Ersatzteile muss man selbst bezahlen. Beim ersten Treffen kamen über 40 Besucher, und mehr als die Hälfte der Geräte funktionierte danach wieder.",
+    "a": 1,
+    "why": "Volunteers repair broken devices together with their owners: headline b. Headline h also talks about old devices, but in the text no shop takes anything back."
+   },
+   {
+    "text": "Eine Wohnungsgesellschaft in Leipzig hat im letzten Herbst in 300 Wohnungen digitale Thermostate eingebaut. Die Mieter können damit die Temperatur in jedem Zimmer mit dem Handy regeln, auch wenn sie unterwegs sind. Nach einem Winter zeigt sich: Die Haushalte haben im Durchschnitt 14 Prozent weniger Energie für die Heizung verbraucht. Die Kosten für den Einbau trägt die Gesellschaft, die Miete bleibt gleich. Bis 2028 sollen alle 2.000 Wohnungen die neue Technik bekommen.",
+    "a": 8,
+    "why": "Tenants control the heating with their phones and use 14 percent less energy: headline i. Headline f is wrong because the text says the rent stays the same."
+   },
+   {
+    "text": "Zwei Tage lang hatten rund 5.000 Haushalte im Regensburger Stadtteil Kumpfmühl weder Internet noch Festnetztelefon. Bei Bauarbeiten an einer Wasserleitung hatte ein Bagger am Montagmorgen ein wichtiges Kabel beschädigt. Besonders schwierig war die Lage für Menschen, die im Homeoffice arbeiten. Einige Cafés im Viertel boten deshalb kostenloses WLAN an. Seit Mittwochabend funktioniert wieder alles. Die Kosten für die Reparatur muss die Baufirma bezahlen.",
+    "a": 3,
+    "why": "A digger damaged a cable, so there was no internet for two days: headline d. Headline j is wrong because the building company broke a cable, it did not bring faster internet."
+   }
+  ]
+ },
+ {
+  "id": "L23",
+  "kind": "lv2",
+  "theme": "Ausbildung, Studium",
+  "title": "Mit Abitur in die Ausbildung",
+  "text": "Lange Zeit war für viele Familien klar: Wer Abitur hat, geht an die Universität. Doch das ändert sich langsam. In Würzburg hat inzwischen fast jeder dritte neue Auszubildende Abitur, vor zehn Jahren war es nur jeder fünfte. Das zeigt eine Umfrage unter 400 Betrieben in der Region.\n\nEine dieser Auszubildenden ist Lena Hoffmann. Die 19-Jährige lernt bei einem Hersteller von Landmaschinen den Beruf der Mechatronikerin. „Meine Eltern wollten, dass ich Medizin studiere“, erzählt sie. „Aber ich wollte nicht noch sechs Jahre nur am Schreibtisch sitzen.“ Im Betrieb gefällt ihr, dass sie jeden Tag sieht, was sie mit ihren Händen geschafft hat. Außerdem verdient sie schon im ersten Jahr eigenes Geld.\n\nDaniel Kowalski hat dagegen einen Umweg gemacht. Nach drei Semestern Informatik hat der 23-Jährige sein Studium abgebrochen. „Die Vorlesungen waren mir zu theoretisch, und in Mathematik bin ich nicht mitgekommen“, sagt er. Heute lernt er in einem Softwareunternehmen den Beruf des Fachinformatikers. Weil er aus dem Studium schon viel weiß, darf er seine Ausbildung um ein Jahr verkürzen.\n\nFür die Betriebe sind solche Bewerber sehr interessant, denn viele Firmen in der Region finden kaum noch Nachwuchs. Einige Unternehmen bieten deshalb ein duales Studium an: Die jungen Leute arbeiten im Betrieb und studieren gleichzeitig an einer Hochschule. Die Firma zahlt ihnen in dieser Zeit ein Gehalt.\n\nPetra Yıldız berät an einem Würzburger Gymnasium Jugendliche bei der Berufswahl. Sie warnt davor, die Entscheidung nur vom Geld abhängig zu machen. „Wer ein Fach mit großer Leidenschaft studieren möchte, sollte das auch tun“, sagt sie. Wichtig sei vor allem, sich früh zu informieren, zum Beispiel durch Praktika in den Ferien. „Nach einer Woche im Betrieb wissen viele Schüler, ob ein Beruf zu ihnen passt.“\n\nEine falsche Entscheidung ist übrigens kein Drama. Wer eine Ausbildung abgeschlossen hat, kann später immer noch studieren. Lena Hoffmann denkt sogar schon darüber nach: „Vielleicht studiere ich in ein paar Jahren Maschinenbau. Dann weiß ich wenigstens, wofür.“ Ob Ausbildung oder Studium: Entscheidend ist am Ende, was zu den eigenen Interessen passt.",
+  "items": [
+   {
+    "q": "Die Umfrage unter Betrieben zeigt, dass …",
+    "o": [
+     "vor zehn Jahren mehr Auszubildende Abitur hatten.",
+     "heute mehr Auszubildende Abitur haben als früher.",
+     "nur noch jeder fünfte Abiturient an die Universität geht."
+    ],
+    "a": 1,
+    "why": "Today almost one in three new trainees has the Abitur, but ten years ago only one in five did, so the number has grown. The figure one in five is about trainees in the past, not about students.",
+    "ev": "In Würzburg hat inzwischen fast jeder dritte neue Auszubildende Abitur, vor zehn Jahren war es nur jeder fünfte."
+   },
+   {
+    "q": "Lena Hoffmann …",
+    "o": [
+     "macht die Ausbildung, weil ihre Eltern das so wollten.",
+     "studiert neben der Ausbildung schon Maschinenbau.",
+     "wollte nach der Schule lieber praktisch arbeiten."
+    ],
+    "a": 2,
+    "why": "Lena did not want to sit at a desk for six more years and likes to see what she has made with her hands. She is only thinking about studying engineering later, and her parents wanted medicine.",
+    "ev": "Aber ich wollte nicht noch sechs Jahre nur am Schreibtisch sitzen."
+   },
+   {
+    "q": "Daniel Kowalski …",
+    "o": [
+     "braucht für seine Ausbildung weniger Zeit als üblich.",
+     "hat sein Informatikstudium abgeschlossen.",
+     "findet seine Ausbildung zu theoretisch."
+    ],
+    "a": 0,
+    "why": "Because he already knows a lot from university, he may shorten his training by one year. He found the university lectures too theoretical, not the training, and he left after three semesters.",
+    "ev": "Weil er aus dem Studium schon viel weiß, darf er seine Ausbildung um ein Jahr verkürzen."
+   },
+   {
+    "q": "Petra Yıldız rät den Jugendlichen, …",
+    "o": [
+     "sich für den Beruf mit dem höchsten Gehalt zu entscheiden.",
+     "schon als Schüler Erfahrungen in Betrieben zu sammeln.",
+     "nur dann zu studieren, wenn sie gut in Mathematik sind."
+    ],
+    "a": 1,
+    "why": "She says the most important thing is to get information early, for example with internships in the school holidays. She warns against choosing only because of the money.",
+    "ev": "Wichtig sei vor allem, sich früh zu informieren, zum Beispiel durch Praktika in den Ferien."
+   },
+   {
+    "q": "Was möchte der Artikel vor allem zeigen?",
+    "o": [
+     "Für Abiturienten ist eine Ausbildung immer der bessere Weg.",
+     "Nach einer Ausbildung kann man nicht mehr studieren.",
+     "Man sollte den Weg wählen, der zu den eigenen Interessen passt."
+    ],
+    "a": 2,
+    "why": "The article ends by saying that what matters is what fits your own interests. It does not say training is always better, and it says you can still study after training.",
+    "ev": "Ob Ausbildung oder Studium: Entscheidend ist am Ende, was zu den eigenen Interessen passt."
+   }
+  ]
+ },
+ {
+  "id": "L24",
+  "kind": "lv3",
+  "theme": "Restaurants, Feiern",
+  "title": "Anzeigen: Essen gehen und feiern in Augsburg",
+  "ads": [
+   {
+    "t": "Gasthof Zum Lindenbaum",
+    "text": "Feiern Sie bei uns! Unser Festsaal bietet Platz für bis zu 60 Personen, ideal für Geburtstage und Familienfeste. Bayerische Küche, Festmenü ab 32 Euro pro Person. Montag Ruhetag. Lindenstraße 4, Augsburg-Göggingen."
+   },
+   {
+    "t": "Kochschule am Dom",
+    "text": "Kochkurse für Jugendliche von 13 bis 17 Jahren: Burger, Pasta und Desserts. Auch für Geburtstagsgruppen bis zehn Personen. Immer freitags von 15 bis 18 Uhr, 25 Euro pro Person. Frauentorstraße 6."
+   },
+   {
+    "t": "Café Morgenrot",
+    "text": "Jeden Sonntag großes Frühstücksbuffet von 9.30 bis 14 Uhr: frische Brötchen, Eier, Obst und warme Speisen. 19,50 Euro pro Person, Kinder unter sechs Jahren frei. Mitten in der Innenstadt, Steingasse 3. Bitte reservieren!"
+   },
+   {
+    "t": "Grillservice Huber",
+    "text": "Wir kommen mit unserem großen Grill zu Ihrem Fest: Würstchen, Steaks, Gemüse und Salate. Für 30 bis 150 Gäste, gern auch für Firmen und Vereine. Ab 22 Euro pro Person. Telefon 0821 445 67 89."
+   },
+   {
+    "t": "Bäckerei Grünkorn",
+    "text": "Bei uns sind alle Kuchen und Torten vegan, also ohne Milch, Butter und Eier. Wir backen auch große Torten für Hochzeiten und Geburtstage, bitte eine Woche vorher bestellen. Dienstag bis Samstag 7 bis 18 Uhr, Jakoberstraße 15."
+   },
+   {
+    "t": "Bar Kupferkessel",
+    "text": "Cocktails, Wein und Bier in gemütlicher Atmosphäre, jeden Abend bis 1 Uhr. Unsere Küche ist bis 22 Uhr geöffnet, danach gibt es nur noch Getränke. Freitags Livemusik. Maximilianstraße 30."
+   },
+   {
+    "t": "Taverna Olivenhain",
+    "text": "Griechische Spezialitäten und frischer Fisch. Für kleine Feiern bis 25 Personen haben wir ein gemütliches Nebenzimmer. Geöffnet Montag bis Samstag von 17 bis 23 Uhr, sonntags geschlossen. Am Rathausplatz 9."
+   },
+   {
+    "t": "Hofcafé Sonnenwiese",
+    "text": "Frühstück auf dem Bauernhof mit Brot, Käse und Marmelade aus eigener Herstellung. Samstags und sonntags von 8 bis 12 Uhr. 15 Kilometer außerhalb der Stadt, mit dem Bus 42 gut erreichbar. 14 Euro pro Person."
+   },
+   {
+    "t": "Partyservice Kaya",
+    "text": "Kalte und warme Buffets, orientalisch und mediterran. Wir liefern alles fertig in Ihre Wohnung oder Ihr Büro, schon ab 15 Personen. Bitte zwei Tage vorher bestellen. Geschirr können Sie für 2 Euro pro Person dazu mieten."
+   },
+   {
+    "t": "Tortenwerkstatt Sahnehaube",
+    "text": "Wir backen Hochzeitstorten mit frischer Sahne und Butter vom Bauernhof, auf Wunsch auch ohne Gluten. Bitte bestellen Sie mindestens drei Wochen vorher. Beratung mit Probestück: 15 Euro. Montag bis Freitag 9 bis 18 Uhr, Bahnhofstraße 22."
+   },
+   {
+    "t": "Kochstudio Kleine Löffel",
+    "text": "Kindergeburtstag in der Küche: Kinder von 6 bis 12 Jahren backen Pizza und machen ihr eigenes Eis. Für Gruppen bis 12 Kinder, samstags und sonntags von 14 bis 17 Uhr. 18 Euro pro Kind, alles inklusive."
+   },
+   {
+    "t": "Nachtküche Mondschein",
+    "text": "Warme Küche bis 2 Uhr nachts: Burger, Nudeln, Suppen und Salate. Geöffnet Dienstag bis Samstag ab 18 Uhr. Ideal nach dem Kino oder nach der Spätschicht. Karlstraße 8, direkt an der Straßenbahnhaltestelle."
+   }
+  ],
+  "items": [
+   {
+    "s": "Ihre Mutter wird 70. Sie möchten mit etwa 40 Gästen in einem Restaurant feiern, in dem Sie einen eigenen Raum haben.",
+    "a": 0,
+    "why": "Ad a has a hall for up to 60 people, so 40 guests fit. Ad g also has a room for parties, but only for 25 people."
+   },
+   {
+    "s": "Ihr Bruder heiratet im Sommer. Sie möchten eine große Hochzeitstorte bestellen, die ohne Eier und ohne Milch gebacken ist.",
+    "a": 4,
+    "why": "Ad e: all cakes are vegan, so without milk and eggs, and they also make big wedding cakes. Ad j makes wedding cakes too, but with cream and butter, and gluten free is not the same thing."
+   },
+   {
+    "s": "Ihr Sohn wird acht Jahre alt. Er möchte am Wochenende mit sieben Freunden feiern und dabei selbst etwas kochen oder backen.",
+    "a": 10,
+    "why": "Ad k is for children from 6 to 12 at weekends, for up to 12 children. Ad b is also cooking for birthday groups, but only for teenagers from 13 to 17 on Fridays."
+   },
+   {
+    "s": "Sie möchten am Sonntagabend mit Ihrer Familie gemütlich in einem griechischen Restaurant essen gehen.",
+    "a": -1,
+    "why": "Only ad g is a Greek restaurant, but it is closed on Sundays. So the answer is x."
+   },
+   {
+    "s": "Sie arbeiten im Krankenhaus und haben oft erst um 23 Uhr Feierabend. Danach möchten Sie noch warm essen gehen.",
+    "a": 11,
+    "why": "Ad l serves warm food until 2 at night. Ad f is open until 1, but its kitchen closes at 22, and ad g closes at 23."
+   },
+   {
+    "s": "Ihre Firma feiert im Juli ein Sommerfest im Hof. Für die 90 Mitarbeiter soll dort frisch gegrillt werden.",
+    "a": 3,
+    "why": "Ad d brings a big grill to your party, for 30 to 150 guests and also for companies. Ad i delivers buffets to offices, but nobody grills."
+   },
+   {
+    "s": "Sie möchten am Sonntagvormittag mit Freunden in der Innenstadt lange und gemütlich frühstücken.",
+    "a": 2,
+    "why": "Ad c has a Sunday breakfast buffet in the city centre. Ad h is also open on Sundays, but it is 15 kilometres outside the city."
+   },
+   {
+    "s": "Ihre Tochter wird 15. Sie möchte mit acht Freundinnen an einem Freitag nach der Schule kochen lernen.",
+    "a": 1,
+    "why": "Ad b is for teenagers from 13 to 17 on Fridays, for groups of up to ten, so nine girls fit. Ad k is only for children from 6 to 12 and only at weekends."
+   },
+   {
+    "s": "Sie möchten mit Ihren Eltern auf einem Bauernhof frühstücken. Ihre Eltern haben aber nur von Montag bis Freitag Zeit.",
+    "a": -1,
+    "why": "Ad h serves breakfast on a farm, but only on Saturdays and Sundays, and ad c is only on Sundays in the city. So the answer is x."
+   },
+   {
+    "s": "Sie feiern Ihren Einzug in die neue Wohnung mit 20 Gästen. Das Essen soll fertig zu Ihnen nach Hause gebracht werden.",
+    "a": 8,
+    "why": "Ad i delivers ready food to your flat for 15 people or more. Ad d also comes to you, but only for 30 guests or more, and it grills at your place."
+   }
+  ]
+ },
+ {
+  "id": "L25",
+  "kind": "lv1",
+  "theme": "Tiere",
+  "title": "Kurze Meldungen: Tiere in Stadt und Land",
+  "heads": [
+   "Wildschweine in Gärten: Was Bewohner jetzt tun sollen",
+   "Tierheim bittet um Geld für ein neues Hundehaus",
+   "Hunde im Stadtwald: Neue Regel zum Schutz junger Tiere",
+   "Neue Regel: Jede Katze braucht einen Chip",
+   "Wildschweine im Wald: Gefahr für Spaziergänger",
+   "Ein Hund hilft Grundschülern beim Lesen",
+   "Tierheim sucht Helfer für Spaziergänge mit Hunden",
+   "Hundebesitzer müssen ab April mehr Steuern zahlen",
+   "Schüler dürfen ihre Haustiere mit in die Schule bringen",
+   "Dank Chip: Vermisste Katze nach Jahren wieder zu Hause"
+  ],
+  "texts": [
+   {
+    "text": "Im Tierheim Linz leben zurzeit über 60 Hunde. Die Mitarbeiterinnen kümmern sich um Futter und Pflege, aber für lange Spaziergänge fehlt ihnen oft die Zeit. Deshalb sucht das Tierheim Menschen, die regelmäßig mit einem Hund spazieren gehen. Man muss mindestens 18 Jahre alt sein und einmal pro Woche Zeit haben. Vor dem ersten Spaziergang gibt es eine kurze Schulung. „Viele Hunde werden dadurch ruhiger und finden leichter eine neue Familie“, sagt die Leiterin.",
+    "a": 6,
+    "why": "The shelter needs people who walk its dogs regularly: headline g. Headline b is wrong because the text does not ask for money or talk about a new dog house."
+   },
+   {
+    "text": "In den Gärten am Stadtrand von Graz sind in diesem Herbst immer öfter Wildschweine unterwegs. Die Tiere kommen nachts aus dem Wald und suchen Futter. Dabei machen sie Blumenbeete und Rasen kaputt. Die Stadt gibt den Bewohnern deshalb Tipps: Sie sollen keine Essensreste in den Garten werfen, den Kompost abdecken und ihren Zaun kontrollieren. Füttern ist streng verboten. Für Menschen sind die Tiere meistens nicht gefährlich, man sollte aber Abstand halten.",
+    "a": 0,
+    "why": "The city tells people what to do about wild boars in their gardens: headline a. Headline e is wrong because the text says the animals are usually not dangerous, and it is about gardens, not the forest."
+   },
+   {
+    "text": "Zweimal pro Woche hat die Klasse 3b einer Grundschule in Erfurt einen besonderen Gast: den Labrador Bruno. Er gehört der Lehrerin Samira Ahmadi. Kinder, die Probleme mit dem Lesen haben, dürfen Bruno Geschichten vorlesen. „Ein Hund lacht nicht, wenn man einen Fehler macht“, erklärt die Lehrerin. Seit Bruno kommt, lesen viele Kinder lieber und mutiger. Vor dem ersten Besuch mussten alle Eltern zustimmen. Ein Kind mit Allergie ist in diesen Stunden in einer anderen Klasse.",
+    "a": 5,
+    "why": "Children with reading problems read stories to the teacher's dog: headline f. Headline i is wrong because the dog belongs to the teacher, and the children do not bring their own pets."
+   },
+   {
+    "text": "Drei Jahre lang hat Familie Petersen aus Kiel ihre Katze Mimi gesucht. Letzte Woche kam dann ein Anruf von einer Tierarztpraxis in Neumünster, 30 Kilometer entfernt. Eine Frau hatte die Katze in ihrem Garten gefunden und zur Praxis gebracht. Die Tierärztin prüfte den Chip unter Mimis Haut und fand so die Adresse der Familie. „Wir konnten es kaum glauben“, sagt die Tochter. Die Tierärztin rät allen Besitzern, ihre Tiere mit einem Chip registrieren zu lassen.",
+    "a": 9,
+    "why": "Thanks to the chip, the family got their cat back after three years: headline j. Headline d is wrong because the vet only gives advice, there is no new rule."
+   },
+   {
+    "text": "Wer im Frühling mit seinem Hund im Welser Stadtwald spazieren geht, muss ihn ab diesem Jahr an der Leine führen. Das hat der Gemeinderat beschlossen. Die Regel gilt vom 1. April bis zum 15. Juli, weil in dieser Zeit viele junge Rehe und Vögel zur Welt kommen. Frei laufende Hunde können die Tiere erschrecken oder sogar verletzen. Wer sich nicht an die Regel hält, muss bis zu 200 Euro zahlen. Im restlichen Jahr dürfen Hunde weiter frei laufen.",
+    "a": 2,
+    "why": "Dogs must stay on a lead in the city forest from April to July to protect young animals: headline c. Headline h is wrong because the text is about a lead and a fine, not about taxes."
+   }
+  ]
+ },
+ {
+  "id": "L26",
+  "kind": "lv2",
+  "theme": "Nachbarschaftshilfe",
+  "title": "Eine Stunde für eine Stunde",
+  "text": "Im Innsbrucker Stadtteil Pradl gibt es seit drei Jahren eine Nachbarschaftsbörse. Die Idee ist einfach: Wer einem Nachbarn hilft, bekommt dafür kein Geld, sondern Zeit. Für jede Stunde Hilfe wird eine Stunde auf einem Zeitkonto gespeichert. Diese Stunde kann man später selbst nutzen, wenn man Unterstützung braucht.\n\nGegründet hat die Börse Hannelore Wieser, eine pensionierte Lehrerin. „Nach dem Tod meines Mannes habe ich gemerkt, wie wenig ich meine Nachbarn kenne“, erzählt die 71-Jährige. Zuerst hängte sie Zettel in Hausfluren und Geschäften auf. Am Anfang meldeten sich nur zwölf Leute. Heute hat die Börse über 300 Mitglieder, vom Studenten bis zur Urgroßmutter. Bis heute organisiert Wieser alles zusammen mit vier anderen Freiwilligen.\n\nDie Angebote sind sehr unterschiedlich. Der 34-jährige Tarek Haddad repariert Fahrräder und hilft älteren Menschen am Computer. Dafür passt eine Rentnerin aus seinem Haus manchmal auf seine kleine Tochter auf. „Ohne die Börse hätten wir uns wahrscheinlich nur im Treppenhaus gegrüßt“, sagt er. Andere Mitglieder gießen Blumen, wenn die Nachbarn im Urlaub sind, gehen für Kranke einkaufen oder lernen mit Schulkindern Mathematik.\n\nGanz ohne Probleme lief der Start aber nicht. Viele Menschen hatten Angst, Fremde in ihre Wohnung zu lassen. Außerdem war lange unklar, wer zahlt, wenn bei der Hilfe etwas kaputtgeht. Seit dem letzten Jahr bezahlt die Stadt eine Versicherung für alle Mitglieder. Und neue Mitglieder lernen sich zuerst bei einem Treffen im Stadtteilzentrum kennen.\n\nManche Arbeiten vermittelt die Börse bewusst nicht, zum Beispiel Elektroarbeiten oder größere Reparaturen in der Wohnung. „Wir wollen den Handwerkern im Stadtteil keine Arbeit wegnehmen“, sagt Wieser. Wer so etwas braucht, bekommt von der Börse eine Liste mit Betrieben aus der Nähe.\n\nFür viele Mitglieder ist das Zeitkonto inzwischen gar nicht mehr so wichtig. Einige haben Hunderte Stunden gesammelt und nie eine davon genutzt. „Das Schönste ist, dass man nicht mehr allein ist“, sagt Hannelore Wieser. Genau darum geht es: Die Börse hilft nicht nur bei kleinen Aufgaben, sie bringt Menschen zusammen, die sich sonst nie kennengelernt hätten.",
+  "items": [
+   {
+    "q": "Bei der Nachbarschaftsbörse …",
+    "o": [
+     "bezahlt man für jede Stunde Hilfe einen kleinen Betrag.",
+     "bekommt man für seine Hilfe später selbst Hilfe.",
+     "gibt es nur Angebote für ältere Menschen."
+    ],
+    "a": 1,
+    "why": "Every hour of help goes into a time account, and you can use it later when you need help yourself. There is no money, and the members are of all ages.",
+    "ev": "Diese Stunde kann man später selbst nutzen, wenn man Unterstützung braucht."
+   },
+   {
+    "q": "Hannelore Wieser hat die Börse gegründet, weil …",
+    "o": [
+     "sie gemerkt hat, dass sie ihre Nachbarn kaum kannte.",
+     "sie als Lehrerin Schülern helfen wollte.",
+     "sie nach dem Tod ihres Mannes Hilfe im Haushalt brauchte."
+    ],
+    "a": 0,
+    "why": "After her husband died, she noticed how little she knew her neighbours. The text mentions his death, but not that she needed help at home.",
+    "ev": "Nach dem Tod meines Mannes habe ich gemerkt, wie wenig ich meine Nachbarn kenne"
+   },
+   {
+    "q": "Tarek Haddad …",
+    "o": [
+     "kannte seine Nachbarn schon vor der Börse sehr gut.",
+     "geht für ältere Menschen einkaufen.",
+     "bekommt von einer Nachbarin Hilfe mit seiner Tochter."
+    ],
+    "a": 2,
+    "why": "A retired woman from his building sometimes looks after his little daughter. He helps older people with computers, and it is other members who go shopping for sick people.",
+    "ev": "Dafür passt eine Rentnerin aus seinem Haus manchmal auf seine kleine Tochter auf."
+   },
+   {
+    "q": "Elektroarbeiten vermittelt die Börse nicht, weil …",
+    "o": [
+     "die Börse den Handwerksbetrieben im Stadtteil nicht schaden will.",
+     "solche Arbeiten für Helfer ohne Ausbildung zu gefährlich sind.",
+     "die Versicherung der Stadt solche Schäden nicht bezahlt."
+    ],
+    "a": 0,
+    "why": "Ms Wieser says they do not want to take work away from the tradespeople in the area. The text gives no other reason, such as danger or insurance.",
+    "ev": "Wir wollen den Handwerkern im Stadtteil keine Arbeit wegnehmen"
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Nachbarschaftshilfe ohne Geld funktioniert auf Dauer nicht.",
+     "Die meisten Mitglieder nutzen ihre Stunden sehr schnell.",
+     "Die Börse bringt vor allem Menschen zusammen."
+    ],
+    "a": 2,
+    "why": "The text ends by saying that the exchange brings together people who would never have met. Many members do not even use their hours, so the time account is not the main point.",
+    "ev": "Die Börse hilft nicht nur bei kleinen Aufgaben, sie bringt Menschen zusammen, die sich sonst nie kennengelernt hätten."
+   }
+  ]
+ },
+ {
+  "id": "L27",
+  "kind": "lv3",
+  "theme": "Sport, Bewegung",
+  "title": "Anzeigen: Sport und Bewegung in Münster",
+  "ads": [
+   {
+    "t": "Lauftreff am Aasee",
+    "text": "Gemeinsam laufen macht mehr Spaß! Jeden Mittwoch um 18.30 Uhr am Aasee, Treffpunkt am Bootsverleih. Für Anfänger und Fortgeschrittene, es gibt langsame und schnelle Gruppen. Kostenlos und ohne Anmeldung. Hunde bitte zu Hause lassen."
+   },
+   {
+    "t": "Turnverein Hiltrup: Kinderturnen",
+    "text": "Turnen, Springen und Spielen für Kinder von drei bis sechs Jahren. Samstags von 10 bis 11 Uhr in der Sporthalle der Grundschule. Eltern müssen nicht dabei sein. Mitgliedsbeitrag sechs Euro im Monat."
+   },
+   {
+    "t": "Fitnessstudio Tag und Nacht",
+    "text": "Bei uns trainieren Sie, wann Sie wollen: Wir haben 24 Stunden an sieben Tagen geöffnet. Moderne Geräte und Kurse am Abend. 29 Euro im Monat, monatlich kündbar. Kanalstraße 50."
+   },
+   {
+    "t": "Aquafit am Morgen",
+    "text": "Fitness im Wasser für alle ab 50, gut für die Gelenke. Sie sollten sicher schwimmen können. Montags und donnerstags von 8.30 bis 9.15 Uhr im Hallenbad Ost. Zehnerkarte 60 Euro."
+   },
+   {
+    "t": "Yoga live am Bildschirm",
+    "text": "Machen Sie Yoga bequem zu Hause! Unser Live-Kurs per Video findet montags bis freitags um 20.30 Uhr statt. Für Anfänger geeignet, Sie brauchen nur eine Matte und Internet. 25 Euro im Monat."
+   },
+   {
+    "t": "Marathon in 16 Wochen",
+    "text": "Sie möchten Ihren ersten Marathon laufen? Unsere Trainer bereiten Sie in 16 Wochen darauf vor. Voraussetzung: Sie können schon zehn Kilometer ohne Pause laufen. Training dreimal pro Woche, 12 Euro im Monat. Laufgemeinschaft Münster."
+   },
+   {
+    "t": "Kletterhalle Loddenheide",
+    "text": "Klettern für Kinder von acht bis 14 Jahren, auch ohne Erfahrung. Freitags von 15 bis 17 Uhr, die Ausrüstung kann man bei uns leihen. Acht Termine für 110 Euro. Mit dem Bus 6 gut erreichbar."
+   },
+   {
+    "t": "Studio Balance: Yoga für den Rücken",
+    "text": "Sanftes Yoga gegen Rückenschmerzen, für alle Altersgruppen. Kleine Gruppen mit höchstens acht Personen. Dienstags und freitags von 9.30 bis 10.45 Uhr. Die erste Stunde ist kostenlos, danach 12 Euro pro Stunde. Hafenweg 14."
+   },
+   {
+    "t": "Beachvolleyball für alle",
+    "text": "Von Mai bis September treffen wir uns jeden Sonntag ab 14 Uhr am Beachfeld im Südpark. Kein Verein, keine Anmeldung, einfach vorbeikommen! Bälle sind da. Die Teilnahme ist kostenlos."
+   },
+   {
+    "t": "Hallenbad Ost: Schwimmen lernen",
+    "text": "Schwimmkurs für Erwachsene, die nicht schwimmen können. In kleinen Gruppen verlieren Sie die Angst vor dem Wasser. Dienstags 19 bis 20 Uhr, zehn Termine, 95 Euro inklusive Eintritt. Anmeldung an der Kasse."
+   },
+   {
+    "t": "Fitnessclub Aktiv",
+    "text": "Trainieren Sie an modernen Geräten! Geöffnet Montag bis Freitag von 6 bis 23 Uhr, am Wochenende von 8 bis 20 Uhr. Mit Sauna und Kinderbetreuung am Vormittag. Vertrag mindestens zwölf Monate, 39 Euro im Monat."
+   },
+   {
+    "t": "Frauenfußball in Gievenbeck",
+    "text": "Unsere Hobbymannschaft sucht neue Spielerinnen! Frauen ab 18, auch Anfängerinnen sind herzlich willkommen. Training donnerstags um 19.30 Uhr auf dem Sportplatz Gievenbeck, im Winter in der Halle. Die ersten vier Wochen sind kostenlos."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie haben als Kind nie schwimmen gelernt und möchten das jetzt nachholen. Sie haben nur abends Zeit.",
+    "a": 9,
+    "why": "Ad j is a swimming course for adults who cannot swim, on Tuesday evenings. Ad d is also in the water, but you must swim well and it is in the morning."
+   },
+   {
+    "s": "Sie sind 38 Jahre alt und haben oft Rückenschmerzen. Sie möchten vormittags mit anderen zusammen etwas dagegen tun.",
+    "a": 7,
+    "why": "Ad h is gentle yoga against back pain in small groups in the morning. Ad e is yoga too, but online at 20.30, and ad d is only for people over 50."
+   },
+   {
+    "s": "Sie möchten mit dem Laufen anfangen. Sie wollen aber nicht allein laufen, und es soll kein Geld kosten.",
+    "a": 0,
+    "why": "Ad a is a free running group, also for beginners. Ad f is running too, but it costs 12 euros a month and you must already run ten kilometres."
+   },
+   {
+    "s": "Ihre Tochter ist vier Jahre alt und soll sich mehr bewegen. Sie haben nur samstags Zeit, sie hinzubringen.",
+    "a": 1,
+    "why": "Ad b is gymnastics for children from three to six on Saturdays. Ad g is for children from eight, and only on Fridays."
+   },
+   {
+    "s": "Ihr Sohn ist zehn und möchte klettern lernen. Er ist noch nie geklettert und hat keine eigene Ausrüstung.",
+    "a": 6,
+    "why": "Ad g is climbing for children from 8 to 14, no experience needed, and you can borrow the equipment. Ad b is sport for children too, but only up to six years."
+   },
+   {
+    "s": "Ihre Mutter ist 67 und schwimmt gut. Sie möchte morgens im Wasser etwas für ihre Gelenke tun.",
+    "a": 3,
+    "why": "Ad d is morning water fitness for people over 50 who swim well, good for the joints. Ad j is in the same pool, but for people who cannot swim, in the evening."
+   },
+   {
+    "s": "Sie arbeiten im Schichtdienst und möchten manchmal auch mitten in der Nacht an Geräten trainieren.",
+    "a": 2,
+    "why": "Ad c is open 24 hours a day, so you can train at night too. Ad k is also a gym, but it closes at 23 on weekdays and at 20 at weekends."
+   },
+   {
+    "s": "Sie möchten mit Yoga anfangen. Wegen Ihrer zwei kleinen Kinder geht das aber nur abends und nur zu Hause.",
+    "a": 4,
+    "why": "Ad e is a live yoga class by video at 20.30 for beginners, so you can do it at home. Ad h is yoga in a studio in the morning."
+   },
+   {
+    "s": "Sie möchten abends mit anderen joggen und dabei Ihren Hund mitnehmen. Bezahlen möchten Sie dafür nichts.",
+    "a": -1,
+    "why": "Ad a is a free evening running group, but dogs must stay at home, and ad f costs money. So the answer is x."
+   },
+   {
+    "s": "Sie haben noch nie in einem Verein Fußball gespielt und suchen eine Frauenmannschaft, die auch Anfängerinnen nimmt.",
+    "a": 11,
+    "why": "Ad l is a women's football team that welcomes beginners. Ad i is also a free team sport without a club, but it is beach volleyball."
+   }
+  ]
+ },
+ {
+  "id": "L28",
+  "kind": "lv1",
+  "theme": "Regionale Wirtschaft",
+  "title": "Kurze Meldungen aus der Region: Arbeit und Wirtschaft",
+  "heads": [
+   "Skiurlaub wird teurer: Hotels erhöhen die Preise",
+   "Arbeiten im alten Bahnhof statt lange pendeln",
+   "E-Bike-Fabrik sucht 150 neue Mitarbeiter",
+   "Nachbarort bekommt einen neuen Supermarkt",
+   "Ausbildungsmesse: Betriebe stellen ihre Berufe vor",
+   "Neue Zugverbindung: Schneller nach München und Kempten",
+   "Mit dem Rad zur Arbeit: Stadt baut neue Radwege",
+   "Bewohner eröffnen gemeinsam ihren eigenen Laden",
+   "Günstige Zimmer helfen Hotels bei der Suche nach Personal",
+   "Immer weniger Jugendliche wollen eine Ausbildung machen"
+  ],
+  "texts": [
+   {
+    "text": "Vor zwei Jahren hat in Kirchberg am Wagram der letzte Supermarkt geschlossen. Seitdem mussten die Menschen für jeden Liter Milch mit dem Auto in den Nachbarort fahren. Jetzt haben 180 Bewohner gemeinsam einen eigenen Laden gegründet. Jeder hat mindestens 100 Euro bezahlt und ist damit Miteigentümer. Viele Lebensmittel kommen von Bauern aus der Umgebung. Zwei Verkäuferinnen sind fest angestellt, am Samstag helfen Freiwillige mit. Der Laden ist von Montag bis Samstag geöffnet.",
+    "a": 7,
+    "why": "The residents opened their own shop together: headline h. Headline d is wrong: the neighbouring village is only where people drove to shop, and nobody opens a new supermarket there."
+   },
+   {
+    "text": "Ein Hersteller von Elektrofahrrädern vergrößert seine Fabrik in Chemnitz. Weil immer mehr Menschen mit dem E-Bike zur Arbeit fahren, schafft die Firma die vielen Bestellungen kaum noch. Bis zum Sommer sollen deshalb 150 neue Arbeitsplätze entstehen, vor allem in der Montage. Eine Ausbildung als Mechaniker ist nicht nötig: Neue Mitarbeiter lernen alles in einem sechswöchigen Kurs im Betrieb. Bewerben kann man sich ab sofort online oder am Tag der offenen Tür im März.",
+    "a": 2,
+    "why": "The e-bike company wants 150 new workers by the summer: headline c. Headline g also talks about cycling to work, but the text says nothing about new bike lanes."
+   },
+   {
+    "text": "In vielen Hotels in Tirol fehlen kurz vor der Wintersaison noch Köche, Kellner und Reinigungskräfte. Ein Grund: In den Skiorten ist es für Saisonarbeiter fast unmöglich, eine bezahlbare Wohnung zu finden. Einige Hotels in Sölden haben deshalb eigene Häuser für ihre Mitarbeiter gebaut. Ein Zimmer kostet dort nur 150 Euro im Monat. „Seitdem bekommen wir wieder genug Bewerbungen“, sagt ein Hotelbesitzer. Andere Betriebe in der Region planen ähnliche Projekte.",
+    "a": 8,
+    "why": "Hotels build cheap rooms for their staff and now get enough applications again: headline i. Headline a is wrong because the text does not say that hotel prices go up."
+   },
+   {
+    "text": "Am kommenden Samstag stellen sich in der Paderborner Stadthalle über 80 Betriebe aus der Region vor. Schülerinnen und Schüler können sich dort über mehr als 50 Ausbildungsberufe informieren, vom Bäcker bis zur Bankkauffrau. Viele Firmen bringen ihre Auszubildenden mit, die von ihrem Arbeitsalltag erzählen. Wer seine Bewerbungsunterlagen mitbringt, kann sie direkt von Fachleuten prüfen lassen. Der Eintritt ist frei, geöffnet ist von 10 bis 16 Uhr.",
+    "a": 4,
+    "why": "More than 80 companies present their training jobs at a fair: headline e. Headline j also talks about training, but the text does not say that fewer young people want it."
+   },
+   {
+    "text": "Lange stand das alte Bahnhofsgebäude in Oberstaufen leer. Seit Oktober arbeiten dort wieder Menschen: Die Gemeinde hat Büroplätze mit schnellem Internet eingerichtet, die man tageweise mieten kann. Ein Platz kostet 15 Euro pro Tag. Die meisten Nutzer fahren sonst jeden Tag mit dem Zug nach Kempten oder sogar bis München. Weil sie ein oder zwei Tage pro Woche mobil arbeiten dürfen, sparen sie sich an diesen Tagen die lange Fahrt.",
+    "a": 1,
+    "why": "People rent desks in the old station so they can skip the long trip to work on some days: headline b. Headline f is wrong because there is no new train connection in the text."
+   }
+  ]
+ }
+]

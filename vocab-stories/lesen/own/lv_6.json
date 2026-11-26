@@ -1,0 +1,544 @@
+[
+ {
+  "id": "L36",
+  "kind": "lv3",
+  "theme": "Kultur und Ausgehen",
+  "title": "Ausgehen in Leipzig: Veranstaltungen und Angebote",
+  "ads": [
+   {
+    "t": "Seniorenkino in den Lichtspielen Süd",
+    "text": "Jeden Dienstag um 14.30 Uhr zeigen wir für unsere älteren Gäste einen bekannten Filmklassiker. Im Eintritt von 6 Euro sind eine Tasse Kaffee und ein Stück Kuchen enthalten. Karlstraße 12."
+   },
+   {
+    "t": "Frühstückskino im Kino Astoria",
+    "text": "Jeden Sonntag um 10 Uhr: zuerst ein großes Frühstücksbuffet, dann ein neuer Film aus dem aktuellen Programm. Die Karte mit Frühstück kostet 15 Euro. Bitte reservieren Sie bis Freitag."
+   },
+   {
+    "t": "Familienkonzert „Kleine Ohren, große Musik“",
+    "text": "Am Sonntag, 14. Juni, um 11 Uhr spielt das Jugendorchester in der Musikschule Ost bekannte Melodien für Familien. Geeignet für Kinder ab 6 Jahren. Kinder 3 Euro, Erwachsene 8 Euro."
+   },
+   {
+    "t": "Krimidinner „Tod beim Nachtisch“",
+    "text": "Ein spannender Kriminalfall und ein Menü mit vier Gängen: Die Schauspieler spielen direkt zwischen den Tischen. Freitags und samstags um 19 Uhr im Restaurant Zum Goldenen Hirsch. 62 Euro pro Person, Getränke extra."
+   },
+   {
+    "t": "Theater am Park",
+    "text": "Unsere Kriminalkomödie „Der dritte Schlüssel“ läuft von Donnerstag bis Samstag um 19.30 Uhr. Karten von 18 bis 28 Euro. In der Pause bieten wir Getränke und kleine Snacks an."
+   },
+   {
+    "t": "Mit dem Nachtwächter durch die Altstadt",
+    "text": "Bei Laternenlicht hören Sie Geschichten über Diebe, Feuer und Gespenster. Jeden Freitag und Samstag um 21 Uhr, Treffpunkt Alter Markt. Die Führung dauert 90 Minuten und ist auf Deutsch. 12 Euro."
+   },
+   {
+    "t": "Stadtrundgang „Leipzig am Abend“",
+    "text": "Entdecken Sie die schönsten Plätze der Altstadt im Abendlicht. Montags und mittwochs um 19 Uhr, auf Deutsch oder Englisch. Dauer zwei Stunden, 10 Euro pro Person. Treffpunkt vor dem Rathaus."
+   },
+   {
+    "t": "Offenes Singen im Gemeindehaus",
+    "text": "Jeden zweiten Dienstag im Monat um 18 Uhr singen wir gemeinsam Volkslieder und Popsongs. Sie brauchen keine Noten und keine Erfahrung. Die Teilnahme kostet nichts. Gemeindehaus St. Lukas, Gartenweg 4."
+   },
+   {
+    "t": "Chor „Stimmwerk“ sucht neue Stimmen",
+    "text": "Wir proben donnerstags von 19 bis 21 Uhr und geben zwei Konzerte im Jahr. Sie sollten Noten lesen können. Der Mitgliedsbeitrag beträgt 8 Euro im Monat. Die erste Probe ist kostenlos."
+   },
+   {
+    "t": "Kabarett „Die Stichelei“",
+    "text": "Unser neues Programm „Alles bleibt anders“ zeigen wir freitags und samstags um 20 Uhr im Kulturhaus Lindenau. Karten 19 Euro. Saal und Toiletten sind barrierefrei. Rollstuhlplätze bitte vorher reservieren."
+   },
+   {
+    "t": "Kellerkabarett „Zur Treppe“",
+    "text": "Kabarett im alten Gewölbekeller: jeden Donnerstag um 20.30 Uhr. Karten 15 Euro, Studierende zahlen 10 Euro. Bitte beachten Sie: Unser Keller liegt unter dem Café und ist nur über eine steile Treppe erreichbar."
+   },
+   {
+    "t": "Stadttheater: Restkarten für junge Leute",
+    "text": "Schüler und Studierende bekommen 30 Minuten vor Beginn an der Abendkasse jede freie Karte für 9 Euro. Das gilt für alle Opern und Ballettabende. Bitte bringen Sie Ihren Ausweis von der Schule oder Universität mit."
+   }
+  ],
+  "items": [
+   {
+    "s": "Ihre Eltern sind beide über 70 und möchten an einem Nachmittag unter der Woche einen Film sehen und dabei Kaffee trinken.",
+    "a": 0,
+    "why": "Ad a: the senior cinema on Tuesday afternoon, with coffee and cake in the price. Ad b also has a film with food, but on Sunday morning."
+   },
+   {
+    "s": "Sie möchten mit Ihrer Tochter, sie ist 4 Jahre alt, am Sonntagvormittag ein Konzert für Kinder besuchen.",
+    "a": -1,
+    "why": "Ad c is a family concert on Sunday morning, but only for children from 6. Your daughter is 4, so no ad fits: the answer is x."
+   },
+   {
+    "s": "Sie möchten an einem Samstag gut zu Abend essen und dabei ein Theaterstück erleben.",
+    "a": 3,
+    "why": "Ad d: a crime play with a four-course dinner on Fridays and Saturdays. Ad e is also a crime play, but it only has drinks and small snacks in the break."
+   },
+   {
+    "s": "Sie sind neu in der Stadt und möchten an einem Mittwochabend bei einer Führung die Altstadt kennenlernen.",
+    "a": 6,
+    "why": "Ad g: an evening walk through the old town on Mondays and Wednesdays. Ad f is also an evening tour of the old town, but only on Fridays and Saturdays."
+   },
+   {
+    "s": "Sie singen gern, können aber keine Noten lesen. Für Ihr Hobby möchten Sie kein Geld bezahlen.",
+    "a": 7,
+    "why": "Ad h: open singing, no music reading needed, and it costs nothing. Ad i is a choir with a free first rehearsal, but you must read music and pay 8 euros a month."
+   },
+   {
+    "s": "Sie möchten am Sonntagmorgen mit Freunden frühstücken und danach zusammen einen neuen Film sehen.",
+    "a": 1,
+    "why": "Ad b: a breakfast buffet and then a new film every Sunday at 10. Ad a also has cinema with coffee, but on Tuesday afternoon and with an old film."
+   },
+   {
+    "s": "Sie studieren und möchten an einem Donnerstagabend ein Kabarett besuchen. Mehr als 12 Euro möchten Sie nicht bezahlen.",
+    "a": 10,
+    "why": "Ad k: cabaret every Thursday, and students pay 10 euros. Ad j is also cabaret, but only on Fridays and Saturdays, and a ticket costs 19 euros."
+   },
+   {
+    "s": "Sie möchten am Samstagabend mit Gästen aus Kanada eine Stadtführung machen. Ihre Gäste verstehen nur Englisch.",
+    "a": -1,
+    "why": "Ad f is on Saturday evening, but only in German. Ad g is also in English, but only on Mondays and Wednesdays. So the answer is x."
+   },
+   {
+    "s": "Ihre Nichte geht noch zur Schule. Sie möchte zum ersten Mal ein Ballett sehen, hat aber nur wenig Geld.",
+    "a": 11,
+    "why": "Ad l: school pupils and students get any free ticket for opera and ballet for 9 euros. No other ad offers ballet."
+   },
+   {
+    "s": "Sie sitzen im Rollstuhl und möchten mit einer Freundin einen Abend im Kabarett verbringen.",
+    "a": 9,
+    "why": "Ad j: the hall and the toilets are barrier-free, and there are wheelchair places. Ad k is also cabaret, but you can only reach the cellar by a steep staircase."
+   }
+  ]
+ },
+ {
+  "id": "L37",
+  "kind": "lv1",
+  "theme": "Familie und Zusammenleben",
+  "title": "Kurze Meldungen: Familie und Zusammenleben",
+  "heads": [
+   "Neue Wohnungen nur für Senioren geplant",
+   "Familienfest findet einen Tag später statt",
+   "Gericht: Nachbarn müssen spielende Kinder akzeptieren",
+   "Eltern bekommen ab Januar mehr Elterngeld",
+   "Männer übernehmen mehr Hausarbeit als früher",
+   "Kinder dürfen nur noch eine Stunde draußen spielen",
+   "Jung und Alt unterstützen sich unter einem Dach",
+   "Kinder helfen zu Hause immer weniger mit",
+   "Mehr Väter nehmen Elternzeit, aber meist nur kurz",
+   "Familienfest im Stadtpark fällt dieses Jahr aus"
+  ],
+  "texts": [
+   {
+    "text": "In Kassel ist im letzten Monat ein besonderes Wohnhaus eröffnet worden. In den 24 Wohnungen leben junge Familien und ältere Menschen zusammen. Die Idee: Man hilft sich gegenseitig. Die Seniorinnen und Senioren holen zum Beispiel die Kinder vom Kindergarten ab oder lesen ihnen vor. Die jüngeren Bewohner gehen dafür für die Älteren einkaufen oder helfen am Computer. Im Erdgeschoss gibt es einen Gemeinschaftsraum, in dem alle zusammen kochen und feiern können.",
+    "a": 6,
+    "why": "The text is about a new house where young families and older people help each other: headline g. Headline a also mentions new flats and seniors, but this house is for old and young, and it is already open."
+   },
+   {
+    "text": "Immer mehr Väter in Bayern nehmen nach der Geburt ihres Kindes Elternzeit. Vor zehn Jahren war es nur jeder vierte Vater, heute ist es fast jeder zweite. Das zeigt eine neue Umfrage unter 2000 Familien. Allerdings bleiben die meisten Männer nur zwei Monate zu Hause, die Mütter dagegen oft ein ganzes Jahr. Viele Väter sagen, dass sie im Beruf Nachteile fürchten. Andere erklären, dass die Familie sonst zu wenig Geld hätte, denn das Elterngeld ist niedriger als ihr Gehalt.",
+    "a": 8,
+    "why": "More fathers take parental leave, but most stay at home for only two months: headline i. Headline d mentions parental pay, but the text says nothing about more money from January."
+   },
+   {
+    "text": "Ein Nachbar einer Kita in Hamburg hatte sich über den Lärm im Garten der Kita beschwert. Er wollte, dass die Kinder am Nachmittag nur noch eine Stunde draußen spielen dürfen. Das Gericht hat seine Klage jetzt abgelehnt. Die Richter erklärten, dass Kinder beim Spielen laut sind und dass Nachbarn das hinnehmen müssen. Für die Kita ändert sich also nichts: Die Kinder dürfen weiter jeden Tag im Garten spielen, und die Öffnungszeiten bleiben gleich.",
+    "a": 2,
+    "why": "The court said that neighbours must accept noisy children: headline c. Headline f repeats what the neighbour wanted, but the court said no, so the children can still play outside every day."
+   },
+   {
+    "text": "Das große Familienfest im Linzer Stadtpark sollte am Samstag stattfinden. Weil der Wetterdienst für Samstag starke Gewitter angekündigt hat, verschiebt die Stadt das Fest auf Sonntag. Das Programm bleibt gleich: Von 10 bis 18 Uhr gibt es Spiele, Musik, Kinderschminken und einen Flohmarkt für Kinderkleidung. Wer schon einen Stand für den Flohmarkt angemeldet hat, muss sich nicht noch einmal anmelden. Der Eintritt ist wie immer frei.",
+    "a": 1,
+    "why": "The festival moves from Saturday to Sunday because of storms: headline b. Headline j says the festival is cancelled, but the text says it only takes place one day later."
+   },
+   {
+    "text": "Männer in Österreich arbeiten heute mehr im Haushalt als vor zwanzig Jahren. Das ist das Ergebnis einer neuen Studie. Viele Männer kochen jetzt öfter, waschen die Wäsche oder putzen das Bad. Trotzdem machen Frauen immer noch den größeren Teil: Pro Tag verbringen sie im Durchschnitt drei Stunden mit Hausarbeit, Männer nur etwas mehr als eineinhalb Stunden. Am größten ist der Unterschied in Familien mit kleinen Kindern. Die Forscherinnen meinen, dass sich hier noch viel ändern muss.",
+    "a": 4,
+    "why": "Men do more housework than twenty years ago: headline e. Headline h is also about work at home, but the text says nothing about children helping less."
+   }
+  ]
+ },
+ {
+  "id": "L38",
+  "kind": "lv2",
+  "theme": "Ältere Menschen und das Internet",
+  "title": "Nie zu alt für das Internet",
+  "text": "Gerda Lindner ist 79 Jahre alt und hat lange gedacht, dass das Internet nichts für sie ist. Vor zwei Jahren hat ihr Sohn ihr ein Tablet geschenkt, aber es lag monatelang in einer Schublade. Erst als ihre Tochter mit den Enkeln nach Kanada gezogen ist, hat sie ihre Meinung geändert. „Ich wollte die Enkel nicht nur am Telefon hören, sondern auch sehen“, erzählt sie. Heute spricht sie jeden Sonntag per Videoanruf mit ihrer Familie in Toronto.\n\nGelernt hat sie das im Digitalcafé der Stadtbibliothek in Bremen. Jeden Donnerstag von 15 bis 17 Uhr helfen dort Schülerinnen und Schüler älteren Menschen bei Fragen zu Smartphone, Tablet und Computer. Das Angebot ist kostenlos, und man muss kein Mitglied der Bibliothek sein. Die Bibliothekarin Marija Petrović hat das Café vor drei Jahren gegründet. „In den ersten Wochen kamen nur fünf Leute“, sagt sie. Heute sind es oft mehr als dreißig.\n\nEiner der Helfer ist Emre Kaya. Der Schüler ist 17 Jahre alt und kommt jede Woche direkt nach dem Unterricht. Geld bekommt er dafür nicht, aber am Ende des Schuljahres erhält er eine Bescheinigung für seine Bewerbungen. „Am Anfang dachte ich, ich zeige nur schnell, wo man klicken muss“, sagt er. „Aber man muss vieles drei oder vier Mal erklären, und das stört mich gar nicht. Ich bin dabei viel geduldiger geworden.“ Besonders gefallen ihm die Geschichten, die die Besucher aus ihrem Leben erzählen.\n\nFür Marija Petrović ist klar, warum viele ältere Menschen das Internet nicht nutzen. „Ein Smartphone haben fast alle. Das Problem ist nicht das Wissen, sondern die Angst, etwas falsch zu machen“, erklärt sie. Viele fürchten auch Betrüger, die im Internet nach Passwörtern oder Kontodaten fragen. Manche Besucher haben außerdem Probleme mit der kleinen Schrift, aber das kann man in den Einstellungen schnell ändern.\n\nNicht alle älteren Menschen wollen online gehen, und das findet Petrović in Ordnung. Sie wünscht sich aber, dass Ämter und Banken auch in Zukunft Formulare auf Papier anbieten. Gerda Lindner ist inzwischen mutiger geworden: Sie liest die Zeitung auf dem Tablet und bestellt Bücher in der Bibliothek online. Nur ihre Bankgeschäfte erledigt sie noch nicht im Internet. Das Beispiel aus Bremen zeigt: Wer Geduld hat und Hilfe bekommt, kann auch mit 80 noch viel Neues lernen.",
+  "items": [
+   {
+    "q": "Frau Lindner hat angefangen, das Internet zu nutzen, weil …",
+    "o": [
+     "ihr Sohn ihr ein Tablet geschenkt hatte.",
+     "sie ihre Enkel in Kanada auf dem Bildschirm sehen wollte.",
+     "sie ihre Bankgeschäfte im Internet erledigen wollte."
+    ],
+    "a": 1,
+    "why": "She changed her mind when her grandchildren moved to Canada, because she wanted to see them, not only hear them. The tablet from her son lay in a drawer for months, so it was not the reason.",
+    "ev": "Ich wollte die Enkel nicht nur am Telefon hören, sondern auch sehen"
+   },
+   {
+    "q": "Über das Digitalcafé erfährt man, dass es …",
+    "o": [
+     "am Anfang nur wenige Besucher hatte.",
+     "nur für Mitglieder der Bibliothek ist.",
+     "für jeden Besuch fünf Euro kostet."
+    ],
+    "a": 0,
+    "why": "At first only five people came, and now there are often more than thirty. The café is free, and you do not need to be a library member.",
+    "ev": "In den ersten Wochen kamen nur fünf Leute"
+   },
+   {
+    "q": "Was sagt Emre über seine Arbeit im Café?",
+    "o": [
+     "Die Bibliothek bezahlt ihn für seine Hilfe.",
+     "Es stört ihn, dass er vieles mehrmals erklären muss.",
+     "Er hat durch die Arbeit mehr Geduld bekommen."
+    ],
+    "a": 2,
+    "why": "Emre says he has become much more patient. He gets no money, only a certificate, and he says that explaining things several times does not bother him.",
+    "ev": "Ich bin dabei viel geduldiger geworden."
+   },
+   {
+    "q": "Nach Meinung von Frau Petrović ist das größte Problem vieler älterer Menschen, dass sie …",
+    "o": [
+     "Angst haben, beim Benutzen Fehler zu machen.",
+     "kein eigenes Smartphone haben.",
+     "die kleine Schrift nicht lesen können."
+    ],
+    "a": 0,
+    "why": "She says the problem is not knowledge but the fear of doing something wrong. Almost everyone has a smartphone, and small text is a problem only for some visitors and easy to fix.",
+    "ev": "Das Problem ist nicht das Wissen, sondern die Angst, etwas falsch zu machen"
+   },
+   {
+    "q": "Was möchte der Text vor allem zeigen?",
+    "o": [
+     "Ältere Menschen sollten Formulare bald nur noch online ausfüllen.",
+     "Junge Leute haben zu wenig Geduld mit älteren Menschen.",
+     "Mit Geduld und Unterstützung können auch ältere Menschen das Internet nutzen lernen."
+    ],
+    "a": 2,
+    "why": "The main point is in the last sentence: with patience and help, you can learn new things even at 80. The text wants paper forms to stay, and Emre shows that young people can be patient.",
+    "ev": "Wer Geduld hat und Hilfe bekommt, kann auch mit 80 noch viel Neues lernen."
+   }
+  ]
+ },
+ {
+  "id": "L39",
+  "kind": "lv3",
+  "theme": "Gesundheit und Wellness",
+  "title": "Gesund und entspannt in Freiburg: Angebote",
+  "ads": [
+   {
+    "t": "Yoga für Schwangere",
+    "text": "Sanfte Übungen für Körper und Atmung, nur für Schwangere ab dem 4. Monat. Mittwochs von 18 bis 19 Uhr in der Hebammenpraxis am Lindenweg. 8 Termine für 96 Euro. Bitte vorher anmelden."
+   },
+   {
+    "t": "Yoga im Stadtgarten",
+    "text": "Jeden Samstag um 8 Uhr machen wir Yoga unter freiem Himmel, bei Regen in der Turnhalle der Grundschule Süd. Für alle, ob jung oder alt. Die Teilnahme ist kostenlos, bitte eine Matte mitbringen."
+   },
+   {
+    "t": "Volkshochschule: Rückenschule",
+    "text": "Sie haben oft Schmerzen im Rücken? In diesem Kurs lernen Sie Übungen für zu Hause. 10 Abende, dienstags 19 Uhr, 85 Euro. Viele Krankenkassen zahlen 80 Prozent der Kursgebühr zurück."
+   },
+   {
+    "t": "Therme Sonnenquelle",
+    "text": "Warmes Thermalwasser, fünf Saunen und ein großer Ruheraum. Täglich von 10 bis 23 Uhr geöffnet. Drei Stunden kosten 21 Euro. Bitte beachten Sie: Zutritt zur Therme und zur Sauna erst ab 16 Jahren."
+   },
+   {
+    "t": "Hallenbad Westend",
+    "text": "Badespaß für die ganze Familie: Wellenbecken, Rutsche und ein warmes Becken für Babys und Kleinkinder. Dienstag bis Sonntag ab 9 Uhr, montags geschlossen. Familienkarte für zwei Erwachsene und zwei Kinder: 18 Euro."
+   },
+   {
+    "t": "Massagepraxis Hoffmann",
+    "text": "Klassische Massage bei Verspannungen und Rückenschmerzen, 60 Minuten für 55 Euro. Für Menschen, die nicht mehr gut gehen können, machen wir auch Hausbesuche. Termine von Montag bis Freitag unter 0761 448 20."
+   },
+   {
+    "t": "Gesund essen: Ernährungsberatung online",
+    "text": "In acht Wochen lernen Sie, wie Sie sich im Alltag gesund ernähren. Die Gruppe trifft sich donnerstags um 18 Uhr per Video. Sie brauchen nur einen Computer oder ein Smartphone. Kurspreis: 120 Euro."
+   },
+   {
+    "t": "Kochschule am Markt",
+    "text": "Gesund und vegetarisch kochen: Sie bereiten mit unserer Köchin ein Menü ohne Fleisch zu und essen es danach zusammen. Samstag, 10 bis 14 Uhr. 45 Euro, Lebensmittel und Getränke inklusive."
+   },
+   {
+    "t": "Lauftreff für Anfänger",
+    "text": "Sie möchten laufen, aber nicht allein? Wir treffen uns dienstags und donnerstags um 18.30 Uhr am Eingang des Seeparks und laufen langsam, damit alle mitkommen. Kostenlos, ohne Anmeldung."
+   },
+   {
+    "t": "Endlich rauchfrei",
+    "text": "Das Gesundheitsamt bietet einen Kurs für alle an, die mit dem Rauchen aufhören möchten. In der Gruppe sprechen Sie über Ihre Erfahrungen und lernen, was Ihnen in schwierigen Momenten hilft. 6 Abende, montags 19 Uhr, 40 Euro."
+   },
+   {
+    "t": "Kurze Pause für den Kopf",
+    "text": "Meditation gegen Stress, auch für Anfänger: Montag bis Freitag von 12.30 bis 13 Uhr im Gesundheitszentrum Innenstadt, Kaiserstraße 8. Sie brauchen keine Anmeldung. 5 Euro pro Termin."
+   },
+   {
+    "t": "Wassergymnastik ab 60",
+    "text": "Fit bleiben im warmen Wasser: Unser Kurs ist gut für Gelenke und Rücken. Montags und donnerstags um 10 Uhr im Hallenbad Nord. Für Menschen ab 60 Jahren, 4 Euro pro Termin."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie sind im fünften Monat schwanger und möchten an einem Abend unter der Woche mit anderen Schwangeren Sport machen.",
+    "a": 0,
+    "why": "Ad a: yoga only for pregnant women from the 4th month, on Wednesday evenings. Ad b is also yoga, but on Saturday morning and for everyone."
+   },
+   {
+    "s": "Ihr Vater ist 72. Er möchte vormittags in einem Kurs im Wasser etwas für seine Gelenke tun.",
+    "a": 11,
+    "why": "Ad l: a water exercise course for people over 60 at 10 in the morning, good for the joints. Ad d also has warm water, but it offers no course."
+   },
+   {
+    "s": "Sie haben oft Rückenschmerzen und suchen einen Kurs. Ihre Krankenkasse soll einen Teil der Kosten übernehmen.",
+    "a": 2,
+    "why": "Ad c: a course for back pain, and many health insurers pay back 80 percent. Ad l is also a course that helps the back, but it says nothing about the health insurance paying."
+   },
+   {
+    "s": "Sie möchten endlich aufhören zu rauchen und suchen Hilfe in einer Gruppe mit anderen Rauchern.",
+    "a": 9,
+    "why": "Ad j: a group course for people who want to stop smoking. Ad k helps against stress, but it is not about smoking."
+   },
+   {
+    "s": "Sie arbeiten in der Innenstadt und möchten in Ihrer Mittagspause zwischen 12 und 13 Uhr etwas gegen Stress tun.",
+    "a": 10,
+    "why": "Ad k: meditation against stress from 12.30 to 1 pm, Monday to Friday, in the city centre. Ad b is yoga for everyone, but only on Saturday at 8 am."
+   },
+   {
+    "s": "Sie möchten mit dem Joggen anfangen, aber nicht allein. Für das Training möchten Sie kein Geld ausgeben.",
+    "a": 8,
+    "why": "Ad i: a free running group for beginners. Ad b is also free and in a group, but it is yoga, not running."
+   },
+   {
+    "s": "Sie möchten am Sonntag mit Ihren beiden Kindern, 3 und 6 Jahre alt, schwimmen gehen.",
+    "a": 4,
+    "why": "Ad e: a family pool with a warm pool for small children, open on Sundays. Ad d has warm water too, but nobody under 16 may enter."
+   },
+   {
+    "s": "Sie möchten am Abend mit Ihrem Sohn in die Sauna gehen. Er ist 12 Jahre alt.",
+    "a": -1,
+    "why": "Ad d has saunas and is open until 11 pm, but only for people aged 16 and over. Ad e has no sauna, so the answer is x."
+   },
+   {
+    "s": "Sie möchten lernen, wie man gesund und ohne Fleisch kocht. Sie haben aber nur am Samstag Zeit.",
+    "a": 7,
+    "why": "Ad h: a vegetarian cooking class on Saturday. Ad g is also about healthy eating, but the group meets on Thursdays by video."
+   },
+   {
+    "s": "Ihre Großmutter kann nicht mehr gut gehen. Sie wünscht sich eine Massage bei sich zu Hause.",
+    "a": 5,
+    "why": "Ad f: massage, and for people who cannot walk well they also come to the home. No other ad offers home visits."
+   }
+  ]
+ },
+ {
+  "id": "L40",
+  "kind": "lv1",
+  "theme": "Freizeit und Hobbys",
+  "title": "Kurze Meldungen: Freizeit und Hobbys",
+  "heads": [
+   "Gemeinschaftsgarten sucht dringend neue Mitglieder",
+   "Fotos für den Stadtkalender gesucht",
+   "Neue Kletterhalle am Wochenende geschlossen",
+   "Junge Erwachsene entdecken Brettspiele neu",
+   "Kostenloser Fotokurs für Anfänger an der Volkshochschule",
+   "In der Bücherei gibt es jetzt mehr als Bücher",
+   "Kinder verlieren das Interesse an Brettspielen",
+   "Klettern am Wochenende nur mit Reservierung",
+   "Bibliothek bietet Reparaturkurse am Wochenende an",
+   "Großes Interesse am neuen Gemeinschaftsgarten"
+  ],
+  "texts": [
+   {
+    "text": "Im Frühling hat die Stadt Dortmund auf einer alten Wiese im Stadtteil Hörde einen Gemeinschaftsgarten eröffnet. Für 20 Euro im Jahr kann man dort ein eigenes Beet mieten und Gemüse oder Blumen pflanzen. Werkzeug und Wasser teilen sich alle. Schon nach zwei Wochen waren alle 40 Beete vergeben, und auf der Warteliste stehen inzwischen über 100 Namen. Die Stadt sucht deshalb jetzt einen Platz für einen zweiten Garten.",
+    "a": 9,
+    "why": "All 40 garden beds were taken after two weeks, and over 100 people are waiting: headline j. Headline a is about the same garden, but the garden does not need new members."
+   },
+   {
+    "text": "Brettspiele sind nicht mehr nur etwas für Familien mit Kindern. Laut einer neuen Umfrage spielen Menschen zwischen 20 und 35 Jahren heute deutlich öfter als vor fünf Jahren. Viele treffen sich am Abend mit Freunden zu Hause, andere gehen in eines der neuen Spielecafés. Dort kann man für ein paar Euro aus Hunderten von Spielen wählen. Die jungen Leute sagen, sie wollen nach der Arbeit einmal ohne Bildschirm Zeit mit anderen verbringen.",
+    "a": 3,
+    "why": "People aged 20 to 35 play board games much more often than before: headline d. Headline g also mentions board games, but the text says nothing about children losing interest."
+   },
+   {
+    "text": "Die Stadtbücherei Münster hat ein neues Angebot: Neben Büchern und Filmen kann man dort jetzt auch Bohrmaschinen, Nähmaschinen, Zelte und sogar Musikinstrumente ausleihen. Wer einen Büchereiausweis hat, darf die Sachen zwei Wochen lang kostenlos mit nach Hause nehmen. „Viele Leute brauchen eine Bohrmaschine nur zweimal im Jahr“, sagt die Leiterin der Bücherei. „Da muss nicht jeder eine eigene kaufen.“ Besonders beliebt sind bisher die Zelte.",
+    "a": 5,
+    "why": "The library now lends drills, tents and other things, not only books: headline f. Headline i also mentions the library, but the text is about lending things, not about repair courses."
+   },
+   {
+    "text": "Die Stadt Innsbruck sucht die schönsten Fotos aus den Stadtteilen. Alle Hobbyfotografinnen und Hobbyfotografen können bis zum 31. August bis zu drei Bilder per E-Mail schicken. Eine Jury wählt dann zwölf Fotos aus, die im Kalender der Stadt für das nächste Jahr erscheinen. Die Gewinner bekommen außerdem einen Gutschein für ein Restaurant. Profis dürfen nicht mitmachen. Die Bedingungen stehen auf der Internetseite der Stadt.",
+    "a": 1,
+    "why": "The city wants photos from amateur photographers for its calendar: headline b. Headline e is also about photos, but the text does not offer any course."
+   },
+   {
+    "text": "Seit zwei Wochen hat Regensburg eine neue Kletterhalle, und sehr viele Menschen wollen sie ausprobieren. An den ersten Wochenenden mussten viele Besucher über eine Stunde warten. Deshalb gilt ab sofort: Wer am Samstag oder Sonntag klettern möchte, muss vorher im Internet eine Zeit reservieren. Von Montag bis Freitag kann man weiter ohne Anmeldung kommen. Für Anfänger gibt es jeden Tag um 17 Uhr eine kurze Einführung.",
+    "a": 7,
+    "why": "At weekends you must book a time online before you climb: headline h. Headline c says the hall is closed at weekends, but it is open, you only need a reservation."
+   }
+  ]
+ },
+ {
+  "id": "L41",
+  "kind": "lv2",
+  "theme": "Mit dem Fahrrad zur Arbeit",
+  "title": "Lieber Fahrrad als Stau",
+  "text": "Jeden Morgen um halb acht holt Leyla Demir ihr Fahrrad aus der Garage. Sie ist 41 Jahre alt und arbeitet als Buchhalterin bei einer Versicherung in Hannover, neun Kilometer von ihrer Wohnung entfernt. Viele Jahre ist sie mit dem Auto gefahren, seit dem letzten Frühling nimmt sie ein Elektrofahrrad. „Mit dem Auto habe ich wegen der Staus etwa 30 Minuten gebraucht, mit dem Rad sind es 35“, erzählt sie. Trotzdem ist sie zufrieden: „Ich komme wacher im Büro an, und den Parkplatz für 90 Euro im Monat brauche ich nicht mehr.“ Das Auto hat die Familie noch, aber es steht meistens in der Garage.\n\nDass sie umgestiegen ist, hat auch mit ihrem Arbeitgeber zu tun. Die Versicherung bietet allen Beschäftigten ein Dienstrad an: Die Firma mietet das Fahrrad für sie, und die Mitarbeiter zahlen jeden Monat einen kleinen Betrag von ihrem Gehalt. Nach drei Jahren können sie das Rad günstig kaufen. Außerdem gibt es im Keller Duschen und einen abgeschlossenen Raum für die Räder. Geplant waren zuerst 20 Räder, heute machen 140 Beschäftigte mit.\n\nFrau Demir ist kein Einzelfall. Laut einer Befragung der Stadt fahren heute 21 Prozent der Berufstätigen in Hannover mit dem Rad zur Arbeit, vor fünf Jahren waren es nur 15 Prozent. Allerdings fährt nur etwa die Hälfte von ihnen auch im Winter mit dem Rad. Bei Eis und Schnee steigen viele auf Bus, Bahn oder Auto um. Auch Leyla Demir nimmt an kalten Tagen manchmal die Straßenbahn.\n\nDamit noch mehr Menschen umsteigen, muss sich aber einiges ändern, sagt Thomas Berger vom örtlichen Fahrradverein. „Viele Radwege sind zu schmal, und an großen Kreuzungen wird es oft gefährlich“, erklärt er. Die Stadt will bis 2030 rund 30 Kilometer neue Radwege bauen. Berger findet den Plan gut, sagt aber auch: „Das geht viel zu langsam.“\n\nDas Fahrrad ist nicht für jeden die richtige Lösung, zum Beispiel bei einem Arbeitsweg von 30 Kilometern. Für kürzere Strecken ist es aber oft eine gute Wahl, und es hält fit. Am besten funktioniert es, wenn Arbeitgeber und Stadt gemeinsam helfen.",
+  "items": [
+   {
+    "q": "Was sagt Frau Demir über ihren neuen Weg zur Arbeit?",
+    "o": [
+     "Mit dem Rad ist sie schneller im Büro als mit dem Auto.",
+     "Sie spart jeden Monat das Geld für einen Parkplatz.",
+     "Sie hat ihr Auto inzwischen verkauft."
+    ],
+    "a": 1,
+    "why": "She no longer needs the parking space that cost 90 euros a month. By bike she needs 35 minutes instead of 30, so she is not faster, and the family still has the car.",
+    "ev": "Ich komme wacher im Büro an, und den Parkplatz für 90 Euro im Monat brauche ich nicht mehr."
+   },
+   {
+    "q": "Über das Angebot der Versicherung erfährt man, dass …",
+    "o": [
+     "mehr Mitarbeiter mitmachen, als die Firma zuerst geplant hatte.",
+     "die Firma den Mitarbeitern die Fahrräder schenkt.",
+     "nur Mitarbeiter mit einem langen Arbeitsweg ein Rad bekommen."
+    ],
+    "a": 0,
+    "why": "The company first planned 20 bikes, and now 140 employees take part. The bikes are not a gift, because employees pay a monthly amount, and the offer is for all employees.",
+    "ev": "Geplant waren zuerst 20 Räder, heute machen 140 Beschäftigte mit."
+   },
+   {
+    "q": "Über die Menschen, die in Hannover mit dem Rad zur Arbeit fahren, erfährt man, dass …",
+    "o": [
+     "jeder fünfte von ihnen ein Elektrofahrrad hat.",
+     "fast alle auch im Winter mit dem Rad fahren.",
+     "ungefähr die Hälfte von ihnen im Winter das Rad stehen lässt."
+    ],
+    "a": 2,
+    "why": "Only about half of the people who cycle to work also cycle in winter, so the other half leave the bike at home. The 21 percent are working people who cycle to work, not e-bike owners.",
+    "ev": "Allerdings fährt nur etwa die Hälfte von ihnen auch im Winter mit dem Rad."
+   },
+   {
+    "q": "Thomas Berger vom Fahrradverein meint, dass …",
+    "o": [
+     "die Stadt schon 30 Kilometer neue Radwege gebaut hat.",
+     "viele Radwege zu eng und an Kreuzungen gefährlich sind.",
+     "Radfahrer im Winter lieber den Bus nehmen sollten."
+    ],
+    "a": 1,
+    "why": "Berger says many bike paths are too narrow and big crossings are often dangerous. The 30 kilometres of new paths are only a plan until 2030, not finished.",
+    "ev": "Viele Radwege sind zu schmal, und an großen Kreuzungen wird es oft gefährlich"
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Radfahren zur Arbeit funktioniert am besten, wenn Firmen und Stadt dabei helfen.",
+     "Das Fahrrad ist für jeden Arbeitsweg die beste Lösung.",
+     "Radfahren zur Arbeit lohnt sich nur mit einem Elektrofahrrad."
+    ],
+    "a": 0,
+    "why": "The text ends by saying that it works best when employers and the city help together. It also says the bike is not right for everyone, for example for a trip of 30 kilometres.",
+    "ev": "Am besten funktioniert es, wenn Arbeitgeber und Stadt gemeinsam helfen."
+   }
+  ]
+ },
+ {
+  "id": "L42",
+  "kind": "lv3",
+  "theme": "Unterkünfte im Urlaub",
+  "title": "Urlaub planen: Unterkünfte in Deutschland und Österreich",
+  "ads": [
+   {
+    "t": "Ferienwohnung an der Ostsee",
+    "text": "Gemütliche Wohnung auf der Insel Rügen mit zwei Zimmern für bis zu 4 Personen, nur 300 Meter vom Strand. Hunde sind herzlich willkommen. 85 Euro pro Nacht, Mindestaufenthalt fünf Nächte. Buchung bei Familie Brandt."
+   },
+   {
+    "t": "Ferienhaus in Zingst an der Ostsee",
+    "text": "Großes Haus mit Garten für bis zu 6 Personen, nur 50 Meter bis zum Strand. 140 Euro pro Nacht. Bitte beachten Sie: Haustiere sind in unserem Haus leider nicht erlaubt."
+   },
+   {
+    "t": "Hostel am Hafen, Hamburg",
+    "text": "Übernachten Sie günstig in Hamburg: Betten im Mehrbettzimmer ab 29 Euro pro Nacht, Frühstück inklusive. Nur fünf Minuten zu Fuß vom Hauptbahnhof. Eine Küche für alle Gäste ist vorhanden."
+   },
+   {
+    "t": "Ferien auf dem Bauernhof im Allgäu",
+    "text": "Ferienwohnungen für Familien auf unserem Hof: Die Kinder dürfen beim Füttern der Kühe und Ziegen helfen und auf den Ponys reiten. 70 Euro pro Nacht für die ganze Familie, ab drei Nächten."
+   },
+   {
+    "t": "Selbstversorgerhütte in Tirol",
+    "text": "Einfache Hütte auf 1800 Metern, nur zu Fuß in zwei Stunden erreichbar. Kein Strom, Sie kochen selbst auf dem Holzofen. 12 Betten, nur für Gruppen ab 6 Personen. 25 Euro pro Person und Nacht."
+   },
+   {
+    "t": "Hotel Seeblick am Bodensee",
+    "text": "Unser Hotel liegt direkt am Ufer. Alle Zimmer sind barrierefrei, und ein Aufzug bringt Sie auch zur Terrasse mit Blick auf den See. Doppelzimmer mit Frühstück ab 160 Euro pro Nacht."
+   },
+   {
+    "t": "Campingplatz am Chiemsee",
+    "text": "Stellplätze für Zelte und Wohnwagen ab 12 Euro pro Nacht, dazu 6 Euro pro Person. Hunde sind erlaubt. Am Platz gibt es einen Bootsverleih, für unsere Motorboote brauchen Sie aber einen Führerschein."
+   },
+   {
+    "t": "Pension Margareta: günstig wohnen im Zentrum",
+    "text": "Unsere kleine Pension liegt in Wien, nur zehn Minuten zu Fuß vom Stephansplatz. Einzelzimmer mit Frühstück 65 Euro, Doppelzimmer 90 Euro. Bitte beachten Sie: Es gibt keinen Aufzug, die Zimmer sind im dritten Stock."
+   },
+   {
+    "t": "Schlafen im Baumhaus im Harz",
+    "text": "Zwei Baumhäuser mitten im Wald, jedes für zwei Personen. Nur für Erwachsene. Von April bis Oktober geöffnet, 130 Euro pro Nacht, mit Frühstückskorb. Ein schönes Geschenk für Paare!"
+   },
+   {
+    "t": "Gästehaus im Kloster St. Anna",
+    "text": "Sie suchen Ruhe? Unsere hellen Einzelzimmer haben weder Fernseher noch Radio. Frühstück, Mittagessen und Abendessen sind im Preis von 58 Euro pro Nacht enthalten. Gäste können auch im Klostergarten spazieren gehen."
+   },
+   {
+    "t": "Ferienwohnung in Hamburg",
+    "text": "Helle Wohnung im Stadtteil Altona für zwei Personen, mit Küche und Balkon. Zehn Minuten zu Fuß bis zur Elbe. 75 Euro pro Nacht, Mindestaufenthalt zwei Nächte. Kontakt: Frau Okafor."
+   },
+   {
+    "t": "Hausboot auf der Mecklenburgischen Seenplatte",
+    "text": "Eine Woche auf dem Wasser wohnen und von See zu See fahren: Für unsere Hausboote brauchen Sie keinen Führerschein, wir erklären Ihnen alles vor der Fahrt. Boote für 4 bis 6 Personen, ab 1200 Euro pro Woche."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie möchten mit Ihrem Partner und Ihrem Hund eine Woche in einer Ferienwohnung an der Ostsee verbringen.",
+    "a": 0,
+    "why": "Ad a: a holiday flat at the Baltic Sea for up to 4 people, and dogs are welcome. Ad b is also near the beach, but pets are not allowed."
+   },
+   {
+    "s": "Ihre Kinder lieben Tiere. Sie suchen eine Ferienwohnung, wo die Kinder bei der Arbeit mit den Tieren helfen dürfen.",
+    "a": 3,
+    "why": "Ad d: a farm with flats for families, where the children help to feed the cows and goats. Ad a only says that guests may bring a dog."
+   },
+   {
+    "s": "Sie fahren mit sechs Freunden in die Berge und möchten zusammen in einer einfachen Hütte ohne Komfort übernachten.",
+    "a": 4,
+    "why": "Ad e: a simple mountain hut without electricity for groups of 6 or more, and you are 7 people. Ad c also has shared rooms, but it is a hostel in Hamburg."
+   },
+   {
+    "s": "Ihre Mutter sitzt im Rollstuhl. Sie suchen für sich und Ihre Mutter ein Hotel an einem See mit barrierefreien Zimmern.",
+    "a": 5,
+    "why": "Ad f: a hotel at Lake Constance where all rooms are barrier-free and there is a lift. Ad h has no lift, its rooms are on the third floor, and it is not at a lake."
+   },
+   {
+    "s": "Sie möchten eine Woche auf einem Boot wohnen und damit über Seen fahren. Einen Bootsführerschein haben Sie nicht.",
+    "a": 11,
+    "why": "Ad l: you live on a houseboat for a week, and you do not need a licence. Ad g also rents out boats, but you need a licence for them, and you sleep at a campsite."
+   },
+   {
+    "s": "Sie studieren und möchten ein Wochenende in Hamburg verbringen. Pro Nacht möchten Sie höchstens 35 Euro bezahlen.",
+    "a": 2,
+    "why": "Ad c: a hostel in Hamburg from 29 euros a night, with breakfast. Ad k is also in Hamburg, but it costs 75 euros a night."
+   },
+   {
+    "s": "Sie möchten ein paar ruhige Tage allein verbringen, ohne Fernseher, und wollen sich nicht selbst um das Essen kümmern.",
+    "a": 9,
+    "why": "Ad j: quiet single rooms without TV, and three meals a day are included. Ad e has no electricity either, but it is only for groups, and you cook yourself."
+   },
+   {
+    "s": "Sie möchten mit Ihrem Mann und Ihrer Tochter, sie ist 10 Jahre alt, eine Nacht in einem Baumhaus schlafen.",
+    "a": -1,
+    "why": "Ad i offers treehouses, but each one is for two people and only for adults. You want to bring your daughter, so the answer is x."
+   },
+   {
+    "s": "Sie suchen für zwei Erwachsene, drei Kinder und Ihren Hund eine Ferienwohnung oder ein Ferienhaus an der Ostsee.",
+    "a": -1,
+    "why": "Ad a allows dogs, but only for up to 4 people, and you are 5. Ad b has room for 6, but pets are not allowed, so the answer is x."
+   },
+   {
+    "s": "Sie möchten ein paar Tage in Wien bleiben und suchen ein günstiges Einzelzimmer mit Frühstück in der Nähe vom Zentrum.",
+    "a": 7,
+    "why": "Ad h: a cheap guesthouse in central Vienna, with a single room and breakfast for 65 euros. No other ad is in Vienna."
+   }
+  ]
+ }
+]

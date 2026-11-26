@@ -12,6 +12,7 @@ async page => {
   const D = await page.evaluate(() => {
     const d = JSON.parse(document.getElementById("data").textContent);
     return {
+      wfreq: d.wfreq, partwords: d.partwords,
       H: d.hoeren.map(h => ({ id: h.id, n: h.items.length })).concat((d.hlinked || []).map(x => ({ id: x.id, n: 0 }))),
       P: d.stories.map(s => s.n).filter(n => d.pq[n]).flatMap(n => d.pq[n].map((q, j) => ({ n, part: j ? "B" : "A", len: q.items.length }))),
       M: d.mail.map(m => m.id),
@@ -25,6 +26,19 @@ async page => {
   const blank = () => ({ v: 2, welcomed: true, read: {}, pread: {}, quiz: {}, pq: {}, srs: {}, look: {}, plan: { size: 0, log: {} }, hres: {}, mails: {} });
   const H = (S, k) => { const h = D.H[k - 1]; S.hres[h.id] = h.n ? { r: Array(h.n).fill(1), d: past } : { s: null, n: null, d: past, x: 1 }; };
   const L = (S, k) => { const p = D.P[k - 1]; (S.pq[p.n] = S.pq[p.n] || {})[p.part] = Array(p.len).fill(1); };
+  const assign = w0 => {
+    const used = {}, map = {};
+    let gi = 0;
+    for (let k = w0; k < w0 + 1000; k++) {
+      const o = [], x = D.P[k - 1], pw = x ? D.partwords[x.n + x.part] || [] : [];
+      for (let i = 0; i < pw.length && o.length < 5; i++) if (!used[pw[i]]) { used[pw[i]] = 1; o.push(pw[i]); }
+      while (o.length < 5 && gi < D.wfreq.length) { const id = D.wfreq[gi++]; if (!used[id]) { used[id] = 1; o.push(id); } }
+      if (!o.length) break;
+      map[k] = o;
+    }
+    return map;
+  };
+  const WD = (S, k) => { (assign(S.plan.w0 || 1)[k] || []).forEach(id => { S.srs[id] = [3, 30000, 20000]; }); };
   const W = (S, k) => { S.mails[D.M[k - 1]] = { t: "Liebe Lena, vielen Dank.", done: true, d: past }; };
   const open = async h => { await page.goto("about:blank"); await page.goto(FILE + (h || "#/heute")); };
   const head = () => page.$eval("article.day h2", e => e.textContent).catch(() => "");
@@ -39,7 +53,7 @@ async page => {
 
   await page.click('.daynav .toTag[data-k="2"]');
   ok("› opens Tag 2 with its own address", (await hash()) === "#/tag/2" && (await head()) === "Tag 2", (await hash()) + " " + (await head()));
-  ok("another day shows its three tasks, and words stay on Heute", (await rows()) === '["h","l","s"]', await rows());
+  ok("another day shows its four tasks, with its own new words", (await rows()) === '["w","h","l","s"]', await rows());
   const l2 = await page.$eval('.task[data-t="l"] .meta', e => e.textContent);
   ok("Tag 2 has its own reading part (Teil B of set 01)", l2.includes(D.P[1].n) && /Teil B/.test(l2), l2);
   ok("a later day says it is a preview", /Vorschau/.test(await sub()), await sub());
@@ -91,7 +105,7 @@ async page => {
   ok("the next day, Heute is Tag 14", (await head()) === "Heute · Tag 14", await head());
   S = await st(); S.plan.cur = { d: yesterday, k: 14, w: false }; await put(S); await open();
   ok("after a day with only words (or nothing), Heute stays on Tag 14", (await head()) === "Heute · Tag 14", await head());
-  S = await st(); H(S, 15); L(S, 15); W(S, 15); S.plan.cur = { d: yesterday, k: 14, w: true }; await put(S); await open();
+  S = await st(); H(S, 15); L(S, 15); W(S, 15); WD(S, 15); S.plan.cur = { d: yesterday, k: 14, w: true }; await put(S); await open();
   ok("a day already done ahead is skipped: Heute jumps to Tag 16", (await head()) === "Heute · Tag 16", await head());
 
   const sender = blank();
@@ -127,9 +141,9 @@ async page => {
 
   await open("#/hoeren/TT-2026-11-20");
   ok("an old Top-Thema address still opens", /Top-Thema/.test(await page.$eval("article.hz h2", e => e.textContent).catch(() => "")));
-  await open("#/tag/140");
-  const r140 = await rows();
-  ok("a day after all books are used has only listening (Top-Thema)", r140 === '["h"]' && /Top-Thema/.test(await page.$eval('.task[data-t="h"] .meta', e => e.textContent).catch(() => "")), r140);
+  await open("#/tag/160");
+  const r160 = await rows();
+  ok("a day after the reading and writing tasks still has words and listening (Top-Thema)", r160 === '["w","h"]' && /Top-Thema/.test(await page.$eval('.task[data-t="h"] .meta', e => e.textContent).catch(() => "")), r160);
 
   await page.setViewportSize({ width: 390, height: 844 });
   await open();

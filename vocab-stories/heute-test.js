@@ -66,7 +66,7 @@ async page => {
   ok("a new word marked Neu für mich is due tomorrow in box 1", S.srs[starred][0] === 1 && S.srs[starred][1] === T0 + 1, JSON.stringify(S.srs[starred]));
   ok("words done is logged for today", !!(S.plan.log[today] || {}).wd, JSON.stringify(S.plan.log[today]));
   const nNew = Object.keys(S.srs).length;
-  ok("up to 5 new words a day", nNew >= 1 && nNew <= 5, String(nNew));
+  ok("up to 8 new words a day: the 5 of the day plus up to 3 of your own", nNew >= 1 && nNew <= 8, String(nNew));
 
   S.srs[starred] = [2, T0 - 1, T0 - 5];
   const other = Object.keys(S.srs).find(k => k !== starred);

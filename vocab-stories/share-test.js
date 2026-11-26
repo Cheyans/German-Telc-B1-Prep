@@ -78,10 +78,10 @@ async page => {
     for (let x = 0; x < days; x++) S.plan.log[new Date(Date.UTC(2026, 10, 12 + Math.floor(x * 7 / 5))).toISOString().slice(0, 10)] = { wd: { r: 10 + (x % 20), n: 5 }, wn: 5, h: "U" + (1 + x % 7), l: D.stories[x % 28] + (x % 2 ? "B" : "A"), s: D.mail[x % 52][0], size: x % 4 };
     D.built.forEach(([id, n]) => { S.hres[id] = { r: Array.from({ length: n }, (_, j) => (j % 3 ? 1 : 0)), d: "2026-12-01" }; });
     D.linked.slice(0, linked).forEach(([id, n], i) => { S.hres[id] = { s: n ? n - (i % 3) : null, n: n, d: "2027-01-15", x: 1 }; });
-    D.mail.slice(0, mails).forEach(([id, kind], i) => { S.mails[id] = { t: text(kind === "full" ? 820 : 360, i * 977), done: true, d: "2027-02-01" }; });
+    D.mail.slice(0, mails).forEach(([id, kind], i) => { S.mails[id] = { t: text(kind === "full" ? 820 : 360, i * 977), done: true, d: new Date(Date.UTC(2026, 10, 20 + i)).toISOString().slice(0, 10) }; });
     return S;
   };
-  for (const [lab, B] of [["5 months (600 words, 107 days, 45 emails)", make(600, 107, 45, 60)], ["the maximum (all " + D.words.length + " words, 200 days, all 52 emails, all listening)", make(D.words.length, 200, 52, 114)]]) {
+  for (const [lab, B] of [["5 months (600 words, 107 days, 45 emails)", make(600, 107, 45, 60)], ["the maximum (all " + D.words.length + " words, 200 days, all " + D.mail.length + " emails, all listening)", make(D.words.length, 200, D.mail.length, D.linked.length)]]) {
     await set(B);
     await page.goto("about:blank");
     await page.goto(FILE + "#/heute");
@@ -91,8 +91,10 @@ async page => {
     const u = (await page.evaluate(() => window.__shared && window.__shared.url)) || "";
     await openFresh(u.replace(base, FILE));
     S = await st();
-    const full = Object.keys(S.srs || {}).length === Object.keys(B.srs).length && Object.keys(S.plan.log).length === Object.keys(B.plan.log).length && Object.keys(S.hres).length === Object.keys(B.hres).length && Object.keys(S.mails).length === Object.keys(B.mails).length && Object.values(S.mails).every(m => m.t);
-    ok("with " + lab + ", the link stays under 30,000 characters and everything arrives, email texts too", u.length > 0 && u.length <= 30000 && full, u.length + " characters");
+    const all = Object.keys(S.srs || {}).length === Object.keys(B.srs).length && Object.keys(S.plan.log).length === Object.keys(B.plan.log).length && Object.keys(S.hres).length === Object.keys(B.hres).length && Object.keys(S.mails).length === Object.keys(B.mails).length && Object.values(S.mails).every(m => m.done);
+    const ids = Object.keys(B.mails).sort((a, b) => B.mails[b].d.localeCompare(B.mails[a].d) || 0), kept = ids.filter(k => S.mails[k] && S.mails[k].t === B.mails[k].t).length;
+    if (lab.startsWith("5 months")) ok("with " + lab + ", the link stays under 30,000 characters and everything arrives, email texts too", u.length > 0 && u.length <= 30000 && all && kept === ids.length, u.length + " characters");
+    else ok("with " + lab + ", the link stays under 30,000 characters, everything arrives, and as many email texts as fit, the newest first", u.length > 0 && u.length <= 30000 && all && kept >= 25 && ids.slice(0, kept).every(k => S.mails[k].t === B.mails[k].t), u.length + " characters, " + kept + " of " + ids.length + " email texts");
     if (lab.startsWith("the maximum")) {
       await openFresh(u.slice(0, Math.floor(u.length / 2)).replace(base, FILE));
       S = await st();

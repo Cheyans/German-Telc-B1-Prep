@@ -1,0 +1,544 @@
+[
+ {
+  "id": "L15",
+  "kind": "lv3",
+  "theme": "Nebenjobs",
+  "title": "Anzeigen: Jobs und Nebenjobs",
+  "ads": [
+   {
+    "t": "Bäckerei Demir: Aushilfe im Verkauf",
+    "text": "Für unseren Laden in Leipzig-Gohlis suchen wir eine Aushilfe im Verkauf, samstags und sonntags von 6 bis 12 Uhr. Sie sind mindestens 18 Jahre alt. Erfahrung brauchen Sie nicht. Wir zahlen 15 Euro pro Stunde."
+   },
+   {
+    "t": "Restaurant Lindenhof: Service am Abend",
+    "text": "Für unser Restaurant in der Innenstadt suchen wir Aushilfen im Service, montags bis freitags von 17 bis 22 Uhr. Sie haben schon Erfahrung in der Gastronomie und sprechen gut Deutsch. 15,50 Euro pro Stunde plus Trinkgeld."
+   },
+   {
+    "t": "Lernhaus Leipzig: Nachhilfelehrer gesucht",
+    "text": "Sie studieren und können gut Mathematik oder Englisch erklären? Wir suchen Nachhilfelehrer für Schülerinnen und Schüler der Klassen 5 bis 10. Der Unterricht ist nachmittags, in unseren Räumen oder online von zu Hause. 18 Euro pro Stunde."
+   },
+   {
+    "t": "Supermarkt Brandt: Aushilfe am Morgen",
+    "text": "Wir suchen Mitarbeiter, die frühmorgens Waren in die Regale räumen. Arbeitszeit: montags bis freitags von 5 bis 8 Uhr. Sie brauchen keine Vorkenntnisse. 15 Euro pro Stunde. Unser Markt ist direkt am Hauptbahnhof."
+   },
+   {
+    "t": "Lieferdienst Radbote sucht Fahrer",
+    "text": "Wir bringen Essen aus Restaurants zu den Kunden, täglich von 11 bis 23 Uhr. Sie fahren mit Ihrem eigenen Fahrrad und wählen Ihre Arbeitszeiten selbst in unserer App. Sie sind mindestens 18 Jahre alt. 15 Euro pro Stunde plus Trinkgeld."
+   },
+   {
+    "t": "Helfer für die Gartenmesse",
+    "text": "Für eine Fachmesse rund um den Garten suchen wir Helfer von Mittwoch, 17. März, bis Freitag, 19. März. Sie verteilen Prospekte und zeigen den Besuchern den Weg. Viele Gäste kommen aus dem Ausland, deshalb brauchen Sie gute Englischkenntnisse. 130 Euro pro Tag."
+   },
+   {
+    "t": "Familie Okafor sucht Babysitter",
+    "text": "Wir suchen eine liebe Person für unsere zwei Kinder (2 und 5 Jahre), dienstags und donnerstags von 18 bis 22 Uhr. Sie haben schon auf kleine Kinder aufgepasst und rauchen nicht. 15 Euro pro Stunde. Wir wohnen in Leipzig-Plagwitz."
+   },
+   {
+    "t": "Telefoninterviews von zu Hause",
+    "text": "Ein Institut für Marktforschung sucht Mitarbeiter für Umfragen am Telefon. Sie arbeiten von zu Hause, montags bis donnerstags von 18 bis 21 Uhr. Sie brauchen einen eigenen Computer und sehr gute Deutschkenntnisse. 15 Euro pro Stunde."
+   },
+   {
+    "t": "Stadtrundfahrten: Begleiter gesucht",
+    "text": "Sie zeigen Touristen im Bus die schönsten Orte von Leipzig und erklären alles auf Deutsch und Englisch. Die Saison geht von April bis Oktober, die Fahrten sind montags bis freitags von 10 bis 14 Uhr. 16 Euro pro Stunde."
+   },
+   {
+    "t": "Begleitdienst für Senioren",
+    "text": "Unser Pflegedienst sucht Helfer, die ältere Menschen vormittags zum Arzt oder zum Einkaufen fahren. Sie brauchen einen Führerschein und ein eigenes Auto. Wir zahlen 15 Euro pro Stunde und das Benzin. Zeit: zwei oder drei Vormittage pro Woche, montags bis freitags."
+   },
+   {
+    "t": "Kino am Ring: Team für Kasse und Snackbar",
+    "text": "Wir suchen Aushilfen für die Kasse und die Snackbar, samstags und sonntags von 14 bis 20 Uhr. Schülerinnen und Schüler ab 16 Jahren sind willkommen. 14 Euro pro Stunde, und unsere Filme sehen Sie gratis."
+   },
+   {
+    "t": "Steuerbüro Haas: Aushilfe im Büro",
+    "text": "Wir suchen eine Aushilfe für Ablage, Post und Telefon, dienstags und donnerstags von 8 bis 12 Uhr. Sie arbeiten sicher am Computer und sind gut organisiert. 15 Euro pro Stunde. Unser Büro liegt in der Südvorstadt."
+   }
+  ],
+  "items": [
+   {
+    "s": "Ihr Sohn ist 16 Jahre alt und möchte am Wochenende etwas Geld verdienen. Erfahrung hat er noch keine.",
+    "a": 10,
+    "why": "Ad k is at the weekend and welcomes pupils from 16. Ad a is also at the weekend, but you must be at least 18."
+   },
+   {
+    "s": "Sie arbeiten montags bis freitags ab 9 Uhr in einem Büro. Vor der Arbeit möchten Sie noch zwei oder drei Stunden jobben.",
+    "a": 3,
+    "why": "Ad d is Monday to Friday from 5 to 8, so before an office job that starts at 9. Ad l is also in the morning, but from 8 to 12, during office hours."
+   },
+   {
+    "s": "Sie studieren Englisch und möchten Schülern helfen. Weil Sie weit außerhalb der Stadt wohnen, wollen Sie aber nur von zu Hause arbeiten.",
+    "a": 2,
+    "why": "Ad c is tutoring for pupils, and you can teach online from home. Ad h is also work from home, but it is phone surveys, not helping pupils."
+   },
+   {
+    "s": "Tagsüber kümmern Sie sich um Ihre Kinder. Abends möchten Sie von zu Hause aus arbeiten. Sie haben einen eigenen Laptop.",
+    "a": 7,
+    "why": "Ad h is work from home in the evening, from 18 to 21, with your own computer. Ad c is also from home, but in the afternoon."
+   },
+   {
+    "s": "Sie haben vom 15. bis 21. März Urlaub und möchten nur in dieser Zeit etwas dazuverdienen. Sie sprechen gut Englisch.",
+    "a": 5,
+    "why": "Ad f is a job for only three days, 17 to 19 March, and needs good English. Ad i also needs English, but it runs from April to October."
+   },
+   {
+    "s": "Sie möchten älteren Menschen helfen, zum Beispiel beim Einkaufen oder auf dem Weg zum Arzt. Ein Auto haben Sie aber nicht.",
+    "a": -1,
+    "why": "Ad j is the only one about helping older people, but you need a driving licence and your own car. So no ad fits: x."
+   },
+   {
+    "s": "Ihre Freundin hat zwei Jahre in einem Café bedient. Jetzt sucht sie wieder so einen Job, aber nur abends unter der Woche.",
+    "a": 1,
+    "why": "Ad b is serving guests in a restaurant on weekday evenings, for people with experience. Ad e also has restaurant food, but it is delivery by bike."
+   },
+   {
+    "s": "Sie studieren und haben ein Fahrrad. Sie suchen einen Nebenjob ohne feste Arbeitszeiten, weil sich Ihr Stundenplan oft ändert.",
+    "a": 4,
+    "why": "In ad e you choose your own hours in the app and ride your own bike. Ad c is also for students, but it says nothing about choosing your own hours."
+   },
+   {
+    "s": "Sie suchen einen Job in einem Geschäft, am Samstag und am Sonntag, aber nur vormittags. Erfahrung haben Sie noch keine.",
+    "a": 0,
+    "why": "Ad a is a shop job on Saturday and Sunday from 6 to 12, and no experience is needed. Ad k is also at the weekend, but from 14 to 20, not in the morning."
+   },
+   {
+    "s": "Sie möchten gern mit Kindern arbeiten, haben aber nur abends Zeit. Früher haben Sie oft auf Ihre kleinen Nichten aufgepasst.",
+    "a": 6,
+    "why": "Ad g is babysitting small children in the evening, for someone with experience. Ad c is also about children, but in the afternoon."
+   }
+  ]
+ },
+ {
+  "id": "L16",
+  "kind": "lv1",
+  "theme": "Reisen",
+  "title": "Kurze Meldungen: Unterwegs mit Bahn und Flugzeug",
+  "heads": [
+   "Flüge innerhalb Deutschlands werden bald teurer",
+   "Wegen Bauarbeiten fahren im Sommer Busse statt Züge",
+   "Länger schlafen vor dem Frühflug: neuer Service in Bremen",
+   "Fahrradkarte im Regionalzug kostet jetzt mehr",
+   "Was Reisende im Zug am häufigsten vergessen",
+   "Keine Starts mehr nach 22 Uhr am Flughafen Bremen",
+   "Kurze Reisen: Der Zug ist beliebter als das Flugzeug",
+   "Neue Brücke zwischen Augsburg und Ulm ist fertig",
+   "Mehr Platz für Fahrräder im Zug am Bodensee",
+   "Fluggesellschaften zahlen mehr für verlorene Koffer"
+  ],
+  "texts": [
+   {
+    "text": "Regenschirme, Handys und Jacken: Diese Dinge bleiben in Zügen am häufigsten liegen. Das zeigt die neue Liste des Fundbüros am Hauptbahnhof Frankfurt. Im letzten Jahr wurden dort mehr als 25.000 Gegenstände abgegeben. Auch ein Hochzeitskleid und sogar ein Kinderwagen waren dabei. Wer etwas verloren hat, kann online ein Formular ausfüllen. Die Fundsachen werden drei Monate aufbewahrt. Wer sie abholt, zahlt eine Gebühr von 5 Euro.",
+    "a": 4,
+    "why": "The text lists the things people most often leave on trains, like umbrellas and phones: headline e. Headline j is about airlines and lost suitcases, which the text does not mention."
+   },
+   {
+    "text": "Reisende zwischen Augsburg und Ulm müssen sich im Sommer auf längere Fahrzeiten einstellen. Vom 14. Juli bis zum 25. August wird die Strecke erneuert, Gleise und Brücken werden repariert. In dieser Zeit fahren keine Züge. Stattdessen bringen Busse die Fahrgäste von Bahnhof zu Bahnhof. Die Fahrt dauert dann etwa 50 Minuten länger. Fahrkarten für den Zug gelten auch im Bus. Fahrräder können im Bus leider nicht mitgenommen werden.",
+    "a": 1,
+    "why": "Because of construction work, buses replace the trains from July to August: headline b. Headline h names the same cities, but the bridges are only being repaired, not finished."
+   },
+   {
+    "text": "Immer mehr Menschen reisen auf kurzen Strecken innerhalb Deutschlands lieber mit dem Zug als mit dem Flugzeug. Das ist das Ergebnis einer Umfrage unter 2.000 Reisenden. Fast zwei Drittel sagen, dass sie zum Beispiel zwischen Frankfurt und München nur noch mit der Bahn reisen. Die Gründe: Bahnhöfe liegen meistens im Zentrum, man muss nicht lange vor der Abfahrt da sein und kann unterwegs arbeiten. Viele finden das Reisen mit dem Zug außerdem weniger stressig.",
+    "a": 6,
+    "why": "A survey shows that more people prefer the train to the plane for short trips: headline g. Headline a is also about flights in Germany, but the text says nothing about prices."
+   },
+   {
+    "text": "Gute Nachricht für Radfahrer am Bodensee: Ab dem 1. Mai haben die Regionalzüge zwischen Friedrichshafen und Lindau einen zusätzlichen Wagen nur für Fahrräder. Dort ist Platz für 40 Räder. Bisher mussten Radfahrer im Sommer oft auf den nächsten Zug warten, weil die Züge voll waren. Eine Reservierung ist nicht nötig. Die Fahrradkarte kostet wie bisher 6 Euro pro Tag. Der Extrawagen fährt bis Ende September.",
+    "a": 8,
+    "why": "Trains between Friedrichshafen and Lindau get an extra car for 40 bikes: headline i. Headline d is wrong, because the bike ticket still costs 6 euros, as before."
+   },
+   {
+    "text": "Wer am frühen Morgen vom Flughafen Bremen abfliegt, muss nicht mehr so früh aufstehen. Ab Juni können Reisende ihren Koffer schon am Abend vor dem Flug abgeben, und zwar zwischen 18 und 22 Uhr. Am nächsten Morgen gehen sie dann direkt zur Sicherheitskontrolle. Der Service gilt für alle Flüge, die vor 9 Uhr starten. Er kostet nichts. Man braucht nur die Bordkarte und einen Ausweis.",
+    "a": 2,
+    "why": "Early flyers can drop off their suitcase the evening before, so they can sleep longer: headline c. Headline f also names Bremen and 22 Uhr, but the text is not about a ban on late flights."
+   }
+  ]
+ },
+ {
+  "id": "L17",
+  "kind": "lv2",
+  "theme": "Ehrenamt",
+  "title": "Helfen ja, aber nicht für immer",
+  "text": "Millionen Menschen in Deutschland engagieren sich ehrenamtlich, zum Beispiel im Sportverein, in der Kirche oder bei der Feuerwehr. Doch die Art, wie sie helfen, ändert sich. Das zeigt ein Beispiel aus Münster.\n\nSelin Aydın ist Krankenpflegerin und arbeitet im Schichtdienst. „Eine feste Aufgabe jeden Dienstag könnte ich nie übernehmen“, sagt die 34-Jährige. Trotzdem hilft sie regelmäßig: Einmal im Monat liest sie Kindern in der Stadtbibliothek Geschichten vor. Den Termin sucht sie sich selbst aus, je nachdem, wie ihre Schichten liegen.\n\nMöglich macht das eine Internetseite, die die Stadt vor einem Jahr gestartet hat. Vereine und Einrichtungen stellen dort kurze Einsätze ein: einen Nachmittag beim Kinderfest helfen, für einen Seniorentreff Kuchen backen oder ältere Menschen zum Arzt begleiten. Wer Zeit hat, meldet sich einfach an. „Im ersten Jahr haben sich über 1.200 Freiwillige registriert, mehr als doppelt so viele, wie wir erwartet hatten“, sagt Marta Nowak, die das Projekt leitet. Die meisten sind zwischen 25 und 40 Jahre alt, also in einem Alter, in dem Beruf und Familie viel Zeit kosten.\n\nNicht alle sind begeistert. Jürgen Keller ist seit 30 Jahren im Vorstand eines Tennisvereins. „Für ein Fest finden wir immer Helfer“, erzählt er. „Aber wer kümmert sich das ganze Jahr um die Finanzen oder schreibt die Trainingspläne?“ Im nächsten Frühjahr will er aufhören, einen Nachfolger hat der Verein noch nicht. Ähnliche Sorgen hört man von vielen Vereinen.\n\nMarta Nowak versteht das Problem. Sie rät den Vereinen, große Aufgaben in kleinere Teile aufzuteilen. „Viele trauen sich ein Amt nicht zu, weil sie Angst haben, dass es zu viel wird“, sagt sie. Wer bei einem kurzen Einsatz merkt, dass die Arbeit Spaß macht, bleibt oft länger dabei. Bei Selin Aydın war es genauso: Seit Kurzem hilft sie auch bei der Planung des Lesefests im Sommer.\n\nDas Ehrenamt verschwindet also nicht, es wird nur flexibler. Für die Vereine bedeutet das allerdings Arbeit: Sie müssen neue Wege finden, um Menschen auch für lange Zeit zu gewinnen.",
+  "items": [
+   {
+    "q": "Selin Aydın hilft ehrenamtlich …",
+    "o": [
+     "jeden Dienstag in der Stadtbibliothek.",
+     "nur im Sommer beim Lesefest.",
+     "an Tagen, die zu ihren Arbeitszeiten passen."
+    ],
+    "a": 2,
+    "why": "She cannot take a fixed weekly task because of her shifts, so she picks her own dates. Tuesday is only what she says she could never do.",
+    "ev": "Den Termin sucht sie sich selbst aus, je nachdem, wie ihre Schichten liegen."
+   },
+   {
+    "q": "Auf der Internetseite der Stadt …",
+    "o": [
+     "können Vereine kurze Aufgaben für Freiwillige anbieten.",
+     "müssen sich Helfer für mindestens ein Jahr anmelden.",
+     "suchen vor allem Seniorentreffs Hilfe beim Backen."
+    ],
+    "a": 0,
+    "why": "Clubs and institutions post short tasks on the website, and helpers simply sign up. Baking for a seniors' club is only one example.",
+    "ev": "Vereine und Einrichtungen stellen dort kurze Einsätze ein"
+   },
+   {
+    "q": "Im ersten Jahr …",
+    "o": [
+     "haben über 1.200 Vereine bei dem Projekt mitgemacht.",
+     "haben sich viel mehr Freiwillige angemeldet als erwartet.",
+     "waren die meisten Helfer älter als 40 Jahre."
+    ],
+    "a": 1,
+    "why": "Marta Nowak says more than twice as many volunteers signed up as expected. The 1,200 are volunteers, not clubs, and most are 25 to 40.",
+    "ev": "mehr als doppelt so viele, wie wir erwartet hatten"
+   },
+   {
+    "q": "Jürgen Keller macht sich Sorgen, weil …",
+    "o": [
+     "sein Verein für Feste keine Helfer findet.",
+     "er sein Amt schon im letzten Frühjahr abgegeben hat.",
+     "er bald aufhören will und es noch keinen Nachfolger gibt."
+    ],
+    "a": 2,
+    "why": "He wants to stop next spring, and the club has no successor yet. It is a plan, not done yet, and the club always finds helpers for parties.",
+    "ev": "Im nächsten Frühjahr will er aufhören, einen Nachfolger hat der Verein noch nicht."
+   },
+   {
+    "q": "Was möchte der Autor mit dem Text vor allem zeigen?",
+    "o": [
+     "Immer weniger Menschen sind bereit, anderen zu helfen.",
+     "Viele Menschen helfen weiter, aber auf eine flexiblere Art.",
+     "Vereine brauchen heute keine festen Ämter mehr."
+    ],
+    "a": 1,
+    "why": "The end says volunteering is not disappearing, it is only becoming more flexible. The text never says fewer people help, and clubs still need long-term people.",
+    "ev": "Das Ehrenamt verschwindet also nicht, es wird nur flexibler."
+   }
+  ]
+ },
+ {
+  "id": "L18",
+  "kind": "lv3",
+  "theme": "Haushalt",
+  "title": "Anzeigen: Hilfe rund um Haus und Wohnung",
+  "ads": [
+   {
+    "t": "Umzüge Berger: Wir machen alles",
+    "text": "Sie ziehen um und haben keine Zeit? Wir packen alles für Sie in Kartons, tragen die Möbel und bringen sie mit unserem LKW in Ihre neue Wohnung. Linz und Umgebung, montags bis freitags. Kostenlose Beratung bei Ihnen zu Hause."
+   },
+   {
+    "t": "Studenten tragen für Sie",
+    "text": "Wir sind vier Studenten und helfen beim Umzug: Wir tragen Kartons und Möbel, auch in den fünften Stock ohne Aufzug. Ein Fahrzeug haben wir nicht. Montag bis Samstag, 22 Euro pro Stunde und Person."
+   },
+   {
+    "t": "Transporter mieten bei Auto Lindner",
+    "text": "Transporter für Ihren Umzug: ab 69 Euro pro Tag, 500 Kilometer inklusive. Sie brauchen nur einen normalen Autoführerschein. Wichtig: Sie müssen mindestens 21 Jahre alt sein und den Führerschein seit drei Jahren haben."
+   },
+   {
+    "t": "Sauberland: Reinigung beim Auszug",
+    "text": "Sie ziehen aus? Wir reinigen Ihre alte Wohnung so, dass Sie sie ohne Probleme an den Vermieter übergeben können: Küche, Bad, Böden und Fenster. Den Preis nennen wir Ihnen nach einer kostenlosen Besichtigung."
+   },
+   {
+    "t": "Erfahrene Putzhilfe hat noch Termine frei",
+    "text": "Ich heiße Ljiljana, putze seit 15 Jahren in Privathaushalten und bügle auch gern. Ich komme einmal pro Woche an einem Vormittag (Montag bis Freitag). Sie müssen nicht zu Hause sein. 18 Euro pro Stunde. Gute Referenzen."
+   },
+   {
+    "t": "Fensterreinigung Kaya",
+    "text": "Wir putzen Fenster, Rahmen und Wintergärten in Wohnungen und Häusern. Bei uns gibt es einen festen Preis: 7 Euro pro Fenster, egal wie groß. Termine auch am Samstag. Rufen Sie an, wir kommen meist schon in der nächsten Woche."
+   },
+   {
+    "t": "Elektro Novak",
+    "text": "Neue Lampen, eine kaputte Steckdose oder Probleme mit dem Strom? Unser Meisterbetrieb hilft schnell. Bürozeiten montags bis freitags von 7 bis 17 Uhr. Für Notfälle mit dem Strom sind wir rund um die Uhr erreichbar. Anfahrt in Linz kostenlos."
+   },
+   {
+    "t": "Installateur Huber: Notdienst",
+    "text": "Rohr kaputt, Wasser in der Küche oder die Toilette verstopft? Wir kommen sofort, 24 Stunden am Tag, auch an Wochenenden und Feiertagen. Nachts und am Sonntag kostet die Anfahrt 40 Euro extra."
+   },
+   {
+    "t": "Malerbetrieb Gruber",
+    "text": "Wir streichen Wände und Decken und tapezieren. Vorher decken wir Möbel und Böden ab, danach räumen wir alles auf und machen sauber. Nach einer Besichtigung bekommen Sie ein kostenloses Angebot. Linz und Umgebung."
+   },
+   {
+    "t": "Kleine Reparaturen: Hausmeisterservice Petrović",
+    "text": "Ich baue Ihre Möbel auf, hänge Lampen, Bilder und Regale auf und repariere Türen und Fenstergriffe. Montag bis Freitag von 8 bis 18 Uhr. 35 Euro pro Stunde, Material extra. Keine Malerarbeiten."
+   },
+   {
+    "t": "Räumungen Steiner",
+    "text": "Wir räumen Keller, Dachböden und ganze Wohnungen leer, schnell und zum Festpreis. Möbel, die noch gut sind, geben wir an ein Sozialkaufhaus weiter. Den Rest bringen wir zum Recyclinghof. Kostenlose Besichtigung."
+   },
+   {
+    "t": "Reparaturtreff im Stadtteilzentrum",
+    "text": "Ist ein Elektrogerät, ein Kleidungsstück oder Ihr Fahrrad kaputt? Jeden ersten Samstag im Monat von 10 bis 14 Uhr reparieren Freiwillige mit Ihnen zusammen. Das kostet nichts, über eine kleine Spende freuen wir uns aber."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie ziehen in eine größere Wohnung in Linz. Eine Firma soll alles für Sie einpacken und mit einem eigenen Wagen transportieren.",
+    "a": 0,
+    "why": "Ad a packs everything and moves it with its own truck in Linz. Ad b only carries and has no vehicle."
+   },
+   {
+    "s": "Sie arbeiten montags bis freitags von 8 bis 16 Uhr. In dieser Zeit soll jede Woche eine Putzhilfe kommen, die auch bügelt.",
+    "a": 4,
+    "why": "Ad e comes once a week on weekday mornings, also irons, and you need not be at home. Ad d is a cleaning firm too, but only when you move out."
+   },
+   {
+    "s": "Für Ihren Umzug möchten Sie selbst einen Transporter fahren. Sie sind 25 Jahre alt und haben den Führerschein seit einem Jahr.",
+    "a": -1,
+    "why": "Ad c rents vans, but you must have had your licence for three years, and you have had it for one. So no ad fits: x."
+   },
+   {
+    "s": "Es ist Sonntagabend, und in Ihrem Bad ist ein Wasserrohr kaputt. Sie brauchen sofort jemanden, der hilft.",
+    "a": 7,
+    "why": "Ad h comes 24 hours a day, also on Sundays, for broken water pipes. Ad g is also there day and night, but only for electrical problems."
+   },
+   {
+    "s": "In Ihrer Wohnung gibt es zehn große Fenster. Sie möchten sie putzen lassen und den Preis schon vorher genau kennen.",
+    "a": 5,
+    "why": "Ad f has a fixed price of 7 euros per window, whatever the size, so you know the price before. Ad d also cleans windows, but only when you move out."
+   },
+   {
+    "s": "Ihre Mutter zieht in ein Seniorenheim und nimmt fast nichts mit. Ihre alte Wohnung soll ganz leer werden.",
+    "a": 10,
+    "why": "Ad k empties whole flats and passes good furniture on. Ad a moves furniture to a new flat, but your mother takes almost nothing with her."
+   },
+   {
+    "s": "Sie haben schon einen Transporter gemietet. Für Samstag suchen Sie noch Helfer, die Ihre Möbel in den vierten Stock tragen.",
+    "a": 1,
+    "why": "Ad b only carries, works on Saturdays and goes up to the fifth floor without a lift. Ad a also carries furniture, but only Monday to Friday."
+   },
+   {
+    "s": "Die Wände in Ihrem Wohnzimmer sollen eine neue Farbe bekommen. Sie wollen danach aber nicht selbst putzen und aufräumen.",
+    "a": 8,
+    "why": "Ad i paints walls and cleans up afterwards. Ad j does small jobs in the home, but says clearly: no painting."
+   },
+   {
+    "s": "Sie ziehen nächsten Monat aus. Bevor Sie die Schlüssel zurückgeben, muss die alte Wohnung ganz sauber sein, aber Sie haben keine Zeit.",
+    "a": 3,
+    "why": "Ad d cleans your old flat when you move out, so you can hand it back. Ad e only offers weekly cleaning, not a one-time job."
+   },
+   {
+    "s": "Ihr Wasserkocher funktioniert nicht mehr. Sie möchten ihn nicht wegwerfen, sondern reparieren. Kosten darf das aber nichts.",
+    "a": 11,
+    "why": "At the repair meeting in ad l, volunteers help you fix electrical devices for free. Ad g only offers a free trip to you, and the work itself costs money."
+   }
+  ]
+ },
+ {
+  "id": "L19",
+  "kind": "lv1",
+  "theme": "Einkaufen",
+  "title": "Kurze Meldungen: Rund ums Einkaufen",
+  "heads": [
+   "Supermarktkette baut neuen Markt in Lindenbach",
+   "Kleidung zurückschicken ist bald nicht mehr gratis",
+   "Wochenmarkt zieht auf einen neuen Platz um",
+   "Kleinere Mengen zum alten Preis",
+   "Neuer Laden verkauft nur Waren aus der Region",
+   "Einkaufen nach der Arbeit: Markt öffnet am Nachmittag",
+   "Modehändler schließt zwölf Filialen in Hamburg",
+   "Hier bringen die Kunden ihre Verpackung selbst mit",
+   "Neue Regeln: Größere Schrift für Preise im Supermarkt",
+   "Kein Supermarkt mehr: Einwohner gründen eigenen Laden"
+  ],
+  "texts": [
+   {
+    "text": "Wer im Internet Kleidung bestellt, schickt oft einen Teil davon wieder zurück. Ein großer Onlinehändler für Mode aus Hamburg will das ändern: Ab Januar kostet jede Rücksendung 2,95 Euro. Bisher war sie kostenlos. Kunden, die alles behalten oder ihre Ware in einer der zwölf Filialen zurückgeben, zahlen nichts. Der Händler sagt, dass Rücksendungen teuer sind und der Umwelt schaden.",
+    "a": 1,
+    "why": "From January, every return costs 2.95 euros, before it was free: headline b. Headline g mentions the twelve shops in Hamburg, but they are not closing."
+   },
+   {
+    "text": "Vor zwei Jahren hat in Lindenbach in Niederösterreich der letzte Supermarkt geschlossen. Seitdem mussten die Menschen für jeden Einkauf 15 Kilometer fahren. Jetzt haben 180 Einwohner zusammen einen eigenen Laden gegründet. Jeder hat mindestens 100 Euro dazugegeben. Eine Verkäuferin wird bezahlt, bei den anderen Aufgaben helfen Freiwillige. Der Dorfladen hat von Montag bis Samstag geöffnet. Neben Lebensmitteln gibt es auch eine kleine Ecke mit Kaffee und Kuchen.",
+    "a": 9,
+    "why": "After the last supermarket closed, 180 villagers founded their own shop: headline j. Headline a is wrong, because no supermarket chain is building anything."
+   },
+   {
+    "text": "Viele Berufstätige schaffen es vormittags nicht zum Wochenmarkt. Deshalb ändert die Stadt Paderborn jetzt die Zeiten: Ab dem 3. April ist der Markt in der Innenstadt donnerstags nicht mehr von 7 bis 13 Uhr geöffnet, sondern von 15 bis 20 Uhr. Rund 30 Händler verkaufen Obst, Gemüse, Käse und Brot, dazu gibt es Stände mit warmem Essen. Am Samstag bleibt alles wie bisher. Die Händler hoffen auf viele neue Kunden.",
+    "a": 5,
+    "why": "On Thursdays the market now opens from 15 to 20 Uhr, so people can shop after work: headline f. Headline c is wrong, because only the times change, not the place."
+   },
+   {
+    "text": "Gleicher Preis, aber weniger drin: Verbraucherschützer haben im letzten Jahr über 80 Produkte gefunden, bei denen die Hersteller die Menge kleiner gemacht haben, ohne den Preis zu ändern. In einer Packung Kaffee waren zum Beispiel nur noch 400 statt 500 Gramm. Viele Kunden merken das nicht, weil die Packung fast gleich aussieht. Die Experten raten, im Geschäft immer auf den Preis pro Kilo zu achten.",
+    "a": 3,
+    "why": "Producers made the packs smaller but kept the old price: headline d. Headline i is about price labels, but the text only gives advice and names no new rules."
+   },
+   {
+    "text": "In der Altstadt von Bamberg hat am Samstag ein Laden ohne Verpackungen eröffnet. Nudeln, Reis, Nüsse oder Waschmittel stehen dort in großen Glasbehältern. Die Kunden bringen eigene Dosen, Gläser oder Stoffbeutel mit und füllen genau so viel ein, wie sie brauchen. Wer nichts dabeihat, kann Gläser im Laden leihen. „So entsteht kein Müll“, sagt die Besitzerin Amira Haddad. Schon am ersten Tag kamen über 300 Kunden.",
+    "a": 7,
+    "why": "In the new shop, customers bring their own jars, boxes and bags: headline h. Headline e is also about a new shop, but the text says nothing about regional products."
+   }
+  ]
+ },
+ {
+  "id": "L20",
+  "kind": "lv2",
+  "theme": "Sportvereine",
+  "title": "Viele Kinder, zu wenig Trainer",
+  "text": "Beim FC Grünwiese in Bochum stehen zurzeit 60 Kinder auf einer Warteliste. Sie würden gern Fußball spielen, aber der Verein kann sie nicht aufnehmen. Manche Eltern fahren deshalb mit ihren Kindern in die Nachbarstadt. „Plätze und Bälle haben wir genug“, sagt der Vorsitzende Thomas Brandt. „Was uns fehlt, sind Trainerinnen und Trainer.“ So wie in Bochum geht es vielen Sportvereinen in Deutschland.\n\nFrüher war das anders. Viele Trainer haben ihre Mannschaft zwanzig Jahre lang betreut, oft ohne Geld. Heute haben die meisten Menschen weniger freie Zeit, weil sie länger arbeiten oder sich um Kinder und Eltern kümmern. Dazu kommt: Wer eine Mannschaft trainiert, muss zweimal pro Woche beim Training sein und am Wochenende zu den Spielen fahren. „Das schaffen nur wenige“, sagt Brandt.\n\nDer Verein hat deshalb etwas Neues ausprobiert. Seit dem Sommer teilen sich immer zwei Personen eine Mannschaft. Eine Person leitet das Training am Dienstag, die andere ist am Donnerstag und bei den Spielen dabei. So muss niemand an allen Terminen da sein. Außerdem bezahlt der Verein den Trainerkurs, der sonst etwa 300 Euro kostet. Wer ihn macht, verspricht nur, mindestens eine Saison zu bleiben.\n\nEine der neuen Trainerinnen ist Dilara Şahin. Die 38-Jährige hat früher selbst Handball gespielt, aber nie Fußball. „Ich habe meinem Sohn beim Training zugeschaut, und irgendwann hat mich der Trainer gefragt, ob ich helfen kann“, erzählt sie. Inzwischen betreut sie mit einem Vater zusammen die jüngste Mannschaft des Vereins. „Allein hätte ich das nie gemacht. Zu zweit ist es kein Problem.“\n\nDie ersten Ergebnisse sind gut: Zwölf neue Trainerinnen und Trainer hat der Verein seit dem Sommer gefunden, die Warteliste ist aber noch lang. Brandt hofft nun auch auf Jugendliche. Ab 16 Jahren dürfen sie als Helfer beim Training mitmachen. Eine eigene Mannschaft leiten dürfen sie aber erst mit 18. Viele andere Vereine haben schon nach dem Modell gefragt.\n\nDas Beispiel zeigt: Es gibt genug Menschen, die helfen wollen. Die Vereine müssen es ihnen aber leichter machen, damit aus Zuschauern Trainer werden.",
+  "items": [
+   {
+    "q": "Der FC Grünwiese nimmt zurzeit keine neuen Kinder auf, weil …",
+    "o": [
+     "der Verein zu wenig Plätze und Bälle hat.",
+     "ihm Menschen fehlen, die die Kinder trainieren.",
+     "die meisten Kinder schon in der Nachbarstadt spielen."
+    ],
+    "a": 1,
+    "why": "The chairman says they have enough pitches and balls, but no coaches. Only some parents go to the next town, not most children.",
+    "ev": "Was uns fehlt, sind Trainerinnen und Trainer."
+   },
+   {
+    "q": "Warum gibt es heute weniger Trainer als früher?",
+    "o": [
+     "Viele Menschen haben heute weniger freie Zeit.",
+     "Früher haben die Vereine ihre Trainer besser bezahlt.",
+     "Die meisten Menschen arbeiten heute weniger als früher."
+    ],
+    "a": 0,
+    "why": "Most people have less free time today, for example because they work longer. Earlier coaches often got no money, and people work longer now, not less.",
+    "ev": "Heute haben die meisten Menschen weniger freie Zeit"
+   },
+   {
+    "q": "Was ist neu beim FC Grünwiese?",
+    "o": [
+     "Die Trainer müssen nicht mehr zu den Spielen fahren.",
+     "Der Trainerkurs kostet für Mitglieder nur noch 300 Euro.",
+     "Zwei Personen teilen sich die Arbeit mit einer Mannschaft."
+    ],
+    "a": 2,
+    "why": "Since summer, two people share each team. The course normally costs about 300 euros, but now the club pays it, and one of the two still goes to the games.",
+    "ev": "Seit dem Sommer teilen sich immer zwei Personen eine Mannschaft."
+   },
+   {
+    "q": "Dilara Şahin …",
+    "o": [
+     "hat früher selbst lange Fußball gespielt.",
+     "trainiert die Kinder zusammen mit einem Vater.",
+     "möchte bald allein eine Mannschaft übernehmen."
+    ],
+    "a": 1,
+    "why": "She now coaches the youngest team together with a father. She played handball, not football, and says she would never have done it alone.",
+    "ev": "Inzwischen betreut sie mit einem Vater zusammen die jüngste Mannschaft des Vereins."
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Vereine finden mehr Trainer, wenn sie ihnen die Aufgabe leichter machen.",
+     "Jugendliche ab 16 sollen allein Mannschaften trainieren.",
+     "Ohne Geld will heute niemand mehr Trainer werden."
+    ],
+    "a": 0,
+    "why": "The end says enough people want to help, but clubs must make it easier for them. Teenagers may only help at training and lead a team only from 18.",
+    "ev": "Die Vereine müssen es ihnen aber leichter machen, damit aus Zuschauern Trainer werden."
+   }
+  ]
+ },
+ {
+  "id": "L21",
+  "kind": "lv3",
+  "theme": "Kinderangebote",
+  "title": "Anzeigen: Kurse und Angebote für Kinder",
+  "ads": [
+   {
+    "t": "Schwimmschule Delfin: Kurse für Anfänger",
+    "text": "Ihr Kind lernt in zehn Stunden die ersten Schwimmbewegungen und verliert die Angst vor dem Wasser. Für Kinder von 5 bis 7 Jahren, samstags um 9 Uhr im Hallenbad West. Kosten: 120 Euro für den ganzen Kurs."
+   },
+   {
+    "t": "Waldwochen in den Sommerferien",
+    "text": "Bauen, spielen und Tiere beobachten: In den Sommerferien sind Kinder von 6 bis 10 Jahren eine Woche lang mit uns im Wald. Montag bis Freitag von 8 bis 16 Uhr, mit Mittagessen. 160 Euro pro Woche."
+   },
+   {
+    "t": "Musikschule Klangwerk: Gitarre für Kinder",
+    "text": "Einzelunterricht für Kinder ab 8 Jahren, nachmittags zu einer Zeit, die Sie mit der Lehrerin vereinbaren. 30 Minuten pro Woche kosten 65 Euro im Monat. Die erste Stunde ist kostenlos, so kann Ihr Kind alles in Ruhe ausprobieren."
+   },
+   {
+    "t": "Kinderchor im Stadtteilhaus Weingarten",
+    "text": "Singst du gern? Dann komm zu uns! Wir proben jeden Mittwoch von 16 bis 17 Uhr. Für Kinder von 6 bis 12 Jahren, Noten lesen musst du nicht können. Das Mitmachen kostet nichts."
+   },
+   {
+    "t": "Stadtbibliothek: Vorlesestunde",
+    "text": "Jeden Donnerstag um 15.30 Uhr lesen wir Kindern von 3 bis 6 Jahren spannende Bilderbücher vor. Danach wird gemalt oder gebastelt. Eltern können gern dabeibleiben. Der Eintritt ist frei, eine Anmeldung ist nicht nötig."
+   },
+   {
+    "t": "Kindergeburtstag in der Kletterhalle am Güterbahnhof",
+    "text": "Feiern Sie den Geburtstag Ihres Kindes bei uns! Zwei Stunden Klettern mit einem Trainer, danach Kuchen in unserem Partyraum. Für Kinder ab 8 Jahren, höchstens zehn Kinder pro Gruppe. Samstags und sonntags, 18 Euro pro Kind."
+   },
+   {
+    "t": "Roboter bauen und programmieren",
+    "text": "In unserem Kurs bauen Kinder von 10 bis 14 Jahren kleine Roboter und lernen, sie am Computer zu steuern. Vier Samstage, jeweils von 10 bis 13 Uhr. Die Laptops bekommen die Kinder von uns. Kosten: 90 Euro. Ort: Jugendzentrum Haslach."
+   },
+   {
+    "t": "Kunstschule Farbklecks: Malen mit Mama oder Papa",
+    "text": "Ein Kurs für Kinder von 4 bis 6 Jahren zusammen mit einem Elternteil. Wir malen mit Fingerfarben, kneten und kleben. Immer montags von 10 bis 11.30 Uhr, acht Termine für 75 Euro. Bitte alte Kleidung mitbringen."
+   },
+   {
+    "t": "Yoga für Kinder",
+    "text": "Spielerisch zur Ruhe kommen: In unserem Kurs lernen Kinder von 4 bis 8 Jahren einfache Übungen, wie Baum oder Katze. Dienstags von 16 bis 16.45 Uhr im Familienzentrum. Zehn Termine kosten 70 Euro."
+   },
+   {
+    "t": "Hausaufgabenhilfe im Stadtteiltreff",
+    "text": "Für Grundschulkinder der Klassen 1 bis 4: Von Montag bis Donnerstag, jeweils von 13 bis 15 Uhr, helfen Studentinnen und Studenten bei den Hausaufgaben. Das Angebot ist kostenlos. Ein kleiner Snack ist auch dabei."
+   },
+   {
+    "t": "Reiterhof Sonnenwiese",
+    "text": "Bei uns lernen Kinder ab 6 Jahren reiten, auf ruhigen Ponys und in kleinen Gruppen. Unterricht samstags und sonntags am Vormittag. Eine Stunde kostet 25 Euro, einen Helm können Sie bei uns leihen."
+   },
+   {
+    "t": "Zirkusschule Manege frei: Ferienkurs",
+    "text": "In den Herbstferien üben Kinder von 8 bis 12 Jahren fünf Tage lang Jonglieren, Akrobatik und Zaubern, täglich von 9 bis 15 Uhr. Am letzten Tag zeigen sie ihr Programm vor Eltern und Freunden. 140 Euro."
+   }
+  ],
+  "items": [
+   {
+    "s": "Ihre Tochter ist drei Jahre alt und hört gern Geschichten. Sie möchten am Nachmittag mit ihr hingehen und dabeibleiben.",
+    "a": 4,
+    "why": "Ad e reads stories to children from 3 to 6 on Thursday afternoons, and parents may stay. Ad h is also with a parent, but from age 4 and in the morning."
+   },
+   {
+    "s": "Ihre Tochter ist elf. In den Herbstferien möchte sie etwas Neues lernen und am Ende vor Publikum auftreten.",
+    "a": 11,
+    "why": "Ad l is a circus course in the autumn holidays for ages 8 to 12, with a show on the last day. Ad b is a holiday programme too, but in summer and only up to age 10."
+   },
+   {
+    "s": "Ihr Sohn wird im Mai sieben. Er möchte mit acht Freunden in einer Kletterhalle Geburtstag feiern.",
+    "a": -1,
+    "why": "Ad f offers climbing birthday parties, but only for children aged 8 and up. Your son turns seven, so no ad fits: x."
+   },
+   {
+    "s": "Ihr Sohn ist zehn und singt gern. Er möchte zusammen mit anderen Kindern Musik machen, aber es soll nichts kosten.",
+    "a": 3,
+    "why": "Ad d is a free choir for children from 6 to 12. Ad c is also music, but it costs 65 euros a month and is a one-to-one lesson, not with other children."
+   },
+   {
+    "s": "Sie möchten mit Ihrem vierjährigen Sohn an einem Vormittag pro Woche zusammen etwas Kreatives machen.",
+    "a": 7,
+    "why": "Ad h is a painting course for children aged 4 to 6 with a parent, on Monday mornings. Ad e also has painting, but on Thursday afternoons."
+   },
+   {
+    "s": "Sie arbeiten von 9 bis 15 Uhr. Für Ihre achtjährige Tochter suchen Sie in den Sommerferien eine Woche Betreuung mit Mittagessen.",
+    "a": 1,
+    "why": "Ad b is a forest week in the summer holidays from 8 to 16 Uhr, with lunch, for ages 6 to 10. Ad l also fits her age, but it is in the autumn holidays."
+   },
+   {
+    "s": "Ihr Sohn ist zwölf und interessiert sich sehr für Technik. Er hat samstags Zeit, aber keinen eigenen Laptop.",
+    "a": 6,
+    "why": "Ad g is a robot course for ages 10 to 14 on Saturdays, and laptops are provided. Ad l is also for his age, but it is circus in the holidays, not technology."
+   },
+   {
+    "s": "Ihre Tochter ist neun und möchte ein Instrument lernen. Bevor Sie bezahlen, soll sie ausprobieren, ob es ihr Spaß macht.",
+    "a": 2,
+    "why": "Ad c teaches guitar from age 8, and the first lesson is free, so she can try it before you pay. Ad d is free, but it is a choir, not an instrument."
+   },
+   {
+    "s": "Ihre Tochter ist in der dritten Klasse und braucht nach dem Unterricht Hilfe bei den Aufgaben. Sie können dafür aber nichts bezahlen.",
+    "a": 9,
+    "why": "Ad j offers free homework help after school for classes 1 to 4. Ad e is also free, but it is a reading hour for small children."
+   },
+   {
+    "s": "Ihre Tochter ist sechs und liebt Pferde. Sie möchte am Wochenende reiten lernen, am liebsten in einer kleinen Gruppe.",
+    "a": 10,
+    "why": "Ad k teaches riding from age 6 at weekends in small groups. Ad a is also for a six-year-old on Saturdays, but it is swimming."
+   }
+  ]
+ }
+]

@@ -1,0 +1,841 @@
+{
+ "NW01": {
+  "base": "B1_E0_L1_F1",
+  "hls_bases": [
+   "A1_A2_Rueckblick_B1_Folge_1",
+   "A1_A2_Rueckblick_B1_Folge_1_ut",
+   "B1_E0_L1_F1"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E0_L1_F1_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/ich-bin-mir-nicht-sicher/l-38462985/e-38463142",
+  "ms": "https://learngerman.dw.com/de/berufsberatung/l-38462985/lm",
+  "extras": "https://learngerman.dw.com/de/berufsberatung/l-38462985/le",
+  "title": "Berufsberatung"
+ },
+ "NW02": {
+  "base": "B1_E0_L2_F2",
+  "hls_bases": [
+   "B1_E0_L2_F2"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E0_L2_F2_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/selmas-familie-und-freunde/l-38462119/e-38464280",
+  "ms": "https://learngerman.dw.com/de/meine-muttersprache/l-38462119/lm",
+  "extras": "https://learngerman.dw.com/de/meine-muttersprache/l-38462119/le",
+  "title": "Meine Muttersprache"
+ },
+ "NW03": {
+  "base": "B1_E0_L3_F3",
+  "hls_bases": [
+   "B1_E0_L3_F3"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E0_L3_F3_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/vielen-dank-f%C3%BCr-ihre-hilfe/l-38463139/e-38463232",
+  "ms": "https://learngerman.dw.com/de/bei-der-arbeit/l-38463139/lm",
+  "extras": "https://learngerman.dw.com/de/bei-der-arbeit/l-38463139/le",
+  "title": "Bei der Arbeit"
+ },
+ "NW04": {
+  "base": "B1_E0_L4_F4",
+  "hls_bases": [
+   "B1_E0_L4_F4"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E0_L4_F4_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/junge-liebe/l-38463290/e-38493157",
+  "ms": "https://learngerman.dw.com/de/zukunftspl%C3%A4ne/l-38463290/lm",
+  "extras": "https://learngerman.dw.com/de/zukunftspl%C3%A4ne/l-38463290/le",
+  "title": "Zukunftspläne"
+ },
+ "NW05": {
+  "base": "B1_E1_L1_F5",
+  "hls_bases": [
+   "B1_E1_L1_F5"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E1_L1_F5_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/zu-wenig-zeit/l-38464354/e-38465156",
+  "ms": "https://learngerman.dw.com/de/zu-wenig-zeit/l-38464354/lm",
+  "extras": "https://learngerman.dw.com/de/zu-wenig-zeit/l-38464354/le",
+  "title": "Zu wenig Zeit?"
+ },
+ "NW06": {
+  "base": "B1_E1_L2_F6",
+  "hls_bases": [
+   "B1_E1_L2_F6"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E1_L2_F6_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/stressfaktoren-1/l-56006848/e-38463115",
+  "ms": "https://learngerman.dw.com/de/keine-zeit/l-56006848/lm",
+  "extras": "https://learngerman.dw.com/de/keine-zeit/l-56006848/le",
+  "title": "Keine Zeit"
+ },
+ "NW07": {
+  "base": "B1_E1_L3_F7",
+  "hls_bases": [
+   "B1_E1_L3_F7",
+   "B1_E1_L3_F7_ut"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E1_L3_F7_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/zu-beginn-des-unterrichts-1/l-38464021/e-38464110",
+  "ms": "https://learngerman.dw.com/de/p%C3%BCnktlichkeit/l-38464021/lm",
+  "extras": "https://learngerman.dw.com/de/p%C3%BCnktlichkeit/l-38464021/le",
+  "title": "Pünktlichkeit"
+ },
+ "NW08": {
+  "base": "B1_E1_L4_F8",
+  "hls_bases": [
+   "B1_E1_L4_F8"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E1_L4_F8_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/der-geplatzte-deal-1/l-38462994/e-38463082",
+  "ms": "https://learngerman.dw.com/de/jetzt-oder-nie/l-38462994/lm",
+  "extras": "https://learngerman.dw.com/de/jetzt-oder-nie/l-38462994/le",
+  "title": "Jetzt oder nie"
+ },
+ "NW09": {
+  "base": "B1_E2_L1_F9",
+  "hls_bases": [
+   "B1_E2_L1_F9"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E2_L1_F9_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/inges-heimat/l-38463594/e-38463819",
+  "ms": "https://learngerman.dw.com/de/heimat/l-38463594/lm",
+  "extras": "https://learngerman.dw.com/de/heimat/l-38463594/le",
+  "title": "Heimat"
+ },
+ "NW10": {
+  "base": "B1_E2_L2_F10",
+  "hls_bases": [
+   "B1_E2_L2_F10"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E2_L2_F10_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/fotos-von-meiner-heimat/l-38462968/e-38464757",
+  "ms": "https://learngerman.dw.com/de/krieg-und-frieden/l-38462968/lm",
+  "extras": "https://learngerman.dw.com/de/krieg-und-frieden/l-38462968/le",
+  "title": "Krieg und Frieden"
+ },
+ "NW11": {
+  "base": "B1_E2_L3_F11",
+  "hls_bases": [
+   "B1_E2_L3_F11"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E2_L3_F11_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/ein-fahrrad-aus-der-ddr-1/l-38463064/e-38463349",
+  "ms": "https://learngerman.dw.com/de/die-mauer/l-38463064/lm",
+  "extras": "https://learngerman.dw.com/de/die-mauer/l-38463064/le",
+  "title": "Die Mauer"
+ },
+ "NW12": {
+  "base": "B1_E2_L4_F12",
+  "hls_bases": [
+   "B1_E2_L4_F12"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E2_L4_F12_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/produkte-aus-der-ddr/l-38465597/e-38465926",
+  "ms": "https://learngerman.dw.com/de/wiedervereinigung/l-38465597/lm",
+  "extras": "https://learngerman.dw.com/de/wiedervereinigung/l-38465597/le",
+  "title": "Wiedervereinigung"
+ },
+ "NW13": {
+  "base": "B1_E3_L1_F13",
+  "hls_bases": [
+   "B1_E3_L1_F13"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E3_L1_F13_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/alltagsprobleme-1/l-38470438/e-38470430",
+  "ms": "https://learngerman.dw.com/de/alltagsprobleme/l-38470438/lm",
+  "extras": "https://learngerman.dw.com/de/alltagsprobleme/l-38470438/le",
+  "title": "Alltagsprobleme"
+ },
+ "NW14": {
+  "base": "B1_E3_L2_F14",
+  "hls_bases": [
+   "B1_E3_L2_F14"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E3_L2_F14_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/geldprobleme-1/l-38466214/e-38468293",
+  "ms": "https://learngerman.dw.com/de/geldprobleme/l-38466214/lm",
+  "extras": "https://learngerman.dw.com/de/geldprobleme/l-38466214/le",
+  "title": "Geldprobleme"
+ },
+ "NW15": {
+  "base": "B1_E3_L3_F15",
+  "hls_bases": [
+   "B1_E3_L3_F15"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E3_L3_F15_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/das-treffen-1/l-38466970/e-38467257",
+  "ms": "https://learngerman.dw.com/de/tipps-und-ratschl%C3%A4ge/l-38466970/lm",
+  "extras": "https://learngerman.dw.com/de/tipps-und-ratschl%C3%A4ge/l-38466970/le",
+  "title": "Tipps und Ratschläge"
+ },
+ "NW16": {
+  "base": "B1_E3_L4_F16",
+  "hls_bases": [
+   "B1_E3_L4_F16"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E3_L4_F16_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/probleme-1/l-38467525/e-38468460",
+  "ms": "https://learngerman.dw.com/de/alle-haben-probleme/l-38467525/lm",
+  "extras": "https://learngerman.dw.com/de/alle-haben-probleme/l-38467525/le",
+  "title": "Alle haben Probleme"
+ },
+ "NW17": {
+  "base": "B1_E4_L1_F17",
+  "hls_bases": [
+   "B1_E4_L1_F17"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E4_L1_F17_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/das-haben-sie-geschrieben/l-38467171/e-38467449",
+  "ms": "https://learngerman.dw.com/de/jobsuche/l-38467171/lm",
+  "extras": "https://learngerman.dw.com/de/jobsuche/l-38467171/le",
+  "title": "Jobsuche"
+ },
+ "NW18": {
+  "base": "B1_E4_L2_F18",
+  "hls_bases": [
+   "B1_E4_L2_F18"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E4_L2_F18_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/ich-kann-mich-gar-nicht-entscheiden/l-38467719/e-38505464",
+  "ms": "https://learngerman.dw.com/de/stellenanzeigen/l-38467719/lm",
+  "extras": "https://learngerman.dw.com/de/stellenanzeigen/l-38467719/le",
+  "title": "Stellenanzeigen"
+ },
+ "NW19": {
+  "base": "B1_E4_L3_F19",
+  "hls_bases": [
+   "B1_E4_L3_F19"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E4_L3_F19_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/danke-pepe/l-38467622/e-38467710",
+  "ms": "https://learngerman.dw.com/de/bewerbungen/l-38467622/lm",
+  "extras": "https://learngerman.dw.com/de/bewerbungen/l-38467622/le",
+  "title": "Bewerbungen"
+ },
+ "NW20": {
+  "base": "B1_E4_L4_F20",
+  "hls_bases": [
+   "B1_E4_L4_F20"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E4_L4_F20_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/selmas-praktikumsplatz-1/l-38469854/e-38469899",
+  "ms": "https://learngerman.dw.com/de/der-erste-eindruck/l-38469854/lm",
+  "extras": "https://learngerman.dw.com/de/der-erste-eindruck/l-38469854/le",
+  "title": "Der erste Eindruck"
+ },
+ "NW21": {
+  "base": "B1_E5_L1_F21",
+  "hls_bases": [
+   "B1_E5_L1_F21"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E5_L1_F21_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/m%C3%A4nner-und-frauen/l-38470217/e-38470872",
+  "ms": "https://learngerman.dw.com/de/typisch/l-38470217/lm",
+  "extras": "https://learngerman.dw.com/de/typisch/l-38470217/le",
+  "title": "Typisch?"
+ },
+ "NW22": {
+  "base": "B1_E5_L2_F22",
+  "hls_bases": [
+   "B1_E5_L2_F22"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E5_L2_F22_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/jacques-ist-so-romantisch/l-38470706/e-38470810",
+  "ms": "https://learngerman.dw.com/de/anders/l-38470706/lm",
+  "extras": "https://learngerman.dw.com/de/anders/l-38470706/le",
+  "title": "Anders!"
+ },
+ "NW23": {
+  "base": "B1_E5_L3_F23",
+  "hls_bases": [
+   "B1_E5_L3_F23"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E5_L3_F23_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/das-foto-der-bauarbeiterin-1/l-38472135/e-38505978",
+  "ms": "https://learngerman.dw.com/de/jobs-und-gender/l-38472135/lm",
+  "extras": "https://learngerman.dw.com/de/jobs-und-gender/l-38472135/le",
+  "title": "Jobs und Gender"
+ },
+ "NW24": {
+  "base": "B1_E5_L4_F24",
+  "hls_bases": [
+   "B1_E5_L4_F24"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E5_L4_F24_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/mit-letzter-kraft-1/l-38481220/e-38481352",
+  "ms": "https://learngerman.dw.com/de/rollenverteilung/l-38481220/lm",
+  "extras": "https://learngerman.dw.com/de/rollenverteilung/l-38481220/le",
+  "title": "Rollenverteilung"
+ },
+ "NW25": {
+  "base": "B1_E6_L1_F25",
+  "hls_bases": [
+   "B1_E6_L1_F25"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E6_L1_F25_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/jacques-auf-der-suche-1/l-38481290/e-38481343",
+  "ms": "https://learngerman.dw.com/de/partnersuche/l-38481290/lm",
+  "extras": "https://learngerman.dw.com/de/partnersuche/l-38481290/le",
+  "title": "Partnersuche"
+ },
+ "NW26": {
+  "base": "B1_E6_L2_F26",
+  "hls_bases": [
+   "B1_E6_L2_F26"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E6_L2_F26_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/unser-putzplan-1/l-38481801/e-38482135",
+  "ms": "https://learngerman.dw.com/de/partnerschaft/l-38481801/lm",
+  "extras": "https://learngerman.dw.com/de/partnerschaft/l-38481801/le",
+  "title": "Partnerschaft"
+ },
+ "NW27": {
+  "base": "B1_E6_L3_F27",
+  "hls_bases": [
+   "B1_E6_L3_F27"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E6_L3_F27_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/selma-antwortet-nicht-1/l-38482861/e-38482842",
+  "ms": "https://learngerman.dw.com/de/m%C3%A4nner-und-frauen/l-38482861/lm",
+  "extras": "https://learngerman.dw.com/de/m%C3%A4nner-und-frauen/l-38482861/le",
+  "title": "Männer und Frauen"
+ },
+ "NW28": {
+  "base": "B1_E6_L4_F28",
+  "hls_bases": [
+   "B1_E6_L4_F28"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E6_L4_F28_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/nico-und-selma-1/l-38482841/e-38483060",
+  "ms": "https://learngerman.dw.com/de/beziehungsprobleme/l-38482841/lm",
+  "extras": "https://learngerman.dw.com/de/beziehungsprobleme/l-38482841/le",
+  "title": "Beziehungsprobleme"
+ },
+ "NW29": {
+  "base": "B1_E7_L1_F29",
+  "hls_bases": [
+   "B1_E7_L1_F29"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E7_L1_F29_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/sch%C3%B6n-dich-zu-sehen/l-38482450/e-38485379",
+  "ms": "https://learngerman.dw.com/de/mein-arbeitsplatz/l-38482450/lm",
+  "extras": "https://learngerman.dw.com/de/mein-arbeitsplatz/l-38482450/le",
+  "title": "Mein Arbeitsplatz"
+ },
+ "NW30": {
+  "base": "B1_E7_L2_F30",
+  "hls_bases": [
+   "B1_E7_L2_F30"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E7_L2_F30_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/die-gehaltsabrechnung-1/l-38483260/e-38483713",
+  "ms": "https://learngerman.dw.com/de/mein-gehalt/l-38483260/lm",
+  "extras": "https://learngerman.dw.com/de/mein-gehalt/l-38483260/le",
+  "title": "Mein Gehalt?"
+ },
+ "NW31": {
+  "base": "B1_E7_L3_F31",
+  "hls_bases": [
+   "B1_E7_L3_F31"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E7_L3_F31_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/ibrahim-ist-wieder-da/l-38483514/e-38483634",
+  "ms": "https://learngerman.dw.com/de/112/l-38483514/lm",
+  "extras": "https://learngerman.dw.com/de/112/l-38483514/le",
+  "title": "112"
+ },
+ "NW32": {
+  "base": "B1_E7_L4_F32",
+  "hls_bases": [
+   "B1_E7_L4_F32"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E7_L4_F32_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/nachrichten-von-der-versicherung/l-38484195/e-38485032",
+  "ms": "https://learngerman.dw.com/de/gut-versichert/l-38484195/lm",
+  "extras": "https://learngerman.dw.com/de/gut-versichert/l-38484195/le",
+  "title": "Gut versichert"
+ },
+ "NW33": {
+  "base": "B1_E8_L1_F33",
+  "hls_bases": [
+   "B1_E8_L1_F33"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E8_L1_F33_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/als-ich-in-der-schule-war/l-38483735/e-38486264",
+  "ms": "https://learngerman.dw.com/de/schule/l-38483735/lm",
+  "extras": "https://learngerman.dw.com/de/schule/l-38483735/le",
+  "title": "Schule"
+ },
+ "NW34": {
+  "base": "B1_E8_L2_F34",
+  "hls_bases": [
+   "B1_E8_L2_F34"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E8_L2_F34_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/nicos-ausbildungsweg-1/l-38485158/e-38485707",
+  "ms": "https://learngerman.dw.com/de/schulalltag/l-38485158/lm",
+  "extras": "https://learngerman.dw.com/de/schulalltag/l-38485158/le",
+  "title": "Schulalltag"
+ },
+ "NW35": {
+  "base": "B1_E8_L3_F35",
+  "hls_bases": [
+   "B1_E8_L3_F35"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E8_L3_F35_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/lisa-ist-gestresst-1/l-38484213/e-38485658",
+  "ms": "https://learngerman.dw.com/de/lernen/l-38484213/lm",
+  "extras": "https://learngerman.dw.com/de/lernen/l-38484213/le",
+  "title": "Lernen"
+ },
+ "NW36": {
+  "base": "B1_E8_L4_F36",
+  "hls_bases": [
+   "B1_E8_L4_F36"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E8_L4_F36_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/die-bauarbeiterin/l-38485719/e-38485850",
+  "ms": "https://learngerman.dw.com/de/berufe-an-der-schule/l-38485719/lm",
+  "extras": "https://learngerman.dw.com/de/berufe-an-der-schule/l-38485719/le",
+  "title": "Berufe an der Schule"
+ },
+ "NW37": {
+  "base": "B1_E9_L1_F37",
+  "hls_bases": [
+   "B1_E9_L1_F37"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E9_L1_F37_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/nicos-berufswahl-1/l-38485694/e-38485937",
+  "ms": "https://learngerman.dw.com/de/die-berufswahl/l-38485694/lm",
+  "extras": "https://learngerman.dw.com/de/die-berufswahl/l-38485694/le",
+  "title": "Die Berufswahl"
+ },
+ "NW38": {
+  "base": "B1_E9_L2_F38",
+  "hls_bases": [
+   "B1_E9_L2_F38"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E9_L2_F38_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/gute-nachrichten/l-38491718/e-38492365",
+  "ms": "https://learngerman.dw.com/de/weiterbildung/l-38491718/lm",
+  "extras": "https://learngerman.dw.com/de/weiterbildung/l-38491718/le",
+  "title": "Weiterbildung"
+ },
+ "NW39": {
+  "base": "B1_E9_L3_F39",
+  "hls_bases": [
+   "B1_E9_L3_F39"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E9_L3_F39_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/selmas-praktikum-1/l-38487433/e-38489669",
+  "ms": "https://learngerman.dw.com/de/praktikum/l-38487433/lm",
+  "extras": "https://learngerman.dw.com/de/praktikum/l-38487433/le",
+  "title": "Praktikum"
+ },
+ "NW40": {
+  "base": "B1_E9_L4_F40",
+  "hls_bases": [
+   "B1_E9_L4_F40"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E9_L4_F40_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/sebastian-hat-gute-neuigkeiten-1/l-38487338/e-38489801",
+  "ms": "https://learngerman.dw.com/de/studium-und-beruf/l-38487338/lm",
+  "extras": "https://learngerman.dw.com/de/studium-und-beruf/l-38487338/le",
+  "title": "Studium und Beruf"
+ },
+ "NW41": {
+  "base": "B1_E10_L1_F41",
+  "hls_bases": [
+   "B1_E10_L1_F41"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E10_L1_F41_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/im-fahrradladen/l-38490530/e-38490792",
+  "ms": "https://learngerman.dw.com/de/wetter-und-klima/l-38490530/lm",
+  "extras": "https://learngerman.dw.com/de/wetter-und-klima/l-38490530/le",
+  "title": "Wetter und Klima"
+ },
+ "NW42": {
+  "base": "B1_E10_L2_F42",
+  "hls_bases": [
+   "B1_E10_L2_F42"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E10_L2_F42_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/der-urlaub-war-anstrengend/l-38487801/e-38490349",
+  "ms": "https://learngerman.dw.com/de/wieder-so-ein-wetter/l-38487801/lm",
+  "extras": "https://learngerman.dw.com/de/wieder-so-ein-wetter/l-38487801/le",
+  "title": "Wieder so ein Wetter"
+ },
+ "NW43": {
+  "base": "B1_E10_L3_F43",
+  "hls_bases": [
+   "B1_E10_L3_F43"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E10_L3_F43_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/was-gibts-neues/l-38489408/e-38489882",
+  "ms": "https://learngerman.dw.com/de/wegen-des-wetters/l-38489408/lm",
+  "extras": "https://learngerman.dw.com/de/wegen-des-wetters/l-38489408/le",
+  "title": "Wegen des Wetters"
+ },
+ "NW44": {
+  "base": "B1_E10_L4_F44",
+  "hls_bases": [
+   "B1_E10_L4_F44"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E10_L4_F44_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/schlecht-f%C3%BCr-die-umwelt/l-38496147/e-38497475",
+  "ms": "https://learngerman.dw.com/de/es-wird-w%C3%A4rmer/l-38496147/lm",
+  "extras": "https://learngerman.dw.com/de/es-wird-w%C3%A4rmer/l-38496147/le",
+  "title": "Es wird wärmer"
+ },
+ "NW45": {
+  "base": "B1_E11_L1_F45",
+  "hls_bases": [
+   "B1_E11_L1_F45"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E11_L1_F45_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/umweltschutz-1/l-38507260/e-38507510",
+  "ms": "https://learngerman.dw.com/de/mensch-und-umwelt/l-38507260/lm",
+  "extras": "https://learngerman.dw.com/de/mensch-und-umwelt/l-38507260/le",
+  "title": "Mensch und Umwelt"
+ },
+ "NW46": {
+  "base": "B1_E11_L2_F46",
+  "hls_bases": [
+   "B1_E11_L2_F46"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E11_L2_F46_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/umweltschutz-ist-kein-zuckerschlecken-1/l-38506132/e-38506169",
+  "ms": "https://learngerman.dw.com/de/umweltbelastungen/l-38506132/lm",
+  "extras": "https://learngerman.dw.com/de/umweltbelastungen/l-38506132/le",
+  "title": "Umweltbelastungen"
+ },
+ "NW47": {
+  "base": "B1_E11_L3_F47",
+  "hls_bases": [
+   "B1_E11_L3_F47"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E11_L3_F47_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/lisa-und-selma-1/l-38506134/e-38507808",
+  "ms": "https://learngerman.dw.com/de/umweltschutz/l-38506134/lm",
+  "extras": "https://learngerman.dw.com/de/umweltschutz/l-38506134/le",
+  "title": "Umweltschutz"
+ },
+ "NW48": {
+  "base": "B1_E11_L4_F48",
+  "hls_bases": [
+   "B1_E11_L4_F48"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E11_L4_F48_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/yaras-flohmarkt-1/l-38513010/e-38513217",
+  "ms": "https://learngerman.dw.com/de/wertstoffe/l-38513010/lm",
+  "extras": "https://learngerman.dw.com/de/wertstoffe/l-38513010/le",
+  "title": "Wertstoffe"
+ },
+ "NW49": {
+  "base": "B1_E12_L1_F49",
+  "hls_bases": [
+   "B1_E12_L1_F49"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E12_L1_F49_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/werbung-f%C3%BCr-yaras-fahrradladen-1/l-38511153/e-38512953",
+  "ms": "https://learngerman.dw.com/de/in-der-zeitung-steht/l-38511153/lm",
+  "extras": "https://learngerman.dw.com/de/in-der-zeitung-steht/l-38511153/le",
+  "title": "In der Zeitung steht"
+ },
+ "NW50": {
+  "base": "B1_E12_L2_F50",
+  "hls_bases": [
+   "B1_E12_L2_F50"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E12_L2_F50_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/yara-und-der-redakteur/l-38508289/e-38508970",
+  "ms": "https://learngerman.dw.com/de/in-der-redaktion/l-38508289/lm",
+  "extras": "https://learngerman.dw.com/de/in-der-redaktion/l-38508289/le",
+  "title": "In der Redaktion"
+ },
+ "NW51": {
+  "base": "B1_E12_L3_F51",
+  "hls_bases": [
+   "B1_E12_L3_F51"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E12_L3_F51_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/pepes-neues-projekt/l-38509295/e-38512930",
+  "ms": "https://learngerman.dw.com/de/analog-oder-digital/l-38509295/lm",
+  "extras": "https://learngerman.dw.com/de/analog-oder-digital/l-38509295/le",
+  "title": "Analog oder digital?"
+ },
+ "NW52": {
+  "base": "B1_E12_L4_F52",
+  "hls_bases": [
+   "B1_E12_L4_F52"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E12_L4_F52_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/der-reporter-und-sein-freund/l-38508270/e-38508693",
+  "ms": "https://learngerman.dw.com/de/kontaktanzeigen/l-38508270/lm",
+  "extras": "https://learngerman.dw.com/de/kontaktanzeigen/l-38508270/le",
+  "title": "Kontaktanzeigen"
+ },
+ "NW53": {
+  "base": "B1_E13_L1_F53",
+  "hls_bases": [
+   "B1_E13_L1_F53"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E13_L1_F53_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/ein-notfall/l-38591182/e-38591333",
+  "ms": "https://learngerman.dw.com/de/peinlich/l-38591182/lm",
+  "extras": "https://learngerman.dw.com/de/peinlich/l-38591182/le",
+  "title": "Peinlich?!"
+ },
+ "NW54": {
+  "base": "B1_E13_L2_F54",
+  "hls_bases": [
+   "B1_E13_L2_F54"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E13_L2_F54_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/tote-oma/l-38585076/e-38585221",
+  "ms": "https://learngerman.dw.com/de/richtiges-benehmen/l-38585076/lm",
+  "extras": "https://learngerman.dw.com/de/richtiges-benehmen/l-38585076/le",
+  "title": "Richtiges Benehmen"
+ },
+ "NW55": {
+  "base": "B1_E13_L3_F55",
+  "hls_bases": [
+   "B1_E13_L3_F55"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E13_L3_F55_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/abendessen-mit-den-al-paschas/l-38582805/e-38584644",
+  "ms": "https://learngerman.dw.com/de/benimmregeln/l-38582805/lm",
+  "extras": "https://learngerman.dw.com/de/benimmregeln/l-38582805/le",
+  "title": "Benimmregeln"
+ },
+ "NW56": {
+  "base": "B1_E13_L4_F56",
+  "hls_bases": [
+   "B1_E13_L4_F56"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E13_L4_F56_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/die-einladung-1/l-38585683/e-38587120",
+  "ms": "https://learngerman.dw.com/de/was-tun-wenn/l-38585683/lm",
+  "extras": "https://learngerman.dw.com/de/was-tun-wenn/l-38585683/le",
+  "title": "Was tun, wenn …?"
+ },
+ "NW57": {
+  "base": "B1_E14_L1_F57",
+  "hls_bases": [
+   "B1_E14_L1_F57"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E14_L1_F57_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/du-willst-wohl-heute-abend-feiern/l-38517253/e-38517752",
+  "ms": "https://learngerman.dw.com/de/endlich-erwachsen/l-38517253/lm",
+  "extras": "https://learngerman.dw.com/de/endlich-erwachsen/l-38517253/le",
+  "title": "Endlich erwachsen"
+ },
+ "NW58": {
+  "base": "B1_E14_L2_F58",
+  "hls_bases": [
+   "B1_E14_L2_F58"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E14_L2_F58_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/was-ist-mit-selma-los/l-38507284/e-38507502",
+  "ms": "https://learngerman.dw.com/de/was-eltern-erwarten/l-38507284/lm",
+  "extras": "https://learngerman.dw.com/de/was-eltern-erwarten/l-38507284/le",
+  "title": "Was Eltern erwarten"
+ },
+ "NW59": {
+  "base": "B1_E14_L3_F59",
+  "hls_bases": [
+   "B1_E14_L3_F59"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E14_L3_F59_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/die-wahrheit/l-38515178/e-38515741",
+  "ms": "https://learngerman.dw.com/de/lebenswege/l-38515178/lm",
+  "extras": "https://learngerman.dw.com/de/lebenswege/l-38515178/le",
+  "title": "Lebenswege"
+ },
+ "NW60": {
+  "base": "B1_E14_L4_F60",
+  "hls_bases": [
+   "B1_E14_L4_F60"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E14_L4_F60_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/der-streit/l-38515343/e-38515678",
+  "ms": "https://learngerman.dw.com/de/noch-mal-anfangen/l-38515343/lm",
+  "extras": "https://learngerman.dw.com/de/noch-mal-anfangen/l-38515343/le",
+  "title": "Noch mal anfangen"
+ },
+ "NW61": {
+  "base": "B1_E15_L1_F61",
+  "hls_bases": [
+   "B1_E15_L1_F61"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E15_L1_F61_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/deutsche-spezialit%C3%A4ten-f%C3%BCr-das-marek/l-38565710/e-38566305",
+  "ms": "https://learngerman.dw.com/de/bund-und-l%C3%A4nder/l-38565710/lm",
+  "extras": "https://learngerman.dw.com/de/bund-und-l%C3%A4nder/l-38565710/le",
+  "title": "Bund und Länder"
+ },
+ "NW62": {
+  "base": "B1_E15_L2_F62",
+  "hls_bases": [
+   "B1_E15_L2_F62"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E15_L2_F62_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/yara-und-ihr-vermieter/l-38573517/e-38573601",
+  "ms": "https://learngerman.dw.com/de/die-eu/l-38573517/lm",
+  "extras": "https://learngerman.dw.com/de/die-eu/l-38573517/le",
+  "title": "Die EU"
+ },
+ "NW63": {
+  "base": "B1_E15_L3_F63",
+  "hls_bases": [
+   "B1_E15_L3_F63"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E15_L3_F63_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/pepe-hilft/l-38574938/e-38575222",
+  "ms": "https://learngerman.dw.com/de/gerechtigkeit/l-38574938/lm",
+  "extras": "https://learngerman.dw.com/de/gerechtigkeit/l-38574938/le",
+  "title": "Gerechtigkeit?"
+ },
+ "NW64": {
+  "base": "B1_E15_L4_F64",
+  "hls_bases": [
+   "B1_E15_L4_F64"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E15_L4_F64_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/vorbereitungen/l-38573876/e-38573900",
+  "ms": "https://learngerman.dw.com/de/wir-haben-die-wahl/l-38573876/lm",
+  "extras": "https://learngerman.dw.com/de/wir-haben-die-wahl/l-38573876/le",
+  "title": "Wir haben die Wahl"
+ },
+ "NW65": {
+  "base": "B1_E16_L1_F65",
+  "hls_bases": [
+   "B1_E16_L1_F65"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E16_L1_F65_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/beim-boxen-1/l-38594392/e-38595001",
+  "ms": "https://learngerman.dw.com/de/das-ruhrgebiet/l-38594392/lm",
+  "extras": "https://learngerman.dw.com/de/das-ruhrgebiet/l-38594392/le",
+  "title": "Das Ruhrgebiet"
+ },
+ "NW66": {
+  "base": "B1_E16_L2_F66",
+  "hls_bases": [
+   "B1_E16_L2_F66"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E16_L2_F66_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/verst%C3%A4ndnis-f%C3%BCr-selma-1/l-38594827/e-38594903",
+  "ms": "https://learngerman.dw.com/de/industrie/l-38594827/lm",
+  "extras": "https://learngerman.dw.com/de/industrie/l-38594827/le",
+  "title": "Industrie"
+ },
+ "NW67": {
+  "base": "B1_E16_L3_F67",
+  "hls_bases": [
+   "B1_E16_L3_F67"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E16_L3_F67_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/vor-inges-wohnung-1/l-38594866/e-38595524",
+  "ms": "https://learngerman.dw.com/de/strukturwandel/l-38594866/lm",
+  "extras": "https://learngerman.dw.com/de/strukturwandel/l-38594866/le",
+  "title": "Strukturwandel"
+ },
+ "NW68": {
+  "base": "B1_E16_L4_F68",
+  "hls_bases": [
+   "B1_E16_L4_F68"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E16_L4_F68_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/die-veranstaltung-1/l-38594790/e-38595538",
+  "ms": "https://learngerman.dw.com/de/kultur/l-38594790/lm",
+  "extras": "https://learngerman.dw.com/de/kultur/l-38594790/le",
+  "title": "Kultur"
+ },
+ "NW69": {
+  "base": "B1_E17_L1_F69",
+  "hls_bases": [
+   "B1_E17_L1_F69"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E17_L1_F69_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/beziehungschaos-1/l-38585038/e-38585519",
+  "ms": "https://learngerman.dw.com/de/nach-deutschland/l-38585038/lm",
+  "extras": "https://learngerman.dw.com/de/nach-deutschland/l-38585038/le",
+  "title": "Nach Deutschland"
+ },
+ "NW70": {
+  "base": "B1_E17_L2_F70",
+  "hls_bases": [
+   "B1_E17_L2_F70"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E17_L2_F70_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/auf-nicos-weg-1/l-38586979/e-38591056",
+  "ms": "https://learngerman.dw.com/de/migrationsgr%C3%BCnde/l-38586979/lm",
+  "extras": "https://learngerman.dw.com/de/migrationsgr%C3%BCnde/l-38586979/le",
+  "title": "Migrationsgründe"
+ },
+ "NW71": {
+  "base": "B1_E17_L3_F71",
+  "hls_bases": [
+   "B1_E17_L3_F71"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E17_L3_F71_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/ich-plane-eine-zukunft-hier/l-38585901/e-38594446",
+  "ms": "https://learngerman.dw.com/de/hin-und-zur%C3%BCck/l-38585901/lm",
+  "extras": "https://learngerman.dw.com/de/hin-und-zur%C3%BCck/l-38585901/le",
+  "title": "Hin und zurück?"
+ },
+ "NW72": {
+  "base": "B1_E17_L4_F72",
+  "hls_bases": [
+   "B1_E17_L4_F72"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E17_L4_F72_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/es-muss-eine-l%C3%B6sung-geben-1/l-38591272/e-38591354",
+  "ms": "https://learngerman.dw.com/de/existenzgr%C3%BCndung/l-38591272/lm",
+  "extras": "https://learngerman.dw.com/de/existenzgr%C3%BCndung/l-38591272/le",
+  "title": "Existenzgründung"
+ },
+ "NW73": {
+  "base": "B1_E18_L1_F73",
+  "hls_bases": [
+   "B1_E18_L1_F73"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E18_L1_F73_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/im-unterricht-1/l-38575949/e-38576307",
+  "ms": "https://learngerman.dw.com/de/neue-heimat/l-38575949/lm",
+  "extras": "https://learngerman.dw.com/de/neue-heimat/l-38575949/le",
+  "title": "Neue Heimat"
+ },
+ "NW74": {
+  "base": "B1_E18_L2_F74",
+  "hls_bases": [
+   "B1_E18_L2_F74"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E18_L2_F74_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/kochen-mit-max-und-tarek-1/l-38575937/e-38576006",
+  "ms": "https://learngerman.dw.com/de/so-gehts/l-38575937/lm",
+  "extras": "https://learngerman.dw.com/de/so-gehts/l-38575937/le",
+  "title": "So geht’s!"
+ },
+ "NW75": {
+  "base": "B1_E18_L3_F75",
+  "hls_bases": [
+   "B1_E18_L3_F75"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E18_L3_F75_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/selmas-preis-1/l-38574989/e-38576518",
+  "ms": "https://learngerman.dw.com/de/zukunftspl%C3%A4ne/l-38574989/lm",
+  "extras": "https://learngerman.dw.com/de/zukunftspl%C3%A4ne/l-38574989/le",
+  "title": "Zukunftspläne"
+ },
+ "NW76": {
+  "base": "B1_E18_L4_F76",
+  "hls_bases": [
+   "B1_E18_L4_F76"
+  ],
+  "mp4": "https://tvdownloaddw-a.akamaihd.net/Events/mp4/nicosweg/B1_E18_L4_F76_sd.mp4",
+  "ex": "https://learngerman.dw.com/de/der-antrag-1/l-38575043/e-38575044",
+  "ms": "https://learngerman.dw.com/de/w%C3%BCnsche-und-tr%C3%A4ume/l-38575043/lm",
+  "extras": "https://learngerman.dw.com/de/w%C3%BCnsche-und-tr%C3%A4ume/l-38575043/le",
+  "title": "Wünsche und Träume"
+ }
+}

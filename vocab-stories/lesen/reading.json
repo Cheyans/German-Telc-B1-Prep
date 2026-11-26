@@ -1,0 +1,852 @@
+[
+ {
+  "id": "RDV1",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Vorbereitung",
+  "part": "Lesen Teil 1",
+  "what": "Tipps und Übungen",
+  "do": "Mach die Übungen von „Die Aufgaben kennenlernen“ bis „Teil 1: Teste dich!“. DW zeigt dir die Lösungen.",
+  "url": "https://learngerman.dw.com/de/die-aufgaben-kennenlernen-1/l-73038072/e-73038432",
+  "go": "Übung bei DW öffnen",
+  "min": 15
+ },
+ {
+  "id": "RDV2",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Vorbereitung",
+  "part": "Lesen Teil 2",
+  "what": "Tipps und Übungen",
+  "do": "Mach die Übungen von „Teil 2: Arbeitsschritte in der Prüfung“ bis „Teil 2: Teste dich!“. DW zeigt dir die Lösungen.",
+  "url": "https://learngerman.dw.com/de/teil-2-arbeitsschritte-in-der-pr%C3%BCfung/l-73038072/e-73039679",
+  "go": "Übung bei DW öffnen",
+  "min": 15
+ },
+ {
+  "id": "RDV3",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Vorbereitung",
+  "part": "Lesen Teil 3",
+  "what": "Tipps und Übungen",
+  "do": "Mach die Übungen von „Teil 3: Arbeitsschritte in der Prüfung“ bis „Teil 3: Teste dich!“. DW zeigt dir die Lösungen.",
+  "url": "https://learngerman.dw.com/de/teil-3-arbeitsschritte-in-der-pr%C3%BCfung/l-73038072/e-73090180",
+  "go": "Übung bei DW öffnen",
+  "min": 15
+ },
+ {
+  "id": "RDV4",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Vorbereitung",
+  "part": "Sprachbausteine Teil 1",
+  "what": "Tipps und Übungen",
+  "do": "Mach die Übungen von „Briefe: Grammatikstrukturen“ bis „Teil 1: Teste dich!“. DW zeigt dir die Lösungen.",
+  "url": "https://learngerman.dw.com/de/briefe-grammatikstrukturen/l-73102270/e-73105917",
+  "go": "Übung bei DW öffnen",
+  "min": 15
+ },
+ {
+  "id": "RDV5",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Vorbereitung",
+  "part": "Sprachbausteine Teil 2",
+  "what": "Tipps und Übungen",
+  "do": "Mach die Übungen von „Teil 2: Arbeitsschritte in der Prüfung“ bis „Teil 2: Teste dich!“. DW zeigt dir die Lösungen.",
+  "url": "https://learngerman.dw.com/de/teil-2-arbeitsschritte-in-der-pr%C3%BCfung/l-73102270/e-73107431",
+  "go": "Übung bei DW öffnen",
+  "min": 15
+ },
+ {
+  "id": "ROE1",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz",
+  "part": "Lesen Aufgabe 1",
+  "what": "10 Überschriften, 5 Texte",
+  "task": "Lesen Sie die 10 Überschriften und die 5 Texte. Welche Überschrift passt zu welchem Text?",
+  "n": 5,
+  "items": "1 bis 5",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 Modellsatz HP.pdf",
+   "pages": "2 und 3",
+   "key": "19"
+  },
+  "min": 15
+ },
+ {
+  "id": "ROE2",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz",
+  "part": "Lesen Aufgabe 2",
+  "what": "ein Zeitungsartikel, 5 Aufgaben",
+  "task": "Lesen Sie den Zeitungsartikel und lösen Sie die fünf Aufgaben 6 bis 10.",
+  "n": 5,
+  "items": "6 bis 10",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 Modellsatz HP.pdf",
+   "pages": "4 und 5",
+   "key": "19"
+  },
+  "min": 20
+ },
+ {
+  "id": "ROE3",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz",
+  "part": "Lesen Aufgabe 3",
+  "what": "10 Situationen, 12 Anzeigen",
+  "task": "Lesen Sie die Situationen 11 bis 20 und die 12 Anzeigen A bis M. Welche Anzeige passt zu welcher Situation?",
+  "n": 10,
+  "items": "11 bis 20",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 Modellsatz HP.pdf",
+   "pages": "6 bis 8",
+   "key": "19"
+  },
+  "min": 15
+ },
+ {
+  "id": "ROE4",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz",
+  "part": "Sprachbausteine Aufgabe 1",
+  "what": "ein Brief mit 10 Lücken",
+  "task": "Lesen Sie den Text und kreuzen Sie für jede Lücke 21 bis 30 das richtige Wort an (A, B oder C).",
+  "n": 10,
+  "items": "21 bis 30",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 Modellsatz HP.pdf",
+   "pages": "9",
+   "key": "19"
+  },
+  "min": 10
+ },
+ {
+  "id": "ROE5",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz",
+  "part": "Sprachbausteine Aufgabe 2",
+  "what": "ein Inserat und ein Brief, eine Wortliste",
+  "task": "Lesen Sie das Inserat und den Brief. Suchen Sie für jede Lücke 31 bis 40 das passende Wort aus der Wortliste.",
+  "n": 10,
+  "items": "31 bis 40",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 Modellsatz HP.pdf",
+   "pages": "10",
+   "key": "20"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG1E1",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Erwachsene)",
+  "part": "Lesen Teil 1",
+  "what": "ein Text, 6 Aussagen",
+  "task": "Lesen Sie den Text und die Aufgaben 1 bis 6. Sind die Aussagen richtig oder falsch?",
+  "n": 6,
+  "items": "1 bis 6",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+   "pages": "8 und 9",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG1E2",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Erwachsene)",
+  "part": "Lesen Teil 2",
+  "what": "zwei Zeitungstexte, 6 Aufgaben",
+  "task": "Lesen Sie die zwei Texte aus der Presse und die Aufgaben 7 bis 12. Welche Lösung (a, b oder c) passt?",
+  "n": 6,
+  "items": "7 bis 12",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+   "pages": "10 und 11",
+   "key": "31"
+  },
+  "min": 20
+ },
+ {
+  "id": "RG1E3",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Erwachsene)",
+  "part": "Lesen Teil 3",
+  "what": "7 Situationen, 10 Anzeigen",
+  "task": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige: Dann ist die Lösung 0.",
+  "n": 7,
+  "items": "13 bis 19",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+   "pages": "12 und 13",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG1E4",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Erwachsene)",
+  "part": "Lesen Teil 4",
+  "what": "7 Meinungen",
+  "task": "Lesen Sie die Texte 20 bis 26. Ist die Person dafür oder dagegen?",
+  "n": 7,
+  "items": "20 bis 26",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+   "pages": "14",
+   "key": "31"
+  },
+  "min": 15
+ },
+ {
+  "id": "RG1E5",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Erwachsene)",
+  "part": "Lesen Teil 5",
+  "what": "Regeln oder Hinweise, 4 Aufgaben",
+  "task": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Welche Lösung (a, b oder c) passt?",
+  "n": 4,
+  "items": "27 bis 30",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf",
+   "pages": "15",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RTS1",
+  "src": "telc",
+  "set": "telc Deutsch B1 Schule · Übungstest 1",
+  "part": "Leseverstehen Teil 1",
+  "what": "5 Texte, 10 Überschriften",
+  "task": "Lesen Sie die Überschriften a bis j und die Texte 1 bis 5. Welche Überschrift passt zu welchem Text? Fünf Überschriften bleiben übrig.",
+  "n": 5,
+  "items": "1 bis 5",
+  "page": "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b1-schule/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1_schule.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1-schule_uebungstest_1.pdf",
+   "pages": "8 und 9",
+   "key": "42"
+  },
+  "min": 15
+ },
+ {
+  "id": "RTS2",
+  "src": "telc",
+  "set": "telc Deutsch B1 Schule · Übungstest 1",
+  "part": "Leseverstehen Teil 2",
+  "what": "ein Zeitungsartikel, 5 Aufgaben",
+  "task": "Lesen Sie den Text und die Aufgaben 6 bis 10. Welche Lösung (a, b oder c) ist jeweils richtig?",
+  "n": 5,
+  "items": "6 bis 10",
+  "page": "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b1-schule/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1_schule.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1-schule_uebungstest_1.pdf",
+   "pages": "10 und 11",
+   "key": "42"
+  },
+  "min": 20
+ },
+ {
+  "id": "RTS3",
+  "src": "telc",
+  "set": "telc Deutsch B1 Schule · Übungstest 1",
+  "part": "Leseverstehen Teil 3",
+  "what": "10 Situationen, 12 Anzeigen",
+  "task": "Lesen Sie die Situationen 11 bis 20 und die Anzeigen a bis l. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige: Dann ist die Lösung x.",
+  "n": 10,
+  "items": "11 bis 20",
+  "page": "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b1-schule/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1_schule.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1-schule_uebungstest_1.pdf",
+   "pages": "12 und 13",
+   "key": "42"
+  },
+  "min": 15
+ },
+ {
+  "id": "RTS4",
+  "src": "telc",
+  "set": "telc Deutsch B1 Schule · Übungstest 1",
+  "part": "Sprachbausteine Teil 1",
+  "what": "ein Brief mit 10 Lücken",
+  "task": "Lesen Sie den Text und schließen Sie die Lücken 21 bis 30. Welche Lösung (a, b oder c) ist jeweils richtig?",
+  "n": 10,
+  "items": "21 bis 30",
+  "page": "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b1-schule/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1_schule.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1-schule_uebungstest_1.pdf",
+   "pages": "14",
+   "key": "42"
+  },
+  "min": 10
+ },
+ {
+  "id": "RTS5",
+  "src": "telc",
+  "set": "telc Deutsch B1 Schule · Übungstest 1",
+  "part": "Sprachbausteine Teil 2",
+  "what": "ein Text mit 10 Lücken, 15 Wörter",
+  "task": "Lesen Sie den Text und schließen Sie die Lücken 31 bis 40. Benutzen Sie die Wörter a bis o. Jedes Wort passt nur einmal.",
+  "n": 10,
+  "items": "31 bis 40",
+  "page": "https://www.telc.net/sprachpruefungen/zertifikatspruefung/deutsch/telc-deutsch-b1-schule/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1_schule.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1-schule_uebungstest_1.pdf",
+   "pages": "15",
+   "key": "42"
+  },
+  "min": 10
+ },
+ {
+  "id": "ROJ1",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz Jugendliche",
+  "part": "Lesen Aufgabe 1",
+  "what": "10 Überschriften, 5 Texte",
+  "task": "Lesen Sie die 10 Überschriften und die 5 Texte. Welche Überschrift passt zu welchem Text?",
+  "n": 5,
+  "items": "1 bis 5",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Jugendliche_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 J Modellsatz HP.pdf",
+   "pages": "2 und 3",
+   "key": "19"
+  },
+  "min": 15
+ },
+ {
+  "id": "ROJ2",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz Jugendliche",
+  "part": "Lesen Aufgabe 2",
+  "what": "ein Zeitungsartikel, 5 Aufgaben",
+  "task": "Lesen Sie den Zeitungsartikel und lösen Sie die fünf Aufgaben 6 bis 10.",
+  "n": 5,
+  "items": "6 bis 10",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Jugendliche_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 J Modellsatz HP.pdf",
+   "pages": "4 und 5",
+   "key": "19"
+  },
+  "min": 20
+ },
+ {
+  "id": "ROJ3",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz Jugendliche",
+  "part": "Lesen Aufgabe 3",
+  "what": "10 Situationen, 12 Anzeigen",
+  "task": "Lesen Sie die Situationen 11 bis 20 und die 12 Anzeigen A bis M. Welche Anzeige passt zu welcher Situation?",
+  "n": 10,
+  "items": "11 bis 20",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Jugendliche_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 J Modellsatz HP.pdf",
+   "pages": "6 bis 8",
+   "key": "19"
+  },
+  "min": 15
+ },
+ {
+  "id": "ROJ4",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz Jugendliche",
+  "part": "Sprachbausteine Aufgabe 1",
+  "what": "ein Brief mit 10 Lücken",
+  "task": "Lesen Sie den Text und kreuzen Sie für jede Lücke 21 bis 30 das richtige Wort an (A, B oder C).",
+  "n": 10,
+  "items": "21 bis 30",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Jugendliche_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 J Modellsatz HP.pdf",
+   "pages": "9",
+   "key": "19"
+  },
+  "min": 10
+ },
+ {
+  "id": "ROJ5",
+  "src": "osd",
+  "set": "ÖSD Zertifikat Deutsch Österreich B1 · Modellsatz Jugendliche",
+  "part": "Sprachbausteine Aufgabe 2",
+  "what": "ein Inserat und ein Brief, eine Wortliste",
+  "task": "Lesen Sie das Inserat und den Brief. Suchen Sie für jede Lücke 31 bis 40 das passende Wort aus der Wortliste.",
+  "n": 10,
+  "items": "31 bis 40",
+  "page": "https://osd.at/downloads/",
+  "get": "https://osd.at/wp-content/uploads/2026/08/ZDOe-B1_Jugendliche_Modellsatz.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "ZDÖ B1 J Modellsatz HP.pdf",
+   "pages": "10",
+   "key": "20"
+  },
+  "min": 10
+ },
+ {
+  "id": "RDT1",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Test",
+  "part": "Lesen Teil 1: kurze Meldungen",
+  "what": "wie in der Prüfung",
+  "do": "Mach die Übung. DW zeigt dir danach die Lösungen.",
+  "url": "https://learngerman.dw.com/de/teil-1-kurze-meldungen-und-werbetexte/l-73046126/e-73046645",
+  "go": "Test bei DW öffnen",
+  "min": 15
+ },
+ {
+  "id": "RDT2",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Test",
+  "part": "Lesen Teil 2: ein Artikel",
+  "what": "wie in der Prüfung",
+  "do": "Mach die Übung. DW zeigt dir danach die Lösungen.",
+  "url": "https://learngerman.dw.com/de/teil-2-ein-artikel-aus-den-medien/l-73046126/e-73046898",
+  "go": "Test bei DW öffnen",
+  "min": 20
+ },
+ {
+  "id": "RDT3",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Test",
+  "part": "Lesen Teil 3: Anzeigen",
+  "what": "wie in der Prüfung",
+  "do": "Mach die Übung. DW zeigt dir danach die Lösungen.",
+  "url": "https://learngerman.dw.com/de/teil-3-anzeigen/l-73046126/e-73047435",
+  "go": "Test bei DW öffnen",
+  "min": 15
+ },
+ {
+  "id": "RDT4",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Test",
+  "part": "Sprachbausteine Teil 1",
+  "what": "wie in der Prüfung",
+  "do": "Mach die Übung. DW zeigt dir danach die Lösungen.",
+  "url": "https://learngerman.dw.com/de/teil-1-l%C3%BCckentext-mit-schwerpunkt-grammatik/l-73101104/e-73101426",
+  "go": "Test bei DW öffnen",
+  "min": 10
+ },
+ {
+  "id": "RDT5",
+  "src": "dw",
+  "set": "DW: Deine Deutschprüfung B1 · Test",
+  "part": "Sprachbausteine Teil 2",
+  "what": "wie in der Prüfung",
+  "do": "Mach die Übung. DW zeigt dir danach die Lösungen.",
+  "url": "https://learngerman.dw.com/de/teil-2-l%C3%BCckentext-mit-schwerpunkt-wortschatz/l-73101104/e-73101575",
+  "go": "Test bei DW öffnen",
+  "min": 10
+ },
+ {
+  "id": "RG2E1",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Erwachsene)",
+  "part": "Lesen Teil 1",
+  "what": "ein Text, 6 Aussagen",
+  "task": "Lesen Sie den Text und die Aufgaben 1 bis 6. Sind die Aussagen richtig oder falsch?",
+  "n": 6,
+  "items": "1 bis 6",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+   "pages": "8 und 9",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG2E2",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Erwachsene)",
+  "part": "Lesen Teil 2",
+  "what": "zwei Zeitungstexte, 6 Aufgaben",
+  "task": "Lesen Sie die zwei Texte aus der Presse und die Aufgaben 7 bis 12. Welche Lösung (a, b oder c) passt?",
+  "n": 6,
+  "items": "7 bis 12",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+   "pages": "10 und 11",
+   "key": "31"
+  },
+  "min": 20
+ },
+ {
+  "id": "RG2E3",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Erwachsene)",
+  "part": "Lesen Teil 3",
+  "what": "7 Situationen, 10 Anzeigen",
+  "task": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige: Dann ist die Lösung 0.",
+  "n": 7,
+  "items": "13 bis 19",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+   "pages": "12 und 13",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG2E4",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Erwachsene)",
+  "part": "Lesen Teil 4",
+  "what": "7 Meinungen",
+  "task": "Lesen Sie die Texte 20 bis 26. Ist die Person dafür oder dagegen?",
+  "n": 7,
+  "items": "20 bis 26",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+   "pages": "14",
+   "key": "31"
+  },
+  "min": 15
+ },
+ {
+  "id": "RG2E5",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Erwachsene)",
+  "part": "Lesen Teil 5",
+  "what": "Regeln oder Hinweise, 4 Aufgaben",
+  "task": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Welche Lösung (a, b oder c) passt?",
+  "n": 4,
+  "items": "27 bis 30",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Erwachsene.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Erwachsene.pdf",
+   "pages": "15",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RTB1",
+  "src": "telc",
+  "set": "telc Deutsch B1 · Übungstest 1",
+  "part": "Leseverstehen Teil 1",
+  "what": "5 Texte, 10 Überschriften",
+  "task": "Lesen Sie die Überschriften a bis j und die Texte 1 bis 5. Welche Überschrift passt zu welchem Text? Fünf Überschriften bleiben übrig.",
+  "n": 5,
+  "items": "1 bis 5",
+  "page": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1_zd_uebungstest_1.pdf",
+   "pages": "8 und 9",
+   "key": "43"
+  },
+  "min": 15
+ },
+ {
+  "id": "RTB2",
+  "src": "telc",
+  "set": "telc Deutsch B1 · Übungstest 1",
+  "part": "Leseverstehen Teil 2",
+  "what": "ein Zeitungsartikel, 5 Aufgaben",
+  "task": "Lesen Sie den Text und die Aufgaben 6 bis 10. Welche Lösung (a, b oder c) ist jeweils richtig?",
+  "n": 5,
+  "items": "6 bis 10",
+  "page": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1_zd_uebungstest_1.pdf",
+   "pages": "10 und 11",
+   "key": "43"
+  },
+  "min": 20
+ },
+ {
+  "id": "RTB3",
+  "src": "telc",
+  "set": "telc Deutsch B1 · Übungstest 1",
+  "part": "Leseverstehen Teil 3",
+  "what": "10 Situationen, 12 Anzeigen",
+  "task": "Lesen Sie die Situationen 11 bis 20 und die Anzeigen a bis l. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige: Dann ist die Lösung x.",
+  "n": 10,
+  "items": "11 bis 20",
+  "page": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1_zd_uebungstest_1.pdf",
+   "pages": "12 und 13",
+   "key": "43"
+  },
+  "min": 15
+ },
+ {
+  "id": "RTB4",
+  "src": "telc",
+  "set": "telc Deutsch B1 · Übungstest 1",
+  "part": "Sprachbausteine Teil 1",
+  "what": "ein Brief mit 10 Lücken",
+  "task": "Lesen Sie den Text und schließen Sie die Lücken 21 bis 30. Welche Lösung (a, b oder c) ist jeweils richtig?",
+  "n": 10,
+  "items": "21 bis 30",
+  "page": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1_zd_uebungstest_1.pdf",
+   "pages": "14",
+   "key": "43"
+  },
+  "min": 10
+ },
+ {
+  "id": "RTB5",
+  "src": "telc",
+  "set": "telc Deutsch B1 · Übungstest 1",
+  "part": "Sprachbausteine Teil 2",
+  "what": "ein Text mit 10 Lücken, 15 Wörter",
+  "task": "Lesen Sie den Text und schließen Sie die Lücken 31 bis 40. Benutzen Sie die Wörter a bis o. Jedes Wort passt nur einmal.",
+  "n": 10,
+  "items": "31 bis 40",
+  "page": "https://www.telc.net/sprachpruefungen/deutsch/zertifikat-deutsch-telc-deutsch-b1/",
+  "get": "https://www.telc.net/fileadmin/user_upload/mock_exams/Deutsch/telc_deutsch_b1.zip",
+  "getlab": "ZIP herunterladen",
+  "pdf": {
+   "name": "telc_deutsch_b1_zd_uebungstest_1.pdf",
+   "pages": "15",
+   "key": "43"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG1J1",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Jugendliche)",
+  "part": "Lesen Teil 1",
+  "what": "ein Text, 6 Aussagen",
+  "task": "Lesen Sie den Text und die Aufgaben 1 bis 6. Sind die Aussagen richtig oder falsch?",
+  "n": 6,
+  "items": "1 bis 6",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_jugend.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+   "pages": "8 und 9",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG1J2",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Jugendliche)",
+  "part": "Lesen Teil 2",
+  "what": "zwei Zeitungstexte, 6 Aufgaben",
+  "task": "Lesen Sie die zwei Texte aus der Presse und die Aufgaben 7 bis 12. Welche Lösung (a, b oder c) passt?",
+  "n": 6,
+  "items": "7 bis 12",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_jugend.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+   "pages": "10 und 11",
+   "key": "31"
+  },
+  "min": 20
+ },
+ {
+  "id": "RG1J3",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Jugendliche)",
+  "part": "Lesen Teil 3",
+  "what": "7 Situationen, 10 Anzeigen",
+  "task": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige: Dann ist die Lösung 0.",
+  "n": 7,
+  "items": "13 bis 19",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_jugend.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+   "pages": "12 und 13",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG1J4",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Jugendliche)",
+  "part": "Lesen Teil 4",
+  "what": "7 Meinungen",
+  "task": "Lesen Sie die Texte 20 bis 26. Ist die Person dafür oder dagegen?",
+  "n": 7,
+  "items": "20 bis 26",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_jugend.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+   "pages": "14",
+   "key": "31"
+  },
+  "min": 15
+ },
+ {
+  "id": "RG1J5",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 1 (Jugendliche)",
+  "part": "Lesen Teil 5",
+  "what": "Regeln oder Hinweise, 4 Aufgaben",
+  "task": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Welche Lösung (a, b oder c) passt?",
+  "n": 4,
+  "items": "27 bis 30",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+  "pdf": {
+   "name": "b1_modellsatz_jugend.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_jugend.pdf",
+   "pages": "15",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG2J1",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Jugendliche)",
+  "part": "Lesen Teil 1",
+  "what": "ein Text, 6 Aussagen",
+  "task": "Lesen Sie den Text und die Aufgaben 1 bis 6. Sind die Aussagen richtig oder falsch?",
+  "n": 6,
+  "items": "1 bis 6",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Jugendliche.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+   "pages": "8 und 9",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG2J2",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Jugendliche)",
+  "part": "Lesen Teil 2",
+  "what": "zwei Zeitungstexte, 6 Aufgaben",
+  "task": "Lesen Sie die zwei Texte aus der Presse und die Aufgaben 7 bis 12. Welche Lösung (a, b oder c) passt?",
+  "n": 6,
+  "items": "7 bis 12",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Jugendliche.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+   "pages": "10 und 11",
+   "key": "31"
+  },
+  "min": 20
+ },
+ {
+  "id": "RG2J3",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Jugendliche)",
+  "part": "Lesen Teil 3",
+  "what": "7 Situationen, 10 Anzeigen",
+  "task": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Situation? Für eine Situation gibt es keine passende Anzeige: Dann ist die Lösung 0.",
+  "n": 7,
+  "items": "13 bis 19",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Jugendliche.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+   "pages": "12 und 13",
+   "key": "31"
+  },
+  "min": 10
+ },
+ {
+  "id": "RG2J4",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Jugendliche)",
+  "part": "Lesen Teil 4",
+  "what": "7 Meinungen",
+  "task": "Lesen Sie die Texte 20 bis 26. Ist die Person dafür oder dagegen?",
+  "n": 7,
+  "items": "20 bis 26",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Jugendliche.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+   "pages": "14",
+   "key": "31"
+  },
+  "min": 15
+ },
+ {
+  "id": "RG2J5",
+  "src": "goethe",
+  "set": "Goethe-Zertifikat B1 · Prüfungstraining 2 (Jugendliche)",
+  "part": "Lesen Teil 5",
+  "what": "Regeln oder Hinweise, 4 Aufgaben",
+  "task": "Lesen Sie die Aufgaben 27 bis 30 und den Text dazu. Welche Lösung (a, b oder c) passt?",
+  "n": 4,
+  "items": "27 bis 30",
+  "page": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+  "pdf": {
+   "name": "B1_Uebungssatz_Jugendliche.pdf",
+   "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B1/B1_Uebungssatz_Jugendliche.pdf",
+   "pages": "15",
+   "key": "31"
+  },
+  "min": 10
+ }
+]

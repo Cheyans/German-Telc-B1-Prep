@@ -293,11 +293,95 @@ for u in uplan:
 HORDER = ["U1", "H01", "U2", "H02a", "U3", "H02b", "U4", "H03", "U5", "H07", "U6", "H08a", "U7", "H08b", "H09", "H13", "H14a", "H14b", "H15", "H16", "H17a", "H17b", "H18"]
 hoeren = [htasks[t] for t in HORDER if t in htasks] + [htasks[t] for t in sorted(htasks) if t not in HORDER]
 hlinked = json.load(open(f"{HDIR}/linked.json", encoding="utf-8")) if os.path.exists(f"{HDIR}/linked.json") else []
+xh = {}
+XDIR = os.environ.get("XH_DIR", f"{HDIR}/x")
+for path in sorted(glob.glob(f"{XDIR}/x_*.json")):
+    for x in json.load(open(path, encoding="utf-8")):
+        xh[x["id"]] = x
+xh_verified = set(json.load(open(f"{XDIR}/verified.json", encoding="utf-8"))) if os.path.exists(f"{XDIR}/verified.json") else set()
+for T in hlinked:
+    x = xh.get(T["id"])
+    if x and (T["id"] in xh_verified or os.environ.get("XH_PREVIEW")):
+        for k in ("title", "intro", "from", "to", "texts"):
+            if k in x:
+                T[k] = x[k]
+        T["items"] = [{k: it[k] for k in ITEM_KEYS if k in it} for it in x["items"]]
+xh_missing = [T["id"] for T in hlinked if not isinstance(T.get("items"), list)]
+if xh_missing and not os.environ.get("XH_ALLOW_MISSING"):
+    sys.exit(f"linked Hören tasks without verified items: {len(xh_missing)} ({' '.join(xh_missing[:12])} …). Set XH_PREVIEW=1 or XH_ALLOW_MISSING=1 for a test build.")
 SITE_URL = os.environ.get("B1_SITE_URL", "https://cheyans.github.io/German-Telc-B1-Prep/")
 MDIR = f"{BASE}/mail"
 mail = json.load(open(f"{MDIR}/prompts.json", encoding="utf-8")) if os.path.exists(f"{MDIR}/prompts.json") else []
+for path in sorted(glob.glob(f"{MDIR}/prompts_2_*.json")):
+    mail += json.load(open(path, encoding="utf-8"))
+assert len({m["id"] for m in mail}) == len(mail), "duplicate mail ids"
+SBDIR = f"{BASE}/sb"
+sb_verified = set(json.load(open(f"{SBDIR}/verified.json", encoding="utf-8"))) if os.path.exists(f"{SBDIR}/verified.json") else set()
+sbsets = {}
+for path in sorted(glob.glob(f"{SBDIR}/sb_*.json")):
+    for x in json.load(open(path, encoding="utf-8")):
+        if x["id"] in sb_verified or os.environ.get("SB_PREVIEW"):
+            sbsets[x["id"]] = {k: x[k] for k in ("id", "kind", "theme", "title", "text", "gaps", "words") if k in x}
+LVDIR = f"{BASE}/lesen/own"
+lv_verified = set(json.load(open(f"{LVDIR}/verified.json", encoding="utf-8"))) if os.path.exists(f"{LVDIR}/verified.json") else set()
+lvsets = {}
+for path in sorted(glob.glob(f"{LVDIR}/lv_*.json")):
+    for x in json.load(open(path, encoding="utf-8")):
+        if x["id"] in lv_verified or os.environ.get("LV_PREVIEW"):
+            lvsets[x["id"]] = {k: x[k] for k in ("id", "kind", "theme", "title", "text", "heads", "texts", "ads", "items") if k in x}
+rlinked = json.load(open(f"{BASE}/lesen/reading.json", encoding="utf-8")) if os.path.exists(f"{BASE}/lesen/reading.json") else []
+sb_ids = sorted(sbsets)
+lv_ids = sorted(lvsets)
+lx = []
+for i in range(max(len(sb_ids), len(lv_ids))):
+    if i < len(sb_ids):
+        lx.append(sb_ids[i])
+    if i < len(lv_ids):
+        lx.append(lv_ids[i])
+def rl_kind(rid):
+    d = rid[-1]
+    if rid.startswith("RG"):
+        return {"1": "lv2", "2": "lv2", "3": "lv3", "4": "lv1", "5": "lv3"}[d]
+    return {"1": "lv1", "2": "lv2", "3": "lv3", "4": "sb1", "5": "sb2"}[d]
+RL_SRC = ["RDV", "RTB", "RDT", "ROE", "RTS", "ROJ", "RG1E", "RG2E", "RG1J", "RG2J"]
+own_kind = {i: (sbsets.get(i) or lvsets.get(i))["kind"] for i in lx}
+rlx, rlp = {}, {}
+for kind in ("lv1", "lv2", "lv3", "sb1", "sb2"):
+    own = [i for i in lx if own_kind[i] == kind]
+    ext = sorted((r["id"] for r in rlinked if rl_kind(r["id"]) == kind), key=lambda r: (next(k for k, p in enumerate(RL_SRC) if r.startswith(p)), r))
+    for j, rid in enumerate(ext):
+        if own:
+            o = own[j * len(own) // len(ext)]
+            rlx.setdefault(o, []).append(rid)
+            rlp[rid] = o
+story_pos = {st["n"]: k for k, st in enumerate(stories)}
+b1_ids = [i for i, w in words.items() if w["l"] == "B1"]
+def word_texts(i):
+    return len(words[i].get("s", [])) + len(words[i].get("ps", []))
+def word_first(i):
+    return min((story_pos.get(n, 99) for n in words[i].get("ps", []) + words[i].get("s", [])), default=99)
+wfreq = sorted(b1_ids, key=lambda i: (-word_texts(i), word_first(i), i))
+wrank = {i: r for r, i in enumerate(wfreq)}
+def collect_ids(o, acc):
+    if isinstance(o, list):
+        if len(o) >= 2 and isinstance(o[0], str) and isinstance(o[1], str):
+            acc.update(x for x in o[1].split(",") if x in wrank)
+            return
+        for v in o:
+            collect_ids(v, acc)
+    elif isinstance(o, dict):
+        for v in o.values():
+            collect_ids(v, acc)
+partwords = {}
+for n, P in pr.items():
+    for part in ("A", "B"):
+        acc = set()
+        for b in P["blocks"]:
+            if b.get("part") == part:
+                collect_ids(b, acc)
+        partwords[n + part] = sorted(acc, key=lambda i: wrank[i])
 grader = {k: open(f"{MDIR}/{f}", encoding="utf-8").read().strip() for k, f in (("full", "grader_full.txt"), ("mini", "grader_mini.txt"), ("flag", "flag_first.txt"))}
-data = {"stories": stories, "words": words, "quiz": quiz, "syn": syn, "pr": pr, "pq": pq, "off": off, "hoeren": hoeren, "hlinked": hlinked, "site": SITE_URL, "mail": mail, "grader": grader, "built": datetime.date.today().isoformat()}
+data = {"stories": stories, "words": words, "quiz": quiz, "syn": syn, "pr": pr, "pq": pq, "off": off, "hoeren": hoeren, "hlinked": hlinked, "site": SITE_URL, "mail": mail, "sb": sbsets, "lv": lvsets, "rlinked": rlinked, "rlx": rlx, "rlp": rlp, "lx": lx, "wfreq": wfreq, "partwords": partwords, "grader": grader, "built": datetime.date.today().isoformat()}
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 page = r"""<!DOCTYPE html>
@@ -473,9 +557,9 @@ article .flash { background:var(--flash); }
 (function () {
   var DATA = JSON.parse(document.getElementById("data").textContent);
   var KEY = "b1VocabStories_v1";
-  var state = { read: {}, en: false, last: null, quiz: {}, syn: false, drill: {}, ver: {}, pread: {}, pq: {}, welcomed: false, srs: {}, look: {}, plan: {}, hres: {}, mails: {} };
+  var state = { read: {}, en: false, last: null, quiz: {}, syn: false, drill: {}, ver: {}, pread: {}, pq: {}, welcomed: false, srs: {}, look: {}, plan: {}, hres: {}, mails: {}, rres: {} };
   var lastRaw = null;
-  function loadState(raw) { try { if (raw === undefined) raw = localStorage.getItem(KEY); lastRaw = raw; var s = JSON.parse(raw || "{}"); state.read = s.read || {}; state.en = !!s.en; state.last = s.last || null; state.quiz = s.quiz || {}; state.syn = !!s.syn; state.drill = s.drill || {}; state.ver = s.ver || {}; state.pread = s.pread || {}; state.pq = s.pq || {}; state.welcomed = !!s.welcomed; state.mark = s.mark || null; state.srs = s.srs || {}; state.look = s.look || {}; state.plan = s.plan || {}; state.hres = s.hres || {}; state.mails = s.mails || {}; state.pa = !!s.pa; state.lastSave = s.lastSave || null; } catch (e) {} }
+  function loadState(raw) { try { if (raw === undefined) raw = localStorage.getItem(KEY); lastRaw = raw; var s = JSON.parse(raw || "{}"); state.read = s.read || {}; state.en = !!s.en; state.last = s.last || null; state.quiz = s.quiz || {}; state.syn = !!s.syn; state.drill = s.drill || {}; state.ver = s.ver || {}; state.pread = s.pread || {}; state.pq = s.pq || {}; state.welcomed = !!s.welcomed; state.mark = s.mark || null; state.srs = s.srs || {}; state.look = s.look || {}; state.plan = s.plan || {}; state.hres = s.hres || {}; state.mails = s.mails || {}; state.rres = s.rres || {}; state.pa = !!s.pa; state.lastSave = s.lastSave || null; } catch (e) {} }
   loadState();
   var storeOk = (function () { try { localStorage.setItem(KEY + "_t", "1"); localStorage.removeItem(KEY + "_t"); return true; } catch (e) { return false; } })();
   var SYN = {
@@ -548,12 +632,13 @@ article .flash { background:var(--flash); }
     Object.keys(ss).forEach(function (k) { var a = state.srs[k], b = ss[k]; if (!a || (b[1] > a[1] && b[0] >= 1)) state.srs[k] = b; });
     var lk = s.look || {};
     Object.keys(lk).forEach(function (k) { if (!state.look[k] || lk[k] > state.look[k]) state.look[k] = lk[k]; });
-    ["hres", "mails"].forEach(function (k) { var o = s[k] || {}; Object.keys(o).forEach(function (n) { if (state[k][n] === undefined || (o[n].done && !state[k][n].done)) state[k][n] = o[n]; }); });
+    ["hres", "mails", "rres"].forEach(function (k) { var o = s[k] || {}; Object.keys(o).forEach(function (n) { if (state[k][n] === undefined || (o[n].done && !state[k][n].done)) state[k][n] = o[n]; }); });
     var pl = s.plan || {};
     if (!state.plan || typeof state.plan !== "object") state.plan = {};
     if (typeof state.plan.size !== "number" && typeof pl.size === "number") state.plan.size = pl.size;
     state.plan.log = state.plan.log || {};
     Object.keys(pl.log || {}).forEach(function (d) { var a = state.plan.log[d] || {}, b = pl.log[d]; Object.keys(b).forEach(function (k) { if (a[k] === undefined) a[k] = b[k]; }); state.plan.log[d] = a; });
+    if (typeof state.plan.w0 !== "number" && typeof pl.w0 === "number") state.plan.w0 = pl.w0;
     mergeCur(pl.cur);
   }
 
@@ -609,12 +694,23 @@ article .flash { background:var(--flash); }
   function shareBase() { return /^https?:$/.test(location.protocol) ? location.origin + location.pathname : SITE; }
   function makeShareLink(go) {
     var full = { app: "b1VocabStories", v: 2, f: 2, saved: new Date().toISOString(), built: DATA.built, go: go, state: Object.assign({}, state, { srs: packSrs(state.srs || {}) }) };
+    var max = LINK_MAX - (shareBase() + "#/sync/").length;
     return packText(JSON.stringify(full)).then(function (code) {
-      if (code.length <= LINK_MAX) return code;
-      var slim = JSON.parse(JSON.stringify(full));
-      Object.keys(slim.state.mails || {}).forEach(function (k) { if (slim.state.mails[k].done) delete slim.state.mails[k].t; });
-      return packText(JSON.stringify(slim));
-    }).then(function (code) { return code.length > LINK_MAX ? null : shareBase() + "#/sync/" + code; });
+      if (code.length <= max) return code;
+      var M = full.state.mails || {}, done = Object.keys(M).filter(function (k) { return M[k].done && M[k].t; }).sort(function (a, b) { return String(M[b].d || "").localeCompare(String(M[a].d || "")); });
+      var lo = 0, hi = done.length - 1, best = null;
+      function attempt(keep) {
+        var slim = JSON.parse(JSON.stringify(full));
+        done.slice(keep).forEach(function (k) { delete slim.state.mails[k].t; });
+        return packText(JSON.stringify(slim));
+      }
+      function step() {
+        if (lo > hi) return best || attempt(0);
+        var mid = (lo + hi) >> 1;
+        return attempt(mid).then(function (c) { if (c.length <= max) { best = c; lo = mid + 1; } else hi = mid - 1; return step(); });
+      }
+      return step();
+    }).then(function (code) { return code.length > max ? null : shareBase() + "#/sync/" + code; });
   }
   function shareHtml() { return '<div class="sharerow"><button class="share">Share to your other device</button> <span class="hint shmsg" role="status"></span><input class="shlink" readonly hidden aria-label="Link zu deinem Fortschritt"></div>'; }
   function wireShare() {
@@ -735,12 +831,13 @@ article .flash { background:var(--flash); }
       fromDay = v === "lesen";
       showStory(m[1], v === "lesen" ? "p" : m[2] === "l" || m[2] === "p" ? m[2] : undefined, v === "lesen" && (m[2] === "A" || m[2] === "B") ? m[2] : undefined);
     }
+    else if (v === "lesen" && m[1]) showReadTask(m[1]);
     else if (v === "wortliste") showIndex();
     else if (v === "satzbau") { if (m[1] === "uebung") showSynDrill(); else showSyntax(); }
     else if (v === "hilfe") showHelp();
     else if (v === "zuruecksetzen") showReset();
     else if (v === "sync" && m[1]) importLink(m.slice(1).join("/"));
-    else if (v === "woerter") { if (sess) showWords(); else startWords(); }
+    else if (v === "woerter") { if (sess) showWords(); else startWords(+m[1] || 0); }
     else if (v === "hoeren") showHoeren(m[1]);
     else if (v === "schreiben") showMail(m[1]);
     else if (v === "tag") showTag(m[1]);
@@ -883,11 +980,12 @@ article .flash { background:var(--flash); }
       + (np ? "<li><b>Prüfung</b>: a harder set like the telc reading test: a newspaper article plus short news, ads, an interview or opinions, with exam-style tasks.</li>" : "")
       + "</ul><p>Together they contain every word of the official B1 word list (Goethe-Institut and ÖSD, 2016): the 1,847 new B1 words plus the A1 and A2 words. The Prüfung sets also use some common exam words that aren't on the list, and some Austrian words. The texts and tasks were written for practice. They are not official exam material.</p>";
     h += "<h3>The daily plan (Heute)</h3><ul>"
-      + "<li><b>Heute</b> (the first button at the top, and the start page) shows today's day of the plan: <b>Tag 1</b>, <b>Tag 2</b> and so on. Each day has its own <b>Hören</b> (a listening mini test), <b>Lesen</b> (one part of a Prüfung set) and <b>Schreiben</b> (a mini email, and every few days a full exam email). <b>Wörter üben</b> (spaced review) belongs to every day.</li>"
-      + "<li>Pick how much time you have: 50, 30, 15 or 5 minutes. <b>Weiter</b> takes you from one task to the next. If you did at least one task of the day, Heute moves on to the next day tomorrow. If you only practised words, the day waits for you.</li>"
+      + "<li><b>Heute</b> (the first button at the top, and the start page) shows today's day of the plan: <b>Tag 1</b>, <b>Tag 2</b> and so on. Each day has four tasks: <b>Wörter üben</b> (5 new words of the day plus the words due for review), <b>Hören</b> (a listening mini test), <b>Lesen</b> and <b>Schreiben</b> (a mini email, and every few days a full exam email).</li>"
+      + "<li><b>Lesen</b> is first one part of a Prüfung set (until Tag 56). After that it alternates between <b>Sprachbausteine</b> (Teil 1 and Teil 2) and <b>Leseverstehen</b> (Teil 1 headlines, Teil 2 an article, Teil 3 ads), all in the telc format and checked here with an explanation for every answer. Some of these tasks also link to an official mock-test task of the same type (telc, ÖSD, Goethe or DW) under <b>Mehr üben</b>.</li>"
+      + "<li>Pick how much time you have: 50, 30, 15 or 5 minutes. <b>Weiter</b> takes you from one task to the next. If you did at least one task of the day, even only the words, Heute moves on to the next day tomorrow.</li>"
       + "<li><b>Deine Tage</b> at the bottom has one square per day: the more you did, the greener. Tap a square, or use <b>‹</b> and <b>›</b>, to open any day. Go back to do what you skipped, or look ahead and start early. Nothing you skip is lost.</li>"
       + "<li><b>Wörter üben</b>: words come from <b>☆ Merken</b> on a word card, from words you tapped while reading, and from the next reading texts, in order. Think of the meaning first, then click <b>Zeigen</b>. Words you know come back after longer and longer breaks (1, 3, 7, 14, 30, 60 days). <b>Für Anki exportieren</b> saves your words for the Anki app.</li>"
-      + "<li><b>Hören</b> uses the audio of your Klett books <i>Mit Erfolg zu telc Deutsch B1, Testbuch</i> and <i>Mit Erfolg zum Zertifikat Deutsch B1, Übungsbuch</i>. The button opens the track on allango.net in a new tab. The statements here are new and written like the exam, with its traps. Each answer shows where it is in the audio (minute and second). After these 23 tasks, Hören goes on with free practice from the exam makers and DW: the DW telc B1 course, the official telc and ÖSD mock tests, the Goethe practice tests and then the DW course <i>Nicos Weg B1</i>. They open on the original website. The task tells you which questions to do, where the audio starts and stops, and where the answers are. Afterwards, type how many you got right.</li>"
+      + "<li><b>Hören</b> uses the audio of your Klett books <i>Mit Erfolg zu telc Deutsch B1, Testbuch</i> and <i>Mit Erfolg zum Zertifikat Deutsch B1, Übungsbuch</i>. The button opens the track on allango.net in a new tab. The statements here are new and written like the exam, with its traps. Each answer shows where it is in the audio (minute and second). After these 23 tasks, Hören uses free audio from the exam makers and DW: the DW telc B1 test, the official telc, ÖSD and Goethe practice tests, and the videos of the DW course <i>Nicos Weg B1</i>. The audio or video plays right in the page, from the right second to the right second, and the statements are again our own, checked here. After checking, <b>▶ ab 02:25</b> plays the spot that decides each answer. telc and ÖSD only offer their audio as a ZIP file: download it once and pick it in the page, which keeps it in this browser. <b>Die Originalaufgaben</b> at the bottom links to the official tasks of the same recording (the exact PDF page, the answer key and the transcript), if you want to do them too.</li>"
       + "<li><b>Schreiben</b>: write your email in the page. <b>Feedback mit Claude</b> or <b>mit ChatGPT</b> copies your email together with the task and a grading guide (the official telc criteria), and opens the site. They work once your email has at least 15 words. Paste it there (Ctrl+V, on a Mac Cmd+V) and send it. You need your own account there.</li>"
       + "<li>Speaking isn't part of the plan. Practice it with a partner.</li></ul>";
     h += "<h3>Getting started</h3><ol>"
@@ -1475,4 +1573,4 @@ open(OUT, "w", encoding="utf-8").write(page.replace("__DATA__", payload))
 levels = {}
 for w in words.values():
     levels[w["l"]] = levels.get(w["l"], 0) + 1
-print("wrote", OUT, "| stories:", len(stories), "| tappable list words:", len(words), levels, "| missing glosses:", sum(1 for w in words.values() if not w["g"]), "| quizzes:", len(quiz), "| Prüfung sets:", len(pr), "| Prüfung quizzes:", len(pq), "| Hören tasks:", len(hoeren), "| linked Hören:", len(hlinked), "| mail prompts:", len(mail))
+print("wrote", OUT, "| stories:", len(stories), "| tappable list words:", len(words), levels, "| missing glosses:", sum(1 for w in words.values() if not w["g"]), "| quizzes:", len(quiz), "| Prüfung sets:", len(pr), "| Prüfung quizzes:", len(pq), "| Hören tasks:", len(hoeren), "| linked Hören:", len(hlinked), "| Sprachbausteine:", len(sbsets), "| linked Lesen:", len(rlinked), "| mail prompts:", len(mail))

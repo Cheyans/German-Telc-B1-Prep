@@ -1,0 +1,1320 @@
+[
+ {
+  "id": "TB1",
+  "title": "Wer macht die Hausarbeit?",
+  "intro": "In einer Sendung über Gleichberechtigung erzählen fünf Personen, wie sie die Hausarbeit mit ihren Partnern aufteilen.",
+  "from": "01:31",
+  "to": "05:09",
+  "texts": [
+   {
+    "t": 1,
+    "from": "01:48",
+    "to": "02:08"
+   },
+   {
+    "t": 2,
+    "from": "02:24",
+    "to": "02:45"
+   },
+   {
+    "t": 3,
+    "from": "03:02",
+    "to": "03:35"
+   },
+   {
+    "t": 4,
+    "from": "03:52",
+    "to": "04:21"
+   },
+   {
+    "t": 5,
+    "from": "04:38",
+    "to": "05:09"
+   }
+  ],
+  "items": [
+   {
+    "t": 1,
+    "s": "Die Frau erledigt fast die ganze Hausarbeit selbst.",
+    "a": true,
+    "at": "01:50",
+    "ev": "Na, eigentlich mach alles ich, ich bin zu Haus",
+    "why": "She says she does everything because she is at home: cooking, washing up, ironing and the child. Her husband maybe does the dishes and the garden, so „fast die ganze Hausarbeit“ is right.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "bügeln",
+      "to iron"
+     ],
+     [
+      "das Kind versorgen",
+      "to look after the child"
+     ]
+    ]
+   },
+   {
+    "t": 1,
+    "s": "Das Einkaufen erledigt die Frau ganz allein.",
+    "a": false,
+    "at": "01:58",
+    "ev": "und einkaufen gehn wir beide",
+    "why": "Right at the end she says „einkaufen gehn wir beide“: both of them do the shopping. So she does almost everything, but not the shopping on her own.",
+    "trap": "who",
+    "w": [
+     [
+      "zuständig sein für",
+      "to be responsible for"
+     ],
+     [
+      "der Abwasch",
+      "the washing-up"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Meistens kocht in dieser Familie die Frau.",
+    "a": false,
+    "at": "02:30",
+    "ev": "kochen kochen tu immer ich, das macht mir großen Spaß",
+    "why": "The man says he always does the cooking and enjoys it a lot. His wife washes the dishes instead, so the statement gives the job to the wrong person.",
+    "trap": "who",
+    "w": [
+     [
+      "dafür",
+      "in return, instead"
+     ],
+     [
+      "abwaschen",
+      "to do the dishes"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Der Mann kauft gern ein, weil er dann aus dem Haus kommt.",
+    "a": true,
+    "at": "02:39",
+    "ev": "gerne einkaufen … dass ich ein bisschen aus dem Haus rauskomme",
+    "why": "He likes shopping and watering the flowers so that he gets out of the house a bit. „Rauskommen“ is short for „herauskommen“, to get out.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "rauskommen",
+      "to get out"
+     ],
+     [
+      "Blumen gießen",
+      "to water the flowers"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Die Frau ist mit drei kleinen Kindern zu Hause.",
+    "a": false,
+    "at": "03:09",
+    "ev": "mit unseren zwei kleinen Kindern, 3 und 5 Jahre alt",
+    "why": "She is at home with two small children, aged three and five. The three is an age, not the number of children.",
+    "trap": "number",
+    "w": [
+     [
+      "voll berufstätig",
+      "working full time"
+     ],
+     [
+      "schrecklich ausschauen",
+      "to look terrible (southern German for aussehen)"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Der Mann geht einkaufen und macht im Sommer die Gartenarbeit.",
+    "a": true,
+    "at": "03:25",
+    "ev": "Das Einkaufen übernimmt er … im Sommer betreut er den Garten",
+    "why": "She cooks, cleans, tidies and does the laundry, while her husband does the shopping and looks after the garden in summer. She says she can't do garden work and doesn't like it.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "übernehmen",
+      "to take on"
+     ],
+     [
+      "betreuen",
+      "to look after"
+     ],
+     [
+      "die Gartenarbeit",
+      "gardening"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Bei diesem Paar hat jeder immer dieselben Aufgaben im Haushalt.",
+    "a": false,
+    "at": "03:54",
+    "ev": "ist das eigentlich ganz unterschiedlich, das hängt von der Situation ab",
+    "why": "He says it varies and depends on the situation. He usually cooks and shops, but „meistens“ and „eher“ show that it is not always the same.",
+    "trap": "overstate",
+    "w": [
+     [
+      "unterschiedlich",
+      "different, varying"
+     ],
+     [
+      "abhängen von",
+      "to depend on"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Um die Wäsche kümmern sich beide.",
+    "a": true,
+    "at": "04:13",
+    "ev": "die Wäsche, die teilen wir uns",
+    "why": "He says they share the laundry, so both of them do it. They have no garden at all.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich etwas teilen",
+      "to share something"
+     ],
+     [
+      "wegfallen",
+      "to not apply, to be dropped"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Laut der Frau macht ihr Mann im Haushalt nur, was ihm gefällt.",
+    "a": true,
+    "at": "04:40",
+    "ev": "der ist ziemlich faul, der macht überhaupt nur, was ihm Spaß macht",
+    "why": "She calls her husband rather lazy and says he only does what he enjoys. Here „nur“ really is in the audio, so the statement is true.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "faul",
+      "lazy"
+     ],
+     [
+      "sich an die Liste halten",
+      "to stick to the list"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Um den Garten kümmert sich bei diesem Paar die Frau.",
+    "a": false,
+    "at": "05:03",
+    "ev": "um den Garten kümmert sich bei uns eigentlich überhaupt keiner",
+    "why": "The „keiner“ comes at the very end: nobody looks after the garden, and it is growing wild. She does the laundry and the dishes, not the garden.",
+    "trap": "negation",
+    "w": [
+     [
+      "verwildern",
+      "to grow wild"
+     ],
+     [
+      "sich kümmern um",
+      "to take care of"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TB2",
+  "title": "Ein Sportverein wird 100",
+  "intro": "Im Radio spricht ein Journalist mit Frau Seiffert vom Turn- und Sportverein Neustadt. Der Verein feiert in diesem Jahr seinen 100. Geburtstag.",
+  "from": "07:32",
+  "to": "13:58",
+  "items": [
+   {
+    "s": "Frau Seiffert ist im Verein für das Protokoll zuständig.",
+    "a": true,
+    "at": "07:51",
+    "ev": "ich führe bei allen Sitzungen Protokoll",
+    "why": "She keeps the minutes at all meetings and writes down what is discussed and decided. Her title is „Schriftführerin“.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "Protokoll führen",
+      "to take the minutes"
+     ],
+     [
+      "die Schriftführerin",
+      "secretary who keeps the minutes"
+     ]
+    ]
+   },
+   {
+    "s": "Wegen der Kriege gibt es keine Papiere aus den ersten Vereinsjahren mehr.",
+    "a": false,
+    "at": "08:06",
+    "ev": "Ja, so ist es. Unsere Kollegen früher waren nämlich äußerst sorgfältig.",
+    "why": "Papers from the first years still exist because the early members were very careful. The journalist mentions the two wars only to say it is amazing that the papers survived.",
+    "trap": "same-word",
+    "w": [
+     [
+      "sorgfältig",
+      "careful"
+     ],
+     [
+      "die Hauptversammlung",
+      "general meeting"
+     ],
+     [
+      "vorhanden sein",
+      "to exist, to be there"
+     ]
+    ]
+   },
+   {
+    "s": "Erst 16 Jahre nach der Gründung kamen die ersten Frauen dazu.",
+    "a": true,
+    "at": "08:32",
+    "ev": "Es hat 16 Jahre gedauert, bis bei uns die ersten Frauen dazukamen",
+    "why": "At first sport was only for men. It took 16 years until the first women joined, early in the 20th century.",
+    "trap": "number",
+    "w": [
+     [
+      "die Männersache",
+      "a thing for men only"
+     ],
+     [
+      "der Fortschritt",
+      "progress"
+     ]
+    ]
+   },
+   {
+    "s": "Der Verein hat heute ungefähr 1000 Mitglieder.",
+    "a": false,
+    "at": "08:50",
+    "ev": "mehr als 1000 der insgesamt 2000 Mitglieder",
+    "why": "The club has 2000 members in total. The 1000 are the women, who are more than half of the members.",
+    "trap": "number",
+    "w": [
+     [
+      "insgesamt",
+      "in total"
+     ],
+     [
+      "das Mitglied",
+      "member"
+     ]
+    ]
+   },
+   {
+    "s": "Der Verein hat Sportplätze im Freien, aber keine Halle.",
+    "a": false,
+    "at": "08:58",
+    "ev": "eine schöne Anlage mit Sportplätzen im Freien und einer großen Halle",
+    "why": "The journalist says the club has outdoor sports fields and a big hall, and Frau Seiffert does not correct him.",
+    "trap": "negation",
+    "w": [
+     [
+      "die Anlage",
+      "sports grounds, facility"
+     ],
+     [
+      "im Freien",
+      "outdoors"
+     ]
+    ]
+   },
+   {
+    "s": "Die Hälfte des Geldes kommt aus den Beiträgen der Mitglieder.",
+    "a": true,
+    "at": "09:07",
+    "ev": "50 Prozent des Geldes, das wir brauchen, bekommen wir durch unsere Mitglieder",
+    "why": "Half of the money comes from membership fees. The rest comes from the city and the German Sports Federation.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Mitgliedsbeitrag",
+      "membership fee"
+     ],
+     [
+      "finanzieren",
+      "to fund, to pay for"
+     ]
+    ]
+   },
+   {
+    "s": "Außer den Mitgliedern gibt auch der Deutsche Sportbund dem Verein Geld.",
+    "a": true,
+    "at": "09:14",
+    "ev": "Den Rest bekommen wir von der Stadt und vom Deutschen Sportbund dazu.",
+    "why": "Half of the money comes from the members' fees. The rest comes from the city and from the Deutscher Sportbund, so the Sportbund pays too.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Mitgliedsbeitrag",
+      "membership fee"
+     ],
+     [
+      "der Rest",
+      "the rest"
+     ]
+    ]
+   },
+   {
+    "s": "Im Verein kann man fast jede Sportart machen, auch Schwimmen.",
+    "a": false,
+    "at": "09:28",
+    "ev": "bieten wir fast jede Sportart an, außer Schwimmen",
+    "why": "The club offers almost every sport except swimming. The „außer“ at the end of the sentence turns it around.",
+    "trap": "flip",
+    "w": [
+     [
+      "im Grunde genommen",
+      "basically"
+     ],
+     [
+      "außer",
+      "except"
+     ]
+    ]
+   },
+   {
+    "s": "Im Nachbarort gibt es einen eigenen Verein für Schwimmer.",
+    "a": true,
+    "at": "09:33",
+    "ev": "Es gibt im Nachbarort ein großes Schwimmbad mit einem Extra-Schwimmverein.",
+    "why": "The next town has a big pool with its own swimming club. That is why a swimming section in Neustadt would be „Unsinn“.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Nachbarort",
+      "neighboring town"
+     ],
+     [
+      "der Unsinn",
+      "nonsense"
+     ],
+     [
+      "die Abteilung",
+      "section, department"
+     ]
+    ]
+   },
+   {
+    "s": "Die meisten Trainer holt der Verein von anderen Vereinen.",
+    "a": false,
+    "at": "09:46",
+    "ev": "die meisten kommen aus dem Verein selber",
+    "why": "Most trainers come from the club itself. The club trains many people who later study sport or do competitive sport.",
+    "trap": "same-word",
+    "w": [
+     [
+      "ausbilden",
+      "to train"
+     ],
+     [
+      "der Leistungssport",
+      "competitive sport"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TB3",
+  "title": "Durchsagen und Auskünfte",
+  "intro": "Fünf kurze Texte aus dem Alltag: eine Wegbeschreibung am Telefon, eine Kinoauskunft, ein Wetterbericht und Durchsagen im Zug und im Kaufhaus.",
+  "from": "16:00",
+  "to": "24:49",
+  "texts": [
+   {
+    "t": 1,
+    "from": "16:00",
+    "to": "16:59"
+   },
+   {
+    "t": 2,
+    "from": "17:17",
+    "to": "19:00"
+   },
+   {
+    "t": 3,
+    "from": "19:20",
+    "to": "20:26"
+   },
+   {
+    "t": 4,
+    "from": "20:45",
+    "to": "22:28"
+   },
+   {
+    "t": 5,
+    "from": "22:47",
+    "to": "24:49"
+   }
+  ],
+  "items": [
+   {
+    "t": 1,
+    "s": "Die Sprachenschule liegt in der Schillerstraße.",
+    "a": true,
+    "at": "16:17",
+    "ev": "Überqueren Sie die Königstraße, bleiben Sie aber in der Schillerstraße.",
+    "why": "You cross the Königstraße but stay in the Schillerstraße, and the school is a bit further along. The Königstraße is only the crossing, and the „aber“ decides it.",
+    "trap": "flip",
+    "w": [
+     [
+      "überqueren",
+      "to cross"
+     ],
+     [
+      "die Kreuzung",
+      "crossroads, intersection"
+     ]
+    ]
+   },
+   {
+    "t": 1,
+    "s": "Gegenüber der Schule ist ein Kino.",
+    "a": true,
+    "at": "16:21",
+    "ev": "Wir sind dann ein Stückchen weiter, gegenüber vom Kino Gloria.",
+    "why": "The school is a little further on, opposite the Kino Gloria.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "ein Stückchen weiter",
+      "a little further on"
+     ],
+     [
+      "gegenüber von",
+      "opposite"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "„Sommer“ läuft im City Kino 2.",
+    "a": false,
+    "at": "17:44",
+    "ev": "City Kino 1: „Sommer“, 18 Uhr 45 und 21 Uhr",
+    "why": "„Sommer“ is on at City Kino 1. City Kino 2 shows „Starke Jungs“.",
+    "trap": "number",
+    "w": [
+     [
+      "das Filmtheater",
+      "cinema"
+     ],
+     [
+      "Zürcher",
+      "of Zurich"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Die zweite Vorstellung von „Starke Jungs“ beginnt um 19.45 Uhr.",
+    "a": true,
+    "at": "17:53",
+    "ev": "„Starke Jungs“, 18 Uhr 15 und 19 Uhr 45",
+    "why": "„Starke Jungs“ is on at 18:15 and 19:45, so the second show starts at 19:45. The 21 Uhr belongs to „Sommer“.",
+    "trap": "number",
+    "w": [
+     [
+      "der Ausschnitt aus dem Programm",
+      "part of the program"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "In Südbayern regnet es den ganzen Tag.",
+    "a": false,
+    "at": "19:32",
+    "ev": "Anfangs noch vereinzelt Regen, später zunehmend sonnig",
+    "why": "There is only some rain at first. Later it gets sunnier and sunnier, so it does not rain all day.",
+    "trap": "overstate",
+    "w": [
+     [
+      "vereinzelt",
+      "scattered, here and there"
+     ],
+     [
+      "zunehmend",
+      "increasingly"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Die Temperaturen in Südbayern steigen bis auf 18 Grad.",
+    "a": true,
+    "at": "19:32",
+    "ev": "mit Höchsttemperaturen bis 18 Grad",
+    "why": "The highest temperatures in southern Bavaria reach 18 degrees. The minus 2 degrees are for northern Bavaria at night.",
+    "trap": "number",
+    "w": [
+     [
+      "die Höchsttemperatur",
+      "highest temperature"
+     ],
+     [
+      "der Bodenfrost",
+      "ground frost"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Mittagessen gibt es im Zugrestaurant ab 11.30 Uhr.",
+    "a": true,
+    "at": "20:59",
+    "ev": "das Speisewagen-Team ab 11.30 Uhr gern zum Mittagessen erwartet",
+    "why": "The restaurant car is between first and second class, and the team serves lunch from 11:30.",
+    "trap": "number",
+    "w": [
+     [
+      "der Speisewagen",
+      "dining car"
+     ],
+     [
+      "die Wagenklasse",
+      "class (of a train car)"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Getränke kann man nur im Zugrestaurant kaufen.",
+    "a": false,
+    "at": "21:12",
+    "ev": "kalte und warme Getränke, diese Dinge können Sie im Abteil kaufen",
+    "why": "There is also a minibar that comes through second class. Snacks and cold or warm drinks can be bought right in the compartment.",
+    "trap": "overstate",
+    "w": [
+     [
+      "der Imbiss",
+      "snack"
+     ],
+     [
+      "das Abteil",
+      "compartment"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Ein Pullover kostet im Angebot 19 Euro.",
+    "a": true,
+    "at": "23:09",
+    "ev": "modische Pullover in lässiger Weite … das Stück nur 19 Euro",
+    "why": "The wide, fashionable pullovers cost 19 euros each. The 39 euros are for the skirts.",
+    "trap": "number",
+    "w": [
+     [
+      "in lässiger Weite",
+      "loose-fitting"
+     ],
+     [
+      "das Stück",
+      "each, apiece"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Die modischen Hosen im Angebot sind für Damen.",
+    "a": false,
+    "at": "23:30",
+    "ev": "die modischen City-Hosen für Herren … nur 10 Euro",
+    "why": "The fashionable City trousers are „für Herren“: they are for men and cost 10 euros. The ad starts with skirts and pullovers, but the trousers come after „für Sie, meine Herren“.",
+    "trap": "who",
+    "w": [
+     [
+      "der Sommerschlussverkauf",
+      "summer sale"
+     ],
+     [
+      "damenhaft",
+      "ladylike"
+     ],
+     [
+      "vollwaschbar",
+      "fully washable"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TS1",
+  "title": "Jugendliche und ihre Zimmer",
+  "intro": "In der Jugendsendung „Zoom“ beschreiben fünf Jugendliche, wie ihr Zimmer aussieht.",
+  "from": "01:29",
+  "to": "05:55",
+  "texts": [
+   {
+    "t": 1,
+    "from": "01:51",
+    "to": "02:27"
+   },
+   {
+    "t": 2,
+    "from": "02:44",
+    "to": "03:13"
+   },
+   {
+    "t": 3,
+    "from": "03:29",
+    "to": "04:05"
+   },
+   {
+    "t": 4,
+    "from": "04:22",
+    "to": "04:59"
+   },
+   {
+    "t": 5,
+    "from": "05:16",
+    "to": "05:55"
+   }
+  ],
+  "items": [
+   {
+    "t": 1,
+    "s": "Im Zimmer hängen nur Poster von einem einzigen Spieler.",
+    "a": false,
+    "at": "01:57",
+    "ev": "viele Poster von berühmten Basketballspielern",
+    "why": "The speaker has many posters of famous basketball players, for example the All-Star posters and the Vince Carter posters. So there is more than one player.",
+    "trap": "overstate",
+    "w": [
+     [
+      "faszinieren",
+      "to fascinate"
+     ],
+     [
+      "berühmt",
+      "famous"
+     ]
+    ]
+   },
+   {
+    "t": 1,
+    "s": "Die Person hat überall Poster hängen, sogar über ihrem Bett.",
+    "a": false,
+    "at": "02:15",
+    "ev": "Also, ich hab’ an allen Wänden Poster, außer über meinem Bett.",
+    "why": "There are posters on all the walls, but not above the bed. The „außer“ at the end of the sentence is the catch.",
+    "trap": "flip",
+    "w": [
+     [
+      "außer",
+      "except"
+     ],
+     [
+      "auf die Nerven gehen",
+      "to get on someone's nerves"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Die Person hebt alle ihre Sachen auf.",
+    "a": true,
+    "at": "02:46",
+    "ev": "mein Zimmer ist eigentlich das reinste Museum. Ich bewahre alles auf.",
+    "why": "The room is like a museum: the speaker keeps everything and never throws anything away. „Aufbewahren“ and „aufheben“ both mean to keep.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "das reinste Museum",
+      "a real museum"
+     ],
+     [
+      "aufbewahren",
+      "to keep, to store"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Die Muscheln stammen aus einem Urlaub im letzten Jahr.",
+    "a": false,
+    "at": "02:56",
+    "ev": "noch immer Muscheln von unserem Italien-Urlaub von vor 5 Jahren",
+    "why": "The shells are from a holiday in Italy five years ago, not from last year.",
+    "trap": "when",
+    "w": [
+     [
+      "die Muschel",
+      "shell"
+     ],
+     [
+      "sich trennen von",
+      "to part with"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Die Person hat viele verschiedene Sachen in ihrem Zimmer.",
+    "a": false,
+    "at": "03:36",
+    "ev": "grundsätzlich hab’ ich nicht viel drin",
+    "why": "The speaker has only a few things in the room and hates it when lots of things lie around. „Viele verschiedene Sachen“ is in the audio, but as something the speaker doesn't want.",
+    "trap": "same-word",
+    "w": [
+     [
+      "grundsätzlich",
+      "basically, as a rule"
+     ],
+     [
+      "ordentlich",
+      "tidy"
+     ],
+     [
+      "herumliegen",
+      "to lie around"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Die Tennispokale bedeuten der Person sehr viel.",
+    "a": true,
+    "at": "03:50",
+    "ev": "aber die sind mir dafür sehr wichtig",
+    "why": "The speaker has only a few things, but they matter a lot, for example the tennis cups. The speaker is very proud of them and keeps them all on the shelf.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Pokal",
+      "trophy, cup"
+     ],
+     [
+      "stolz sein auf",
+      "to be proud of"
+     ],
+     [
+      "das Regal",
+      "shelf"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Die Person hat ein Zimmer für sich allein.",
+    "a": false,
+    "at": "04:24",
+    "ev": "nicht mein Zimmer, weil ich es mit meinem großen Bruder teilen muss",
+    "why": "The room is shared with an older brother, so it is not really the speaker's own room. That is why it can't be furnished the way the speaker wants.",
+    "trap": "flip",
+    "w": [
+     [
+      "einrichten",
+      "to furnish, to decorate"
+     ],
+     [
+      "teilen",
+      "to share"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Die Person mag die Musik von Metallica nicht.",
+    "a": true,
+    "at": "04:36",
+    "ev": "Aber ich mag diese Musik gar nicht.",
+    "why": "The brother is the Metallica fan with pictures over his bed. The speaker doesn't like this music at all, and they often argue.",
+    "trap": "who",
+    "w": [
+     [
+      "gar nicht",
+      "not at all"
+     ],
+     [
+      "sich streiten",
+      "to argue"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Seit dem Film „Titanic“ ist die Person Fan von Leonardo DiCaprio.",
+    "a": false,
+    "at": "05:25",
+    "ev": "seit er in dem Film „Romeo und Julia“ gespielt hat",
+    "why": "The speaker has been a fan since he played in „Romeo und Julia“. So the fandom started with a different film, not „Titanic“.",
+    "trap": "when",
+    "w": [
+     [
+      "der Fanshop",
+      "fan shop"
+     ],
+     [
+      "schauspielern",
+      "to act"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Die Person träumt davon, später als Schauspielerin zu arbeiten.",
+    "a": true,
+    "at": "05:45",
+    "ev": "später will ich auch mal Schauspielerin werden",
+    "why": "Later she wants to become an actress herself, and her biggest wish is to act in a film with him.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "bekleben",
+      "to cover (with posters)"
+     ],
+     [
+      "der größte Wunsch",
+      "the biggest wish"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TS2",
+  "title": "Ein Rockmusiker im Radio",
+  "intro": "In der Radiosendung „Sounds“ spricht die Moderatorin Gabriela mit dem Schweizer Rockmusiker Marco.",
+  "from": "08:13",
+  "to": "17:23",
+  "items": [
+   {
+    "s": "Seit einer Woche weiß man offiziell, dass die Band aufhört.",
+    "a": true,
+    "at": "08:44",
+    "ev": "Seit letzter Woche ist es offiziell: ihr hört auf.",
+    "why": "Since last week it has been official that the band is stopping. Later the host says again that people have known for a week.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "Das ist Geschichte.",
+      "That's over, that's history."
+     ],
+     [
+      "aufhören",
+      "to stop, to quit"
+     ]
+    ]
+   },
+   {
+    "s": "Die drei Musiker haben schon lange über das Aufhören gesprochen.",
+    "a": false,
+    "at": "08:58",
+    "ev": "aber gesprochen haben wir nie darüber",
+    "why": "Marco says he maybe knew it deep down, but they never talked about it. They decided in about ten minutes after the last concert.",
+    "trap": "flip",
+    "w": [
+     [
+      "tief im Innern",
+      "deep down"
+     ],
+     [
+      "zumindest",
+      "at least"
+     ]
+    ]
+   },
+   {
+    "s": "Die letzten Konzerte in Zürich waren für die Band ein Höhepunkt.",
+    "a": true,
+    "at": "09:28",
+    "ev": "nach den letzten beiden Konzerten … der totale Höhepunkt",
+    "why": "Marco calls the last two concerts in Zurich the absolute high point. They want to stop while it is this good.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Höhepunkt",
+      "high point"
+     ],
+     [
+      "sich etwas erträumen",
+      "to dream of something"
+     ],
+     [
+      "kaputt machen",
+      "to ruin"
+     ]
+    ]
+   },
+   {
+    "s": "Die meisten Fans können das Ende der Band nicht verstehen.",
+    "a": false,
+    "at": "09:57",
+    "ev": "aber die meisten hatten Verständnis für den Rücktritt",
+    "why": "Some fans said „hört nicht auf“, but most understood the decision and found it honest. The „aber“ turns the sentence.",
+    "trap": "flip",
+    "w": [
+     [
+      "Verständnis haben für",
+      "to understand, to accept"
+     ],
+     [
+      "der Rücktritt",
+      "stepping down"
+     ]
+    ]
+   },
+   {
+    "s": "Laut Marco stimmt die Meldung, dass er heiratet.",
+    "a": false,
+    "at": "10:29",
+    "ev": "eine tolle Falschmeldung auf unserer Homepage",
+    "why": "„Marco heiratet“ was fake news the band put on its homepage to fool a newspaper. The paper printed it the next day.",
+    "trap": "same-word",
+    "w": [
+     [
+      "die Falschmeldung",
+      "false report, fake news"
+     ],
+     [
+      "sich etwas ausdenken",
+      "to make something up"
+     ],
+     [
+      "verdreht",
+      "twisted"
+     ]
+    ]
+   },
+   {
+    "s": "Marco hat zwei Jahre lang in Australien gelebt.",
+    "a": true,
+    "at": "11:04",
+    "ev": "Ich war ja mal in Australien. Zwei Jahre war ich da",
+    "why": "Marco spent two years in Australia after the band's first successes. There he lived almost like a farmer.",
+    "trap": "number",
+    "w": [
+     [
+      "abhauen",
+      "to run off, to get away"
+     ],
+     [
+      "der Selbstversorger",
+      "someone who grows their own food"
+     ]
+    ]
+   },
+   {
+    "s": "Die Plattenfirma gehört Marco ganz allein.",
+    "a": false,
+    "at": "11:25",
+    "ev": "ich bin nur mitbeteiligt, ich mache das mit zwei anderen zusammen",
+    "why": "The host calls it his own record company, but Marco corrects her: he only has a share and runs it with two other people.",
+    "trap": "change",
+    "w": [
+     [
+      "die Plattenfirma",
+      "record label"
+     ],
+     [
+      "mitbeteiligt sein",
+      "to have a share, to be a co-owner"
+     ]
+    ]
+   },
+   {
+    "s": "In der Firma kümmert sich Marco um die Verträge.",
+    "a": false,
+    "at": "11:43",
+    "ev": "der dritte ist eigentlich der Manager, der macht … die Verträge",
+    "why": "The third partner is the manager and does the negotiations and the contracts. Marco knows the music scene and judges the music.",
+    "trap": "who",
+    "w": [
+     [
+      "das Fachgebiet",
+      "area of expertise"
+     ],
+     [
+      "die Verhandlung",
+      "negotiation"
+     ],
+     [
+      "der Vertrag",
+      "contract"
+     ]
+    ]
+   },
+   {
+    "s": "Marco entscheidet, welche Demotapes die Firma nimmt.",
+    "a": true,
+    "at": "11:55",
+    "ev": "höre mir die Demotapes an … entscheide dann, ob wir sie nehmen",
+    "why": "Marco judges the music that comes in: he listens to the demo tapes and decides if they take them.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "beurteilen",
+      "to judge, to assess"
+     ],
+     [
+      "das Demotape",
+      "demo tape"
+     ]
+    ]
+   },
+   {
+    "s": "Bei der Firma hat Rockmusik die besten Chancen.",
+    "a": false,
+    "at": "12:11",
+    "ev": "das spielt eigentlich keine Rolle, es ist vieles möglich",
+    "why": "Marco is a rock musician, but he says the style doesn't matter: pop, rock, jazz, hip hop, Schlager or folk music are all possible. The music just has to be good.",
+    "trap": "same-word",
+    "w": [
+     [
+      "keine Rolle spielen",
+      "to not matter"
+     ],
+     [
+      "letztlich",
+      "in the end"
+     ],
+     [
+      "der Schlager",
+      "German pop song"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "TS3",
+  "title": "Nachrichten und Durchsagen",
+  "intro": "Fünf kurze Texte für Jugendliche: eine Nachricht auf dem Anrufbeantworter, Durchsagen in der U-Bahn und im Einkaufszentrum und zwei Beiträge im Radio.",
+  "from": "19:27",
+  "to": "28:06",
+  "texts": [
+   {
+    "t": 1,
+    "from": "19:27",
+    "to": "20:43"
+   },
+   {
+    "t": 2,
+    "from": "21:00",
+    "to": "22:27"
+   },
+   {
+    "t": 3,
+    "from": "22:45",
+    "to": "24:09"
+   },
+   {
+    "t": 4,
+    "from": "24:27",
+    "to": "26:11"
+   },
+   {
+    "t": 5,
+    "from": "26:27",
+    "to": "28:06"
+   }
+  ],
+  "items": [
+   {
+    "t": 1,
+    "s": "Oliver möchte, dass Celine am Sonntagnachmittag zu ihm kommt.",
+    "a": true,
+    "at": "19:44",
+    "ev": "Vielleicht kannst du da am Nachmittag zu mir kommen?",
+    "why": "His parents go on a trip on Sunday and he stays home alone. He asks Celine to come over that afternoon.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Ausflug",
+      "trip, outing"
+     ],
+     [
+      "keine Lust haben",
+      "to not feel like it"
+     ]
+    ]
+   },
+   {
+    "t": 1,
+    "s": "Zum Schluss nennt Oliver seine Handynummer.",
+    "a": false,
+    "at": "19:55",
+    "ev": "Bitte ruf mich auf meinem Handy an. Die Nummer hast du ja.",
+    "why": "Oliver asks Celine to call his mobile, but he doesn't say the number. He says she already has it.",
+    "trap": "same-word",
+    "w": [
+     [
+      "der Anrufbeantworter",
+      "answering machine"
+     ],
+     [
+      "Die Nummer hast du ja.",
+      "You already have the number."
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Wegen einer Baustelle fahren die Linien 1 und 2 nicht zum Hauptbahnhof.",
+    "a": true,
+    "at": "21:07",
+    "ev": "Wegen Bauarbeiten … fahren nicht zum Hauptbahnhof",
+    "why": "Because of building work, U-Bahn lines 1 and 2 are diverted and don't go to the main station. „Bauarbeiten“ and „Baustelle“ mean the same thing here.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Bauarbeiten",
+      "construction work"
+     ],
+     [
+      "umleiten",
+      "to divert, to reroute"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Vom Hauptmarkt fährt man mit der Straßenbahn 18 weiter.",
+    "a": false,
+    "at": "21:18",
+    "ev": "von dort mit den Buslinien 38 und 52 weiter zum Hauptbahnhof",
+    "why": "From the Hauptmarkt you take bus 38 or 52. Tram 18 starts at the Stadtbibliothek, for people on line 2.",
+    "trap": "number",
+    "w": [
+     [
+      "umsteigen",
+      "to change (trains, buses)"
+     ],
+     [
+      "die Buslinie",
+      "bus line"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Das Freizeitzentrum am Burgberg öffnet am 1. Mai zum ersten Mal.",
+    "a": false,
+    "at": "22:55",
+    "ev": "Ab ersten Mai ist das Freizeitzentrum am Burgberg wieder geöffnet.",
+    "why": "The center opens again on May 1, so it was open before. Only the cinema inside is new.",
+    "trap": "same-word",
+    "w": [
+     [
+      "das Freizeitzentrum",
+      "leisure center"
+     ],
+     [
+      "wieder geöffnet",
+      "open again"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Die Disco ist schon ab 18 Uhr geöffnet.",
+    "a": true,
+    "at": "23:06",
+    "ev": "in die Disko kann man schon ab sechs Uhr abends",
+    "why": "You can go into the disco from six in the evening, which is 18 Uhr. The 10 Uhr times are the opening hours of the whole center.",
+    "trap": "number",
+    "w": [
+     [
+      "das Publikum",
+      "audience, visitors"
+     ],
+     [
+      "der Saal",
+      "hall, auditorium"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Die Party im Starlight findet schon heute Abend statt.",
+    "a": false,
+    "at": "25:03",
+    "ev": "Die tollste Party steigt morgen im STARLIGHT",
+    "why": "The big party at the Starlight is tomorrow, from 8 o'clock with DJ Frizzie.",
+    "trap": "when",
+    "w": [
+     [
+      "Die Party steigt.",
+      "The party takes place."
+     ],
+     [
+      "auflegen",
+      "to play music (as a DJ)"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Wie man ins Starlight hineinkommt, erklärt Tomy erst nach der Musik.",
+    "a": true,
+    "at": "25:10",
+    "ev": "wie ihr da reinkommt, das verraten wir euch nach der nächsten Musik",
+    "why": "Tomy doesn't say yet how you get into the Starlight. He will tell after the next song.",
+    "trap": "when",
+    "w": [
+     [
+      "verraten",
+      "to reveal, to tell"
+     ],
+     [
+      "reinkommen",
+      "to get in"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Die Jugendabteilung befindet sich im neunten Stock.",
+    "a": true,
+    "at": "26:32",
+    "ev": "In unserer Jugendabteilung im neunten Stock",
+    "why": "The youth department is on the 9th floor. The announcement says this twice, at the start and at the end.",
+    "trap": "number",
+    "w": [
+     [
+      "die Jugendabteilung",
+      "youth department"
+     ],
+     [
+      "einmalig",
+      "unique, one of a kind"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Jeans kosten in der Jugendabteilung nur 12 Euro.",
+    "a": false,
+    "at": "26:49",
+    "ev": "und Jeans für nur fünfundzwanzig Euro neunzig",
+    "why": "Jeans cost 25.90 euros. The 12 euros are the price of one CD.",
+    "trap": "number",
+    "w": [
+     [
+      "sensationell",
+      "sensational"
+     ],
+     [
+      "das Stück",
+      "each, apiece"
+     ]
+    ]
+   }
+  ]
+ }
+]

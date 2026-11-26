@@ -7,7 +7,7 @@
   var TASK_NAMES = { w: "Wörter üben", h: "Hören", l: "Lesen", s: "Schreiben" };
   var TASK_DONE = { w: "wd", h: "h", l: "l", s: "s" };
   var BOX_DAYS = [0, 1, 3, 7, 14, 30, 60];
-  var NEW_PER_DAY = 5, MAX_REVIEWS = 30, NO_NEW_ABOVE = 40;
+  var WORDS_PER_TAG = 5, EXTRA_PER_DAY = 3, MAX_REVIEWS = 30, NO_NEW_ABOVE = 40, LETTERS = "abcdefghijklmno";
   var TRAPS = {
     when: "plan vs. done, or the wrong day or time",
     who: "the right fact, but the wrong person",
@@ -19,7 +19,7 @@
     paraphrase: "the same meaning in other words",
     "same-word": "the same word, but a different claim"
   };
-  var fromDay = false, sess = null, ctxTag = 0, TAGS = null;
+  var fromDay = false, sess = null, ctxTag = 0, TAGS = null, TW = null;
 
   function ymd(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
   function todayStr() { return ymd(new Date()); }
@@ -40,31 +40,54 @@
     H.forEach(function (x, i) { hi[x.id] = i + 1; });
     P.forEach(function (x, i) { pi[x.n + x.part] = i + 1; });
     M.forEach(function (x, i) { mi[x.id] = i + 1; });
-    TAGS = { H: H, P: P, M: M, hi: hi, pi: pi, mi: mi, last: Math.max(H.length, P.length, M.length, 1) };
+    var LX = (DATA.lx || []).map(function (id) { return { id: id, t: /^S\d/.test(id) ? "sb" : /^L\d/.test(id) ? "lv" : "rl" }; }), xi = {};
+    LX.forEach(function (x, i) { xi[x.id] = P.length + i + 1; });
+    TAGS = { H: H, P: P, M: M, LX: LX, hi: hi, pi: pi, mi: mi, xi: xi, last: Math.max(H.length, P.length + LX.length, M.length, 1) };
     return TAGS;
   }
   function tagItem(k, t) {
     var D = tagData();
     if (t === "h") return k <= D.H.length ? D.H[k - 1] : hLinked().length ? topThema("TT-" + k) : null;
-    if (t === "l") return D.P[k - 1] || null;
+    if (t === "l") return D.P[k - 1] || (k > D.P.length ? D.LX[k - 1 - D.P.length] : null) || null;
     if (t === "s") return D.M[k - 1] || null;
+    if (t === "w") return tagWords(k);
     return null;
   }
+  function learned(id) { var e = state.srs[id]; return !!e && e[0] >= 1; }
   function itemDone(t, x) {
     if (!x) return false;
+    if (t === "w") return x.every(learned);
     if (t === "h") return !!state.hres[x.id];
-    if (t === "l") return !!(state.pq[x.n] || {})[x.part];
+    if (t === "l") return x.t ? !!state.rres[x.id] : !!(state.pq[x.n] || {})[x.part];
     return !!(state.mails[x.id] || {}).done;
   }
   function tagStat(k) {
     var n = 0, d = 0;
-    ["h", "l", "s"].forEach(function (t) { var x = tagItem(k, t); if (x) { n++; if (itemDone(t, x)) d++; } });
+    ["w", "h", "l", "s"].forEach(function (t) { var x = tagItem(k, t); if (x) { n++; if (itemDone(t, x)) d++; } });
     return { n: n, d: d };
   }
   function tagComplete(k) { var st = tagStat(k); return st.n > 0 && st.d === st.n; }
   function tagOfH(id) { var m = /^TT-(\d+)$/.exec(id || ""); return tagData().hi[id] || (m ? +m[1] : 0); }
   function tagOfL(n, part) { return tagData().pi[n + part] || 0; }
   function tagOfS(id) { return tagData().mi[id] || 0; }
+  function tagOfX(id) { return tagData().xi[id] || 0; }
+  function wordStart() { var w = plan().w0; return typeof w === "number" && w >= 1 ? w : Infinity; }
+  function setWordStart(k) { var p = plan(); if (typeof p.w0 !== "number" || p.w0 < 1) { p.w0 = k; TW = null; save(); } }
+  function tagWordsAll() {
+    var w0 = wordStart();
+    if (TW && TW.w0 === w0) return TW.map;
+    var D = tagData(), G = DATA.wfreq || [], PW = DATA.partwords || {}, used = {}, map = {}, gi = 0;
+    for (var k = w0; w0 !== Infinity && k < w0 + 1000; k++) {
+      var out = [], x = D.P[k - 1], pw = x ? PW[x.n + x.part] || [] : [];
+      for (var i = 0; i < pw.length && out.length < WORDS_PER_TAG; i++) if (!used[pw[i]]) { used[pw[i]] = 1; out.push(pw[i]); }
+      while (out.length < WORDS_PER_TAG && gi < G.length) { var id = G[gi++]; if (!used[id]) { used[id] = 1; out.push(id); } }
+      if (!out.length) break;
+      map[k] = out;
+    }
+    TW = { w0: w0, map: map };
+    return map;
+  }
+  function tagWords(k) { return k >= wordStart() ? tagWordsAll()[k] || null : null; }
   function initialCur() {
     var t = todayStr(), L = plan().log[t] || {}, j = L.h ? tagOfH(L.h) : 0, k = 1;
     if (j) return { d: t, k: j, w: true };
@@ -106,22 +129,36 @@
     each(main.querySelectorAll(".toTag:not([data-w])"), function (a) { a.setAttribute("data-w", "1"); a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showTag(+a.getAttribute("data-k")); }); });
   }
   var TASK_MIN = { w: "5 bis 10 Min", h: "10 bis 15 Min", l: "10 bis 15 Min" };
-  function taskMin(t, k) { if (t === "s") { var M = tagItem(k || heuteTag(), "s"); return M && M.kind === "full" ? "30 Min" : "10 Min"; } return TASK_MIN[t]; }
-  function rowDone(t, k) { return t === "w" ? !!(plan().log[todayStr()] || {}).wd : itemDone(t, tagItem(k, t)); }
+  function taskMin(t, k) {
+    var x = tagItem(k || heuteTag(), t);
+    if (t === "s") return x && x.kind === "full" ? "30 Min" : "10 Min";
+    if (t === "l" && x && x.t === "sb") return "10 Min";
+    if (t === "l" && x && x.t === "lv") { var V = lvById(x.id); return V && V.kind === "lv2" ? "20 Min" : "15 Min"; }
+    if (t === "h" && x && x.min) return x.min + " Min";
+    if (t === "l" && x && x.t === "rl") { var R = rlById(x.id); return R ? R.min + " Min" : TASK_MIN.l; }
+    return TASK_MIN[t];
+  }
+  function rowDone(t, k) {
+    if (t !== "w") return itemDone(t, tagItem(k, t));
+    var tw = tagItem(k, "w");
+    if (k !== heuteTag()) return itemDone("w", tw);
+    return !!(plan().log[todayStr()] || {}).wd && (!tw || itemDone("w", tw));
+  }
+  function hasTask(t, k) { return t === "w" ? k === heuteTag() || !!tagItem(k, "w") : !!tagItem(k, t); }
   function nextTaskFor(k) {
-    var ts = k === heuteTag() ? DAY_SIZES[plan().size].t : ["h", "l", "s"];
-    for (var i = 0; i < ts.length; i++) if ((ts[i] === "w" || tagItem(k, ts[i])) && !rowDone(ts[i], k)) return ts[i];
+    var ts = k === heuteTag() ? DAY_SIZES[plan().size].t : ["w", "h", "l", "s"];
+    for (var i = 0; i < ts.length; i++) if (hasTask(ts[i], k) && !rowDone(ts[i], k)) return ts[i];
     return null;
   }
   function openBefore(k) { var n = 0; for (var j = 1; j < k; j++) { var st = tagStat(j); n += st.n - st.d; } return n; }
   function firstOpenBefore(k) { for (var j = 1; j < k; j++) { var st = tagStat(j); if (st.d < st.n) return j; } return 0; }
   function openTask(t, k) {
     k = k || heuteTag();
-    if (t === "w") { startWords(); return; }
+    if (t === "w") { startWords(k); return; }
     var x = tagItem(k, t);
     if (!x) showTag(k);
     else if (t === "h") showHoeren(x.id);
-    else if (t === "l") { fromDay = true; showStory(x.n, "p", x.part); }
+    else if (t === "l") { if (x.t) showReadTask(x.id); else { fromDay = true; showStory(x.n, "p", x.part); } }
     else showMail(x.id);
   }
   function nextBar(top, k) {
@@ -224,59 +261,54 @@
     return Object.keys(state.srs).filter(function (k) { var e = state.srs[k]; return e[0] >= 1 && e[1] <= t && cardInfo(k); })
       .sort(function (a, b) { return state.srs[a][1] - state.srs[b][1] || state.srs[a][0] - state.srs[b][0]; });
   }
-  function lesenNext() {
-    for (var i = 0; i < DATA.stories.length; i++) {
-      var n = DATA.stories[i].n;
-      if (!DATA.pq[n]) continue;
-      var r = state.pq[n] || {};
-      if (!r.A) return { n: n, part: "A" };
-      if (!r.B) return { n: n, part: "B" };
-    }
-    return null;
-  }
-  function newCandidates(limit) {
+  function extraCandidates(limit, skip) {
     var out = [], seen = {};
-    function add(k) { if (out.length < limit && !seen[k] && cardInfo(k)) { seen[k] = 1; out.push(k); } }
-    Object.keys(state.srs).filter(function (k) { return state.srs[k][0] === 0; })
+    skip.forEach(function (id) { seen[id] = 1; });
+    function add(id) { if (out.length < limit && !seen[id] && cardInfo(id)) { seen[id] = 1; out.push(id); } }
+    Object.keys(state.srs).filter(function (id) { return state.srs[id][0] === 0; })
       .sort(function (a, b) { return state.srs[a][2] - state.srs[b][2]; }).forEach(add);
-    Object.keys(state.look).filter(function (k) { return !state.srs[k]; })
+    Object.keys(state.look).filter(function (id) { return !state.srs[id]; })
       .sort(function (a, b) { return state.look[b] - state.look[a]; }).forEach(add);
-    var ln = lesenNext(), sets = DATA.stories.map(function (s) { return s.n; }).filter(function (n) { return DATA.pq[n]; });
-    var from = ln ? Math.max(0, sets.indexOf(ln.n)) : 0, ids = Object.keys(DATA.words);
-    for (var i = 0; i < sets.length && out.length < limit; i++) {
-      var n = sets[(from + i) % sets.length];
-      for (var j = 0; j < ids.length && out.length < limit; j++) { var w = DATA.words[ids[j]]; if (w.l === "B1" && !state.srs[ids[j]] && (w.ps || []).indexOf(n) >= 0) add(ids[j]); }
-    }
     return out;
   }
-  function wordsPlan() {
-    var t = today(), L = (plan().log[todayStr()] || {}), due = srsDue(t);
-    var room = due.length > NO_NEW_ABOVE ? 0 : Math.max(0, NEW_PER_DAY - (L.wn || 0));
-    return { due: due.slice(0, MAX_REVIEWS), dueAll: due.length, fresh: newCandidates(room) };
+  function wordsPlan(k) {
+    var t = today(), L = plan().log[todayStr()] || {}, due = srsDue(t), tw = tagWords(k) || [];
+    var fresh = tw.filter(function (id) { return !learned(id) && cardInfo(id); });
+    var room = k === heuteTag() && due.length <= NO_NEW_ABOVE ? Math.max(0, EXTRA_PER_DAY - (L.wx || 0)) : 0;
+    return { due: due.slice(0, MAX_REVIEWS), dueAll: due.length, fresh: fresh, extra: extraCandidates(room, tw) };
+  }
+  function wordsFinished(tag, val) {
+    var L = plan().log[todayStr()] || {}, c, k;
+    if (L.wd && typeof L.wd === "object") val = { r: (L.wd.r || 0) + val.r, n: (L.wd.n || 0) + val.n };
+    markDone("w", val);
+    k = heuteTag(); c = plan().cur;
+    if (tag === k && !c.w && itemDone("w", tagWords(tag) || [])) { c.w = true; save(); }
   }
 
-  function startWords() {
-    var wp = wordsPlan();
-    sess = { q: wp.due.map(function (k) { return { k: k, m: "rev" }; }).concat(wp.fresh.map(function (k) { return { k: k, m: "new" }; })), i: 0, open: false, r: 0, ok: 0, n: 0, again: {} };
+  function startWords(k) {
+    k = k || heuteTag();
+    var wp = wordsPlan(k);
+    sess = { tag: k, q: wp.due.map(function (id) { return { k: id, m: "rev" }; }).concat(wp.extra.map(function (id) { return { k: id, m: "new", x: 1 }; }), wp.fresh.map(function (id) { return { k: id, m: "new" }; })), i: 0, open: false, r: 0, ok: 0, n: 0, again: {} };
     showWords();
   }
   function wordsSummary() {
     var h = '<div class="wsum"><b>Fertig für heute.</b> ' + (sess.r ? sess.r + " wiederholt (" + sess.ok + " gewusst)" : "Keine Wiederholungen fällig") + (sess.n ? ", " + sess.n + (sess.n === 1 ? " neues Wort." : " neue Wörter.") : ".") + "</div>";
     var total = Object.keys(state.srs).filter(function (k) { return state.srs[k][0] < 6 || state.srs[k][1] - today() < 365; }).length;
-    h += '<p class="hint">Du übst jetzt ' + total + (total === 1 ? " Wort." : " Wörter.") + " Neue Wörter kommen von ☆ Merken auf einer Wortkarte, von Wörtern, die du beim Lesen nachgeschlagen hast, und aus den nächsten Lesetexten.</p>";
+    h += '<p class="hint">Du übst jetzt ' + total + (total === 1 ? " Wort." : " Wörter.") + " Jeder Tag bringt 5 neue Wörter, am Anfang aus seinem Lesetext. Dazu kommen Wörter, die du mit ☆ Merken markierst oder beim Lesen nachschlägst.</p>";
     if (total) h += '<p><button class="small" id="anki">Für Anki exportieren</button></p>';
     return h;
   }
   function showWords() {
-    setRoute("#/woerter");
-    current = null; hideCard(); setNav("bDay"); ctxTag = 0;
+    var tag = sess && sess.tag ? sess.tag : heuteTag();
+    setRoute("#/woerter" + (tag !== heuteTag() ? "/" + tag : ""));
+    current = null; hideCard(); setNav("bDay"); ctxTag = tag;
     var h = '<article class="wz">' + backLink() + "<h2>Wörter üben</h2>", done = false;
     if (!sess || !sess.q.length) {
       h += '<p class="hint">Heute gibt es nichts zu wiederholen und keine neuen Wörter. Tippe beim Lesen auf Wörter oder klicke auf einer Wortkarte auf ☆ Merken. Dann kommen sie hierher.</p>';
-      if (!(plan().log[todayStr()] || {}).wd) markDone("w", { r: 0, n: 0 });
+      wordsFinished(tag, { r: 0, n: 0 });
       h += wordsSummary(); done = true;
     } else if (sess.i >= sess.q.length) {
-      markDone("w", { r: sess.r, n: sess.n });
+      wordsFinished(tag, { r: sess.r, n: sess.n });
       h += wordsSummary(); done = true;
     } else {
       var c = sess.q[sess.i], info = cardInfo(c.k), e = state.srs[c.k], prod = c.m === "rev" && e && e[0] >= 3;
@@ -336,7 +368,7 @@
       state.srs[c.k] = good ? [4, t + BOX_DAYS[4], e[2] || t] : [1, t + 1, e[2] || t];
       if (!good) sess.q.push({ k: c.k, m: "again" });
       delete state.look[c.k];
-      sess.n++; L.wn = (L.wn || 0) + 1;
+      sess.n++; L.wn = (L.wn || 0) + 1; if (c.x) L.wx = (L.wx || 0) + 1;
     } else if (c.m === "rev") {
       var nb = good ? Math.min(6, e[0] + 1) : 1;
       state.srs[c.k] = [nb, t + BOX_DAYS[nb], e[2] || t];
@@ -385,7 +417,7 @@
     var T = (id && hoerenById(id)) || tagItem(heuteTag(), "h");
     setRoute("#/hoeren" + (T ? "/" + T.id : ""));
     current = null; hideCard(); setNav("bDay"); ctxTag = T ? tagOfH(T.id) : 0;
-    if (isLinked(T)) { showLinked(T); return; }
+    if (isLinked(T)) { showLinked(T, "h"); return; }
     var h = '<article class="hz">' + backLink();
     if (!T) {
       main.innerHTML = h + '<h2>Hören</h2><p class="hint">' + ((DATA.hoeren || []).length ? "Du hast alle Hörübungen gemacht. Sehr gut! Mach sie nach ein paar Wochen noch einmal, oder hör die Texte ohne Aufgaben, nur zum Verstehen." : "Noch keine Hörübungen in dieser Version.") + "</p>" + hoerenList() + "</article>";
@@ -433,11 +465,11 @@
     }
     if (X.length) {
       var groups = [], done = function (T) { return !!state.hres[T.id]; };
-      X.forEach(function (T) { var g = groups[groups.length - 1]; if (!g || g.set !== T.set) groups.push(g = { set: T.set, items: [] }); g.items.push(T); });
+      X.forEach(function (T) { var g = groups.filter(function (x) { return x.set === T.set; })[0]; if (!g) groups.push(g = { set: T.set, items: [] }); g.items.push(T); });
       h += '<details class="hlist"' + (X.some(function (T) { return T.id === cur; }) ? " open" : "") + "><summary>Mehr Hören von telc, ÖSD, Goethe und DW (" + X.filter(done).length + " von " + X.length + " gemacht)</summary>";
       groups.forEach(function (g) {
         h += '<details class="hgroup"' + (g.items.some(function (T) { return T.id === cur; }) ? " open" : "") + "><summary>" + esc(g.set) + ' <span class="meta">' + g.items.filter(done).length + "/" + g.items.length + "</span></summary><ul>"
-          + g.items.map(function (T) { var r = state.hres[T.id]; return '<li><a href="#" data-h="' + T.id + '"' + (T.id === cur ? ' class="cur"' : "") + ">" + esc(T.part) + "</a>" + (r ? ' <span class="meta">' + (r.s != null && r.n ? r.s + "/" + r.n : "✓") + "</span>" : "") + "</li>"; }).join("") + "</ul></details>";
+          + g.items.map(function (T) { var r = state.hres[T.id]; return '<li><a href="#" data-h="' + T.id + '"' + (T.id === cur ? ' class="cur"' : "") + ">" + esc(T.part) + '</a> <span class="meta">Tag ' + tagOfH(T.id) + "</span>" + (r ? ' <span class="meta">' + (r.r ? total(r.r) + "/" + r.r.length : r.s != null && r.n ? r.s + "/" + r.n : "✓") + "</span>" : "") + "</li>"; }).join("") + "</ul></details>";
       });
       h += "</details>";
     }
@@ -446,43 +478,405 @@
   function linkA(url, lab) { return '<a class="btn audio" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(lab) + " ↗</a>"; }
   function mmssSecs(x) { var p = String(x).split(":"); return +p[0] * 60 + +p[1]; }
   function doneText(r) { return "✓ Gemacht" + (r.s != null && r.n ? ": " + r.s + " von " + r.n + " (" + Math.round(100 * r.s / r.n) + " %)" : "") + "."; }
-  function showLinked(T) {
-    var prev = state.hres[T.id], X = hLinked();
-    var first = !X.some(function (x) { return x.set === T.set && x.id !== T.id && state.hres[x.id]; });
-    var h = '<article class="hz">' + backLink();
-    h += "<h2>Hören · " + esc(T.set) + '</h2><div class="sub">' + esc(T.part) + (T.what ? " · " + esc(T.what) : "") + " · etwa " + T.min + " Minuten</div>";
+  function showLinked(T, kind) {
+    var isL = kind === "l", res = isL ? state.rres : state.hres, prev = res[T.id];
+    if (!isL && Array.isArray(T.items) && T.media) { showXHoeren(T); return; }
+    var first = !T.get || !hLinked().concat(DATA.rlinked || []).some(function (x) { return x.get === T.get && x.id !== T.id && (state.hres[x.id] || state.rres[x.id]); });
+    var h = '<article class="hz' + (isL ? " lz" : "") + '">' + backLink();
+    h += "<h2>" + (isL ? "Lesen" : "Hören") + " · " + esc(T.set) + '</h2><div class="sub">' + esc(T.part) + (T.what ? " · " + esc(T.what) : "") + " · etwa " + T.min + " Minuten</div>";
     if (T.task) h += '<div class="task"><p>' + esc(T.task) + "</p></div>";
     var st = [];
     if (T.url) st.push(linkA(T.url, T.go || "Öffnen") + " " + esc(T.do || ""));
+    else if (!T.pdf) st.push(esc(T.do || T.task || ""));
     else {
-      st.push(T.pdf.url ? linkA(T.pdf.url, "PDF öffnen") + " Aufgaben " + esc(T.items) + " auf <b>Seite " + T.pdf.q + "</b>." : "Aufgaben " + esc(T.items) + " im PDF „" + esc(T.pdf.name) + "“ auf <b>Seite " + T.pdf.q + "</b>.");
-      var a = T.audio, au = a.url ? linkA(a.url + "#t=" + mmssSecs(a.from) + "," + mmssSecs(a.to), "Audio öffnen") + " " : "Audio „" + esc(a.file) + "“ ";
-      st.push(au + "von <b>" + esc(a.from) + "</b> bis <b>" + esc(a.to) + "</b>. " + (a.note ? esc(a.note) + " " : "") + (T.plays === 2 ? "Die Aufnahme spielt alles zweimal: Entscheide beim ersten Hören, prüf beim zweiten." : "Du hörst alles nur einmal, also ohne Pause durchhören.") + " Die Zeit zum Lesen ist schon in der Aufnahme.");
-      st.push("Danach vergleichen: die Lösungen auf <b>Seite " + T.pdf.key + "</b>" + (T.pdf.tr ? ", die Hörtexte zum Nachlesen auf Seite " + T.pdf.tr : "") + ".");
+      var pg = T.pdf.pages ? (/\D/.test(T.pdf.pages) ? "Seiten " : "Seite ") + esc(T.pdf.pages) : "Seite " + T.pdf.q;
+      st.push(T.pdf.url ? linkA(T.pdf.url + "#page=" + parseInt(T.pdf.pages || T.pdf.q, 10), "PDF öffnen") + " Aufgaben " + esc(T.onum || T.items) + " auf <b>" + pg + "</b>." : "Aufgaben " + esc(T.onum || T.items) + " im PDF „" + esc(T.pdf.name) + "“ auf <b>" + pg + "</b>.");
+      if (T.audio) {
+        var a = T.audio, au = a.url ? linkA(a.url + "#t=" + mmssSecs(a.from) + "," + mmssSecs(a.to), "Audio öffnen") + " " : "Audio „" + esc(a.file) + "“ ";
+        st.push(au + "von <b>" + esc(a.from) + "</b> bis <b>" + esc(a.to) + "</b>. " + (a.note ? esc(a.note) + " " : "") + (T.plays === 2 ? "Die Aufnahme spielt alles zweimal: Entscheide beim ersten Hören, prüf beim zweiten." : "Du hörst alles nur einmal, also ohne Pause durchhören.") + " Die Zeit zum Lesen ist schon in der Aufnahme.");
+      } else st.push("Nimm dir dafür etwa " + T.min + " Minuten, wie in der Prüfung. Schreib deine Lösungen auf ein Blatt.");
+      st.push("Danach vergleichen: " + (T.pdf.url ? aOut(T.pdf.url + "#page=" + T.pdf.key, "die Lösungen auf <b>Seite " + esc(String(T.pdf.key)) + "</b>") : "die Lösungen auf <b>Seite " + esc(String(T.pdf.key)) + "</b>") + (T.pdf.tr ? ", die Hörtexte zum Nachlesen auf Seite " + T.pdf.tr : "") + ".");
     }
     h += '<ol class="lsteps">' + st.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ol>";
     if (T.get) h += '<details class="pbox"' + (first && !prev ? " open" : "") + "><summary>Zuerst: die Dateien holen (nur einmal)</summary><p class=\"hint\">" + linkA(T.get, T.getlab || "Herunterladen") + " Entpacke die ZIP-Datei. Darin sind das PDF und " + (T.src === "osd" ? "drei MP3-Dateien, eine für jede Aufgabe" : "eine MP3-Datei") + '. Die Dateien sind gratis und kommen direkt von <a href="' + esc(T.page) + '" target="_blank" rel="noopener">' + (T.src === "telc" ? "telc.net" : "osd.at") + "</a>.</p></details>";
-    else if (T.src === "goethe") h += '<p class="hint">Gratis vom Goethe-Institut (<a href="' + esc(T.page) + '" target="_blank" rel="noopener">goethe.de</a>). Das PDF und das Audio öffnen sich in einem neuen Tab, das Audio gleich an der richtigen Stelle.</p>';
+    else if (T.src === "goethe") h += '<p class="hint">Gratis vom Goethe-Institut (<a href="' + esc(T.page) + '" target="_blank" rel="noopener">goethe.de</a>). ' + (T.audio ? "Das PDF und das Audio öffnen sich in einem neuen Tab, das Audio gleich an der richtigen Stelle." : "Das PDF öffnet sich in einem neuen Tab.") + "</p>";
     h += '<div class="lscore">' + (T.n ? '<label>Wie viele hast du richtig? <input type="number" id="lsc" min="0" max="' + T.n + '" inputmode="numeric"' + (prev && prev.s != null ? ' value="' + prev.s + '"' : "") + "> von " + T.n + "</label> " : "")
       + '<button class="primary" id="ldone">' + (prev ? "Speichern" : "Fertig") + '</button> <span class="hint" id="lmsg" role="status">' + (prev ? doneText(prev) : "") + "</span></div>";
-    h += hoerenList(T.id) + "</article>";
+    h += (isL ? "" : hoerenList(T.id)) + "</article>";
     main.innerHTML = h;
     wireBack(); wireHList();
+    if (T.pdf && !T.pdf.url) mediaGet(T.pdf.name, function (b) {
+      var ol = main.querySelector(".lsteps");
+      if (!b || !ol || !document.body.contains(ol)) return;
+      var li = document.createElement("li");
+      li.innerHTML = aOut(blobUrl(fileKey(T.pdf.name), b) + "#page=" + parseInt(T.pdf.pages || T.pdf.q, 10), "PDF öffnen") + " Das PDF ist schon in diesem Browser gespeichert. " + aOut(blobUrl(fileKey(T.pdf.name), b) + "#page=" + T.pdf.key, "Lösungen, Seite " + T.pdf.key);
+      ol.insertBefore(li, ol.firstChild);
+    });
     document.getElementById("ldone").addEventListener("click", function (ev) {
       ev.stopPropagation();
       var inp = document.getElementById("lsc"), v = inp && inp.value !== "" ? Math.round(+inp.value) : null;
       if (v !== null && (isNaN(v) || !T.n)) v = null;
       if (v !== null) v = Math.max(0, Math.min(T.n, v));
       if (inp && v !== null) inp.value = v;
-      state.hres[T.id] = { s: v, n: T.n || null, d: todayStr(), x: 1 };
-      taskFinished("h", T.id, [tagOfH(T.id)]);
-      document.getElementById("lmsg").textContent = doneText(state.hres[T.id]);
+      res[T.id] = { s: v, n: T.n || null, d: todayStr(), x: 1 };
+      taskFinished(isL ? "l" : "h", T.id, [isL ? tagOfX(T.id) : tagOfH(T.id)]);
+      document.getElementById("lmsg").textContent = doneText(res[T.id]);
       this.textContent = "Speichern";
       if (!main.querySelector(".nextbar")) addNextBar(main.querySelector(".lscore"));
     });
     window.scrollTo(0, 0);
   }
+  function sbById(id) { return (DATA.sb || {})[id] || null; }
+  function rlById(id) { var R = DATA.rlinked || []; for (var i = 0; i < R.length; i++) if (R[i].id === id) return R[i]; return null; }
+  function showReadTask(id) {
+    var R = rlById(id), S = sbById(id), V = lvById(id);
+    if (!R && !S && !V) { showDay(); return; }
+    setRoute("#/lesen/" + id);
+    current = null; hideCard(); setNav("bDay"); ctxTag = tagOfX(id) || tagOfX((DATA.rlp || {})[id] || "");
+    if (R) showLinked(R, "l"); else if (S) showSB(S); else showLV(V);
+  }
+  function sbTextHtml(S) {
+    return esc(S.text).split(/\n\s*\n/).map(function (para) { return "<p>" + para.replace(/\n/g, "<br>").replace(/\{(\d+)\}/g, function (m, n) { return '<span class="gap" data-n="' + n + '">' + n + "</span>"; }) + "</p>"; }).join("");
+  }
+  function showSB(S) {
+    var sb1 = S.kind === "sb1", prev = state.rres[S.id];
+    var h = '<article class="sbz">' + backLink() + "<h2>Lesen · Sprachbausteine Teil " + (sb1 ? 1 : 2) + '</h2><div class="sub">' + esc(S.title) + " · " + esc(S.theme) + " · etwa 10 Minuten</div>";
+    h += '<div class="task"><p>' + (sb1 ? "Lesen Sie den Text und schließen Sie die Lücken 21 bis 30. Welche Lösung (a, b oder c) ist jeweils richtig?" : "Lesen Sie den Text und schließen Sie die Lücken 31 bis 40. Benutzen Sie die Wörter a bis o. Jedes Wort passt nur einmal in den Text.") + "</p></div>";
+    h += '<div class="sbtext">' + sbTextHtml(S) + "</div>";
+    if (!sb1) h += '<ul class="wbank">' + S.words.map(function (w, i) { return "<li><b>" + LETTERS.charAt(i) + ")</b> " + esc(w) + "</li>"; }).join("") + "</ul>";
+    h += '<section class="quiz" id="sbq"><h3>' + (sb1 ? "Welche Lösung passt?" : "Welches Wort passt?") + '</h3><p class="hint">' + EXAM_HINT + "</p>" + lastHtml(prev && prev.r, S.gaps.length);
+    S.gaps.forEach(function (g, k) {
+      h += '<div class="qq' + (sb1 ? "" : " mq") + '" data-k="' + k + '"><div class="qt"><b>Lücke ' + g.n + "</b></div>";
+      if (sb1) h += '<div class="opts">' + g.o.map(function (o, j) { return '<button class="opt" data-j="' + j + '"><b>' + "abc".charAt(j) + ')</b> <span class="ot">' + esc(o) + "</span></button>"; }).join("") + "</div>";
+      else h += '<div class="lets">' + S.words.map(function (w, i) { return '<button class="opt let" data-l="' + LETTERS.charAt(i) + '" title="' + esc(w) + '">' + LETTERS.charAt(i) + "</button>"; }).join("") + "</div>";
+      h += '<div class="fb"></div></div>';
+    });
+    h += '<div class="score"></div></section>' + checkBar("sbcheck") + moreHtml(S.id) + "</article>";
+    main.innerHTML = h;
+    wireBack(); wireMore();
+    if (!sb1) pickNames(document.getElementById("sbq"));
+    var items = S.gaps.map(function (g) { return sb1 ? { a: g.a, o: g.o.map(function (o) { return [o]; }), why: g.why } : { a: LETTERS.charAt(g.a), w: S.words[g.a], why: g.why }; });
+    examQuiz(S.id, [{ sec: document.getElementById("sbq"), kind: sb1 ? "abc" : "match", items: items, lab: "" }], document.getElementById("sbcheck"), function (r) {
+      state.rres[S.id] = { r: r[0], d: todayStr() };
+      taskFinished("l", S.id, [tagOfX(S.id)]);
+      var fill = {};
+      S.gaps.forEach(function (g) { fill[g.n] = sb1 ? g.o[g.a] : S.words[g.a]; });
+      each(main.querySelectorAll(".sbtext .gap"), function (sp) { sp.textContent = fill[sp.getAttribute("data-n")]; sp.classList.add("filled"); });
+      addNextBar(main.querySelector(".checkbar"));
+    }, { ev: function (it) { return '<div class="why">' + (it.w ? "<b>" + esc(it.a + ") " + it.w) + "</b>: " : "") + esc(it.why) + "</div>"; }, again: function () { showReadTask(S.id); } });
+    window.scrollTo(0, 0);
+  }
   function wireHList() { each(main.querySelectorAll(".hlist a[data-h]"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showHoeren(a.getAttribute("data-h")); }); }); }
+
+  var PL = null, mediaMem = {}, blobUrls = {};
+  var SRC_NAME = { telc: "telc", osd: "ÖSD", goethe: "Goethe-Institut", dw: "DW", nicos: "DW" };
+  function fileKey(n) { return String(n || "").split("/").pop().toLowerCase().replace(/[^a-z0-9_.]/g, ""); }
+  function once(cb) { var d = false; return function (x) { if (!d) { d = true; cb(x); } }; }
+  function idb(cb) {
+    var r;
+    cb = once(cb);
+    try { if (!window.indexedDB) return cb(null); r = indexedDB.open("b1Media", 1); } catch (e) { return cb(null); }
+    r.onupgradeneeded = function () { try { r.result.createObjectStore("files"); } catch (e) {} };
+    r.onsuccess = function () { cb(r.result); };
+    r.onerror = r.onblocked = function () { cb(null); };
+  }
+  function mediaGet(name, cb) {
+    var k = fileKey(name);
+    cb = once(cb);
+    if (mediaMem[k]) return cb(mediaMem[k]);
+    idb(function (db) {
+      if (!db) return cb(null);
+      try {
+        var g = db.transaction("files", "readonly").objectStore("files").get(k);
+        g.onsuccess = function () { if (g.result) mediaMem[k] = g.result; cb(g.result || null); };
+        g.onerror = function () { cb(null); };
+      } catch (e) { cb(null); }
+    });
+  }
+  function mediaPut(files, cb) {
+    cb = once(cb);
+    Object.keys(files).forEach(function (k) { mediaMem[k] = files[k]; });
+    idb(function (db) {
+      if (!db) return cb(false);
+      try {
+        var tx = db.transaction("files", "readwrite"), st = tx.objectStore("files");
+        Object.keys(files).forEach(function (k) { st.put(files[k], k); });
+        tx.oncomplete = function () { cb(true); };
+        tx.onerror = tx.onabort = function () { cb(false); };
+      } catch (e) { cb(false); }
+    });
+    if (navigator.storage && navigator.storage.persist) try { navigator.storage.persist(); } catch (e) {}
+  }
+  function blobUrl(k, b) { return blobUrls[k] || (blobUrls[k] = URL.createObjectURL(b)); }
+  function readZip(file, cb) {
+    var fr = new FileReader();
+    fr.onerror = function () { cb("read"); };
+    fr.onload = function () {
+      var jobs = [];
+      try {
+        var buf = fr.result, dv = new DataView(buf), n = buf.byteLength, e = -1, i;
+        for (i = n - 22; i >= Math.max(0, n - 65557); i--) if (dv.getUint32(i, true) === 0x06054b50) { e = i; break; }
+        if (e < 0) return cb("nozip");
+        var cnt = dv.getUint16(e + 10, true), off = dv.getUint32(e + 16, true);
+        for (i = 0; i < cnt && off + 46 <= n && dv.getUint32(off, true) === 0x02014b50; i++) {
+          var meth = dv.getUint16(off + 10, true), csz = dv.getUint32(off + 20, true), nl = dv.getUint16(off + 28, true), xl = dv.getUint16(off + 30, true), cl = dv.getUint16(off + 32, true), lo = dv.getUint32(off + 42, true);
+          var raw = new Uint8Array(buf, off + 46, nl), name = "";
+          for (var j = 0; j < raw.length; j++) name += String.fromCharCode(raw[j]);
+          off += 46 + nl + xl + cl;
+          var k = fileKey(name);
+          if (!/\.(mp3|pdf)$/.test(k) || /(^|\/)(__macosx|\._)/i.test(name)) continue;
+          var ds = lo + 30 + dv.getUint16(lo + 26, true) + dv.getUint16(lo + 28, true);
+          jobs.push({ k: k, m: meth, d: new Uint8Array(buf, ds, csz), t: /\.mp3$/.test(k) ? "audio/mpeg" : "application/pdf" });
+        }
+      } catch (err) { return cb("nozip"); }
+      var out = {}, left = jobs.length, bad = false;
+      if (!left) return cb(null, out);
+      jobs.forEach(function (x) {
+        function put(b) { if (b) out[x.k] = b; if (--left === 0) cb(bad ? "inflate" : null, out); }
+        if (x.m === 0) return put(new Blob([x.d], { type: x.t }));
+        if (x.m !== 8 || typeof DecompressionStream === "undefined") { bad = true; return put(null); }
+        try {
+          new Response(new Blob([x.d]).stream().pipeThrough(new DecompressionStream("deflate-raw"))).blob().then(function (b) { put(new Blob([b], { type: x.t })); }, function () { bad = true; put(null); });
+        } catch (err) { bad = true; put(null); }
+      });
+    };
+    fr.readAsArrayBuffer(file);
+  }
+  function fmtT(s) { s = Math.max(0, Math.floor(s || 0)); return ("0" + Math.floor(s / 60)).slice(-2) + ":" + ("0" + (s % 60)).slice(-2); }
+  function makePlayer(el, pos) {
+    var stopAt = null, startAt = 0, want = null;
+    el.addEventListener("timeupdate", function () {
+      var t = el.currentTime;
+      if (pos) pos.textContent = fmtT(t) + (stopAt !== null ? " · bis " + fmtT(stopAt) : "");
+      if (stopAt === null || el.seeking || want !== null) return;
+      if (t < startAt - 2 || t > stopAt + 3) stopAt = null;
+      else if (t >= stopAt) { el.pause(); stopAt = null; if (pos) pos.textContent = fmtT(t); }
+    });
+    el.addEventListener("loadedmetadata", function () {
+      if (want === null) return;
+      if (Math.abs(el.currentTime - want) > 1) try { el.currentTime = want; } catch (e) {}
+      want = null;
+    });
+    return {
+      play: function (a, b) {
+        startAt = a; stopAt = b; want = el.readyState >= 1 ? null : a;
+        try { el.currentTime = a; } catch (e) {}
+        var p = el.play();
+        if (p && p.catch) p.catch(function () {});
+      }
+    };
+  }
+  function textWin(T, t) {
+    var x = (T.texts || []).filter(function (y) { return y.t === t; })[0];
+    return x ? [mmssSecs(x.from), mmssSecs(x.to)] : null;
+  }
+  function xHowto(T) {
+    var multi = !!(T.texts && T.texts.length), off = T.src !== "nicos" ? " Die Aufnahme nennt dazwischen die Nummern der Originalaufgaben. Hier gelten die Aussagen unten." : "";
+    if (T.media.kind === "video") return "Lies zuerst die Aussagen. Dann schau das Video einmal ganz an, ohne Pause, und entscheide dabei. Prüf erst danach.";
+    if (multi) return "Lies zuerst alle Aussagen. " + (T.plays === 2 ? "Jeder Text kommt zweimal: Entscheide beim ersten Hören, prüf beim zweiten." : "Dann hör die fünf Texte ohne Pause, jeden nur einmal, wie in der Prüfung. Entscheide beim Hören.") + off;
+    return "Lies zuerst alle Aussagen. " + (T.plays === 2 ? "Die Aufnahme kommt zweimal: Entscheide beim ersten Hören, prüf beim zweiten." : "Du hörst alles nur einmal, also ohne Pause durchhören.") + off;
+  }
+  function getFilesHtml(T) {
+    var site = T.src === "telc" ? "telc.net" : "osd.at";
+    return '<div class="getfiles"><p><b>Einmal einrichten:</b> Die Aufnahme ist in einer ZIP-Datei von <a href="' + esc(T.page) + '" target="_blank" rel="noopener">' + site + "</a> (gratis, " + T.zipmb + " MB).</p><ol>"
+      + "<li>" + linkA(T.get, "ZIP herunterladen") + "</li>"
+      + '<li><label class="btn filebtn">ZIP-Datei wählen<input type="file" id="xfile" accept=".zip,.mp3,application/zip,audio/mpeg"></label> Die Seite holt die Aufnahme heraus und speichert sie in diesem Browser. Entpacken musst du nichts.</li></ol>'
+      + '<p class="hint">Die Datei heißt <i>' + esc(T.zip) + "</i>. Auf dem Handy liegt sie meist unter „Downloads“ (iPhone: App „Dateien“). Du kannst auch die entpackte MP3-Datei <i>" + esc(T.media.file) + "</i> wählen. Auf jedem Gerät brauchst du das nur einmal.</p>"
+      + '<p class="hint" id="xfmsg" role="status"></p></div>';
+  }
+  function mountPlayer(T, src) {
+    var box = document.getElementById("xmediabox"), tag = T.media.kind === "video" ? "video" : "audio";
+    if (!box) return;
+    box.innerHTML = "<" + tag + ' id="xmedia" controls preload="metadata" playsinline src="' + esc(src) + '"></' + tag + ">"
+      + '<div class="pbar"><button class="primary" id="xplay">' + (tag === "video" ? "▶ Video abspielen (" + esc(T.to) + ")" : "▶ Abspielen: " + esc(T.from) + " bis " + esc(T.to)) + '</button><span class="hint ppos" id="xpos"></span></div><p class="hint" id="xmsg" role="status"></p>';
+    if (tag === "audio") { var hd = document.querySelector("header"); box.classList.add("sticky"); box.style.top = (hd ? hd.offsetHeight : 0) + "px"; }
+    var el = document.getElementById("xmedia");
+    PL = makePlayer(el, document.getElementById("xpos"));
+    el.addEventListener("error", function () {
+      var m = document.getElementById("xmsg");
+      if (m) m.innerHTML = "Die Aufnahme lädt nicht. Prüf die Internetverbindung" + (T.media.url ? ' oder öffne sie direkt: <a href="' + esc(T.media.url) + "#t=" + mmssSecs(T.from) + '" target="_blank" rel="noopener">Datei öffnen ↗</a>' : "") + ".";
+    });
+    document.getElementById("xplay").addEventListener("click", function (ev) { ev.stopPropagation(); PL.play(mmssSecs(T.from), mmssSecs(T.to)); });
+    each(main.querySelectorAll(".xtext, .xseek"), function (b) { b.disabled = false; });
+  }
+  function xMediaBox(T) {
+    var box = document.getElementById("xmediabox"), m = T.media;
+    if (m.url) { mountPlayer(T, m.url); return; }
+    mediaGet(m.file, function (b) {
+      if (!box || !document.body.contains(box)) return;
+      if (b) { mountPlayer(T, blobUrl(fileKey(m.file), b)); return; }
+      box.innerHTML = getFilesHtml(T);
+      var inp = document.getElementById("xfile"), msg = document.getElementById("xfmsg"), want = fileKey(m.file);
+      inp.addEventListener("change", function () {
+        var f = inp.files && inp.files[0];
+        if (!f) return;
+        msg.textContent = "Einen Moment …";
+        function keep(files) {
+          mediaPut(files, function (ok) {
+            if (!document.body.contains(box)) return;
+            mountPlayer(T, blobUrl(want, files[want]));
+            fillOrig(T);
+            var xm = document.getElementById("xmsg");
+            if (xm) xm.textContent = ok ? "Gespeichert. Ab jetzt spielt die Aufnahme hier direkt." : "Die Aufnahme spielt, aber der Browser konnte sie nicht dauerhaft speichern. Beim nächsten Mal wählst du die Datei noch einmal.";
+          });
+        }
+        if (/\.mp3$/i.test(f.name)) {
+          if (fileKey(f.name) !== want) { msg.textContent = "Diese Datei passt nicht zu dieser Aufgabe. Gesucht: " + m.file + " oder die ZIP-Datei " + T.zip + "."; return; }
+          var one = {}; one[want] = f; keep(one); return;
+        }
+        readZip(f, function (err, files) {
+          if (!document.body.contains(box)) return;
+          if (files && files[want]) { keep(files); return; }
+          msg.textContent = err === "inflate" ? "Dein Browser kann diese ZIP-Datei nicht öffnen. Entpacke sie und wähle dann die MP3-Datei " + m.file + "." : err ? "Das ist keine ZIP-Datei, die die Seite lesen kann. Gesucht: " + T.zip + "." : "In dieser ZIP-Datei ist die Aufnahme nicht. Gesucht: " + T.zip + ".";
+        });
+      });
+    });
+  }
+  function aOut(url, lab) { return '<a href="' + esc(url) + '" target="_blank" rel="noopener">' + lab + " ↗</a>"; }
+  function fillOrig(T) {
+    var box = document.getElementById("xorig");
+    if (!box) return;
+    function render(pdfUrl) {
+      var L = [], P = T.pdf;
+      if (P) {
+        var at = function (p, lab) { return pdfUrl ? aOut(pdfUrl + "#page=" + p, lab) : lab; };
+        L.push(at(P.q, "Die Aufgaben " + esc(T.onum) + " auf Seite " + P.q) + (T.otask ? ": " + esc(T.otask) : ""));
+        L.push(at(P.key, "Die Lösungen auf Seite " + P.key));
+        if (P.tr) L.push(at(P.tr, "Die Hörtexte zum Nachlesen auf Seite " + P.tr));
+        if (!pdfUrl) L.push("Das PDF " + esc(P.name) + " ist in der ZIP-Datei. " + (T.get ? aOut(T.get, "ZIP herunterladen") + " " : "") + "Wenn du die ZIP-Datei oben wählst, öffnen sich die Seiten hier mit einem Klick.");
+      }
+      (T.orig || []).forEach(function (o) { L.push(aOut(o.url, esc(o.lab)) + ": die Originalaufgaben, DW zeigt dir die Lösungen"); });
+      if (T.trurl) L.push(aOut(T.trurl, "Transkripte bei DW") + " unter „Extras“");
+      if (T.ex) L.push(aOut(T.ex, "Die Übungen von DW zu dieser Folge"));
+      if (T.ms) L.push(aOut(T.ms, "Das Manuskript zum Video") + ": der ganze Text zum Nachlesen");
+      if (T.src === "nicos" && T.url) L.push(aOut(T.url, "Die ganze Lektion bei DW"));
+      if (T.tip) L.push(aOut(T.tip.url, esc(T.tip.lab)) + ": kurze Übungen, wie man die Aufgabe löst");
+      var nic = T.src === "nicos";
+      box.innerHTML = '<details class="pbox orig"><summary>' + (nic ? "Mehr von DW zu dieser Folge" : "Die Originalaufgaben (" + SRC_NAME[T.src] + ")") + '</summary><p class="hint">' + (nic ? "DW hat zu jeder Folge eigene Übungen und den Text zum Nachlesen." : "Zur gleichen Aufnahme gibt es im Original eigene Aufgaben. Mach sie zusätzlich, wenn du willst: Der Knopf oben spielt den richtigen Teil.") + "</p><ul>" + L.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul></details>";
+    }
+    if (T.pdf && T.pdf.url) render(T.pdf.url);
+    else if (T.pdf) mediaGet(T.pdf.name, function (b) { if (document.body.contains(box)) render(b ? blobUrl(fileKey(T.pdf.name), b) : null); });
+    else render(null);
+  }
+  function xEv(it) {
+    var tr = TRAPS[it.trap] ? '<div class="trap">Falle: ' + esc(TRAPS[it.trap]) + "</div>" : "";
+    var w = (it.w || []).length ? '<div class="hw">' + it.w.map(function (x) { return "<b>" + esc(x[0]) + "</b> = " + esc(x[1]); }).join(" · ") + "</div>" : "";
+    return '<div class="ev"><button class="small xseek" data-at="' + esc(it.at) + '"' + (it.t ? ' data-t="' + it.t + '"' : "") + (PL ? "" : " disabled") + ">▶ ab " + esc(it.at) + "</button> „" + esc(String(it.ev).replace(/^„|“$/g, "")) + "“</div>" + '<div class="why">' + esc(it.why) + "</div>" + tr + w;
+  }
+  function xSeek(T, b) {
+    if (!PL) return;
+    var at = mmssSecs(b.getAttribute("data-at")), t = +b.getAttribute("data-t") || 0, w = t ? textWin(T, t) : null, end = w ? w[1] : mmssSecs(T.to);
+    PL.play(Math.max(mmssSecs(T.from), at - 2), Math.min(end, at + 25));
+    var box = document.getElementById("xmediabox");
+    if (box && T.media.kind === "video" && box.getBoundingClientRect().bottom < 60) box.scrollIntoView({ block: "start", behavior: "smooth" });
+  }
+  function showXHoeren(T) {
+    var prev = state.hres[T.id], multi = !!(T.texts && T.texts.length), lastG = null;
+    var h = '<article class="hz xz">' + backLink();
+    h += "<h2>Hören · " + esc(T.set) + '</h2><div class="sub">' + esc(T.part) + (T.title ? " · " + esc(T.title) : "") + " · etwa " + T.min + " Minuten</div>";
+    h += '<div class="task"><p><b>' + esc(T.task) + "</b> " + esc(T.intro || "") + "</p></div>";
+    h += '<p class="howto">' + xHowto(T) + "</p>";
+    h += '<div id="xmediabox" class="player"><p class="hint">Die Aufnahme lädt …</p></div>';
+    h += '<section class="quiz" id="hq"><h3>Richtig oder falsch?</h3><p class="hint">' + EXAM_HINT + " Das Wichtige steht oft am Satzende.</p>" + lastHtml(prev && prev.r, T.items.length);
+    T.items.forEach(function (it, k) {
+      if (multi && it.t !== lastG) { h += '<h4 class="htext">Text ' + it.t + ' <button class="small xtext" data-t="' + it.t + '" disabled>▶ Text ' + it.t + "</button></h4>"; lastG = it.t; }
+      h += '<div class="qq rq" data-k="' + k + '"><div class="qt"><b>' + (k + 1) + ".</b> " + esc(it.s) + '</div><div class="rfb"><button class="opt" data-rf="1">richtig</button><button class="opt" data-rf="0">falsch</button></div><div class="fb"></div></div>';
+    });
+    h += '<div class="score"></div></section>' + checkBar("hcheck") + '<div id="xorig"></div>' + hoerenList(T.id) + "</article>";
+    main.innerHTML = h;
+    wireBack(); wireHList();
+    PL = null;
+    xMediaBox(T);
+    fillOrig(T);
+    each(main.querySelectorAll(".xtext"), function (b) { b.addEventListener("click", function (ev) { ev.stopPropagation(); var w = textWin(T, +b.getAttribute("data-t")); if (PL && w) PL.play(w[0], w[1]); }); });
+    examQuiz(T.id, [{ sec: document.getElementById("hq"), kind: "rf", items: T.items, lab: "" }], document.getElementById("hcheck"), function (res) {
+      state.hres[T.id] = { r: res[0], d: todayStr() };
+      taskFinished("h", T.id, [tagOfH(T.id)]);
+      each(main.querySelectorAll(".xseek"), function (b) { b.addEventListener("click", function (ev) { ev.stopPropagation(); xSeek(T, b); }); });
+      addNextBar(main.querySelector(".checkbar"));
+    }, { ev: xEv, again: function () { showHoeren(T.id); } });
+    window.scrollTo(0, 0);
+  }
+
+  var LV_NAME = { lv1: "Leseverstehen Teil 1", lv2: "Leseverstehen Teil 2", lv3: "Leseverstehen Teil 3" };
+  var LV_TASK = {
+    lv1: "Lesen Sie die Überschriften a bis j und die Texte 1 bis 5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal benutzen.",
+    lv2: "Lesen Sie den Text und die Aufgaben 6 bis 10. Welche Lösung (a, b oder c) ist jeweils richtig?",
+    lv3: "Lesen Sie die Situationen 11 bis 20 und die Anzeigen a bis l. Finden Sie für jede Situation die passende Anzeige. Sie können jede Anzeige nur einmal benutzen. Wenn keine Anzeige passt, wählen Sie x."
+  };
+  function lvById(id) { return (DATA.lv || {})[id] || null; }
+  function evMarks(p, items) {
+    var hits = [];
+    items.forEach(function (q, k) { var i = q.ev ? p.indexOf(q.ev) : -1; if (i >= 0 && !hits.some(function (x) { return i < x.e && i + q.ev.length > x.s; })) hits.push({ s: i, e: i + q.ev.length, k: k }); });
+    hits.sort(function (a, b) { return a.s - b.s; });
+    var out = "", at = 0;
+    hits.forEach(function (x) { out += esc(p.slice(at, x.s)) + '<span class="evs" id="ev' + x.k + '">' + esc(p.slice(x.s, x.e)) + "</span>"; at = x.e; });
+    return out + esc(p.slice(at));
+  }
+  function pickNames(sec) {
+    each(sec.querySelectorAll(".qq.mq"), function (box) {
+      var d = document.createElement("div");
+      d.className = "pickname hint";
+      box.insertBefore(d, box.querySelector(".fb"));
+      each(box.querySelectorAll(".opt.let"), function (b) { b.addEventListener("click", function () { if (!b.classList.contains("locked")) d.textContent = b.getAttribute("data-l") + ") " + (b.getAttribute("title") || ""); }); });
+    });
+  }
+  function flashEl(el) {
+    if (!el) return;
+    el.scrollIntoView({ block: "center", behavior: "smooth" });
+    el.classList.add("flash");
+    setTimeout(function () { el.classList.remove("flash"); }, 2600);
+  }
+  function moreHtml(id) {
+    var R = ((DATA.rlx || {})[id] || []).map(rlById).filter(Boolean);
+    if (!R.length) return "";
+    return '<div class="more pbox"><b>Mehr üben:</b> ' + (R.length === 1 ? "eine Originalaufgabe" : "Originalaufgaben") + " vom gleichen Typ. " + R.map(function (r) { var d = state.rres[r.id]; return '<a href="#" class="toRL" data-r="' + r.id + '">' + esc(r.set) + " · " + esc(r.part) + " ›</a>" + (d ? ' <span class="meta">✓</span>' : ""); }).join(" ") + "</div>";
+  }
+  function wireMore() { each(main.querySelectorAll(".toRL"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showReadTask(a.getAttribute("data-r")); }); }); }
+  function letBtns(n, titles, x) {
+    var h = "";
+    for (var j = 0; j < n; j++) h += '<button class="opt let" data-l="' + LETTERS.charAt(j) + '" title="' + esc(titles[j]) + '">' + LETTERS.charAt(j) + "</button>";
+    return h + (x ? '<button class="opt let" data-l="x" title="keine Anzeige passt">x</button>' : "");
+  }
+  function showLV(V) {
+    var k = V.kind, prev = state.rres[V.id], items, kind, paras = [];
+    var h = '<article class="lvz">' + backLink() + "<h2>Lesen · " + LV_NAME[k] + '</h2><div class="sub">' + esc(V.title) + " · " + esc(V.theme) + " · etwa " + (k === "lv2" ? 20 : 15) + " Minuten</div>";
+    h += '<div class="task"><p>' + LV_TASK[k] + "</p></div>";
+    if (k === "lv1") {
+      h += '<ul class="heads lvheads">' + V.heads.map(function (x, i) { return "<li><b>" + LETTERS.charAt(i) + ")</b> " + esc(x) + "</li>"; }).join("") + "</ul>";
+      h += '<section class="quiz" id="lvq"><h3>Welche Überschrift passt?</h3><p class="hint">' + EXAM_HINT + " Fünf Überschriften bleiben übrig.</p>" + lastHtml(prev && prev.r, V.texts.length);
+      V.texts.forEach(function (t, i) { h += '<div class="qq mq" data-k="' + i + '"><div class="qt lvtext"><b>Text ' + (i + 1) + ".</b> " + esc(t.text) + '</div><div class="lets">' + letBtns(V.heads.length, V.heads) + '</div><div class="fb"></div></div>'; });
+      items = V.texts.map(function (t) { return { a: LETTERS.charAt(t.a), w: V.heads[t.a], why: t.why }; });
+      kind = "match";
+    } else if (k === "lv2") {
+      paras = V.text.split(/\n\s*\n/);
+      h += '<div class="sbtext lvart"><h3>' + esc(V.title) + "</h3>" + paras.map(function (p) { return "<p>" + evMarks(p, V.items) + "</p>"; }).join("") + "</div>";
+      h += '<section class="quiz" id="lvq"><h3>Welche Lösung passt?</h3><p class="hint">' + EXAM_HINT + "</p>" + lastHtml(prev && prev.r, V.items.length);
+      V.items.forEach(function (q, i) { h += '<div class="qq" data-k="' + i + '"><div class="qt"><b>' + (i + 6) + ".</b> " + esc(q.q) + '</div><div class="opts">' + q.o.map(function (o, j) { return '<button class="opt" data-j="' + j + '"><b>' + "abc".charAt(j) + ')</b> <span class="ot">' + esc(o) + "</span></button>"; }).join("") + '</div><div class="fb"></div></div>'; });
+      items = V.items.map(function (q, i) { return { a: q.a, o: q.o.map(function (o) { return [o]; }), why: q.why, ev: q.ev, k: i }; });
+      kind = "abc";
+    } else {
+      h += '<div class="ads">' + V.ads.map(function (a, i) { return '<div class="ad" id="ad-' + LETTERS.charAt(i) + '"><b>' + LETTERS.charAt(i) + ") " + esc(a.t) + "</b><div>" + esc(a.text) + "</div></div>"; }).join("") + "</div>";
+      h += '<section class="quiz" id="lvq"><h3>Welche Anzeige passt?</h3><p class="hint">' + EXAM_HINT + " Prüfe alle Details: Tag, Uhrzeit, Preis, Ort, Alter.</p>" + lastHtml(prev && prev.r, V.items.length);
+      V.items.forEach(function (s, i) { h += '<div class="qq mq" data-k="' + i + '"><div class="qt"><b>' + (i + 11) + ".</b> " + esc(s.s) + '</div><div class="lets">' + letBtns(V.ads.length, V.ads.map(function (a) { return a.t; }), true) + '</div><div class="fb"></div></div>'; });
+      items = V.items.map(function (s) { return { a: s.a < 0 ? "x" : LETTERS.charAt(s.a), w: s.a < 0 ? "" : V.ads[s.a].t, why: s.why }; });
+      kind = "match";
+    }
+    h += '<div class="score"></div></section>' + checkBar("lvcheck") + moreHtml(V.id) + "</article>";
+    main.innerHTML = h;
+    wireBack(); wireMore();
+    pickNames(document.getElementById("lvq"));
+    examQuiz(V.id, [{ sec: document.getElementById("lvq"), kind: kind, items: items, lab: "" }], document.getElementById("lvcheck"), function (r) {
+      state.rres[V.id] = { r: r[0], d: todayStr() };
+      taskFinished("l", V.id, [tagOfX(V.id)]);
+      each(main.querySelectorAll(".showev, .showad"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); flashEl(document.getElementById(a.getAttribute("data-to"))); }); });
+      addNextBar(main.querySelector(".checkbar"));
+    }, { ev: function (it) {
+      var link = it.ev ? '<a class="showev" href="#" data-to="ev' + it.k + '">Stelle im Text zeigen</a>' : k === "lv3" && it.a !== "x" ? '<a class="showad" href="#" data-to="ad-' + it.a + '">Anzeige ' + it.a + " zeigen</a>" : "";
+      return (it.ev ? '<div class="ev">„' + esc(it.ev) + "“</div>" : "") + '<div class="why">' + (it.w ? "<b>" + esc(it.a + ") " + it.w) + "</b>: " : "") + esc(it.why) + "</div>" + link;
+    }, again: function () { showReadTask(V.id); } });
+    window.scrollTo(0, 0);
+  }
 
   function mailById(id) { var M = DATA.mail || []; for (var i = 0; i < M.length; i++) if (M[i].id === id) return M[i]; return null; }
   function mailNext(kind) { var M = DATA.mail || []; for (var i = 0; i < M.length; i++) { var x = state.mails[M[i].id]; if ((!kind || M[i].kind === kind) && !(x && x.done)) return M[i]; } return null; }
@@ -607,16 +1001,28 @@
   }
   function taskInfo(t, k) {
     if (t === "w") {
-      var L = plan().log[todayStr()] || {}, wp = wordsPlan();
-      return L.wd ? "Heute: " + (L.wd.r || 0) + " wiederholt, " + (L.wd.n || 0) + " neue" : (wp.due.length ? wp.due.length + " zum Wiederholen" : "nichts zum Wiederholen") + " · " + wp.fresh.length + " neue";
+      var tw = tagWords(k) || [], open = tw.filter(function (id) { return !learned(id); });
+      var names = tw.slice(0, 3).map(function (id) { return (cardInfo(id) || {}).head || id; }).join(", ") + (tw.length > 3 ? " …" : "");
+      if (k === heuteTag()) {
+        var L = plan().log[todayStr()] || {}, wp = wordsPlan(k);
+        if (L.wd && !open.length) return "Heute: " + (L.wd.r || 0) + " wiederholt, " + (L.wd.n || 0) + " neue";
+        return (wp.dueAll ? wp.dueAll + " zum Wiederholen" : "nichts zum Wiederholen") + " · " + (open.length ? open.length + " neue: " + names : "neue Wörter gelernt");
+      }
+      return !tw.length ? "" : open.length ? open.length + " von " + tw.length + " neuen Wörtern offen: " + names : "Alle " + tw.length + " neuen Wörter gelernt: " + names;
     }
     var x = tagItem(k, t);
     if (t === "h") {
       var r = state.hres[x.id];
-      if (isLinked(x)) return x.set + ": " + x.part + (r && r.s != null && r.n ? " · " + r.s + "/" + r.n : "");
+      if (isLinked(x)) return x.set + ": " + x.part + (Array.isArray(x.items) ? " · " + x.items.length + " Aussagen" : "") + (r && r.r ? " · " + total(r.r) + "/" + r.r.length : r && r.s != null && r.n ? " · " + r.s + "/" + r.n : "");
       return hTitle(x) + ": " + x.title + " · " + x.items.length + " Aussagen" + (r && r.r ? " · " + total(r.r) + "/" + r.r.length : "");
     }
-    if (t === "l") return x.n + " " + DATA.stories[byNum(x.n)].t + " · Prüfung " + partLabel(x.n, x.part);
+    if (t === "l") {
+      var q = x.t ? state.rres[x.id] : null;
+      if (x.t === "sb") { var S = sbById(x.id); return "Sprachbausteine Teil " + (S.kind === "sb1" ? 1 : 2) + ": " + S.title + (q && q.r ? " · " + total(q.r) + "/" + q.r.length : ""); }
+      if (x.t === "lv") { var V = lvById(x.id); return LV_NAME[V.kind] + ": " + V.title + (q && q.r ? " · " + total(q.r) + "/" + q.r.length : ""); }
+      if (x.t === "rl") { var R = rlById(x.id); return R.set + ": " + R.part + (q && q.s != null && q.n ? " · " + q.s + "/" + q.n : ""); }
+      return x.n + " " + DATA.stories[byNum(x.n)].t + " · Prüfung " + partLabel(x.n, x.part);
+    }
     return (x.kind === "full" ? "Prüfungs-E-Mail" : "Mini-E-Mail") + " (" + x.reg + "): " + x.theme;
   }
   function daySummary(k) {
@@ -655,6 +1061,7 @@
   function showTagView(k, today) {
     setRoute(today ? "#/heute" : "#/tag/" + k);
     current = null; hideCard(); fromDay = false; sess = null; ctxTag = 0; setNav("bDay");
+    setWordStart(heuteTag());
     var p = plan(), size = DAY_SIZES[p.size], cur = heuteTag(), st = tagStat(k), D = tagData(), h = '<article class="day">';
     if (today && !state.welcomed) h += '<div class="welcome line"><b>Neu hier?</b> <a href="#" id="openHelp">Kurze Anleitung (Englisch) ›</a> <button class="small" id="hideWelcome">Ausblenden</button></div>';
     var sub = today ? new Date().toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long" }) + " · " + daySummary(k)
@@ -662,14 +1069,15 @@
     h += "<h2>" + (today ? "Heute · Tag " + k : "Tag " + k) + "</h2>" + dayNav(k) + '<div class="sub">' + esc(sub) + "</div>";
     if (today) h += '<div class="sizes"><span class="lbl">Wie viel Zeit hast du heute?</span>' + DAY_SIZES.map(function (z, i) { return '<button class="small' + (i === p.size ? " on" : "") + '" data-size="' + i + '" title="' + esc(z.tip) + '" aria-pressed="' + (i === p.size) + '">' + z.lab + "</button>"; }).join("") + "</div>";
     h += nextBar(true, k) + '<ul class="tasks">';
-    (today ? ["w"] : []).concat(["h", "l", "s"].filter(function (t) { return tagItem(k, t); })).forEach(function (t, i) {
+    ["w", "h", "l", "s"].filter(function (t) { return hasTask(t, k); }).forEach(function (t, i) {
       var inPlan = !today || size.t.indexOf(t) >= 0, done = rowDone(t, k);
       h += '<li class="task' + (done ? " done" : "") + (inPlan ? "" : " off") + '" data-t="' + t + '" role="button" tabindex="0"><span class="tick">' + (done ? "✓" : i + 1) + '</span><span class="tt"><b>' + TASK_NAMES[t] + (inPlan ? "" : ' <span class="opt-l">(heute frei)</span>') + '</b><span class="meta">' + esc(taskInfo(t, k)) + (done ? "" : " · " + taskMin(t, k)) + '</span></span><span class="chev" aria-hidden="true">›</span></li>';
     });
     h += "</ul>";
-    if (st.n && k > Math.min(D.P.length, D.M.length)) h += '<p class="hint">Lesen gibt es bis Tag ' + D.P.length + ", Schreiben bis Tag " + D.M.length + ". Danach hat jeder Tag Wörter und Hören. Ältere Texte findest du unter „Themen“.</p>";
+    var miss = ["l", "s"].filter(function (t) { return !tagItem(k, t); });
+    if (st.n && miss.length) h += '<p class="hint">' + (miss.indexOf("l") >= 0 ? "Lesen gibt es bis Tag " + (D.P.length + D.LX.length) + ". " : "") + (miss.indexOf("s") >= 0 ? "Schreiben gibt es bis Tag " + D.M.length + ". " : "") + "Ältere Aufgaben findest du unter „Deine Tage“ und unter „Themen“.</p>";
     h += tracker(k);
-    if (today) h += shareHtml() + '<p class="hint">An einem müden Tag reichen 5 Minuten. Hast du nur Wörter geübt, wartet der Tag bis morgen. Was du auslässt, bleibt offen: Unter „Deine Tage“ holst du es nach, wann du willst. Sprechen übst du am besten mit einer Partnerin oder einem Partner.</p>';
+    if (today) h += shareHtml() + '<p class="hint">An einem müden Tag reichen 5 Minuten: nur die Wörter. Was du auslässt, bleibt offen: Unter „Deine Tage“ holst du es nach, wann du willst. Sprechen übst du am besten mit einer Partnerin oder einem Partner.</p>';
     main.innerHTML = h + "</article>";
     if (today) wireShare();
     each(main.querySelectorAll(".sizes button"), function (b) { b.addEventListener("click", function (ev) { ev.stopPropagation(); plan().size = +b.getAttribute("data-size"); save(); showDay(); }); });

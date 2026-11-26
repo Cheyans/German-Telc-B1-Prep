@@ -1,0 +1,481 @@
+[
+ {
+  "id": "L01",
+  "kind": "lv1",
+  "theme": "Stadtverkehr",
+  "title": "Kurze Meldungen: Unterwegs in der Stadt",
+  "heads": [
+   "Für Nachtbusse braucht man eine eigene Fahrkarte",
+   "Mehrheit wünscht sich weniger Autos in der Altstadt",
+   "Stadt baut neue Brücke für Radfahrer und Fußgänger",
+   "Lastenräder kann man jetzt kostenlos ausleihen",
+   "Mehr Unfälle auf dem Schulweg als im letzten Jahr",
+   "Sicherer Schulweg: Die letzten Meter zu Fuß",
+   "Wer ein Lastenrad kauft, bekommt Geld von der Stadt",
+   "Weidenbrücke wird repariert: Autofahrer müssen Umweg fahren",
+   "Ab Dezember fahren Busse am Wochenende auch nachts",
+   "Autos dürfen ab sofort nicht mehr in die Altstadt"
+  ],
+  "texts": [
+   {
+    "text": "In Erfurt müssen Autofahrer ab dem 3. März einen anderen Weg nehmen. Die Weidenbrücke, die die Stadtteile Nord und Süd verbindet, ist über 80 Jahre alt und wird repariert. Die Arbeiten dauern voraussichtlich bis Ende Juni. In dieser Zeit ist die Brücke für Autos und Lastwagen gesperrt. Fußgänger und Radfahrer dürfen die Brücke aber weiter benutzen. Die Stadt empfiehlt, die Umleitung über die Ringstraße zu nutzen und morgens etwas mehr Zeit einzuplanen.",
+    "a": 7,
+    "why": "The old Weidenbrücke is being repaired, so drivers must take a detour until June: headline h. Headline c is wrong: cyclists and pedestrians can still use the old bridge, but no new bridge is built."
+   },
+   {
+    "text": "Seit Montag können Bürgerinnen und Bürger in Freiburg an fünf Stationen ein Lastenrad ausleihen. Mit den Rädern kann man Einkäufe, Getränkekisten oder auch kleine Kinder transportieren. Die Ausleihe kostet nichts. Man muss sich nur vorher im Internet anmelden und bei der ersten Fahrt einen Ausweis zeigen. Ein Rad darf man höchstens drei Tage behalten. „Viele Familien brauchen nicht jeden Tag ein Auto, sondern nur für den großen Einkauf“, sagt Projektleiterin Selin Aydin. Die Stadt hofft, dass so weniger Autos in den Wohngebieten fahren.",
+    "a": 3,
+    "why": "The city now lends cargo bikes for free at five stations: headline d. Headline g is wrong because the text says nothing about buying a cargo bike or getting money for one."
+   },
+   {
+    "text": "Gute Nachricht für alle, die am Wochenende lange unterwegs sind: Ab dem 1. Dezember fahren in Linz vier Buslinien jeden Freitag und Samstag die ganze Nacht. Die Busse kommen dann jede halbe Stunde. Bisher fuhr der letzte Bus kurz nach Mitternacht, und viele junge Leute mussten ein teures Taxi nehmen. Für die Nachtfahrten braucht man kein extra Ticket, es gelten die normalen Fahrkarten. Von Sonntag bis Donnerstag ändert sich nichts.",
+    "a": 8,
+    "why": "From 1 December four bus lines run all night on Fridays and Saturdays: headline i. Headline a is wrong: the text says the normal tickets are valid, so you need no extra ticket."
+   },
+   {
+    "text": "Wie soll der Verkehr in der Altstadt in Zukunft aussehen? Das wollte die Stadt Regensburg wissen und hat im Herbst 2.000 Einwohnerinnen und Einwohner befragt. Das Ergebnis: 62 Prozent wünschen sich weniger Autos in den engen Straßen und dafür mehr Platz für Fußgänger und mehr Bäume. Nur ein Viertel möchte, dass alles so bleibt, wie es ist. Viele Geschäftsleute haben aber Angst, dass dann weniger Kunden kommen. Der Stadtrat will im nächsten Jahr über einen Plan sprechen. Bis dahin ändert sich nichts.",
+    "a": 1,
+    "why": "62 percent of the people asked want fewer cars in the old town, which is a majority: headline b. Headline j is wrong: nothing changes yet, the city council only wants to discuss a plan next year."
+   },
+   {
+    "text": "Jeden Morgen das gleiche Bild vor der Grundschule am Lindenplatz in Bielefeld: Viele Eltern bringen ihre Kinder mit dem Auto bis direkt vor das Schultor. Dort wird es dann eng und gefährlich, besonders für die Kinder, die zu Fuß kommen. Jetzt gibt es zwei „Elternhaltestellen“ etwa 300 Meter von der Schule entfernt. Dort können Eltern kurz halten und ihre Kinder aussteigen lassen. Den Rest des Weges gehen die Kinder gemeinsam zu Fuß. Die Schule hofft, dass es so weniger gefährliche Situationen gibt.",
+    "a": 5,
+    "why": "Parents now stop 300 metres away and the children walk the last part together, which makes the way to school safer: headline f. Headline e is wrong: the text gives no accident numbers at all."
+   }
+  ]
+ },
+ {
+  "id": "L02",
+  "kind": "lv2",
+  "theme": "Homeoffice",
+  "title": "Zu Hause arbeiten: Freiheit mit Regeln",
+  "text": "Vor zehn Jahren war es für die meisten Angestellten in Deutschland noch ungewöhnlich, von zu Hause aus zu arbeiten. Heute arbeitet etwa jeder vierte Beschäftigte mindestens einen Tag pro Woche im Homeoffice. Für viele ist das ein großer Gewinn: Man spart sich den Weg zur Arbeit und kann den Tag freier planen. Doch die neue Freiheit bringt auch Probleme mit sich.\n\nMarta Nowak ist 34 Jahre alt und arbeitet als Buchhalterin bei einer Versicherung in Hannover. Drei Tage pro Woche sitzt sie an ihrem Schreibtisch zu Hause, zwei Tage fährt sie ins Büro. „Früher war ich jeden Tag fast eineinhalb Stunden unterwegs“, erzählt sie. „Jetzt gehe ich morgens joggen, bevor ich den Computer anmache.“ Am Anfang fand sie das Homeoffice nur toll. Nach einigen Monaten hat sie aber gemerkt, dass ihr die Gespräche mit den Kollegen fehlen. Trotzdem möchte sie nicht zurück zum alten Modell mit fünf Bürotagen.\n\nIhr Arbeitgeber hat auf solche Erfahrungen reagiert. Seit dem letzten Frühjahr sind der Dienstag und der Donnerstag feste Bürotage für alle Teams. „Online-Besprechungen funktionieren bei uns eigentlich gut“, sagt Personalchef Jens Albrecht. „Aber wir wollten nicht, dass sich jemand allein und ausgeschlossen fühlt.“ An den Bürotagen essen die Teams oft gemeinsam in der Kantine.\n\nNicht alle haben zu Hause so gute Bedingungen wie Frau Nowak. Besonders junge Beschäftigte wohnen oft in kleinen Wohnungen oder in Wohngemeinschaften und arbeiten am Küchentisch. Viele von ihnen klagen über Rückenschmerzen. Eine Umfrage unter 1.500 Angestellten zeigt außerdem: Wer zu Hause arbeitet, macht oft weniger Pausen und hört abends später auf als im Büro. „Der Weg zum Kühlschrank ersetzt keine richtige Pause“, sagt die Psychologin Amira Haddad, die die Umfrage geleitet hat.\n\nIst das Homeoffice also gut oder schlecht? Die Antwort hängt von den Regeln ab. Wer feste Arbeitszeiten hat, Pausen ernst nimmt und regelmäßig Kollegen trifft, kann von der neuen Freiheit profitieren. Firmen sollten deshalb nicht zwischen Homeoffice und Büro wählen, sondern klare Absprachen für beides treffen.",
+  "items": [
+   {
+    "q": "Was sagt der Text über das Homeoffice in Deutschland?",
+    "o": [
+     "Die meisten Angestellten arbeiten nur noch zu Hause.",
+     "Etwa ein Viertel der Beschäftigten arbeitet mindestens einmal pro Woche zu Hause.",
+     "Jeder vierte Beschäftigte arbeitet jeden Tag zu Hause."
+    ],
+    "a": 1,
+    "why": "The text says about one in four employees works at home at least one day a week. Option c uses the same words, but says every day, which the text does not say.",
+    "ev": "Heute arbeitet etwa jeder vierte Beschäftigte mindestens einen Tag pro Woche im Homeoffice."
+   },
+   {
+    "q": "Marta Nowak …",
+    "o": [
+     "treibt jetzt morgens vor der Arbeit Sport.",
+     "möchte wieder jeden Tag ins Büro fahren.",
+     "spricht zu Hause oft mit ihren Kollegen."
+    ],
+    "a": 0,
+    "why": "She says she now goes jogging in the morning before she switches on the computer. Option b is wrong: she misses her colleagues, but she does not want five office days again.",
+    "ev": "Jetzt gehe ich morgens joggen, bevor ich den Computer anmache."
+   },
+   {
+    "q": "Die Firma hat feste Bürotage eingeführt, weil …",
+    "o": [
+     "Online-Besprechungen nicht gut funktioniert haben.",
+     "viele Mitarbeiter zu Hause keinen ruhigen Arbeitsplatz haben.",
+     "sich keiner der Mitarbeiter einsam fühlen soll."
+    ],
+    "a": 2,
+    "why": "The HR manager says they did not want anyone to feel alone and left out. Option a is wrong: he says online meetings actually work well.",
+    "ev": "Aber wir wollten nicht, dass sich jemand allein und ausgeschlossen fühlt."
+   },
+   {
+    "q": "Die Umfrage zeigt, dass …",
+    "o": [
+     "alle jungen Beschäftigten Rückenschmerzen haben.",
+     "man im Büro weniger Pausen macht als zu Hause.",
+     "Menschen im Homeoffice abends oft länger arbeiten."
+    ],
+    "a": 2,
+    "why": "People at home often take fewer breaks and stop work later in the evening, so they work longer. Option b turns this around: the text says fewer breaks at home, not in the office.",
+    "ev": "Wer zu Hause arbeitet, macht oft weniger Pausen und hört abends später auf als im Büro."
+   },
+   {
+    "q": "Was ist die wichtigste Aussage des Textes?",
+    "o": [
+     "Firmen sollten das Homeoffice wieder abschaffen.",
+     "Ob Homeoffice gut ist, hängt von der Organisation ab.",
+     "Im Homeoffice sind alle Beschäftigten zufriedener."
+    ],
+    "a": 1,
+    "why": "The writer says home office is not simply good or bad: it depends on the rules. Option a is wrong because firms should not choose between home and office, but agree on rules for both.",
+    "ev": "Die Antwort hängt von den Regeln ab."
+   }
+  ]
+ },
+ {
+  "id": "L03",
+  "kind": "lv3",
+  "theme": "Weiterbildung",
+  "title": "Anzeigen: Kurse und Weiterbildung",
+  "ads": [
+   {
+    "t": "Kochschule Pfeffermühle: Feierabendküche",
+    "text": "Schnelle und gesunde Gerichte, die in 30 Minuten fertig sind. Jeden Freitag von 18.30 bis 21 Uhr. 35 Euro pro Abend, alle Lebensmittel inklusive. Sie können einzelne Abende buchen, auch ohne Vorkenntnisse."
+   },
+   {
+    "t": "Sprachschule am Markt: Englisch für Anfänger",
+    "text": "Intensivkurs für Teilnehmer ohne Vorkenntnisse. Montag bis Freitag von 9 bis 12.30 Uhr, vier Wochen lang. Kleine Gruppen mit höchstens acht Personen. 450 Euro, Bücher inklusive. Nächster Start: 2. März."
+   },
+   {
+    "t": "Familienzentrum Sonnenhof: Erste Hilfe am Kind",
+    "text": "Was tun, wenn das Baby hohes Fieber hat oder sich verschluckt? Kurs für Eltern, Großeltern und Babysitter. Mittwoch, 18 bis 21.30 Uhr. 25 Euro pro Person, Paare zahlen 40 Euro."
+   },
+   {
+    "t": "Excel kompakt: Online-Kurs",
+    "text": "Tabellen, Formeln und Diagramme für den Büroalltag. Live-Unterricht über das Internet, Sie lernen bequem von zu Hause. Dienstags von 19 bis 21 Uhr, sechs Wochen, 120 Euro. Gute Grundkenntnisse am Computer sind nötig."
+   },
+   {
+    "t": "Digital fit ab 60",
+    "text": "Smartphone und Tablet ohne Stress: Nachrichten schreiben, Fotos verschicken, Videoanrufe machen. Für Menschen ab 60 Jahren. Donnerstags 10 bis 12 Uhr im Nachbarschaftszentrum Linden. Vier Termine für 20 Euro. Bitte das eigene Gerät mitbringen."
+   },
+   {
+    "t": "Fotokurs am Wochenende",
+    "text": "Bessere Bilder mit der eigenen Kamera: Licht, Bildaufbau und Porträts. Samstag und Sonntag, jeweils 10 bis 16 Uhr, Treffpunkt am Rathaus. 160 Euro. Bitte eine Kamera mitbringen, der Kurs ist nicht für Smartphones geeignet."
+   },
+   {
+    "t": "Abendschule Westend",
+    "text": "Holen Sie den Mittleren Schulabschluss neben dem Beruf nach. Unterricht Montag bis Donnerstag von 18 bis 21.15 Uhr, Dauer zwei Jahre. Der Kurs ist kostenlos, nur die Bücher zahlen Sie selbst. Ab 18 Jahren."
+   },
+   {
+    "t": "Hilfsdienst Nord: Erste Hilfe für den Führerschein",
+    "text": "Eintägiger Kurs am Samstag oder Sonntag, 9 bis 17 Uhr. Am Ende bekommen Sie die Bescheinigung für die Fahrschule. 45 Euro. Anmeldung im Internet, Kurse finden jedes Wochenende statt."
+   },
+   {
+    "t": "Handy-Filmkurs für Jugendliche",
+    "text": "Videos mit dem eigenen Smartphone drehen und schneiden. Für Jugendliche von 13 bis 17 Jahren. In den Herbstferien, Montag bis Mittwoch, 10 bis 15 Uhr im Jugendhaus am Park. 30 Euro, Mittagessen inklusive."
+   },
+   {
+    "t": "Volkshochschule: Englisch im Beruf",
+    "text": "Für alle, die schon gut Englisch sprechen und im Job sicherer werden möchten: Telefonieren, E-Mails, Besprechungen. Montags und mittwochs 18 bis 19.30 Uhr, zwölf Wochen. 180 Euro, mit Zertifikat am Ende."
+   },
+   {
+    "t": "Bäckerei Yilmaz: Brot backen wie früher",
+    "text": "Sauerteigbrot, Brötchen und Hefezopf selbst backen. Sonntag von 10 bis 14 Uhr in unserer Backstube. 55 Euro inklusive Material. Ihr Brot dürfen Sie natürlich mit nach Hause nehmen."
+   },
+   {
+    "t": "Neustart Büro: Buchhaltung für Wiedereinsteiger",
+    "text": "Sie waren länger nicht berufstätig und möchten zurück ins Büro? Wir zeigen Ihnen die Grundlagen der Buchhaltung am Computer. Dienstags und donnerstags 8.30 bis 12 Uhr im Bildungszentrum Süd. Kostenlose Kinderbetreuung im Haus. Für Arbeitsuchende ist der Kurs gratis."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie sprechen schon ziemlich gut Englisch. Nach der Arbeit möchten Sie lernen, auf Englisch sicher zu telefonieren und E-Mails zu schreiben.",
+    "a": 9,
+    "why": "Ad j is an evening course for people who already speak English well, with phone calls and e-mails. Ad b is also English, but it is for beginners and runs in the morning."
+   },
+   {
+    "s": "Ihre Mutter ist 68 Jahre alt. Sie möchte lernen, mit ihrem neuen Tablet Fotos an ihre Enkel zu schicken.",
+    "a": 4,
+    "why": "Ad e is for people over 60 and teaches how to send photos with a smartphone or tablet. Ad i also uses a phone, but it is only for teenagers aged 13 to 17."
+   },
+   {
+    "s": "Sie möchten Englisch ganz von vorne lernen. Weil Sie tagsüber arbeiten, haben Sie nur abends Zeit.",
+    "a": -1,
+    "why": "No ad fits: the beginners' course in ad b runs from 9 to 12.30, and the evening course in ad j is for people who already speak English well. So the answer is x."
+   },
+   {
+    "s": "Sie waren drei Jahre mit Ihrer Tochter zu Hause und möchten wieder im Büro arbeiten. Während des Kurses muss jemand auf Ihre Tochter aufpassen.",
+    "a": 11,
+    "why": "Ad l is for people who want to return to office work and offers free childcare. Ad d also teaches office skills, but it says nothing about childcare."
+   },
+   {
+    "s": "Sie machen gerade den Führerschein und brauchen noch einen Erste-Hilfe-Kurs. Von Montag bis Freitag arbeiten Sie bis 20 Uhr.",
+    "a": 7,
+    "why": "Ad h is a one-day course on Saturday or Sunday with the certificate for the driving school. Ad c is also first aid, but it is on a Wednesday at 18 Uhr, when you are still at work."
+   },
+   {
+    "s": "Sie möchten lernen, nach Feierabend schnell und gesund zu kochen. Sie haben aber nur am Freitagabend Zeit.",
+    "a": 0,
+    "why": "Ad a offers quick, healthy dishes every Friday evening. Ad k is also about food, but it is a baking course on Sunday."
+   },
+   {
+    "s": "Sie möchten am Wochenende einen Kurs besuchen, in dem Sie lernen, mit dem Smartphone schönere Fotos zu machen.",
+    "a": -1,
+    "why": "No ad fits: the weekend photo course in ad f is only for cameras, not for smartphones. Ads e and i use phones, but not at the weekend. So the answer is x."
+   },
+   {
+    "s": "Sie arbeiten im Büro und kennen sich gut mit dem Computer aus. Sie möchten abends zu Hause lernen, besser mit Tabellen zu arbeiten.",
+    "a": 3,
+    "why": "Ad d is an online evening course about tables and formulas for people with good computer basics. Ad l also teaches computer work, but it is in the morning and not online."
+   },
+   {
+    "s": "Ihre Schwester hat gerade ein Baby bekommen und möchte lernen, was man bei einem Notfall mit einem kleinen Kind tun muss.",
+    "a": 2,
+    "why": "Ad c is a first aid course for parents about emergencies with babies, such as fever or choking. Ad h is also first aid, but it is the general course for the driving licence."
+   },
+   {
+    "s": "Sie haben die Schule ohne Abschluss verlassen und möchten ihn jetzt nachholen. Sie arbeiten jeden Tag von 7 bis 15 Uhr.",
+    "a": 6,
+    "why": "Ad g is an evening school for the school certificate, Monday to Thursday from 18 Uhr, after your work ends at 15 Uhr. No other ad offers a school certificate."
+   }
+  ]
+ },
+ {
+  "id": "L04",
+  "kind": "lv1",
+  "theme": "Umwelt",
+  "title": "Kurz berichtet: Umwelt und Natur",
+  "heads": [
+   "Neues Geschäft verkauft gebrauchte Fahrräder und Elektrogeräte",
+   "Stadt bittet um Wasser für junge Straßenbäume",
+   "Baden im Kiessee ab sofort verboten",
+   "Nachts keine Autos: Kröten sollen sicher wandern",
+   "Stadt muss viele alte Bäume fällen",
+   "Freiwillige pflanzen Bäume für einen neuen Wald",
+   "Wegen Trockenheit dürfen Gärten nicht mehr gegossen werden",
+   "Schulklasse räumt am Seeufer auf",
+   "Neue Straße durch den Wald geplant",
+   "Kaputte Sachen reparieren statt wegwerfen"
+  ],
+  "texts": [
+   {
+    "text": "Am vergangenen Samstag haben rund 150 Freiwillige am Stadtrand von Kassel 600 junge Bäume gepflanzt. Die Fläche war früher ein Acker und gehört seit letztem Jahr der Stadt. Hier soll in den nächsten Jahren ein kleiner Wald entstehen. Unter den Helfern waren Familien mit Kindern, Sportvereine und auch einige Seniorinnen und Senioren. Die Bäume hat ein Gartenbetrieb aus der Region gespendet. Im Herbst ist eine zweite Pflanzaktion geplant.",
+    "a": 5,
+    "why": "Volunteers planted 600 young trees on a former field where a small forest will grow: headline f. Headline e also talks about trees, but nobody cuts down old trees in the text."
+   },
+   {
+    "text": "Ein Toaster, der nicht mehr warm wird, eine Hose mit Loch, ein Fahrrad ohne Licht: Seit Oktober kann man solche Dinge jeden ersten Samstag im Monat ins neue Reparatur-Café in Graz bringen. Ehrenamtliche Helferinnen und Helfer reparieren sie dort zusammen mit den Besitzern. Die Reparatur ist kostenlos, nur Ersatzteile muss man selbst bezahlen. „Viele Sachen landen zu schnell im Müll“, sagt Organisatorin Nina Hofer. Bei Kaffee und Kuchen kann man den Helfern auch über die Schulter schauen.",
+    "a": 9,
+    "why": "People can bring broken things to the new repair café instead of throwing them away: headline j. Headline a is wrong: the café repairs things for free and does not sell bikes or devices."
+   },
+   {
+    "text": "Jedes Jahr im März wandern Tausende Kröten vom Wald zum Mühlteich, um dort ihre Eier abzulegen. Dabei müssen sie die Landstraße bei Moosbach überqueren, und viele Tiere werden überfahren. Deshalb ist die Straße vom 1. bis 31. März zwischen 19 und 6 Uhr für Autos gesperrt. Tagsüber kann man wie gewohnt fahren. Der Naturschutzverein sucht noch Helfer, die vor 19 Uhr Tiere über die Straße tragen.",
+    "a": 3,
+    "why": "The road is closed to cars at night in March so that the toads can cross safely: headline d. Headline i also mentions a road and the forest, but no new road is planned."
+   },
+   {
+    "text": "Die Klasse 7b einer Gesamtschule in Duisburg hat am Freitag einen besonderen Ausflug gemacht: Statt Unterricht im Klassenzimmer gab es Müllsammeln am Ufer des Kiessees. In nur drei Stunden haben die 26 Schülerinnen und Schüler über 80 Kilo Abfall gefunden, vor allem Plastikflaschen, Zigarettenkippen und Verpackungen. „Wir wussten nicht, dass so viel Müll im Gras liegt“, sagt die 13-jährige Leonie. Die Klasse möchte jetzt bei der Stadt mehr Mülleimer am See beantragen.",
+    "a": 7,
+    "why": "A school class collected over 80 kilos of rubbish on the shore of the lake: headline h. Headline c names the same lake, but the text says nothing about a swimming ban."
+   },
+   {
+    "text": "Seit sechs Wochen hat es in Leipzig kaum geregnet. Besonders die jungen Bäume an den Straßen leiden unter der Trockenheit, denn ihre Wurzeln sind noch kurz. Die Stadt bittet deshalb die Bürgerinnen und Bürger um Hilfe: Wer einen Baum vor seinem Haus hat, soll ihm zweimal pro Woche einen Eimer Wasser geben. Am besten gießt man abends, wenn es nicht mehr so heiß ist. Die Mitarbeiter der Stadt schaffen es nicht, alle Bäume allein zu versorgen.",
+    "a": 1,
+    "why": "Because it is so dry, the city asks people to water the young trees in front of their houses: headline b. Headline g is wrong: nobody forbids watering, the city wants people to water more."
+   }
+  ]
+ },
+ {
+  "id": "L05",
+  "kind": "lv2",
+  "theme": "Mieten",
+  "title": "Tauschen statt suchen: Neue Wege zur Wohnung",
+  "text": "Wer in Hamburg eine bezahlbare Wohnung sucht, braucht viel Geduld. Bei neuen Mietverträgen zahlt man oft 15 Euro pro Quadratmeter oder mehr. Die Mieten sind in den letzten zehn Jahren viel schneller gestiegen als die Löhne. Gleichzeitig leben viele Menschen in Wohnungen, die nicht mehr zu ihnen passen: Ältere Menschen wohnen allein in großen Wohnungen, Familien mit Kindern sitzen in zwei kleinen Zimmern.\n\nSo ging es auch Familie Okafor. Chidi und Anna Okafor wohnten mit ihren beiden Söhnen auf 55 Quadratmetern. Die Kinder hatten kein eigenes Zimmer und machten ihre Hausaufgaben am Küchentisch. Zwei Jahre lang haben die Eltern eine größere Wohnung gesucht, ohne Erfolg. „Bei jeder Besichtigung standen 50 andere Leute vor der Tür“, erzählt Anna Okafor. „Eine Chance hatten wir nie.“\n\nGeholfen hat am Ende eine Tauschbörse, die die städtischen Wohnungsgesellschaften im vergangenen Jahr gestartet haben. Mieterinnen und Mieter dieser Gesellschaften können dort kostenlos ihre Wohnung anbieten und eine andere suchen. Wer tauscht, übernimmt den Mietvertrag des anderen. Die Wohnungsgesellschaft darf die Miete dabei nicht erhöhen. Den Umzug müssen die Mieter allerdings selbst organisieren und bezahlen.\n\nDie Okafors haben mit Brigitte Lange getauscht. Die 74-Jährige lebte allein in einer Vierzimmerwohnung im dritten Stock, ohne Aufzug. Ihre Tochter, die in Berlin lebt, hatte im Internet von der Börse gelesen. „Die Miete war für mich nie das Problem“, sagt Frau Lange. „Aber die Treppen wurden jeden Tag schwerer.“ Jetzt wohnt sie in der kleinen Wohnung der Familie im Erdgeschoss, und die Okafors haben endlich vier Zimmer.\n\nIm ersten Jahr haben sich rund 3.000 Haushalte angemeldet, aber nur 120 Tauschpaare haben am Ende einen Vertrag unterschrieben. Viele Angebote passen nicht zusammen, weil die meisten Menschen eine größere Wohnung suchen. Private Vermieter machen bisher nicht mit. Der Mieterverein ist deshalb skeptisch: „Durch einen Tausch entsteht keine einzige neue Wohnung“, sagt Sprecher Mehmet Demir.\n\nEr hat recht. Die Tauschbörse ist ein guter Anfang und hilft einigen Familien und älteren Menschen. Das eigentliche Problem löst sie aber nicht. Dafür muss die Stadt mehr bezahlbare Wohnungen bauen.",
+  "items": [
+   {
+    "q": "Der Text sagt über Hamburg, dass …",
+    "o": [
+     "die Löhne in den letzten zehn Jahren gesunken sind.",
+     "Familien dort meistens in großen Wohnungen leben.",
+     "viele Wohnungen nicht zu ihren Bewohnern passen."
+    ],
+    "a": 2,
+    "why": "Many people live in flats that no longer suit them: too big for older people, too small for families. Option a is wrong: rents rose faster than wages, but the text does not say that wages fell.",
+    "ev": "Gleichzeitig leben viele Menschen in Wohnungen, die nicht mehr zu ihnen passen"
+   },
+   {
+    "q": "Familie Okafor …",
+    "o": [
+     "hat lange keine größere Wohnung gefunden.",
+     "hatte bei einer Besichtigung endlich Glück.",
+     "wohnte mit drei Kindern auf 55 Quadratmetern."
+    ],
+    "a": 0,
+    "why": "The parents looked for a bigger flat for two years without success. Option b is wrong: Anna Okafor says they never had a chance at the viewings.",
+    "ev": "Zwei Jahre lang haben die Eltern eine größere Wohnung gesucht, ohne Erfolg."
+   },
+   {
+    "q": "Bei einem Tausch über die Börse …",
+    "o": [
+     "bezahlt die Wohnungsgesellschaft den Umzug.",
+     "bleibt die Miete für die neue Wohnung gleich.",
+     "können auch private Vermieter mitmachen."
+    ],
+    "a": 1,
+    "why": "The housing company may not raise the rent when people swap, so the rent stays the same. Option a is wrong: the tenants must organise and pay for the move themselves.",
+    "ev": "Die Wohnungsgesellschaft darf die Miete dabei nicht erhöhen."
+   },
+   {
+    "q": "Frau Lange wollte ihre Wohnung tauschen, weil …",
+    "o": [
+     "ihre Tochter in der Nähe wohnt.",
+     "ihre Miete zu hoch war.",
+     "ihr das Treppensteigen immer schwerer fiel."
+    ],
+    "a": 2,
+    "why": "She lived on the third floor without a lift, and the stairs got harder every day. Option b is wrong: she says the rent was never the problem.",
+    "ev": "Aber die Treppen wurden jeden Tag schwerer."
+   },
+   {
+    "q": "Am Ende kommt der Text zu dem Schluss, dass …",
+    "o": [
+     "die Börse allein nicht reicht, weil neue Wohnungen fehlen.",
+     "private Vermieter zum Mitmachen gezwungen werden sollten.",
+     "der Mieterverein die Börse zu negativ sieht."
+    ],
+    "a": 0,
+    "why": "The writer agrees with the tenants' association: the exchange helps some people, but only new affordable flats solve the real problem. Option c is wrong because the writer says the spokesman is right.",
+    "ev": "Das eigentliche Problem löst sie aber nicht."
+   }
+  ]
+ },
+ {
+  "id": "L06",
+  "kind": "lv3",
+  "theme": "Reisen",
+  "title": "Anzeigen: Reisen und Ausflüge",
+  "ads": [
+   {
+    "t": "Mit Volldampf durchs Erzgebirge",
+    "text": "Fahrt mit der historischen Dampflok jeden Sonntag um 11 und um 14 Uhr, Dauer zwei Stunden. Familienkarte für zwei Erwachsene und bis zu drei Kinder: 50 Euro. Fahrräder können leider nicht mitgenommen werden."
+   },
+   {
+    "t": "Leipzig bei Nacht: Stadtführung zu Fuß",
+    "text": "Entdecken Sie die Altstadt im Licht der Laternen. Freitags und samstags um 20 Uhr, Dauer etwa zwei Stunden. Führungen auf Deutsch und auf Englisch. 15 Euro, Treffpunkt vor dem Alten Rathaus."
+   },
+   {
+    "t": "Campingplatz Sonnenwiese",
+    "text": "Direkt an einem kleinen Badesee. Stellplätze für Zelte ab 18 Euro pro Nacht. Hunde sind bei uns herzlich willkommen. Geöffnet von April bis Oktober, Brötchenservice jeden Morgen."
+   },
+   {
+    "t": "Mit dem E-Bike durchs Weinland",
+    "text": "Geführte Tour am Sonntag, 10 bis 16 Uhr, etwa 40 Kilometer mit Pausen bei Winzern. E-Bike und Helm sind im Preis enthalten. 45 Euro. Teilnahme ab 16 Jahren, Anmeldung bis Freitag."
+   },
+   {
+    "t": "Familienhotel Alpenblick, Tirol",
+    "text": "Urlaub in den Bergen mit Hallenbad und Kinderclub. Kinder unter 12 Jahren schlafen im Zimmer der Eltern kostenlos. Wochenendangebot: zwei Nächte mit Halbpension für 260 Euro pro erwachsene Person."
+   },
+   {
+    "t": "Tagesfahrt zum Weihnachtsmarkt",
+    "text": "An allen Samstagen im Dezember fahren wir mit dem Bus zum Weihnachtsmarkt nach Nürnberg. Abfahrt 8 Uhr am Marktplatz, Rückkehr gegen 20 Uhr. 39 Euro, Kinder unter 14 Jahren zahlen 20 Euro."
+   },
+   {
+    "t": "Radverleih am Hauptbahnhof",
+    "text": "Stadträder, E-Bikes und Kindersitze zum Ausleihen. Täglich von 8 bis 19 Uhr geöffnet. Ein Fahrrad kostet 15 Euro pro Tag, der Kindersitz ist kostenlos. Helme gibt es auch."
+   },
+   {
+    "t": "Kanutouren auf der Lahn",
+    "text": "Halbtagestour von Weilburg nach Runkel, etwa vier Stunden. Boote, Paddel und Schwimmwesten bekommen Sie bei uns. 35 Euro pro Person. Teilnahme ab 12 Jahren, alle müssen schwimmen können."
+   },
+   {
+    "t": "Ferienwohnung Möwennest an der Nordsee",
+    "text": "Helle Wohnung für bis zu vier Personen, nur 200 Meter bis zum Strand. 95 Euro pro Nacht, Mindestaufenthalt sieben Nächte. Haustiere sind leider nicht erlaubt. Kinderbett auf Wunsch."
+   },
+   {
+    "t": "Nationalpark: Wandern mit der Rangerin",
+    "text": "Jeden Samstag um 9 Uhr zeigt Ihnen unsere Rangerin Tiere und Pflanzen im Nationalpark. Die Tour ist 12 Kilometer lang und kostenlos. Für Kinder ab 10 Jahren geeignet. Bitte feste Schuhe tragen."
+   },
+   {
+    "t": "Hamburg vom Doppeldecker aus",
+    "text": "Stadtrundfahrt mit offenem Oberdeck. Täglich von 10 bis 17 Uhr, Abfahrt jede Stunde an den Landungsbrücken. Dauer 90 Minuten, Erklärungen nur auf Deutsch. 18 Euro, Kinder zahlen die Hälfte."
+   },
+   {
+    "t": "Reisebüro Kaya: Wochenende in Wien",
+    "text": "Busreise von Freitag bis Sonntag, Abfahrt Freitag um 7 Uhr am Busbahnhof Regensburg. Zwei Nächte im Hotel mit Frühstück und eine Stadtführung sind im Preis enthalten. 249 Euro pro Person im Doppelzimmer."
+   }
+  ],
+  "items": [
+   {
+    "s": "Sie möchten mit Ihrem Hund ein paar Tage im Zelt übernachten. Baden gehen möchten Sie auch.",
+    "a": 2,
+    "why": "Ad c is a campsite for tents by a lake, and dogs are welcome. Ad i is near the beach, but pets are not allowed and it is a flat, not a place for a tent."
+   },
+   {
+    "s": "Sie möchten mit einer Freundin am Abend eine Führung durch die Stadt machen. Ihre Freundin spricht nur Englisch.",
+    "a": 1,
+    "why": "Ad b is an evening walking tour that is also offered in English. Ad k is a city tour too, but it runs in the daytime with explanations only in German."
+   },
+   {
+    "s": "Sie möchten mit Ihrer Familie (zwei Erwachsene, zwei Kinder) eine Woche am Meer verbringen. Haustiere haben Sie keine.",
+    "a": 8,
+    "why": "Ad i is a flat for up to four people near the beach, and the minimum stay of seven nights fits one week. Ad e is for families too, but it is in the mountains, not by the sea."
+   },
+   {
+    "s": "Sie möchten am Sonntag zum ersten Mal ein E-Bike ausprobieren, und zwar auf einer geführten Tour. Ein eigenes Rad haben Sie nicht.",
+    "a": 3,
+    "why": "Ad d is a guided tour on Sunday, and the e-bike is included in the price. Ad g also rents out e-bikes, but it offers no guided tour."
+   },
+   {
+    "s": "Sie möchten mit Ihrem zehnjährigen Sohn einen halben Tag Kanu fahren. Er kann sehr gut schwimmen.",
+    "a": -1,
+    "why": "No ad fits: the canoe tour in ad h is only for children aged 12 and over. Ad j accepts children from 10, but it is a hike, not a canoe trip. So the answer is x."
+   },
+   {
+    "s": "Sie möchten im Dezember an einem Samstag mit Ihrer Mutter einen Weihnachtsmarkt besuchen. Selbst Auto fahren möchten Sie nicht.",
+    "a": 5,
+    "why": "Ad f is a bus trip to a Christmas market on every Saturday in December, so you do not have to drive. Ad l is also a bus trip, but it goes to Vienna for a whole weekend."
+   },
+   {
+    "s": "Sie möchten mit Ihrer dreijährigen Tochter einen Tag lang Fahrrad fahren. Ein eigenes Fahrrad haben Sie aber nicht.",
+    "a": 6,
+    "why": "Ad g rents out bikes for a whole day, and the child seat is free. Ad d includes a bike too, but only people aged 16 and over can take part."
+   },
+   {
+    "s": "Sie haben kein Auto und möchten an einem Wochenende nach Wien fahren. Dort möchten Sie an einer Stadtführung teilnehmen.",
+    "a": 11,
+    "why": "Ad l is a weekend bus trip to Vienna, and a city tour is included. Ad b is also a city tour, but it is in Leipzig, not in Vienna."
+   },
+   {
+    "s": "Sie möchten am Samstag mit einer Expertin oder einem Experten wandern und etwas über die Natur lernen. Es soll nichts kosten.",
+    "a": 9,
+    "why": "Ad j is a free hike with a ranger every Saturday, about animals and plants. Ad d is also a guided tour, but it is by e-bike, on a Sunday, and costs 45 Euro."
+   },
+   {
+    "s": "Ihre Eltern möchten mit ihren drei Enkelkindern an einem Sonntag eine Fahrt mit einem alten Zug machen.",
+    "a": 0,
+    "why": "Ad a is a ride on a historic steam train on Sundays, and the family ticket is for two adults and up to three children. No other ad offers a train ride."
+   }
+  ]
+ },
+ {
+  "id": "L07",
+  "kind": "lv1",
+  "theme": "Gesundheit",
+  "title": "Kurznachrichten: Gesundheit",
+  "heads": [
+   "Dorf hat endlich wieder eine Ärztin",
+   "Krankenhaus schließt Notaufnahme am Wochenende",
+   "Schule verkauft keine süßen Getränke mehr",
+   "Im Stadtpark entsteht ein neues Fitnessstudio",
+   "Neue Praxis hilft am Wochenende bei kleineren Notfällen",
+   "Handys sollen in Schulen verboten werden",
+   "Fit im Park: Mitmachen kostet nichts",
+   "Schüler müssen ihr Wasser jetzt selbst mitbringen",
+   "Jugendliche bekommen oft zu wenig Schlaf",
+   "Immer mehr junge Ärzte wollen aufs Land"
+  ],
+  "texts": [
+   {
+    "text": "Wer am Wochenende plötzlich hohes Fieber oder starke Ohrenschmerzen hat, musste in Augsburg bisher oft stundenlang in der Notaufnahme des Klinikums warten. Ab dem 1. April gibt es direkt neben dem Krankenhaus eine Notfallpraxis. Sie ist samstags und sonntags von 9 bis 21 Uhr geöffnet. Dort behandeln Hausärzte Patienten, die nicht lebensgefährlich krank sind. Bei schweren Unfällen oder Herzproblemen bleibt die Notaufnahme wie bisher rund um die Uhr der richtige Ort.",
+    "a": 4,
+    "why": "From 1 April a new practice next to the hospital treats people at the weekend who are not seriously ill: headline e. Headline b is wrong: the emergency room stays open day and night as before."
+   },
+   {
+    "text": "Fast zwei Drittel der Jugendlichen in Bremen schlafen unter der Woche weniger als acht Stunden pro Nacht. Das zeigt eine Umfrage an zwölf Schulen mit 1.200 Schülerinnen und Schülern zwischen 13 und 17 Jahren. Ärzte empfehlen für dieses Alter acht bis neun Stunden Schlaf. Viele Befragte sagen, dass sie abends im Bett noch lange am Handy sind. Wer zu wenig schläft, kann sich in der Schule schlechter konzentrieren und wird öfter krank, sagen die Fachleute.",
+    "a": 8,
+    "why": "Almost two thirds of the teenagers sleep less than eight hours, but doctors recommend eight to nine: headline i. Headline f is wrong: phones in bed are mentioned, but nobody wants to ban them at school."
+   },
+   {
+    "text": "Fast zwei Jahre lang mussten die Menschen im Dorf Altenbrunn für jeden Arztbesuch 25 Kilometer in die nächste Stadt fahren. Der alte Hausarzt war in Rente gegangen, und niemand wollte die Praxis übernehmen. Jetzt hat die Gemeinde eine Lösung gefunden: Die junge Ärztin Ewa Kowalczyk bekommt Räume im alten Rathaus und muss fünf Jahre lang keine Miete zahlen. Seit Montag behandelt sie dort Patienten, jeden Vormittag und an zwei Nachmittagen pro Woche.",
+    "a": 0,
+    "why": "After almost two years without a family doctor, the village has a young doctor again: headline a. Headline j is wrong: nobody wanted the practice for two years, and the text says nothing about more doctors."
+   },
+   {
+    "text": "Jeden Mittwoch um 8 Uhr treffen sich im Stadtpark von Wels Menschen zwischen 20 und 85 Jahren zum gemeinsamen Training. Eine Sportlehrerin zeigt eine Stunde lang einfache Übungen für Rücken, Beine und Gleichgewicht. Man braucht keine Anmeldung und keine besondere Kleidung, und das Angebot kostet nichts. Bezahlt wird es von der Stadt. Bei Regen findet das Training in der Turnhalle der Volksschule nebenan statt.",
+    "a": 6,
+    "why": "Every Wednesday a sports teacher leads free exercises in the park, paid for by the city: headline g. Headline d is wrong: there is no new gym, and when it rains the group uses a school gym."
+   },
+   {
+    "text": "An einer Gesamtschule in Kiel kann man seit diesem Schuljahr keine Limonade und keine Cola mehr kaufen. Stattdessen hat die Schule drei Wasserspender aufgestellt. Dort können alle Schülerinnen und Schüler kostenlos Wasser holen, mit oder ohne Kohlensäure. Die Idee kam vom Schülerrat. „Wir wollten, dass an unserer Schule weniger Zucker getrunken wird“, sagt die 16-jährige Schülersprecherin Aylin. Das Geld für die Wasserspender haben die Eltern bei einem Schulfest gesammelt.",
+    "a": 2,
+    "why": "The school no longer sells lemonade or cola and offers free water instead: headline c. Headline h is wrong: pupils do not have to bring water, they can get it free from the water dispensers."
+   }
+  ]
+ }
+]

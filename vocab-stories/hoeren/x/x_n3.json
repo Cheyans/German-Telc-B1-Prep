@@ -1,0 +1,1096 @@
+[
+ {
+  "id": "NW23",
+  "intro": "Sebastian zeigt Nina in der WG ein Foto für einen neuen Auftrag. Danach sprechen die beiden über Ninas Baby.",
+  "from": "00:00",
+  "to": "01:59",
+  "items": [
+   {
+    "s": "Sebastian hat einen Auftrag von einer Männerzeitschrift bekommen.",
+    "a": false,
+    "at": "00:11",
+    "ev": "Ich hab einen Fotoauftrag von einer Frauenzeitschrift bekommen.",
+    "why": "Sebastian got the job from a women's magazine. Nina only jokes that the photo looks more like one for a men's magazine.",
+    "trap": "same-word",
+    "w": [
+     [
+      "der Fotoauftrag",
+      "photo assignment"
+     ],
+     [
+      "die Frauenzeitschrift",
+      "women's magazine"
+     ],
+     [
+      "nach etwas aussehen",
+      "to look like something"
+     ]
+    ]
+   },
+   {
+    "s": "Die Frau auf dem Foto ist wie ein Bauarbeiter angezogen.",
+    "a": true,
+    "at": "00:28",
+    "ev": "diese Frau in der typischen Berufsbekleidung eines Bauarbeiters dargestellt.",
+    "why": "Sebastian shows the woman in the typical work clothes of a construction worker. The statement says the same thing in simpler words.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Berufsbekleidung",
+      "work clothes"
+     ],
+     [
+      "der Bauarbeiter",
+      "construction worker"
+     ],
+     [
+      "darstellen",
+      "to portray"
+     ]
+    ]
+   },
+   {
+    "s": "Sebastian will nur Frauen in typischen Männerberufen fotografieren.",
+    "a": false,
+    "at": "00:37",
+    "ev": "oder auch Männer in typischen Frauenberufen? Beides.",
+    "why": "Nina asks if he wants women in men's jobs or also men in women's jobs, and Sebastian answers both. The word nur makes the statement false.",
+    "trap": "overstate",
+    "w": [
+     [
+      "beides",
+      "both"
+     ],
+     [
+      "der Männerberuf",
+      "job mostly done by men"
+     ]
+    ]
+   },
+   {
+    "s": "Nina findet, dass Friseur ein typischer Frauenberuf ist.",
+    "a": false,
+    "at": "01:13",
+    "ev": "auch viele Friseure. Ich finde nicht, dass das ’n typischer Frauenberuf ist.",
+    "why": "Hairdresser is on Sebastian's list of typical women's jobs. Nina disagrees because many men work as hairdressers too.",
+    "trap": "who",
+    "w": [
+     [
+      "der Friseur",
+      "hairdresser"
+     ],
+     [
+      "die Erzieherin",
+      "kindergarten teacher"
+     ],
+     [
+      "der Frauenberuf",
+      "job mostly done by women"
+     ]
+    ]
+   },
+   {
+    "s": "Nina weiß noch nicht genau, wie lange sie weiterarbeiten will.",
+    "a": true,
+    "at": "01:29",
+    "ev": "Keine Ahnung. So lange es geht.",
+    "why": "Sebastian asks how long she will keep working, and Nina says she has no idea, as long as she can. So she has no fixed date yet.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "weitermachen",
+      "to keep going"
+     ],
+     [
+      "Keine Ahnung.",
+      "No idea."
+     ],
+     [
+      "die Geburt",
+      "birth"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW24",
+  "intro": "Ibrahim, der Vater von Selma, macht bei der Arbeit Pause. Ein Kollege kommt zu ihm und regt sich über die Chefin auf.",
+  "from": "00:00",
+  "to": "01:34",
+  "items": [
+   {
+    "s": "Die Chefin hat den Kollegen beschimpft, als niemand sonst da war.",
+    "a": false,
+    "at": "00:15",
+    "ev": "dass die Chefin mich grade beschimpft hat! Vor den anderen Kollegen!",
+    "why": "The boss did yell at him, but in front of the other colleagues. That is exactly why he is so angry.",
+    "trap": "same-word",
+    "w": [
+     [
+      "beschimpfen",
+      "to yell at, to insult"
+     ]
+    ]
+   },
+   {
+    "s": "Auch Ibrahim findet, dass die Chefin respektlos war.",
+    "a": true,
+    "at": "00:25",
+    "ev": "Ja, stimmt. Das war respektlos. Aber sie ist die Chefin.",
+    "why": "Ibrahim agrees that it was disrespectful, and his aber only adds that she is still the boss.",
+    "trap": "flip",
+    "w": [
+     [
+      "respektlos",
+      "disrespectful"
+     ]
+    ]
+   },
+   {
+    "s": "Der Kollege meint, dass Frauen sich um den Haushalt kümmern sollen.",
+    "a": true,
+    "at": "00:48",
+    "ev": "Männer gehen arbeiten. Frauen machen den Haushalt. Dafür gibt es gute Gründe!",
+    "why": "The colleague says men go to work and women do the housework, and that there are good reasons for it. The statement puts this in other words.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Haushalt",
+      "housework"
+     ],
+     [
+      "Was denn sonst?",
+      "What else?"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahims Tochter Selma studiert schon.",
+    "a": false,
+    "at": "01:01",
+    "ev": "Meine Tochter Selma arbeitet und möchte bald studieren.",
+    "why": "Selma works now and wants to study soon. Studying is still a plan, not something she already does.",
+    "trap": "when",
+    "w": [
+     [
+      "stolz auf",
+      "proud of"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende ruft der Kollege einen Krankenwagen für Ibrahim.",
+    "a": true,
+    "at": "01:27",
+    "ev": "ich brauch bitte einen Krankenwagen. ’n Kollege von mir ist grad umgekippt.",
+    "why": "Ibrahim suddenly collapses, and the colleague calls for an ambulance. On the phone he says that a colleague just keeled over.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Krankenwagen",
+      "ambulance"
+     ],
+     [
+      "umkippen",
+      "to collapse, to keel over"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW25",
+  "intro": "Jacques füllt am Laptop ein Profil für die Partnersuche aus. Dann kommt Inge, und die beiden sprechen über ihre gemeinsame Reise.",
+  "from": "00:00",
+  "to": "02:26",
+  "items": [
+   {
+    "s": "Laut Profil ist der Mann humorvoll und loyal.",
+    "a": true,
+    "at": "00:37",
+    "ev": "Ich bin ein … humorvoller, loyaler Mann",
+    "why": "The profile text says the man, Milan, is humorous and loyal. Sporty and charming describe the woman he is looking for, so don't mix up the two pairs.",
+    "trap": "who",
+    "w": [
+     [
+      "humorvoll",
+      "with a good sense of humor"
+     ],
+     [
+      "die Partnersuche",
+      "search for a partner"
+     ]
+    ]
+   },
+   {
+    "s": "Obwohl Jacques alle Formulare ausgefüllt hat, klappt seine Überweisung nicht.",
+    "a": true,
+    "at": "01:13",
+    "ev": "alle wichtigen Formulare ausgefüllt, trotzdem schaffen sie es nicht",
+    "why": "Jacques filled in all the important forms, but the bank still can't process his transfer. Trotzdem shows that the forms did not help.",
+    "trap": "flip",
+    "w": [
+     [
+      "die Überweisung",
+      "bank transfer"
+     ],
+     [
+      "bearbeiten",
+      "to process"
+     ],
+     [
+      "trotzdem",
+      "still, anyway"
+     ]
+    ]
+   },
+   {
+    "s": "Inge hat Jacques zu dieser Reise eingeladen.",
+    "a": false,
+    "at": "01:28",
+    "ev": "Es tut mir leid, Inge. … Erst lade ich dich ein",
+    "why": "Jacques apologizes to Inge because he invited her and now can't pay. So he invited her, not the other way round.",
+    "trap": "who",
+    "w": [
+     [
+      "peinlich",
+      "embarrassing"
+     ],
+     [
+      "einladen",
+      "to invite"
+     ]
+    ]
+   },
+   {
+    "s": "Inge hat Jacques über ein Partnerportal im Internet kennengelernt.",
+    "a": false,
+    "at": "01:57",
+    "ev": "Ich habe dich nicht in irgendeinem Partnerportal kennengelernt.",
+    "why": "Inge says the opposite: she did not meet Jacques on a dating site, and she has known him long enough to trust him. Partnerportal is in the audio, but with nicht.",
+    "trap": "same-word",
+    "w": [
+     [
+      "das Partnerportal",
+      "dating website"
+     ],
+     [
+      "der Fremde",
+      "stranger"
+     ],
+     [
+      "vertrauen",
+      "to trust"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende ist Jacques einverstanden, dass Inge die Reise bezahlt.",
+    "a": true,
+    "at": "02:08",
+    "ev": "ich bezahle die Reise. Keine Diskussionen. … Einverstanden.",
+    "why": "Jacques first says auf keinen Fall, but Inge insists on paying. When she asks einverstanden, he agrees, and he can pay her back later.",
+    "trap": "change",
+    "w": [
+     [
+      "einverstanden",
+      "agreed, OK with it"
+     ],
+     [
+      "Auf keinen Fall!",
+      "No way!"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW26",
+  "intro": "Nico macht in der WG den Abwasch, und Sebastian putzt. Dann kommt Nina dazu.",
+  "from": "00:00",
+  "to": "01:42",
+  "items": [
+   {
+    "s": "Sebastian bittet Nico um ein Geschirrtuch.",
+    "a": false,
+    "at": "00:38",
+    "ev": "Das ist ein Geschirrtuch. Ich brauche ein Putztuch oder ein Wischtuch.",
+    "why": "Sebastian asks for a cleaning cloth, and Nico hands him a dish towel. The Geschirrtuch is the wrong thing Nico brings, not what Sebastian asks for.",
+    "trap": "same-word",
+    "w": [
+     [
+      "das Putztuch",
+      "cleaning cloth"
+     ],
+     [
+      "das Geschirrtuch",
+      "dish towel"
+     ],
+     [
+      "das Wischtuch",
+      "wiping cloth"
+     ]
+    ]
+   },
+   {
+    "s": "Sebastian putzt heute zum ersten Mal seit Wochen.",
+    "a": false,
+    "at": "00:52",
+    "ev": "ich mach hier eigentlich seit Wochen ständig sauber.",
+    "why": "Sebastian says he has been cleaning all the time for weeks. Seit Wochen is in the audio too, but there it means he never stops.",
+    "trap": "when",
+    "w": [
+     [
+      "ständig",
+      "all the time"
+     ],
+     [
+      "sauber machen",
+      "to clean"
+     ],
+     [
+      "der Putzplan",
+      "cleaning schedule"
+     ]
+    ]
+   },
+   {
+    "s": "Nina meint, dass sie wegen der Schwangerschaft nicht mithelfen muss.",
+    "a": true,
+    "at": "01:03",
+    "ev": "kein Grund, nicht mitzuhelfen. Ich finde schon.",
+    "why": "Sebastian says pregnancy is no reason not to help, and Nina answers ich finde schon, so for her it is a reason. She adds that she must not strain herself.",
+    "trap": "negation",
+    "w": [
+     [
+      "die Schwangerschaft",
+      "pregnancy"
+     ],
+     [
+      "mithelfen",
+      "to help out"
+     ],
+     [
+      "sich anstrengen",
+      "to strain oneself"
+     ]
+    ]
+   },
+   {
+    "s": "Sebastian sagt, dass er und Nico sich die Arbeit teilen.",
+    "a": false,
+    "at": "01:10",
+    "ev": "wir … also ich … mach hier fast die ganze Arbeit alleine.",
+    "why": "Sebastian starts with Nico und ich, then corrects himself: he does almost all the work alone. Listen for the correction after also.",
+    "trap": "change",
+    "w": [
+     [
+      "die Arbeit aufteilen",
+      "to split the work"
+     ],
+     [
+      "alleine",
+      "alone"
+     ]
+    ]
+   },
+   {
+    "s": "Seit gestern Abend bekommt Nico keine Antwort von Selma.",
+    "a": true,
+    "at": "01:36",
+    "ev": "Selma antwortet seit gestern Abend nicht mehr.",
+    "why": "Nico says Selma has not answered since last night. The statement says the same thing in other words.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "Keine Ahnung.",
+      "No idea."
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW27",
+  "intro": "Nico spricht mit Nina und Sebastian über Selma. Sie meldet sich nicht, und Nico macht sich Sorgen.",
+  "from": "00:00",
+  "to": "01:52",
+  "items": [
+   {
+    "s": "Nico erzählt, dass er sich mit Selma gestritten hat.",
+    "a": false,
+    "at": "00:19",
+    "ev": "Habt ihr euch gestritten? Nein.",
+    "why": "Sebastian explains Nina's question, have you two had a fight, and Nico just says no. Gestritten is in the question, not in his answer.",
+    "trap": "same-word",
+    "w": [
+     [
+      "die Beziehungskrise",
+      "relationship crisis"
+     ],
+     [
+      "sich streiten",
+      "to have a fight"
+     ]
+    ]
+   },
+   {
+    "s": "Nico hat Selma seit gestern dreimal angerufen.",
+    "a": true,
+    "at": "00:32",
+    "ev": "seit gestern nicht ans Telefon, obwohl ich dreimal angerufen habe.",
+    "why": "Nico says Selma hasn't picked up since yesterday, although he called three times. Both the number and the time match.",
+    "trap": "number",
+    "w": [
+     [
+      "ans Telefon gehen",
+      "to answer the phone"
+     ]
+    ]
+   },
+   {
+    "s": "Nina glaubt, dass Selma Nico testen will.",
+    "a": false,
+    "at": "00:41",
+    "ev": "Ich denke ja: Sie will dich testen. … So ein Unsinn!",
+    "why": "The test idea comes from Sebastian. Nina calls it nonsense and thinks Selma probably just has no time.",
+    "trap": "who",
+    "w": [
+     [
+      "So ein Unsinn!",
+      "What nonsense!"
+     ],
+     [
+      "aufgeben",
+      "to give up"
+     ]
+    ]
+   },
+   {
+    "s": "Nina rät Nico, erst einmal abzuwarten.",
+    "a": true,
+    "at": "00:53",
+    "ev": "Jetzt warte mal ab, sonst nervst du sie nur.",
+    "why": "Nina tells Nico to wait, because otherwise he will only annoy Selma. Abwarten means to wait and see.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "abwarten",
+      "to wait and see"
+     ],
+     [
+      "nerven",
+      "to annoy"
+     ]
+    ]
+   },
+   {
+    "s": "Nina findet, dass Sebastian Nico gerade gut hilft.",
+    "a": false,
+    "at": "01:33",
+    "ev": "Du sollst ihn nicht verunsichern, sondern ihm helfen.",
+    "why": "When Sebastian says something might have happened to Selma, Nina gets angry. She tells him to help Nico instead of making him unsure, so she thinks he is not helping.",
+    "trap": "change",
+    "w": [
+     [
+      "verunsichern",
+      "to make someone unsure"
+     ],
+     [
+      "keine Ahnung haben",
+      "to have no clue"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW28",
+  "intro": "Nico kommt überraschend zu Selma. Er will wissen, warum sie ihm nicht mehr antwortet.",
+  "from": "00:00",
+  "to": "01:49",
+  "items": [
+   {
+    "s": "Selma hat Nicos Nachrichten und Anrufe nicht bemerkt.",
+    "a": false,
+    "at": "00:32",
+    "ev": "Das hab ich gesehen.",
+    "why": "Nico says he wrote and called, and Selma answers that she saw it. She noticed everything but did not reply.",
+    "trap": "negation",
+    "w": [
+     [
+      "Spinnst du?",
+      "Are you crazy?"
+     ],
+     [
+      "Was soll das?",
+      "What is this about?"
+     ]
+    ]
+   },
+   {
+    "s": "Wenn Selma nichts erklärt, will Nico den ganzen Tag vor ihrem Haus bleiben.",
+    "a": true,
+    "at": "00:39",
+    "ev": "oder ich bleib den ganzen Tag hier vor deinem Haus stehen.",
+    "why": "Nico gives her a choice: either she tells him why she doesn't answer, or he stays in front of her house all day. The statement says this in other words.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "entweder … oder",
+      "either … or"
+     ]
+    ]
+   },
+   {
+    "s": "Selma meint, dass Nico etwas Falsches gesagt hat.",
+    "a": false,
+    "at": "01:00",
+    "ev": "nichts falsch gemacht, Nico. Es hat nichts mit dir zu tun.",
+    "why": "Nico asks if he said something wrong, but Selma says he did nothing wrong and it has nothing to do with him.",
+    "trap": "same-word",
+    "w": [
+     [
+      "das Missverständnis",
+      "misunderstanding"
+     ]
+    ]
+   },
+   {
+    "s": "Selmas Eltern sollen sich im Moment nicht aufregen.",
+    "a": true,
+    "at": "01:17",
+    "ev": "Meine Eltern dürfen sich jetzt nicht aufregen.",
+    "why": "Selma says her parents must not get upset right now. A moment later she explains why: her father is in hospital again.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich aufregen",
+      "to get upset"
+     ],
+     [
+      "lügen",
+      "to lie"
+     ]
+    ]
+   },
+   {
+    "s": "Die Operation von Selmas Vater ist schon vorbei.",
+    "a": false,
+    "at": "01:34",
+    "ev": "Er hatte einen Herzinfarkt und muss operiert werden.",
+    "why": "Selma says her father had a heart attack and must have an operation. The operation is still ahead, so it is not over.",
+    "trap": "when",
+    "w": [
+     [
+      "der Herzinfarkt",
+      "heart attack"
+     ],
+     [
+      "operiert werden",
+      "to have surgery"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW29",
+  "intro": "Sebastian trifft Selma zufällig auf der Straße. Sie erzählen sich, was sie gerade machen.",
+  "from": "00:00",
+  "to": "01:24",
+  "items": [
+   {
+    "s": "Sebastian frühstückt heute in der Kantine der Uni.",
+    "a": false,
+    "at": "00:25",
+    "ev": "mit ’ner Freundin zum Frühstück. Ich hab keine Lust auf dieses Kantinenessen",
+    "why": "Sebastian is meeting a friend for breakfast because he doesn't feel like the cafeteria food at the university. Kantine is in the audio, but he avoids it.",
+    "trap": "same-word",
+    "w": [
+     [
+      "das Kantinenessen",
+      "cafeteria food"
+     ],
+     [
+      "keine Lust haben auf",
+      "to not feel like"
+     ]
+    ]
+   },
+   {
+    "s": "Selma muss im Praktikum jeden Tag sehr lange arbeiten.",
+    "a": false,
+    "at": "00:33",
+    "ev": "obwohl die Arbeitszeiten an manchen Tagen ziemlich lang sind.",
+    "why": "Selma says the working hours are quite long on some days. Jeden Tag says more than she does.",
+    "trap": "overstate",
+    "w": [
+     [
+      "die Arbeitsbedingungen",
+      "working conditions"
+     ],
+     [
+      "die Arbeitszeiten",
+      "working hours"
+     ]
+    ]
+   },
+   {
+    "s": "Selmas Chef ist zwar streng, aber er hat Verständnis für sie.",
+    "a": true,
+    "at": "00:40",
+    "ev": "Er ist streng, aber hilfsbereit und verständnisvoll.",
+    "why": "Selma calls her boss strict but helpful and understanding. Verständnis haben means the same as verständnisvoll.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "streng",
+      "strict"
+     ],
+     [
+      "hilfsbereit",
+      "helpful"
+     ],
+     [
+      "verständnisvoll",
+      "understanding"
+     ]
+    ]
+   },
+   {
+    "s": "Selma sieht ihre Kollegen jeden Mittag beim Essen.",
+    "a": true,
+    "at": "00:56",
+    "ev": "aber wir treffen uns jeden Mittag zum Essen.",
+    "why": "Selma doesn't work much with her colleagues, but they meet for lunch every day. The aber turns the sentence, so the statement is true.",
+    "trap": "flip",
+    "w": [
+     [
+      "mit jemandem zu tun haben",
+      "to deal with someone"
+     ],
+     [
+      "schade",
+      "a pity"
+     ]
+    ]
+   },
+   {
+    "s": "Nico hat inzwischen einen Ausbildungsplatz gefunden.",
+    "a": false,
+    "at": "01:08",
+    "ev": "Der ist immer noch auf der Suche nach ’nem Ausbildungsplatz.",
+    "why": "Sebastian says Nico is still looking for a training place. Immer noch means he has not found one.",
+    "trap": "when",
+    "w": [
+     [
+      "der Ausbildungsplatz",
+      "apprenticeship place"
+     ],
+     [
+      "auf der Suche nach",
+      "looking for"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW30",
+  "intro": "Lisa liest in der WG ihre Gehaltsabrechnung. Yara und Nico sind auch da, und Yara zeigt die neue Website ihres Fahrradladens.",
+  "from": "00:00",
+  "to": "01:23",
+  "items": [
+   {
+    "s": "Für Yara sind die hohen Abzüge vom Gehalt nichts Neues.",
+    "a": true,
+    "at": "00:14",
+    "ev": "Ich kenne das. … bleibt vom Bruttogehalt nicht so viel übrig.",
+    "why": "Yara says she knows this: after tax and insurance, not much of the gross pay is left. So the high deductions are nothing new to her.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Abzug",
+      "deduction"
+     ],
+     [
+      "das Bruttogehalt",
+      "gross pay, before deductions"
+     ],
+     [
+      "übrig bleiben",
+      "to be left over"
+     ]
+    ]
+   },
+   {
+    "s": "Yara bemerkt, dass auch Kirchensteuer abgezogen wird.",
+    "a": true,
+    "at": "00:34",
+    "ev": "Und die Kirchensteuer. Was, die Kirchensteuer?",
+    "why": "Yara points out the church tax, and Lisa's surprised question shows she had not noticed it herself.",
+    "trap": "who",
+    "w": [
+     [
+      "die Kirchensteuer",
+      "church tax"
+     ],
+     [
+      "die Rentenversicherung",
+      "pension insurance"
+     ],
+     [
+      "die Arbeitslosenversicherung",
+      "unemployment insurance"
+     ]
+    ]
+   },
+   {
+    "s": "Lisa ist erst vor Kurzem aus der Kirche ausgetreten.",
+    "a": false,
+    "at": "00:37",
+    "ev": "Aber ich bin doch schon vor Jahren aus der Kirche ausgetreten.",
+    "why": "Lisa left the church years ago, not recently. That is why she is surprised that church tax is still taken off.",
+    "trap": "when",
+    "w": [
+     [
+      "aus der Kirche austreten",
+      "to leave the church officially"
+     ]
+    ]
+   },
+   {
+    "s": "Durch die neue Website hat Yara jetzt fast zweimal so viele Kunden.",
+    "a": true,
+    "at": "00:59",
+    "ev": "Seit sie online ist, hab ich fast doppelt so viele Kunden.",
+    "why": "Yara says that since the website went online she has almost twice as many customers. Doppelt so viele and zweimal so viele mean the same.",
+    "trap": "number",
+    "w": [
+     [
+      "doppelt so viele",
+      "twice as many"
+     ],
+     [
+      "verändern",
+      "to change"
+     ]
+    ]
+   },
+   {
+    "s": "Yara braucht nur in der Werkstatt Hilfe.",
+    "a": false,
+    "at": "01:06",
+    "ev": "Ich brauche Hilfe im Laden und in der Werkstatt",
+    "why": "Yara needs help in the shop and in the workshop, or she will lose customers. The word nur makes the statement false.",
+    "trap": "overstate",
+    "w": [
+     [
+      "die Werkstatt",
+      "workshop"
+     ],
+     [
+      "etwas schaffen",
+      "to manage something"
+     ],
+     [
+      "der Vorschlag",
+      "suggestion"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW31",
+  "intro": "Lisa und Selma bringen Selmas Vater Ibrahim nach Hause. Dort sprechen sie mit Selmas Mutter Aya.",
+  "from": "00:00",
+  "to": "00:52",
+  "items": [
+   {
+    "s": "Ibrahim sagt, dass er es ohne Hilfe schafft.",
+    "a": true,
+    "at": "00:15",
+    "ev": "Danke, das geht schon.",
+    "why": "Das geht schon is a polite way to say thanks, I can manage. Ibrahim turns down the help at this moment.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "Das geht schon.",
+      "I can manage."
+     ]
+    ]
+   },
+   {
+    "s": "Der Mann von der Versicherung hat sich schon gemeldet.",
+    "a": false,
+    "at": "00:24",
+    "ev": "Hat der Mann von der Versicherung schon angerufen? Nein, noch nicht.",
+    "why": "Selma asks if the insurance man has called yet, and her mother answers not yet.",
+    "trap": "when",
+    "w": [
+     [
+      "die Versicherung",
+      "insurance company"
+     ]
+    ]
+   },
+   {
+    "s": "Selmas Mutter hat selbst auch noch nicht telefoniert.",
+    "a": true,
+    "at": "00:28",
+    "ev": "Und ich hatte auch keine Zeit zum Telefonieren.",
+    "why": "The mother says she had no time for phone calls either. So she has not phoned anyone herself yet.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "das Telefonieren",
+      "making phone calls"
+     ]
+    ]
+   },
+   {
+    "s": "Lisa soll den Unfallbericht schreiben.",
+    "a": false,
+    "at": "00:32",
+    "ev": "Lisa, hast du vielleicht Zeit, den Unfallbericht einmal durchzulesen?",
+    "why": "Selma asks Lisa to read through the accident report, not to write it. Durchlesen means to read something from start to end.",
+    "trap": "same-word",
+    "w": [
+     [
+      "der Unfallbericht",
+      "accident report"
+     ],
+     [
+      "durchlesen",
+      "to read through"
+     ]
+    ]
+   },
+   {
+    "s": "Den Unfallbericht wollen sie bei einer Tasse Tee lesen.",
+    "a": true,
+    "at": "00:41",
+    "ev": "Das könnten wir auch bei einer Tasse Tee machen, oder?",
+    "why": "Selma's mother suggests doing it over a cup of tea, and Lisa says gerne. Das in her sentence means reading the report.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "mittrinken",
+      "to have a drink with others"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW32",
+  "intro": "Lisa telefoniert mit der Versicherung. Danach erzählt sie Ibrahim und seiner Tochter Selma, was sie erfahren hat.",
+  "from": "00:00",
+  "to": "01:19",
+  "items": [
+   {
+    "s": "Ibrahim ist von Lisas erster Nachricht begeistert.",
+    "a": true,
+    "at": "00:25",
+    "ev": "dann bezahlt die Versicherung die Reha. Das ist doch fantastisch.",
+    "why": "Lisa starts with the good news: the insurance pays for the rehab if a doctor prescribes it. Ibrahim, not Selma, answers that this is fantastic, before the bad news comes.",
+    "trap": "who",
+    "w": [
+     [
+      "die ärztliche Verordnung",
+      "doctor's prescription"
+     ],
+     [
+      "die Reha",
+      "rehab"
+     ],
+     [
+      "vorliegen",
+      "to be there, to exist"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim bekommt während der Reha sicher weiter sein Gehalt.",
+    "a": false,
+    "at": "00:32",
+    "ev": "dass Sie in dieser Zeit möglicherweise kein Gehalt bekommen.",
+    "why": "The bad news is that he will possibly get no salary during this time. The word kein only comes at the end of a long sentence.",
+    "trap": "negation",
+    "w": [
+     [
+      "möglicherweise",
+      "possibly"
+     ],
+     [
+      "krankgeschrieben",
+      "on sick leave"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahims Arbeitsvertrag endet schon diese Woche.",
+    "a": true,
+    "at": "00:40",
+    "ev": "dass Sie einen befristeten Arbeitsvertrag haben, der diese Woche ausläuft.",
+    "why": "Lisa explains that his contract is fixed-term and runs out this week. Auslaufen means the same as enden here.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "befristet",
+      "fixed-term"
+     ],
+     [
+      "auslaufen",
+      "to run out, to expire"
+     ],
+     [
+      "verlängern",
+      "to extend"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim sagt, dass sein Herzinfarkt ein Arbeitsunfall war.",
+    "a": false,
+    "at": "01:02",
+    "ev": "während der Arbeit. Selma, es war aber kein Arbeitsunfall.",
+    "why": "Selma points out that the heart attack happened at work, but her father says it was not a work accident. The idea is Selma's, not his.",
+    "trap": "who",
+    "w": [
+     [
+      "die Unfallversicherung",
+      "accident insurance"
+     ],
+     [
+      "der Arbeitsunfall",
+      "accident at work"
+     ]
+    ]
+   },
+   {
+    "s": "Ibrahim weiß schon, wie die Familie die Miete bezahlen kann.",
+    "a": false,
+    "at": "01:12",
+    "ev": "Das kriegen wir hin. Wir werden eine Lösung finden.",
+    "why": "Ibrahim says they will manage and will find a solution. The solution is still in the future, so he does not know yet how they will pay.",
+    "trap": "when",
+    "w": [
+     [
+      "etwas hinkriegen",
+      "to manage something (colloquial)"
+     ],
+     [
+      "die Miete",
+      "rent"
+     ],
+     [
+      "die Lösung",
+      "solution"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW33",
+  "intro": "Nina und Sebastian machen im Wohnzimmer Sport und sprechen über ihre Schulzeit. Später kommt Lisa dazu.",
+  "from": "00:00",
+  "to": "01:26",
+  "items": [
+   {
+    "s": "Sebastian hat schon lange keinen Sport mehr gemacht.",
+    "a": true,
+    "at": "00:34",
+    "ev": "Wahrscheinlich, weil ich lange keinen Sport mehr gemacht hab.",
+    "why": "Sebastian can't do the exercise well and says it is probably because he hasn't done any sport for a long time. Don't miss keinen in the middle of the sentence.",
+    "trap": "negation",
+    "w": [
+     [
+      "etwas hinkriegen",
+      "to manage to do something"
+     ],
+     [
+      "die Note",
+      "grade"
+     ]
+    ]
+   },
+   {
+    "s": "Nina hatte in der Schule andere Lieblingsfächer als Sebastian.",
+    "a": true,
+    "at": "00:36",
+    "ev": "Sport war früher mein Lieblingsfach. … Meine Lieblingsfächer waren Deutsch und Geschichte.",
+    "why": "Sebastian's favorite subject was sport, but Nina's were German and history. So their favorites were different.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "das Lieblingsfach",
+      "favorite school subject"
+     ],
+     [
+      "Ernsthaft?",
+      "Seriously?"
+     ]
+    ]
+   },
+   {
+    "s": "Nina meint, Sebastian hatte wegen seiner Lehrerin schlechte Noten.",
+    "a": false,
+    "at": "00:53",
+    "ev": "Wahrscheinlich hat sie dir schlechte Noten gegeben, weil du schlecht warst.",
+    "why": "Sebastian blames his teacher for his bad grades, but Nina turns it around: the teacher probably gave him bad grades because he was bad.",
+    "trap": "who",
+    "w": [
+     [
+      "Die mochte ich überhaupt nicht.",
+      "I didn't like them at all."
+     ]
+    ]
+   },
+   {
+    "s": "Nina mochte Mathe in der Schule gern.",
+    "a": false,
+    "at": "01:07",
+    "ev": "Ich fand Mathe immer superätzend!",
+    "why": "Sebastian was good at math, but Nina says she always found it awful. Ätzend is slang for terrible.",
+    "trap": "who",
+    "w": [
+     [
+      "ätzend",
+      "awful (slang)"
+     ],
+     [
+      "die Naturwissenschaften",
+      "natural sciences"
+     ]
+    ]
+   },
+   {
+    "s": "Wegen Lisas schlechter Laune denkt Sebastian ans Ausziehen.",
+    "a": true,
+    "at": "01:19",
+    "ev": "Also wenn ihre Laune nicht besser wird, dann … dann zieh ich aus.",
+    "why": "After Lisa complains about the noise, Sebastian says he will move out if her mood doesn't get better. So her bad mood makes him think about moving out.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Laune",
+      "mood"
+     ],
+     [
+      "ausziehen",
+      "to move out"
+     ],
+     [
+      "Geht’s auch ein bisschen leiser?",
+      "Could you be a bit quieter?"
+     ]
+    ]
+   }
+  ]
+ }
+]
