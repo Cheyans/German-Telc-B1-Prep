@@ -536,7 +536,9 @@ article .flash { background:var(--flash); }
 
   function mergeState(s) {
     ["read", "pread"].forEach(function (k) { var o = s[k] || {}; Object.keys(o).forEach(function (n) { if (o[n]) state[k][n] = true; }); });
-    ["quiz", "pq", "drill", "ver"].forEach(function (k) { var o = s[k] || {}; Object.keys(o).forEach(function (n) { if (state[k][n] === undefined) state[k][n] = o[n]; }); });
+    ["quiz", "drill", "ver"].forEach(function (k) { var o = s[k] || {}; Object.keys(o).forEach(function (n) { if (state[k][n] === undefined) state[k][n] = o[n]; }); });
+    var pqs = s.pq || {};
+    Object.keys(pqs).forEach(function (n) { var a = state.pq[n] || {}, b = pqs[n] || {}; Object.keys(b).forEach(function (part) { if (a[part] === undefined) a[part] = b[part]; }); state.pq[n] = a; });
     if (!state.last && s.last) state.last = s.last;
     if (s.en) state.en = true;
     if (s.syn) state.syn = true;
@@ -552,6 +554,7 @@ article .flash { background:var(--flash); }
     if (typeof state.plan.size !== "number" && typeof pl.size === "number") state.plan.size = pl.size;
     state.plan.log = state.plan.log || {};
     Object.keys(pl.log || {}).forEach(function (d) { var a = state.plan.log[d] || {}, b = pl.log[d]; Object.keys(b).forEach(function (k) { if (a[k] === undefined) a[k] = b[k]; }); state.plan.log[d] = a; });
+    mergeCur(pl.cur);
   }
 
   function importProgress(file, done) {
@@ -569,7 +572,7 @@ article .flash { background:var(--flash); }
     r.readAsText(file);
   }
 
-  var SITE = DATA.site || "", lastAt = "#/heute", AT_RE = /^#\/(heute|story|lesen|hoeren|schreiben|woerter|satzbau)(\/|$)/, LINK_MAX = 30000;
+  var SITE = DATA.site || "", lastAt = "#/heute", AT_RE = /^#\/(heute|tag|story|lesen|hoeren|schreiben|woerter|satzbau)(\/|$)/, LINK_MAX = 30000;
   function b64u(bytes) {
     var s = "";
     for (var i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
@@ -649,7 +652,7 @@ article .flash { background:var(--flash); }
       mergeState(d.state); save();
       try { history.replaceState({ y: 0 }, "", AT_RE.test(d.go || "") ? d.go : "#/heute"); } catch (e) {}
       renderRoute();
-      syncNote("Fortschritt vom anderen Gerät übernommen" + (whenText(d.saved) ? " (Stand " + whenText(d.saved) + ")" : "") + ".", false);
+      syncNote("Fortschritt vom anderen Gerät übernommen" + (whenText(d.saved) ? " (Stand " + whenText(d.saved) + ")" : "") + ". Du bist bei Tag " + heuteTag() + ".", false);
     }).catch(function () {
       try { history.replaceState({ y: 0 }, "", "#/heute"); } catch (e) {}
       renderRoute();
@@ -657,8 +660,21 @@ article .flash { background:var(--flash); }
     });
   }
 
+  function pasteHtml() { return '<details class="pastelink"><summary>Link vom anderen Gerät einfügen</summary><p class="hint">Öffnet sich der Link nicht dort, wo du lernst, zum Beispiel in der heruntergeladenen Datei oder in der App auf dem Home-Bildschirm? Dann kopiere ihn und füge ihn hier ein.</p><div class="pasterow"><input class="pasteIn" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="https://…#/sync/…" aria-label="Link vom anderen Gerät"><button class="pasteGo">Übernehmen</button></div><p class="hint pasteMsg" role="status"></p></details>'; }
+  function wirePaste() {
+    each(main.querySelectorAll("details.pastelink"), function (d) {
+      var inp = d.querySelector(".pasteIn"), msg = d.querySelector(".pasteMsg");
+      d.querySelector(".pasteGo").addEventListener("click", function (ev) {
+        ev.stopPropagation();
+        var v = (inp.value || "").replace(/\s+/g, ""), i = v.indexOf("#/sync/");
+        if (i < 0 || v.length < i + 12) { msg.textContent = "Das ist kein Link mit Fortschritt. Kopiere den ganzen Link vom anderen Gerät."; return; }
+        importLink(v.slice(i + 7));
+      });
+    });
+  }
+
   function progressTools(noReset) {
-    return '<div class="saverow"><button id="saveProg" title="Lädt eine kleine Sicherungsdatei herunter">Fortschritt sichern</button><label class="btn" title="Eine Sicherungsdatei auswählen">Fortschritt laden<input type="file" id="loadProg" accept=".json,application/json" style="display:none"></label><span class="hint" id="progMsg"></span></div>' + shareHtml()
+    return '<div class="saverow"><button id="saveProg" title="Lädt eine kleine Sicherungsdatei herunter">Fortschritt sichern</button><label class="btn" title="Eine Sicherungsdatei auswählen">Fortschritt laden<input type="file" id="loadProg" accept=".json,application/json" style="display:none"></label><span class="hint" id="progMsg"></span></div>' + shareHtml() + pasteHtml()
       + '<p class="hint">' + (state.lastSave ? "Zuletzt gesichert: " + state.lastSave.split("-").reverse().join(".") + ". " : "Noch nie gesichert. ") + "Version vom " + DATA.built.split("-").reverse().join(".") + ". " + (/^https?:$/.test(location.protocol) ? "Auf der Website kommt jede neue Version von selbst." : "Neue Version bekommen? Vorher „Fortschritt sichern“, dann in der neuen Datei „Fortschritt laden“.") + ' Details unter „Hilfe“.</p>' + (noReset ? "" : '<p class="hint"><a href="#" class="toReset">Fortschritt zurücksetzen …</a></p>');
   }
 
@@ -666,6 +682,7 @@ article .flash { background:var(--flash); }
     var sp = document.getElementById("saveProg"), lp = document.getElementById("loadProg"), msg = document.getElementById("progMsg");
     each(main.querySelectorAll(".toReset"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showReset(); }); });
     wireShare();
+    wirePaste();
     if (sp) sp.addEventListener("click", function (ev) { ev.stopPropagation(); exportProgress(); msg.textContent = "Gesichert: Die Datei ist in deinem Download-Ordner."; });
     if (lp) lp.addEventListener("change", function () {
       if (!lp.files || !lp.files[0]) return;
@@ -726,6 +743,7 @@ article .flash { background:var(--flash); }
     else if (v === "woerter") { if (sess) showWords(); else startWords(); }
     else if (v === "hoeren") showHoeren(m[1]);
     else if (v === "schreiben") showMail(m[1]);
+    else if (v === "tag") showTag(m[1]);
     else showDay();
   }
   window.addEventListener("popstate", function (ev) {
@@ -865,8 +883,9 @@ article .flash { background:var(--flash); }
       + (np ? "<li><b>Prüfung</b>: a harder set like the telc reading test: a newspaper article plus short news, ads, an interview or opinions, with exam-style tasks.</li>" : "")
       + "</ul><p>Together they contain every word of the official B1 word list (Goethe-Institut and ÖSD, 2016): the 1,847 new B1 words plus the A1 and A2 words. The Prüfung sets also use some common exam words that aren't on the list, and some Austrian words. The texts and tasks were written for practice. They are not official exam material.</p>";
     h += "<h3>The daily plan (Heute)</h3><ul>"
-      + "<li><b>Heute</b> (the first button at the top, and the start page) gives you a small set of tasks for today: <b>Wörter üben</b> (spaced review), <b>Hören</b> (a listening mini test), <b>Lesen</b> (one part of a Prüfung set) and <b>Schreiben</b> (a mini email, and once a week a full exam email).</li>"
-      + "<li>Pick how much time you have: 50, 30, 15 or 5 minutes. <b>Weiter</b> takes you from one task to the next. Missed days don't pile up. The plan just continues where you stopped.</li>"
+      + "<li><b>Heute</b> (the first button at the top, and the start page) shows today's day of the plan: <b>Tag 1</b>, <b>Tag 2</b> and so on. Each day has its own <b>Hören</b> (a listening mini test), <b>Lesen</b> (one part of a Prüfung set) and <b>Schreiben</b> (a mini email, and every few days a full exam email). <b>Wörter üben</b> (spaced review) belongs to every day.</li>"
+      + "<li>Pick how much time you have: 50, 30, 15 or 5 minutes. <b>Weiter</b> takes you from one task to the next. If you did at least one task of the day, Heute moves on to the next day tomorrow. If you only practised words, the day waits for you.</li>"
+      + "<li><b>Deine Tage</b> at the bottom has one square per day: the more you did, the greener. Tap a square, or use <b>‹</b> and <b>›</b>, to open any day. Go back to do what you skipped, or look ahead and start early. Nothing you skip is lost.</li>"
       + "<li><b>Wörter üben</b>: words come from <b>☆ Merken</b> on a word card, from words you tapped while reading, and from the next reading texts, in order. Think of the meaning first, then click <b>Zeigen</b>. Words you know come back after longer and longer breaks (1, 3, 7, 14, 30, 60 days). <b>Für Anki exportieren</b> saves your words for the Anki app.</li>"
       + "<li><b>Hören</b> uses the audio of your Klett books <i>Mit Erfolg zu telc Deutsch B1, Testbuch</i> and <i>Mit Erfolg zum Zertifikat Deutsch B1, Übungsbuch</i>. The button opens the track on allango.net in a new tab. The statements here are new and written like the exam, with its traps. Each answer shows where it is in the audio (minute and second). After these 23 tasks, Hören goes on with free practice from the exam makers and DW: the DW telc B1 course, the official telc and ÖSD mock tests, the Goethe practice tests and then the DW course <i>Nicos Weg B1</i>. They open on the original website. The task tells you which questions to do, where the audio starts and stops, and where the answers are. Afterwards, type how many you got right.</li>"
       + "<li><b>Schreiben</b>: write your email in the page. <b>Feedback mit Claude</b> or <b>mit ChatGPT</b> copies your email together with the task and a grading guide (the official telc criteria), and opens the site. They work once your email has at least 15 words. Paste it there (Ctrl+V, on a Mac Cmd+V) and send it. You need your own account there.</li>"
@@ -895,7 +914,7 @@ article .flash { background:var(--flash); }
       + "<li>A different browser or device starts fresh. Clearing your browser data deletes the progress.</li>"
       + "<li><b>Fortschritt sichern</b> downloads a small backup file of your progress. <b>Fortschritt laden</b> reads it back in, and it only adds: nothing you already have is lost.</li>"
       + "<li><b>Fortschritt zurücksetzen</b> (the link below, and at the bottom of Themen) starts over: only the daily plan, or everything. Save a backup first if you might want it back.</li>"
-      + "<li><b>Share to your other device</b> makes a link with your progress and the screen you were on. Open it on your other phone or computer: the page opens there at the same place, with your progress added. Nothing on that device is lost. The link holds your progress, so send it only to yourself.</li>"
+      + "<li><b>Share to your other device</b> makes a link with your progress and the screen you were on. Open it on your other phone or computer: the page opens there at the same place, with your progress added. Nothing on that device is lost. The link holds your progress, so send it only to yourself. If the link opens in the wrong place (for example the downloaded file, or an app on your Home Screen), copy it and paste it under <b>Link vom anderen Gerät einfügen</b>.</li>"
       + "<li><b>File or website:</b> the page works as a downloaded file and as a website. Each one keeps its own progress in the browser. To move your progress, click <b>Fortschritt sichern</b> in the one and <b>Fortschritt laden</b> in the other.</li>"
       + "<li><b>iPhone and iPad:</b> Safari can delete the data of a website you haven't opened for 7 days. Add the page to your Home Screen, or save a backup now and then. The date of your last backup is next to the buttons.</li></ul>"
       + "<h3>Getting a newer version</h3><p>On the website you always get the newest version, and your progress stays. For the downloaded file:</p><ol>"
@@ -1111,7 +1130,8 @@ article .flash { background:var(--flash); }
       var r = state.pq[n] || {};
       parts.forEach(function (p, i) { r[p.key] = res[i]; });
       state.pq[n] = r;
-      if (!(plan().log[todayStr()] || {}).l) markDone("l", n + (only || "AB")); else save();
+      taskFinished("l", n + (only || "AB"), parts.map(function (part) { return tagOfL(n, part.key); }));
+      if (fromDay && only && !main.querySelector(".nextbar")) addNextBar(main.querySelector(".checkbar"));
     });
     var ap = document.getElementById("allParts");
     if (ap) ap.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showStory(n, "p"); });
@@ -1126,7 +1146,7 @@ article .flash { background:var(--flash); }
     if (v !== "p") only = null;
     var rp = routeParts();
     setRoute(fromDay && only ? "#/lesen/" + n + "/" + only : "#/story/" + n + "/" + v, (rp[0] === "story" || rp[0] === "lesen") && rp[1] === n);
-    curVer = v; curOnly = only || null;
+    curVer = v; curOnly = only || null; ctxTag = fromDay && curOnly ? tagOfL(n, curOnly) : 0;
     var h, rd = v === "p" ? state.pread : state.read;
     if (v === "p") h = setHtml(n, s, only);
     else {

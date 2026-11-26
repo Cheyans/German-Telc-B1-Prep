@@ -19,7 +19,7 @@
     paraphrase: "the same meaning in other words",
     "same-word": "the same word, but a different claim"
   };
-  var fromDay = false, sess = null;
+  var fromDay = false, sess = null, ctxTag = 0, TAGS = null;
 
   function ymd(d) { return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2); }
   function todayStr() { return ymd(new Date()); }
@@ -33,24 +33,110 @@
   }
   function logOf(d) { var p = plan(); if (!p.log[d]) p.log[d] = {}; return p.log[d]; }
   function markDone(t, val) { var L = logOf(todayStr()); L[TASK_DONE[t]] = val; L.size = plan().size; save(); askPersist(); }
-  function activeDays() { var L = plan().log; return Object.keys(L).filter(function (d) { var x = L[d]; return x.wd || x.h || x.l || x.s; }); }
-  function studyDayNo() { var a = activeDays(); return a.length + (a.indexOf(todayStr()) >= 0 ? 0 : 1); }
-  function backLink() { return '<div class="dayback"><a href="#" class="toDay">← Heute</a></div>'; }
-  function wireBack() { each(main.querySelectorAll(".toDay:not([data-w])"), function (a) { a.setAttribute("data-w", "1"); a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showDay(); }); }); }
-  var TASK_MIN = { w: "5 bis 10 Min", h: "10 bis 15 Min", l: "10 bis 15 Min" };
-  function taskMin(t) { if (t === "s") { var M = mailToday(); return M && M.kind === "full" ? "30 Min" : "10 Min"; } return TASK_MIN[t]; }
-  function nextTask() {
-    var p = plan(), L = p.log[todayStr()] || {}, ts = DAY_SIZES[p.size].t;
-    for (var i = 0; i < ts.length; i++) if (!L[TASK_DONE[ts[i]]]) return ts[i];
+  function tagData() {
+    if (TAGS) return TAGS;
+    var H = (DATA.hoeren || []).concat(hLinked()), P = [], M = DATA.mail || [], hi = {}, pi = {}, mi = {};
+    DATA.stories.forEach(function (st) { (DATA.pq[st.n] || []).forEach(function (q, j) { P.push({ n: st.n, part: j ? "B" : "A" }); }); });
+    H.forEach(function (x, i) { hi[x.id] = i + 1; });
+    P.forEach(function (x, i) { pi[x.n + x.part] = i + 1; });
+    M.forEach(function (x, i) { mi[x.id] = i + 1; });
+    TAGS = { H: H, P: P, M: M, hi: hi, pi: pi, mi: mi, last: Math.max(H.length, P.length, M.length, 1) };
+    return TAGS;
+  }
+  function tagItem(k, t) {
+    var D = tagData();
+    if (t === "h") return k <= D.H.length ? D.H[k - 1] : hLinked().length ? topThema("TT-" + k) : null;
+    if (t === "l") return D.P[k - 1] || null;
+    if (t === "s") return D.M[k - 1] || null;
     return null;
   }
-  function openTask(t) { if (t === "w") startWords(); else if (t === "h") showHoeren((plan().log[todayStr()] || {}).h); else if (t === "l") openLesen(); else showMail(); }
-  function nextBar(top) {
-    var t = nextTask();
-    if (!t) return '<div class="nextbar"><span class="alldone">Heute alles geschafft ✓</span>' + (top ? "" : ' <a href="#" class="toDay">Zurück zu Heute</a>') + "</div>";
-    return '<div class="nextbar"><button class="primary goNext" data-t="' + t + '">Weiter: ' + TASK_NAMES[t] + " (" + taskMin(t) + ") →</button>" + (top ? "" : ' <a href="#" class="toDay">Schluss für heute</a>') + "</div>";
+  function itemDone(t, x) {
+    if (!x) return false;
+    if (t === "h") return !!state.hres[x.id];
+    if (t === "l") return !!(state.pq[x.n] || {})[x.part];
+    return !!(state.mails[x.id] || {}).done;
   }
-  function wireNext() { each(main.querySelectorAll(".goNext:not([data-w])"), function (b) { b.setAttribute("data-w", "1"); b.addEventListener("click", function (ev) { ev.stopPropagation(); openTask(b.getAttribute("data-t")); }); }); wireBack(); }
+  function tagStat(k) {
+    var n = 0, d = 0;
+    ["h", "l", "s"].forEach(function (t) { var x = tagItem(k, t); if (x) { n++; if (itemDone(t, x)) d++; } });
+    return { n: n, d: d };
+  }
+  function tagComplete(k) { var st = tagStat(k); return st.n > 0 && st.d === st.n; }
+  function tagOfH(id) { var m = /^TT-(\d+)$/.exec(id || ""); return tagData().hi[id] || (m ? +m[1] : 0); }
+  function tagOfL(n, part) { return tagData().pi[n + part] || 0; }
+  function tagOfS(id) { return tagData().mi[id] || 0; }
+  function initialCur() {
+    var t = todayStr(), L = plan().log[t] || {}, j = L.h ? tagOfH(L.h) : 0, k = 1;
+    if (j) return { d: t, k: j, w: true };
+    while (k < 5000 && itemDone("h", tagItem(k, "h"))) k++;
+    return { d: t, k: k, w: false };
+  }
+  function rollTag(c) {
+    var k = c.k;
+    if (c.w) { k++; while (k < 5000 && tagComplete(k)) k++; }
+    return k;
+  }
+  function validCur(c) { return !!c && typeof c.k === "number" && c.k >= 1 && typeof c.d === "string"; }
+  function heuteTag() {
+    var p = plan(), t = todayStr(), c = p.cur;
+    if (!validCur(c)) { p.cur = initialCur(); save(); return p.cur.k; }
+    if (c.d === t) return c.k;
+    p.cur = { d: t, k: rollTag(c), w: false };
+    save();
+    return p.cur.k;
+  }
+  function mergeCur(b) {
+    if (!validCur(b)) return;
+    var p = plan(), a = p.cur, t = todayStr();
+    function eff(c) { return c.d === t ? c.k : rollTag(c); }
+    if (!validCur(a) || eff(b) > eff(a)) p.cur = { d: b.d, k: b.k, w: !!b.w };
+    else if (a.d === b.d && a.k === b.k && b.w) a.w = true;
+  }
+  function taskFinished(t, val, tags) {
+    if (!(plan().log[todayStr()] || {})[TASK_DONE[t]]) markDone(t, val); else save();
+    var k = heuteTag(), c = plan().cur;
+    if (!c.w && (tags || []).indexOf(k) >= 0) { c.w = true; save(); }
+  }
+  function backLink() {
+    if (ctxTag && ctxTag !== heuteTag()) return '<div class="dayback"><a href="#" class="toTag" data-k="' + ctxTag + '">← Tag ' + ctxTag + "</a></div>";
+    return '<div class="dayback"><a href="#" class="toDay">← Heute</a></div>';
+  }
+  function wireBack() {
+    each(main.querySelectorAll(".toDay:not([data-w])"), function (a) { a.setAttribute("data-w", "1"); a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showDay(); }); });
+    each(main.querySelectorAll(".toTag:not([data-w])"), function (a) { a.setAttribute("data-w", "1"); a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showTag(+a.getAttribute("data-k")); }); });
+  }
+  var TASK_MIN = { w: "5 bis 10 Min", h: "10 bis 15 Min", l: "10 bis 15 Min" };
+  function taskMin(t, k) { if (t === "s") { var M = tagItem(k || heuteTag(), "s"); return M && M.kind === "full" ? "30 Min" : "10 Min"; } return TASK_MIN[t]; }
+  function rowDone(t, k) { return t === "w" ? !!(plan().log[todayStr()] || {}).wd : itemDone(t, tagItem(k, t)); }
+  function nextTaskFor(k) {
+    var ts = k === heuteTag() ? DAY_SIZES[plan().size].t : ["h", "l", "s"];
+    for (var i = 0; i < ts.length; i++) if ((ts[i] === "w" || tagItem(k, ts[i])) && !rowDone(ts[i], k)) return ts[i];
+    return null;
+  }
+  function openBefore(k) { var n = 0; for (var j = 1; j < k; j++) { var st = tagStat(j); n += st.n - st.d; } return n; }
+  function firstOpenBefore(k) { for (var j = 1; j < k; j++) { var st = tagStat(j); if (st.d < st.n) return j; } return 0; }
+  function openTask(t, k) {
+    k = k || heuteTag();
+    if (t === "w") { startWords(); return; }
+    var x = tagItem(k, t);
+    if (!x) showTag(k);
+    else if (t === "h") showHoeren(x.id);
+    else if (t === "l") { fromDay = true; showStory(x.n, "p", x.part); }
+    else showMail(x.id);
+  }
+  function nextBar(top, k) {
+    var cur = heuteTag(), t, today;
+    k = k || ctxTag || cur;
+    t = nextTaskFor(k);
+    today = k === cur;
+    if (!t) {
+      var b = today ? firstOpenBefore(cur) : 0;
+      var more = !today ? "" : b ? ' <a href="#" class="toTag" data-k="' + b + '">Nachholen: Tag ' + b + " ›</a>" : ' <a href="#" class="toTag" data-k="' + (cur + 1) + '">Noch Zeit? Tag ' + (cur + 1) + " ›</a>";
+      return '<div class="nextbar"><span class="alldone">' + (today ? "Heute alles geschafft ✓" : "Tag " + k + " geschafft ✓") + "</span>" + more + (top && today ? "" : ' <a href="#" class="toDay">Zurück zu Heute</a>') + "</div>";
+    }
+    return '<div class="nextbar"><button class="primary goNext" data-t="' + t + '" data-k="' + k + '">Weiter: ' + TASK_NAMES[t] + " (" + taskMin(t, k) + ") →</button>" + (top ? "" : ' <a href="#" class="toDay">' + (today ? "Schluss für heute" : "Zurück zu Heute") + "</a>") + "</div>";
+  }
+  function wireNext() { each(main.querySelectorAll(".goNext:not([data-w])"), function (b) { b.setAttribute("data-w", "1"); b.addEventListener("click", function (ev) { ev.stopPropagation(); openTask(b.getAttribute("data-t"), +b.getAttribute("data-k") || 0); }); }); wireBack(); }
   function addNextBar(after) { var d = document.createElement("div"); d.innerHTML = nextBar(false); var el = d.firstChild; if (after && after.parentNode) after.parentNode.insertBefore(el, after.nextSibling); else main.querySelector("article").appendChild(el); wireNext(); }
 
   function cardInfo(key) {
@@ -183,7 +269,7 @@
   }
   function showWords() {
     setRoute("#/woerter");
-    current = null; hideCard(); setNav("bDay");
+    current = null; hideCard(); setNav("bDay"); ctxTag = 0;
     var h = '<article class="wz">' + backLink() + "<h2>Wörter üben</h2>", done = false;
     if (!sess || !sess.q.length) {
       h += '<p class="hint">Heute gibt es nichts zu wiederholen und keine neuen Wörter. Tippe beim Lesen auf Wörter oder klicke auf einer Wortkarte auf ☆ Merken. Dann kommen sie hierher.</p>';
@@ -286,12 +372,7 @@
   function hoerenById(id) {
     var H = (DATA.hoeren || []).concat(hLinked());
     for (var i = 0; i < H.length; i++) if (H[i].id === id) return H[i];
-    return hLinked().length && /^TT-\d{4}-\d\d-\d\d$/.test(id || "") ? topThema(id) : null;
-  }
-  function hoerenNext() {
-    var H = (DATA.hoeren || []).concat(hLinked());
-    for (var i = 0; i < H.length; i++) if (!state.hres[H[i].id]) return H[i];
-    return hLinked().length ? topThema("TT-" + todayStr()) : null;
+    return hLinked().length && /^TT-(\d+|\d{4}-\d\d-\d\d)$/.test(id || "") ? topThema(id) : null;
   }
   function hTitle(T) { return T.head; }
   function hEv(it) {
@@ -301,9 +382,9 @@
   }
   function audioBtn(a, lab) { return '<a class="btn audio" href="' + esc(a.url) + '" target="_blank" rel="noopener">▶ ' + esc(lab) + " ↗</a>"; }
   function showHoeren(id) {
-    var T = (id && hoerenById(id)) || hoerenNext();
+    var T = (id && hoerenById(id)) || tagItem(heuteTag(), "h");
     setRoute("#/hoeren" + (T ? "/" + T.id : ""));
-    current = null; hideCard(); setNav("bDay");
+    current = null; hideCard(); setNav("bDay"); ctxTag = T ? tagOfH(T.id) : 0;
     if (isLinked(T)) { showLinked(T); return; }
     var h = '<article class="hz">' + backLink();
     if (!T) {
@@ -335,7 +416,7 @@
     wireBack(); wireHList();
     examQuiz(T.id, [{ sec: document.getElementById("hq"), kind: "rf", items: T.items, lab: "" }], document.getElementById("hcheck"), function (res) {
       state.hres[T.id] = { r: res[0], d: todayStr() };
-      if (!(plan().log[todayStr()] || {}).h) markDone("h", T.id); else save();
+      taskFinished("h", T.id, [tagOfH(T.id)]);
       addNextBar(main.querySelector(".checkbar"));
     }, { ev: hEv, again: function () { showHoeren(T.id); } });
     window.scrollTo(0, 0);
@@ -394,7 +475,7 @@
       if (v !== null) v = Math.max(0, Math.min(T.n, v));
       if (inp && v !== null) inp.value = v;
       state.hres[T.id] = { s: v, n: T.n || null, d: todayStr(), x: 1 };
-      if (!(plan().log[todayStr()] || {}).h) markDone("h", T.id); else save();
+      taskFinished("h", T.id, [tagOfH(T.id)]);
       document.getElementById("lmsg").textContent = doneText(state.hres[T.id]);
       this.textContent = "Speichern";
       if (!main.querySelector(".nextbar")) addNextBar(main.querySelector(".lscore"));
@@ -405,7 +486,6 @@
 
   function mailById(id) { var M = DATA.mail || []; for (var i = 0; i < M.length; i++) if (M[i].id === id) return M[i]; return null; }
   function mailNext(kind) { var M = DATA.mail || []; for (var i = 0; i < M.length; i++) { var x = state.mails[M[i].id]; if ((!kind || M[i].kind === kind) && !(x && x.done)) return M[i]; } return null; }
-  function mailToday() { var L = plan().log[todayStr()] || {}; return (L.s && mailById(L.s)) || (L.sp && mailById(L.sp)) || mailNext(); }
   function mailTask(M) {
     return "Aufgabe (" + (M.kind === "full" ? "telc Deutsch B1, Schreiben, 30 Minuten" : "Mini-Übung, 10 Minuten") + ")\n" + M.from + ":\n„" + M.mail.replace(/^„|“$/g, "") + "“\n"
       + (M.kind === "full" ? "Antworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, eine passende Anrede, Einleitung und einen passenden Schluss." : "Schreiben Sie eine kurze E-Mail (3 bis 5 Sätze).")
@@ -432,7 +512,9 @@
   var mailTimer = null, MIN_WORDS = 15;
   var CHECKS = ["Ein Register bis zur letzten Zeile (du: kein höfliches Sie, Ihnen, Ihr. Sie: kein du, dir, dein).", "Nach weil, dass, wenn, ob steht das konjugierte Verb am Ende.", "Im Hauptsatz: Modalverb … Infinitiv am Ende, haben oder sein … Partizip am Ende.", "Jeder Punkt der Aufgabe hat mindestens einen Satz.", "Die meisten Sätze beginnen nicht mit „Ich“ oder „Wir“ (besser: Leider, Am Samstag, Deshalb …).", "Anrede mit Komma, danach klein weiter. Gruß ohne Komma (Viele Grüße)."];
   function showMail(id) {
-    var M = (id && mailById(id)) || mailToday(), h = '<article class="mz">' + backLink();
+    var M = (id && mailById(id)) || tagItem(heuteTag(), "s") || mailNext(), h;
+    ctxTag = M ? tagOfS(M.id) : 0;
+    h = '<article class="mz">' + backLink();
     setRoute("#/schreiben" + (M ? "/" + M.id : ""));
     current = null; hideCard(); setNav("bDay");
     if (mailTimer) { clearInterval(mailTimer); mailTimer = null; }
@@ -442,8 +524,7 @@
     h += '<div class="task"><div class="from">' + esc(M.from) + ':</div><blockquote>' + esc(M.mail).replace(/\n/g, "<br>") + "</blockquote><p>"
       + (full ? "Antworten Sie auf die E-Mail. Schreiben Sie etwas zu allen vier Punkten. Überlegen Sie sich vor dem Schreiben eine passende Reihenfolge der Punkte, eine passende Anrede, Einleitung und einen passenden Schluss." : "Schreiben Sie eine kurze E-Mail (3 bis 5 Sätze).")
       + "</p><ul>" + M.points.map(function (p) { return "<li>" + esc(p) + "</li>"; }).join("") + "</ul></div>";
-    var other = full ? mailNext("mini") : null;
-    if (other && !saved.done) h += '<p class="hint">Heute keine Zeit für 30 Minuten? <a href="#" id="mSwap">Lieber eine Mini-E-Mail</a></p>';
+    if (full && !saved.done && ctxTag) h += '<p class="hint">Heute keine Zeit für 30 Minuten? Lass die E-Mail aus. Sie bleibt bei Tag ' + ctxTag + " offen, und du schreibst sie, wenn du Zeit hast.</p>";
     h += '<textarea id="mtext" rows="' + (full ? 14 : 8) + '" spellcheck="false" placeholder="' + (M.reg === "du" ? "Liebe … / Lieber … / Hallo …," : "Liebe Frau … / Sehr geehrte Damen und Herren,") + '">' + esc(saved.t || "") + "</textarea>";
     h += '<div class="mrow"><span class="hint" id="mcount"></span><button class="small" id="tStart">Timer (' + mins + " Min)</button> <span id=\"tLeft\" class=\"hint\"></span></div>";
     h += '<details class="selfcheck"><summary>Checkliste vor dem Feedback</summary><ul>' + CHECKS.map(function (x) { return '<li><label><input type="checkbox"> ' + esc(x) + "</label></li>"; }).join("") + "</ul></details>";
@@ -461,8 +542,6 @@
     function upd() { var n = wordCount(ta.value); cnt.textContent = n + (n === 1 ? " Wort" : " Wörter") + " (Richtwert: " + (full ? "100 bis 120" : "40 bis 60") + ")"; }
     ta.addEventListener("input", function () { var s = state.mails[M.id] || {}; s.t = ta.value; state.mails[M.id] = s; save(); upd(); if (cmsg.classList.contains("warn") && wordCount(ta.value) >= MIN_WORDS) note("", false); });
     upd();
-    var sw = document.getElementById("mSwap");
-    if (sw) sw.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); logOf(todayStr()).sp = other.id; save(); showMail(other.id); });
     document.getElementById("tStart").addEventListener("click", function (ev) {
       ev.stopPropagation();
       var end = Date.now() + mins * 60000, left = document.getElementById("tLeft");
@@ -477,7 +556,7 @@
     });
     function finish() {
       var s = state.mails[M.id] || {}; s.t = ta.value; s.done = true; s.d = todayStr(); state.mails[M.id] = s;
-      if (!(plan().log[todayStr()] || {}).s) markDone("s", M.id); else save();
+      taskFinished("s", M.id, [tagOfS(M.id)]);
       document.getElementById("mtraps").innerHTML = trapsHtml(M);
       if (!main.querySelector(".nextbar")) addNextBar(document.getElementById("mtraps"));
     }
@@ -520,89 +599,92 @@
   }
   function wireMList() { each(main.querySelectorAll(".hlist a[data-m]"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showMail(a.getAttribute("data-m")); }); }); }
 
-  function lesenToday() {
-    var L = plan().log[todayStr()] || {}, m = /^(\d\d)(A|B|AB|L)$/.exec(L.l || "");
-    return m ? { n: m[1], part: m[2] } : lesenNext();
-  }
-  function openLesen() {
-    var x = lesenToday();
-    if (!x) { showToc(); return; }
-    fromDay = true;
-    if (x.part === "L") showStory(x.n, "l");
-    else if (x.part === "AB") showStory(x.n, "p");
-    else showStory(x.n, "p", x.part);
-  }
   function partLabel(n, part) {
     var Q = DATA.pq[n];
     if (part === "A") return "Teil A: Artikel mit 5 Fragen";
     var B = Q && Q[1];
     return "Teil B: " + (!B ? "" : B.t === "rf" ? "Meinungen oder Interview, richtig/falsch" : B.kind === "headlines" ? "Kurznachrichten und Überschriften" : "Anzeigen und Situationen");
   }
-  function taskInfo(t, L) {
+  function taskInfo(t, k) {
     if (t === "w") {
-      var wp = wordsPlan();
-      return { done: !!L.wd, meta: L.wd ? "Heute: " + (L.wd.r || 0) + " wiederholt, " + (L.wd.n || 0) + " neue" : (wp.due.length ? wp.due.length + " zum Wiederholen" : "nichts zum Wiederholen") + " · " + wp.fresh.length + " neue" };
+      var L = plan().log[todayStr()] || {}, wp = wordsPlan();
+      return L.wd ? "Heute: " + (L.wd.r || 0) + " wiederholt, " + (L.wd.n || 0) + " neue" : (wp.due.length ? wp.due.length + " zum Wiederholen" : "nichts zum Wiederholen") + " · " + wp.fresh.length + " neue";
     }
+    var x = tagItem(k, t);
     if (t === "h") {
-      var T = (L.h && hoerenById(L.h)) || hoerenNext();
-      if (!T) return { done: !!L.h, meta: (DATA.hoeren || []).length ? "Alle Hörübungen gemacht" : "Noch keine Hörübungen in dieser Version" };
-      var r = state.hres[T.id];
-      if (isLinked(T)) return { done: !!L.h, meta: T.set + ": " + T.part + (L.h && r && r.s != null && r.n ? " · " + r.s + "/" + r.n : "") };
-      return { done: !!L.h, meta: hTitle(T) + ": " + T.title + " · " + T.items.length + " Aussagen" + (L.h && r && r.r ? " · " + total(r.r) + "/" + r.r.length : "") };
+      var r = state.hres[x.id];
+      if (isLinked(x)) return x.set + ": " + x.part + (r && r.s != null && r.n ? " · " + r.s + "/" + r.n : "");
+      return hTitle(x) + ": " + x.title + " · " + x.items.length + " Aussagen" + (r && r.r ? " · " + total(r.r) + "/" + r.r.length : "");
     }
-    if (t === "l") {
-      var x = lesenToday();
-      if (!x) return { done: !!L.l, meta: "Alle Prüfungssets gemacht" };
-      var s = DATA.stories[byNum(x.n)];
-      var what = x.part === "L" ? "Leichte Geschichte" : x.part === "AB" ? "Prüfung Teil A und B" : "Prüfung " + partLabel(x.n, x.part);
-      return { done: !!L.l, meta: x.n + " " + s.t + " · " + what };
-    }
-    var M = mailToday();
-    if (!M) return { done: !!L.s, meta: (DATA.mail || []).length ? "Alle E-Mail-Aufgaben geschrieben" : "Noch keine E-Mail-Aufgaben in dieser Version" };
-    return { done: !!L.s, meta: (M.kind === "full" ? "Prüfungs-E-Mail" : "Mini-E-Mail") + " (" + M.reg + "): " + M.theme };
+    if (t === "l") return x.n + " " + DATA.stories[byNum(x.n)].t + " · Prüfung " + partLabel(x.n, x.part);
+    return (x.kind === "full" ? "Prüfungs-E-Mail" : "Mini-E-Mail") + " (" + x.reg + "): " + x.theme;
   }
-  function weekStrip() {
-    var now = new Date(), wd = (now.getDay() + 6) % 7, names = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"], h = '<div class="week"><span class="lbl">Diese Woche:</span>';
-    for (var i = 0; i < 7; i++) {
-      var d = ymd(new Date(now.getFullYear(), now.getMonth(), now.getDate() - wd + i)), L = plan().log[d];
-      var n = L ? ["wd", "h", "l", "s"].filter(function (k) { return L[k]; }).length : 0, need = L && DAY_SIZES[L.size] ? DAY_SIZES[L.size].t.length : 4;
-      h += '<span class="wd' + (d === todayStr() ? " today" : "") + '" title="' + d + '">' + names[i] + " " + (!n ? "○" : n >= need ? "●" : "◐") + "</span>";
-    }
-    return h + "</div>";
-  }
-  function daySummary() {
-    var p = plan(), L = p.log[todayStr()] || {}, ts = DAY_SIZES[p.size].t, done = ts.filter(function (t) { return L[TASK_DONE[t]]; }).length;
+  function daySummary(k) {
+    var ts = DAY_SIZES[plan().size].t.filter(function (t) { return t === "w" || tagItem(k, t); }), done = ts.filter(function (t) { return rowDone(t, k); }).length;
     return done >= ts.length ? "Heute alles geschafft ✓" : done + " von " + ts.length + (ts.length === 1 ? " Aufgabe" : " Aufgaben") + " erledigt";
   }
-  function showDay() {
-    setRoute("#/heute");
-    current = null; hideCard(); fromDay = false; sess = null; setNav("bDay");
-    var p = plan(), size = DAY_SIZES[p.size], L = p.log[todayStr()] || {};
-    var dl = new Date().toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long" });
-    var h = '<article class="day">';
-    if (!state.welcomed) h += '<div class="welcome line"><b>Neu hier?</b> <a href="#" id="openHelp">Kurze Anleitung (Englisch) ›</a> <button class="small" id="hideWelcome">Ausblenden</button></div>';
-    h += '<h2>Heute</h2><div class="sub">' + esc(dl) + " · Lerntag " + studyDayNo() + " · " + esc(daySummary()) + "</div>";
-    h += '<div class="sizes"><span class="lbl">Wie viel Zeit hast du heute?</span>' + DAY_SIZES.map(function (s, i) { return '<button class="small' + (i === p.size ? " on" : "") + '" data-size="' + i + '" title="' + esc(s.tip) + '" aria-pressed="' + (i === p.size) + '">' + s.lab + "</button>"; }).join("") + "</div>";
-    h += nextBar(true);
-    h += '<ul class="tasks">';
-    ["w", "h", "l", "s"].forEach(function (t, i) {
-      var inPlan = size.t.indexOf(t) >= 0, info = taskInfo(t, L);
-      h += '<li class="task' + (info.done ? " done" : "") + (inPlan ? "" : " off") + '" data-t="' + t + '" role="button" tabindex="0"><span class="tick">' + (info.done ? "✓" : i + 1) + '</span><span class="tt"><b>' + TASK_NAMES[t] + (inPlan ? "" : ' <span class="opt-l">(heute frei)</span>') + '</b><span class="meta">' + esc(info.meta) + (info.done ? "" : " · " + taskMin(t)) + '</span></span><span class="chev" aria-hidden="true">›</span></li>';
+  function tracker(k) {
+    var cur = heuteTag(), last = Math.max(tagData().last, cur + 6), cols = Math.ceil(last / 7);
+    var h = '<section class="tracker"><h3>Deine Tage</h3><div class="tscroll"><div class="tgrid">';
+    for (var c = 0; c < cols; c++) {
+      h += '<div class="tcol">';
+      for (var r = 0; r < 7; r++) {
+        var j = c * 7 + r + 1;
+        if (j > last) { h += '<span class="tcell none"></span>'; continue; }
+        var st = tagStat(j), lv = !st.d ? 0 : st.d >= st.n ? 3 : 3 * st.d <= st.n ? 1 : 2, lab = "Tag " + j + ": " + st.d + " von " + st.n + " erledigt";
+        h += '<button class="tcell l' + lv + (j === cur ? " cur" : "") + (j === k && j !== cur ? " sel" : "") + (j > cur && !st.d ? " fut" : "") + '" data-k="' + j + '" title="' + lab + '" aria-label="' + lab + '">' + j + "</button>";
+      }
+      h += "</div>";
+    }
+    var nb = openBefore(cur), fb = firstOpenBefore(cur);
+    h += '</div></div><div class="tlegend">offen <span class="tcell l0"></span><span class="tcell l1"></span><span class="tcell l2"></span><span class="tcell l3"></span> alles gemacht <span class="tcell l0 cur"></span> heute</div>';
+    h += '<p class="hint">' + (nb ? "Offen aus früheren Tagen: " + nb + (nb === 1 ? " Aufgabe" : " Aufgaben") + '. <a href="#" class="toTag" data-k="' + fb + '">Erster offener Tag: Tag ' + fb + " ›</a>" : "Ein Quadrat pro Tag. Tippe auf einen Tag, um ihn zu öffnen: zum Nachholen oder um schon weiterzumachen.") + "</p>";
+    return h + "</section>";
+  }
+  function dayNav(k) {
+    var cur = heuteTag(), max = Math.max(tagData().last, cur) + 28;
+    return '<div class="daynav">' + (k > 1 ? '<button class="small toTag" data-k="' + (k - 1) + '">‹ Tag ' + (k - 1) + "</button>" : "<span></span>")
+      + (k !== cur ? '<a href="#" class="toDay">Heute: Tag ' + cur + "</a>" : "")
+      + (k < max ? '<button class="small toTag" data-k="' + (k + 1) + '">Tag ' + (k + 1) + " ›</button>" : "<span></span>") + "</div>";
+  }
+  function showDay() { showTagView(heuteTag(), true); }
+  function showTag(k) {
+    k = Math.max(1, Math.floor(+k) || 1);
+    if (k === heuteTag()) showDay(); else showTagView(k, false);
+  }
+  function showTagView(k, today) {
+    setRoute(today ? "#/heute" : "#/tag/" + k);
+    current = null; hideCard(); fromDay = false; sess = null; ctxTag = 0; setNav("bDay");
+    var p = plan(), size = DAY_SIZES[p.size], cur = heuteTag(), st = tagStat(k), D = tagData(), h = '<article class="day">';
+    if (today && !state.welcomed) h += '<div class="welcome line"><b>Neu hier?</b> <a href="#" id="openHelp">Kurze Anleitung (Englisch) ›</a> <button class="small" id="hideWelcome">Ausblenden</button></div>';
+    var sub = today ? new Date().toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long" }) + " · " + daySummary(k)
+      : !st.n ? "Für diesen Tag gibt es keine Aufgaben." : st.d === st.n ? "✓ Alles gemacht" : (k < cur ? "Nachholen: " : "Vorschau: ") + (st.n - st.d) + " von " + st.n + (st.n === 1 ? " Aufgabe" : " Aufgaben") + " offen";
+    h += "<h2>" + (today ? "Heute · Tag " + k : "Tag " + k) + "</h2>" + dayNav(k) + '<div class="sub">' + esc(sub) + "</div>";
+    if (today) h += '<div class="sizes"><span class="lbl">Wie viel Zeit hast du heute?</span>' + DAY_SIZES.map(function (z, i) { return '<button class="small' + (i === p.size ? " on" : "") + '" data-size="' + i + '" title="' + esc(z.tip) + '" aria-pressed="' + (i === p.size) + '">' + z.lab + "</button>"; }).join("") + "</div>";
+    h += nextBar(true, k) + '<ul class="tasks">';
+    (today ? ["w"] : []).concat(["h", "l", "s"].filter(function (t) { return tagItem(k, t); })).forEach(function (t, i) {
+      var inPlan = !today || size.t.indexOf(t) >= 0, done = rowDone(t, k);
+      h += '<li class="task' + (done ? " done" : "") + (inPlan ? "" : " off") + '" data-t="' + t + '" role="button" tabindex="0"><span class="tick">' + (done ? "✓" : i + 1) + '</span><span class="tt"><b>' + TASK_NAMES[t] + (inPlan ? "" : ' <span class="opt-l">(heute frei)</span>') + '</b><span class="meta">' + esc(taskInfo(t, k)) + (done ? "" : " · " + taskMin(t, k)) + '</span></span><span class="chev" aria-hidden="true">›</span></li>';
     });
-    h += "</ul>" + weekStrip() + shareHtml();
-    h += '<p class="hint">An einem müden Tag reichen 5 Minuten. Verpasste Tage sind kein Problem: Der Plan macht dort weiter, wo du aufgehört hast. Sprechen übst du am besten mit einer Partnerin oder einem Partner.</p></article>';
-    main.innerHTML = h;
-    wireShare();
+    h += "</ul>";
+    if (st.n && k > Math.min(D.P.length, D.M.length)) h += '<p class="hint">Lesen gibt es bis Tag ' + D.P.length + ", Schreiben bis Tag " + D.M.length + ". Danach hat jeder Tag Wörter und Hören. Ältere Texte findest du unter „Themen“.</p>";
+    h += tracker(k);
+    if (today) h += shareHtml() + '<p class="hint">An einem müden Tag reichen 5 Minuten. Hast du nur Wörter geübt, wartet der Tag bis morgen. Was du auslässt, bleibt offen: Unter „Deine Tage“ holst du es nach, wann du willst. Sprechen übst du am besten mit einer Partnerin oder einem Partner.</p>';
+    main.innerHTML = h + "</article>";
+    if (today) wireShare();
     each(main.querySelectorAll(".sizes button"), function (b) { b.addEventListener("click", function (ev) { ev.stopPropagation(); plan().size = +b.getAttribute("data-size"); save(); showDay(); }); });
     each(main.querySelectorAll(".task"), function (li) {
-      function go(ev) { ev.stopPropagation(); openTask(li.getAttribute("data-t")); }
+      function go(ev) { ev.stopPropagation(); openTask(li.getAttribute("data-t"), k); }
       li.addEventListener("click", go);
       li.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); go(ev); } });
     });
+    each(main.querySelectorAll(".tracker button.tcell"), function (b) { b.addEventListener("click", function (ev) { ev.stopPropagation(); showTag(+b.getAttribute("data-k")); }); });
     wireNext();
     var oh = document.getElementById("openHelp"), hw = document.getElementById("hideWelcome");
     if (oh) oh.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showHelp(); });
     if (hw) hw.addEventListener("click", function (ev) { ev.stopPropagation(); state.welcomed = true; save(); showDay(); });
     window.scrollTo(0, 0);
+    var sc = main.querySelector(".tscroll"), on = main.querySelector('.tcell[data-k="' + k + '"]');
+    if (sc && on) { var ra = sc.getBoundingClientRect(), rb = on.getBoundingClientRect(); sc.scrollLeft += rb.left - ra.left - (ra.width - rb.width) / 2; }
   }
   document.getElementById("bDay").addEventListener("click", showDay);

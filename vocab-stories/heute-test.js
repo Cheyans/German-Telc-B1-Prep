@@ -150,13 +150,14 @@ async page => {
   } else ok("SKIP Schreiben: no mail prompts in this build", true);
 
   await page.click("#bDay");
-  const week = await txt(".week");
-  ok("the week strip marks today", /●|◐/.test(await page.$eval(".week .wd.today", e => e.textContent)), week);
+  const c1 = await page.$eval('.tracker .tcell[data-k="1"]', e => e.className);
+  ok("the day tracker marks today's day and fills it as tasks get done", /\bcur\b/.test(c1) && /\bl3\b/.test(c1), c1);
   ok("the summary counts today's tasks", /erledigt|geschafft/.test(await txt("article .sub")), await txt("article .sub"));
 
   S = await st();
   S.plan.log[yesterday] = S.plan.log[today];
   delete S.plan.log[today];
+  S.plan.cur.d = yesterday;
   await setSt(S);
   await page.reload();
   await page.click("#bDay");
@@ -166,7 +167,7 @@ async page => {
     const nextH = await txt('.task[data-t="h"] .meta');
     ok("the next day, Hören moves on to the next task", nextH.includes(D.hoeren[1].title), nextH);
   }
-  ok("Lerntag counts days with activity", /Lerntag 2/.test(await txt("article .sub")), await txt("article .sub"));
+  ok("the next day is Tag 2", (await txt("article.day h2")) === "Heute · Tag 2", await txt("article.day h2"));
 
   await page.click("#bToc");
   await page.evaluate(() => { window.__blobs = []; const o = URL.createObjectURL; URL.createObjectURL = b => { window.__blobs.push(b); return o.call(URL, b); }; });

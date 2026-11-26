@@ -36,7 +36,7 @@ async page => {
   let S = await st();
   ok("Fertig saves the task and marks Hören done today", !!S.hres.DWV1 && S.hres.DWV1.d === today && S.plan.log[today].h === "DWV1", JSON.stringify(S.hres.DWV1));
   ok("then it shows ✓ and the Weiter bar", /✓ Gemacht/.test(await page.$eval("#lmsg", e => e.textContent)) && !!(await page.$(".nextbar")));
-  await page.evaluate(([k, t]) => { const S = JSON.parse(localStorage.getItem(k)); S.plan.log["2026-11-10"] = S.plan.log[t]; delete S.plan.log[t]; localStorage.setItem(k, JSON.stringify(S)); }, [K, today]);
+  await page.evaluate(([k, t]) => { const S = JSON.parse(localStorage.getItem(k)); S.plan.log["2026-11-10"] = S.plan.log[t]; delete S.plan.log[t]; S.plan.cur.d = "2026-11-10"; localStorage.setItem(k, JSON.stringify(S)); }, [K, today]);
   row = await hRow();
   ok("the next day brings the next linked task", /Vorbereitung: Hören Teil 2/.test(row), row.slice(0, 120));
 
@@ -74,13 +74,14 @@ async page => {
   ok("the list shows the linked tasks by test, with the current test open", list.d.some(s => /Mehr Hören/.test(s) && /von 114/.test(s)) && list.open.length === 1 && /Prüfungstraining 1 \(Erwachsene\)/.test(list.open[0]), JSON.stringify(list));
 
   await seed(D.linked);
+  const tt = "TT-" + (D.built.length + D.linked.length + 1);
   row = await hRow();
   ok("after all 114, there is still a task: DW Top-Thema", /Top-Thema/.test(row), row.slice(0, 120));
   await page.click('.task[data-t="h"]');
-  ok("it has a dated id and links to Top-Thema", (await page.evaluate(() => location.hash)) === "#/hoeren/TT-" + today && (await page.$eval("article.hz .lsteps a", a => a.href)).startsWith("https://learngerman.dw.com/de/top-thema/"));
+  ok("it has the day's id (" + tt + ") and links to Top-Thema", (await page.evaluate(() => location.hash)) === "#/hoeren/" + tt && (await page.$eval("article.hz .lsteps a", a => a.href)).startsWith("https://learngerman.dw.com/de/top-thema/"));
   await page.click("#ldone");
   S = await st();
-  ok("doing it marks today done", S.plan.log[today].h === "TT-" + today && !!S.hres["TT-" + today]);
+  ok("doing it marks today done", S.plan.log[today].h === tt && !!S.hres[tt]);
   await page.reload();
   ok("a reload keeps the Top-Thema task open", /Top-Thema/.test(await body()));
 
