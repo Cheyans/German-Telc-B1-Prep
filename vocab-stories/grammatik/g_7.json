@@ -1,0 +1,1806 @@
+[
+ {
+  "id": "indefinit",
+  "group": "Nomen und Pronomen",
+  "title": "man, jemand, niemand, etwas, nichts, alle, viele",
+  "level": "A2",
+  "summary": "Indefinite pronouns talk about people or things without naming them: man, jemand, niemand, etwas, nichts, alle, viele. With einer, keiner, meiner and welche you can leave out a noun you just used.",
+  "sections": [
+   {
+    "h": "man: die Leute allgemein",
+    "p": [
+     "man means people in general, you or one. It is very common in rules, instructions and habits.",
+     "The verb is always in the er/sie/es form: man kann, man muss, man hat.",
+     "man only exists in the Nominativ. In the Akkusativ it becomes einen, in the Dativ einem. The reflexive pronoun is sich, the possessive is sein.",
+     "Keep man in the whole sentence. Don't switch to er or du. Write it with one n and a small m. der Mann is a man."
+    ],
+    "table": {
+     "head": [
+      "",
+      "Form",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "man",
+       "Hier darf man nicht parken."
+      ],
+      [
+       "Akkusativ",
+       "einen",
+       "So ein Lärm macht einen nervös."
+      ],
+      [
+       "Dativ",
+       "einem",
+       "So etwas kann einem schon mal passieren."
+      ],
+      [
+       "Reflexivpronomen",
+       "sich",
+       "Man muss sich bis Freitag anmelden."
+      ],
+      [
+       "Possessivartikel",
+       "sein",
+       "Man braucht seinen Ausweis."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Wie schreibt man das?",
+      "How do you spell that?"
+     ],
+     [
+      "In Deutschland trennt man den Müll.",
+      "In Germany, people separate their trash."
+     ],
+     [
+      "Wenn man krank ist, muss man sich krankmelden.",
+      "If you are sick, you have to call in sick."
+     ]
+    ]
+   },
+   {
+    "h": "jemand und niemand: Personen",
+    "p": [
+     "jemand means someone. In a question it means anyone. niemand means no one.",
+     "Both take a singular verb: Ist jemand da? Niemand hat angerufen.",
+     "In the Akkusativ they add -en, in the Dativ -em. In speech you often hear them without an ending (mit jemand). In writing, use the ending.",
+     "niemand is already negative, so don't add nicht. For nicht, kein, nie and nirgends, see Verneinung.",
+     "irgendjemand means anyone at all: Kann mir irgendjemand helfen?"
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "jemand",
+      "niemand",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "jemand",
+       "niemand",
+       "Hat jemand meinen Schlüssel gesehen?"
+      ],
+      [
+       "Akkusativ",
+       "jemanden",
+       "niemanden",
+       "Ich kenne hier noch niemanden."
+      ],
+      [
+       "Dativ",
+       "jemandem",
+       "niemandem",
+       "Hast du schon mit jemandem gesprochen?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "etwas, nichts, alles: Sachen",
+    "p": [
+     "etwas means something, nichts means nothing, alles means everything. They are for things, not for people.",
+     "etwas and nichts never change. alles has a Dativ form: mit allem.",
+     "In speech, etwas is often was: Hast du was gesagt? irgendwas means anything at all.",
+     "After etwas, nichts and alles, an adjective becomes a noun: etwas Neues, nichts Besonderes, alles Gute. See Adjektive und Partizipien als Nomen.",
+     "A relative clause after etwas, nichts or alles starts with was: alles, was ich brauche. See Relativsätze."
+    ],
+    "ex": [
+     [
+      "Möchten Sie noch etwas trinken?",
+      "Would you like something else to drink?"
+     ],
+     [
+      "Ich habe heute noch nichts gegessen.",
+      "I haven't eaten anything yet today."
+     ],
+     [
+      "Hat alles gut geklappt?",
+      "Did everything go well?"
+     ],
+     [
+      "Ich bin mit allem zufrieden.",
+      "I'm happy with everything."
+     ]
+    ]
+   },
+   {
+    "h": "alle, viele, einige, manche, wenige, beide",
+    "p": [
+     "These words can stand alone for a group of people. They are plural, so the verb is plural: Alle sind da.",
+     "In the Dativ they end in -n: Ich danke allen für die Hilfe.",
+     "Don't mix up alle and alles. alle means all people. alles means everything and takes a singular verb: Alles ist fertig.",
+     "jeder (everyone) takes a singular verb: Jeder bekommt ein Formular. More on jeder and alle in Artikelwörter."
+    ],
+    "table": {
+     "head": [
+      "Pronomen",
+      "Bedeutung",
+      "Dativ",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "alle",
+       "everyone, all",
+       "allen",
+       "Alle sind pünktlich gekommen."
+      ],
+      [
+       "viele",
+       "many people",
+       "vielen",
+       "Viele arbeiten heute von zu Hause."
+      ],
+      [
+       "einige",
+       "some, a few",
+       "einigen",
+       "Einige haben schon bezahlt."
+      ],
+      [
+       "manche",
+       "some (but not all)",
+       "manchen",
+       "Manche finden den Kurs zu schnell."
+      ],
+      [
+       "wenige",
+       "few people",
+       "wenigen",
+       "Nur wenige wissen das."
+      ],
+      [
+       "beide",
+       "both",
+       "beiden",
+       "Ich habe mit beiden gesprochen."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "einer, keiner, meiner, welche: ohne Nomen",
+    "p": [
+     "Often you don't repeat a noun. Then ein, kein or mein stands alone as a pronoun.",
+     "The forms are the same as the article, except where ein has no ending. There the pronoun shows the gender: einer (for der Stift), eins (for das Handy).",
+     "ein has no plural. For some, say welche: Hast du Briefmarken? Ja, ich habe welche. welche also works for things you can't count: Ist noch Milch da? Ja, da ist noch welche.",
+     "The negative is keiner, keins, keine: Nein, ich habe keine.",
+     "Possessives work the same way: Das ist nicht mein Koffer, meiner ist blau. So do deiner, seiner, ihrer, unserer, eurer and Ihrer.",
+     "In the neuter you say eins, keins, meins. In formal writing you also see eines, keines, meines. keiner and einer can also mean nobody and somebody: Keiner hat mir Bescheid gesagt."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "neutral",
+      "feminin",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "einer, keiner, meiner",
+       "eins, keins, meins",
+       "eine, keine, meine",
+       "welche, keine, meine"
+      ],
+      [
+       "Akkusativ",
+       "einen, keinen, meinen",
+       "eins, keins, meins",
+       "eine, keine, meine",
+       "welche, keine, meine"
+      ],
+      [
+       "Dativ",
+       "einem, keinem, meinem",
+       "einem, keinem, meinem",
+       "einer, keiner, meiner",
+       "welchen, keinen, meinen"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich brauche einen Stift. Hast du einen?",
+      "I need a pen. Do you have one?"
+     ],
+     [
+      "Gibt es hier eine Apotheke? Ja, am Bahnhof ist eine.",
+      "Is there a pharmacy here? Yes, there is one at the station."
+     ],
+     [
+      "Mein Handy ist leer. Kann ich kurz deins benutzen?",
+      "My phone is dead. Can I use yours for a moment?"
+     ],
+     [
+      "Haben wir noch Eier? Ja, im Kühlschrank sind noch welche.",
+      "Do we have any eggs left? Yes, there are some in the fridge."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Hier kann Mann gut parken.",
+    "Hier kann man gut parken.",
+    "man (people in general) has one n and a small m. der Mann is a man."
+   ],
+   [
+    "Wenn man krank ist, muss er zum Arzt gehen.",
+    "Wenn man krank ist, muss man zum Arzt gehen.",
+    "Keep man in the whole sentence. Don't switch to er."
+   ],
+   [
+    "Alle ist schon da.",
+    "Alle sind schon da.",
+    "alle (all people) is plural. alles (everything) is singular: Alles ist fertig."
+   ],
+   [
+    "Ich brauche einen Stift. Hast du ein?",
+    "Ich brauche einen Stift. Hast du einen?",
+    "Alone, ein needs its full ending: einen, because it stands for der Stift and is the object (Akkusativ)."
+   ],
+   [
+    "Das ist nicht mein Schlüssel. Mein ist im Auto.",
+    "Das ist nicht mein Schlüssel. Meiner ist im Auto.",
+    "Alone, mein takes the ending of der: meiner."
+   ],
+   [
+    "Hast du Kopfschmerztabletten? Ja, ich habe sie.",
+    "Hast du Kopfschmerztabletten? Ja, ich habe welche.",
+    "welche means some of that kind. sie points to exact things you already talked about."
+   ]
+  ],
+  "exam": "In Sprachbausteine Teil 1 you may have to choose the right form: einen or einer, alle or alles, mein or meiner. Check the verb: alle takes a plural verb, man, jemand and alles take a singular verb. In emails, man is a good way to describe rules: Man muss sich vorher anmelden.",
+  "items": [
+   {
+    "q": "Ich brauche einen Regenschirm. Hast du ___?",
+    "o": [
+     "einer",
+     "eins",
+     "einen"
+    ],
+    "a": 2,
+    "why": "der Regenschirm is masculine and the object of haben (Akkusativ), so the pronoun is einen. einer is the Nominativ, and eins is for das nouns like das Handy."
+   },
+   {
+    "q": "Hier ___ man nur mit Karte bezahlen.",
+    "o": [
+     "können",
+     "kann",
+     "kannst"
+    ],
+    "a": 1,
+    "why": "man always takes the er/sie/es form of the verb: man kann. können would need a plural subject like wir or sie."
+   },
+   {
+    "q": "Ist mit der neuen Wohnung ___ in Ordnung?",
+    "o": [
+     "alles",
+     "alle",
+     "allen"
+    ],
+    "a": 0,
+    "why": "alles (everything) is singular and fits ist. alle means all people and needs a plural verb: Sind alle da?"
+   },
+   {
+    "q": "Ich habe keine Briefmarken mehr. Hast du noch ___?",
+    "o": [
+     "einen",
+     "welche",
+     "keins"
+    ],
+    "a": 1,
+    "why": "Briefmarken is plural, and for some of a plural noun you say welche. einen would be one masculine thing, but die Briefmarke is feminine."
+   },
+   {
+    "q": "Das ist nicht mein Schlüssel. ___ hängt neben der Tür.",
+    "o": [
+     "Mein",
+     "Meinen",
+     "Meiner"
+    ],
+    "a": 2,
+    "why": "Without a noun, mein takes the ending of der (der Schlüssel): meiner. It is the subject, so the Akkusativ Meinen is wrong."
+   },
+   {
+    "q": "Wenn man den Zug noch erreichen will, muss man ___ beeilen.",
+    "o": [
+     "sich",
+     "einen",
+     "ihn"
+    ],
+    "a": 0,
+    "why": "The reflexive pronoun for man is sich: man muss sich beeilen. einen is the Akkusativ of man, but it is never used as the reflexive pronoun."
+   }
+  ]
+ },
+ {
+  "id": "adj-nomen",
+  "group": "Nomen und Pronomen",
+  "title": "Adjektive und Partizipien als Nomen",
+  "level": "B1",
+  "summary": "Many adjectives and participles can be nouns for people or things: der Bekannte, eine Angestellte, die Erwachsenen, das Neue. They have a capital letter, but they keep the adjective endings.",
+  "sections": [
+   {
+    "h": "Großgeschrieben, aber mit Adjektivendung",
+    "p": [
+     "An adjective can become a noun for a person: bekannt gives der Bekannte (a man you know) and die Bekannte (a woman you know).",
+     "It has a capital letter, but the ending works like an adjective before a noun. Imagine Mann, Frau or Leute after it: ein Bekannter (Mann), eine Bekannte (Frau), die Bekannten (Leute).",
+     "So the ending changes with the article: der Bekannte, but ein Bekannter. After mein, dein or kein it works like after ein: mein Bekannter, meine Bekannten.",
+     "For the adjective endings themselves, see Adjektivendungen."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin: der / ein",
+      "feminin: die / eine",
+      "Plural: die / ohne Artikel"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "der Bekannte / ein Bekannter",
+       "die Bekannte / eine Bekannte",
+       "die Bekannten / Bekannte"
+      ],
+      [
+       "Akkusativ",
+       "den Bekannten / einen Bekannten",
+       "die Bekannte / eine Bekannte",
+       "die Bekannten / Bekannte"
+      ],
+      [
+       "Dativ",
+       "dem Bekannten / einem Bekannten",
+       "der Bekannten / einer Bekannten",
+       "den Bekannten / Bekannten"
+      ],
+      [
+       "Genitiv",
+       "des Bekannten / eines Bekannten",
+       "der Bekannten / einer Bekannten",
+       "der Bekannten / Bekannter"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Am Wochenende besuche ich eine Bekannte in Köln.",
+      "This weekend I'm visiting a friend in Cologne."
+     ],
+     [
+      "Ein Bekannter hat mir die Wohnung empfohlen.",
+      "An acquaintance recommended the apartment to me."
+     ],
+     [
+      "Ich habe mit den Verwandten meines Mannes gefeiert.",
+      "I celebrated with my husband's relatives."
+     ]
+    ]
+   },
+   {
+    "h": "Diese Wörter brauchst du für B1",
+    "p": [
+     "Deutsche is the only nationality that works like this: ein Deutscher, eine Deutsche, die Deutschen. A man says Ich bin Deutscher, a woman says Ich bin Deutsche. Other nationalities are normal nouns: der Spanier, die Spanierin.",
+     "der Junge (the boy) looks like one of these words, but it is a normal noun: ein Junge. See n-Deklination."
+    ],
+    "table": {
+     "head": [
+      "Wort",
+      "Bedeutung",
+      "mit ein / eine",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "der/die Bekannte",
+       "acquaintance, friend",
+       "ein Bekannter, eine Bekannte",
+       "die Bekannten"
+      ],
+      [
+       "der/die Verwandte",
+       "relative",
+       "ein Verwandter, eine Verwandte",
+       "die Verwandten"
+      ],
+      [
+       "der/die Angestellte",
+       "employee",
+       "ein Angestellter, eine Angestellte",
+       "die Angestellten"
+      ],
+      [
+       "der/die Erwachsene",
+       "adult",
+       "ein Erwachsener, eine Erwachsene",
+       "die Erwachsenen"
+      ],
+      [
+       "der/die Jugendliche",
+       "teenager, young person",
+       "ein Jugendlicher, eine Jugendliche",
+       "die Jugendlichen"
+      ],
+      [
+       "der/die Deutsche",
+       "German (person)",
+       "ein Deutscher, eine Deutsche",
+       "die Deutschen"
+      ],
+      [
+       "der/die Arbeitslose",
+       "unemployed person",
+       "ein Arbeitsloser, eine Arbeitslose",
+       "die Arbeitslosen"
+      ],
+      [
+       "der/die Kranke",
+       "sick person",
+       "ein Kranker, eine Kranke",
+       "die Kranken"
+      ],
+      [
+       "der/die Verletzte",
+       "injured person",
+       "ein Verletzter, eine Verletzte",
+       "die Verletzten"
+      ],
+      [
+       "der/die Reisende",
+       "traveler, passenger",
+       "ein Reisender, eine Reisende",
+       "die Reisenden"
+      ],
+      [
+       "der/die Auszubildende",
+       "trainee, apprentice (Azubi)",
+       "ein Auszubildender, eine Auszubildende",
+       "die Auszubildenden"
+      ],
+      [
+       "der/die Selbstständige",
+       "self-employed person",
+       "ein Selbstständiger, eine Selbstständige",
+       "die Selbstständigen"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "das Neue, etwas Neues, alles Gute: Sachen",
+    "p": [
+     "A neuter adjective noun names a thing or an idea: das Neue (what is new), das Wichtigste (the most important thing).",
+     "After etwas, nichts, viel and wenig the ending is -es: etwas Neues, nichts Besonderes. After alles it is -e: alles Gute.",
+     "Write them with a capital letter. One exception: andere stays small, as in etwas anderes and alles andere."
+    ],
+    "table": {
+     "head": [
+      "Ausdruck",
+      "Endung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "das Neue, das Wichtigste",
+       "-e",
+       "Das Wichtigste ist, dass du gesund bist."
+      ],
+      [
+       "etwas Neues, nichts Besonderes",
+       "-es",
+       "Gibt es etwas Neues?"
+      ],
+      [
+       "viel Gutes, wenig Neues",
+       "-es",
+       "Ich habe viel Gutes über die Schule gehört."
+      ],
+      [
+       "alles Gute, alles Liebe",
+       "-e",
+       "Alles Gute zum Geburtstag!"
+      ],
+      [
+       "vor etwas Neuem (Dativ)",
+       "-em",
+       "Viele haben Angst vor etwas Neuem."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Partizipien als Adjektive (B1: verstehen)",
+    "p": [
+     "A participle can stand before a noun like an adjective, with the same endings. You meet this a lot in ads, letters and news.",
+     "Partizip I is the Infinitiv plus d: schlafend, folgend. It means the person or thing is doing it right now.",
+     "Partizip II (gekocht, repariert) means it has been done, or it has already happened.",
+     "Some of them are also nouns, like der Bekannte: der Reisende (from reisen), die Angestellten (from anstellen), die Verletzten (from verletzen)."
+    ],
+    "table": {
+     "head": [
+      "Form",
+      "Beispiel",
+      "Bedeutung"
+     ],
+     "rows": [
+      [
+       "Partizip I: schlafen + d",
+       "die schlafenden Kinder",
+       "the children who are sleeping"
+      ],
+      [
+       "Partizip I: folgen + d",
+       "die folgenden Informationen",
+       "the following information"
+      ],
+      [
+       "Partizip I: kommen + d",
+       "im kommenden Jahr",
+       "in the coming year"
+      ],
+      [
+       "Partizip II: kochen",
+       "das gekochte Ei",
+       "the boiled egg"
+      ],
+      [
+       "Partizip II: möblieren",
+       "eine möblierte Wohnung",
+       "a furnished apartment"
+      ],
+      [
+       "Partizip II: steigen",
+       "die gestiegenen Preise",
+       "the prices that have gone up"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Bitte füllen Sie das beigefügte Formular aus.",
+      "Please fill out the attached form."
+     ],
+     [
+      "Wir vermieten eine renovierte Zweizimmerwohnung.",
+      "We are renting out a renovated two-room apartment."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Er ist ein Bekannte von mir.",
+    "Er ist ein Bekannter von mir.",
+    "After ein, a man gets -er, like ein netter Mann."
+   ],
+   [
+    "Wir suchen einen neuen Angestellter.",
+    "Wir suchen einen neuen Angestellten.",
+    "After einen (Akkusativ), the ending is -en."
+   ],
+   [
+    "Meine Verwandte kommen am Sonntag.",
+    "Meine Verwandten kommen am Sonntag.",
+    "After meine in the plural, the ending is -en."
+   ],
+   [
+    "Mein Mann ist ein Deutsche.",
+    "Mein Mann ist ein Deutscher.",
+    "Deutsche works like an adjective: ein Deutscher, eine Deutsche, die Deutschen."
+   ],
+   [
+    "Gibt es etwas neues?",
+    "Gibt es etwas Neues?",
+    "After etwas and nichts, the adjective is a noun: capital letter and -es."
+   ],
+   [
+    "Ich wünsche dir alles Gutes!",
+    "Ich wünsche dir alles Gute!",
+    "After alles the ending is -e. After etwas it is -es."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 can ask for the ending: ein Bekannter, mit einer Bekannten, die Angestellten. In Leseverstehen you read these words in ads and news, for example Jugendliche, Erwachsene or a möblierte Wohnung. Tip: think of Mann, Frau or Leute after the word and use the normal adjective ending.",
+  "items": [
+   {
+    "q": "Am Wochenende besucht mich ein ___ aus Hamburg.",
+    "o": [
+     "Bekannte",
+     "Bekannten",
+     "Bekannter"
+    ],
+    "a": 2,
+    "why": "A man as the subject (Nominativ) after ein ends in -er, like ein netter Mann. Bekannte would be a woman, and then the article is eine."
+   },
+   {
+    "q": "Der Eintritt kostet für ___ 12 Euro, Kinder zahlen die Hälfte.",
+    "o": [
+     "Erwachsener",
+     "Erwachsene",
+     "Erwachsenen"
+    ],
+    "a": 1,
+    "why": "für takes the Akkusativ, and in the plural without an article the ending is -e: für Erwachsene. -en would need an article: für die Erwachsenen."
+   },
+   {
+    "q": "Gestern habe ich mit einer ___ von dir telefoniert.",
+    "o": [
+     "Verwandten",
+     "Verwandte",
+     "Verwandter"
+    ],
+    "a": 0,
+    "why": "mit takes the Dativ, and after einer the ending is -en: mit einer Verwandten. Verwandte would be the Nominativ or Akkusativ."
+   },
+   {
+    "q": "Gibt es schon etwas ___ wegen der Wohnung?",
+    "o": [
+     "Neue",
+     "Neuem",
+     "Neues"
+    ],
+    "a": 2,
+    "why": "After etwas the adjective noun ends in -es: etwas Neues. Neuem is the Dativ (vor etwas Neuem), but es gibt takes the Akkusativ."
+   },
+   {
+    "q": "Alles ___ zum Geburtstag und viel Erfolg im neuen Job!",
+    "o": [
+     "Gute",
+     "Gutes",
+     "Guten"
+    ],
+    "a": 0,
+    "why": "After alles the ending is -e: alles Gute. The ending -es only comes after etwas, nichts, viel and wenig."
+   },
+   {
+    "q": "Bitte schicken Sie das ___ Formular bis Freitag an uns zurück.",
+    "o": [
+     "ausfüllende",
+     "ausgefüllte",
+     "ausgefüllt"
+    ],
+    "a": 1,
+    "why": "The form has been filled out, so you need the Partizip II, and before a noun it gets an ending: das ausgefüllte Formular. ausfüllende (Partizip I) would mean the form is filling something out."
+   }
+  ]
+ },
+ {
+  "id": "adjektiv-dekl",
+  "group": "Adjektive und Adverbien",
+  "title": "Adjektivendungen",
+  "level": "A2",
+  "summary": "An adjective before a noun gets an ending: der neue Kurs, ein neuer Kurs, heißer Kaffee. The ending depends on the word before it (a der-word, an ein-word or none), on the gender and case, and on singular or plural.",
+  "sections": [
+   {
+    "h": "Die Grundregel",
+    "p": [
+     "An adjective before a noun always has an ending. After the verb (sein, werden, bleiben) it has none: der neue Kurs, but Der Kurs ist neu. A few adjectives never change, even before a noun: lila, rosa and words from city names like Berliner (ein lila Kleid, die Berliner Mauer).",
+     "Someone must show the gender and the case. If the article word shows it (der, dem, des), the adjective only takes -e or -en. If it doesn't (ein Kurs, mein Handy, or no article at all), the adjective shows it: ein neuer Kurs, heißer Kaffee.",
+     "Rules of thumb: (1) After an article word, Dativ and Genitiv always end in -en. (2) After an article word, the plural always ends in -en. (3) Akkusativ masculine always ends in -en: den neuen Kurs, einen neuen Kurs, neuen Kaffee.",
+     "Two adjectives in a row get the same ending: ein großes, helles Zimmer.",
+     "Some adjectives lose a letter: teuer gives ein teures Auto, dunkel gives ein dunkles Zimmer, hoch gives ein hohes Haus."
+    ],
+    "ex": [
+     [
+      "Die Wohnung ist hell und ruhig.",
+      "The apartment is bright and quiet. (after sein: no ending)"
+     ],
+     [
+      "Wir suchen eine helle, ruhige Wohnung.",
+      "We are looking for a bright, quiet apartment."
+     ]
+    ]
+   },
+   {
+    "h": "Nach der, dieser, jeder, welcher",
+    "p": [
+     "After der and the words that work like it (dieser, jeder, welcher, alle), the ending is -e in five places: the Nominativ singular (der neue, das neue, die neue) and the Akkusativ singular of das and die (das neue, die neue). Everywhere else it is -en."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "neutral",
+      "feminin",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "der neue Kurs",
+       "das neue Handy",
+       "die neue Wohnung",
+       "die neuen Kurse"
+      ],
+      [
+       "Akkusativ",
+       "den neuen Kurs",
+       "das neue Handy",
+       "die neue Wohnung",
+       "die neuen Kurse"
+      ],
+      [
+       "Dativ",
+       "dem neuen Kurs",
+       "dem neuen Handy",
+       "der neuen Wohnung",
+       "den neuen Kursen"
+      ],
+      [
+       "Genitiv",
+       "des neuen Kurses",
+       "des neuen Handys",
+       "der neuen Wohnung",
+       "der neuen Kurse"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Wie findest du diesen blauen Pullover?",
+      "What do you think of this blue sweater?"
+     ],
+     [
+      "Mit dem neuen Fahrplan bin ich schneller bei der Arbeit.",
+      "With the new schedule I get to work faster."
+     ]
+    ]
+   },
+   {
+    "h": "Nach ein, kein, mein, Ihr",
+    "p": [
+     "After ein, kein and the possessives (mein, dein, sein, ihr, unser, euer, Ihr), the endings are the same as after der, with three exceptions.",
+     "In three places ein has no ending: ein Kurs (der, Nominativ) and ein Handy (das, Nominativ and Akkusativ). There the adjective shows the gender: ein neuer Kurs, ein neues Handy.",
+     "ein has no plural. In the plural use kein or a possessive: meine neuen Kurse."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "neutral",
+      "feminin",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "ein neuer Kurs",
+       "ein neues Handy",
+       "eine neue Wohnung",
+       "meine neuen Kurse"
+      ],
+      [
+       "Akkusativ",
+       "einen neuen Kurs",
+       "ein neues Handy",
+       "eine neue Wohnung",
+       "meine neuen Kurse"
+      ],
+      [
+       "Dativ",
+       "einem neuen Kurs",
+       "einem neuen Handy",
+       "einer neuen Wohnung",
+       "meinen neuen Kursen"
+      ],
+      [
+       "Genitiv",
+       "eines neuen Kurses",
+       "eines neuen Handys",
+       "einer neuen Wohnung",
+       "meiner neuen Kurse"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich habe ein kleines Problem mit meiner Waschmaschine.",
+      "I have a small problem with my washing machine."
+     ],
+     [
+      "Wir haben leider keinen freien Termin mehr.",
+      "Unfortunately, we have no free appointments left."
+     ]
+    ]
+   },
+   {
+    "h": "Ohne Artikel",
+    "p": [
+     "Without an article word, the adjective shows everything. It takes the ending that der, das or die would have there: der Kaffee gives heißer Kaffee, das Wasser gives kaltes Wasser, mit dem Wasser gives mit kaltem Wasser.",
+     "Only the Genitiv of masculine and neuter nouns is different: -en. You rarely need it.",
+     "You need this table for things you can't count (Kaffee, Wasser, Milch), for the plural without an article, and in many fixed phrases."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "neutral",
+      "feminin",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "heißer Kaffee",
+       "kaltes Wasser",
+       "frische Milch",
+       "gute Freunde"
+      ],
+      [
+       "Akkusativ",
+       "heißen Kaffee",
+       "kaltes Wasser",
+       "frische Milch",
+       "gute Freunde"
+      ],
+      [
+       "Dativ",
+       "heißem Kaffee",
+       "kaltem Wasser",
+       "frischer Milch",
+       "guten Freunden"
+      ],
+      [
+       "Genitiv",
+       "heißen Kaffees",
+       "kalten Wassers",
+       "frischer Milch",
+       "guter Freunde"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Zimmer mit großem Balkon zu vermieten.",
+      "Room with a large balcony for rent."
+     ],
+     [
+      "Ich trinke morgens nur schwarzen Tee.",
+      "In the morning I only drink black tea."
+     ]
+    ]
+   },
+   {
+    "h": "Plural: nach alle, viele, einige und Zahlen",
+    "p": [
+     "alle works like die: alle neuen Kollegen. So do keine and the possessives: keine neuen Kollegen, meine neuen Kollegen.",
+     "viele, einige, wenige, mehrere, ein paar and numbers are not article words. After them, use the endings without article: viele neue Kollegen, zwei kleine Kinder.",
+     "In the Dativ plural the adjective always ends in -en: mit allen neuen Kollegen, mit vielen neuen Kollegen, mit zwei neuen Kollegen."
+    ],
+    "table": {
+     "head": [
+      "Wort davor",
+      "Nominativ und Akkusativ",
+      "Dativ"
+     ],
+     "rows": [
+      [
+       "die, diese, alle, keine, meine",
+       "alle neuen Kollegen",
+       "mit allen neuen Kollegen"
+      ],
+      [
+       "viele, einige, wenige, mehrere",
+       "viele neue Kollegen",
+       "mit vielen neuen Kollegen"
+      ],
+      [
+       "zwei, drei, ein paar",
+       "zwei neue Kollegen",
+       "mit zwei neuen Kollegen"
+      ],
+      [
+       "kein Wort davor",
+       "neue Kollegen",
+       "mit neuen Kollegen"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Feste Ausdrücke für E-Mails und Briefe",
+    "p": [
+     "Many email phrases have no article, so the adjective shows the case. Learn them as whole phrases."
+    ],
+    "table": {
+     "head": [
+      "Ausdruck",
+      "Warum diese Endung?"
+     ],
+     "rows": [
+      [
+       "Mit freundlichen Grüßen",
+       "mit + Dativ plural, no article: -en"
+      ],
+      [
+       "Liebe Grüße, Viele Grüße, Herzliche Grüße",
+       "plural, no article: -e"
+      ],
+      [
+       "Sehr geehrter Herr Weber",
+       "der Herr, no article: -er"
+      ],
+      [
+       "Sehr geehrte Frau Weber",
+       "die Frau, no article: -e"
+      ],
+      [
+       "Sehr geehrte Damen und Herren",
+       "plural, no article: -e"
+      ],
+      [
+       "Lieber Jonas / Liebe Anna",
+       "the same rule: -er for a man, -e for a woman"
+      ],
+      [
+       "Vielen Dank! Herzlichen Glückwunsch!",
+       "der Dank, der Glückwunsch in the Akkusativ: -en"
+      ],
+      [
+       "Schönes Wochenende! Gute Besserung!",
+       "das Wochenende: -es, die Besserung: -e"
+      ],
+      [
+       "mit großem Interesse",
+       "mit + Dativ, das Interesse: -em"
+      ],
+      [
+       "im nächsten Jahr, nächste Woche",
+       "im is in dem, so -en. nächste Woche is Akkusativ without article: -e"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich habe Ihre Anzeige mit großem Interesse gelesen.",
+      "I read your ad with great interest."
+     ],
+     [
+      "Ich wünsche dir ein schönes Wochenende!",
+      "Have a nice weekend!"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich suche eine neu Wohnung.",
+    "Ich suche eine neue Wohnung.",
+    "Before a noun, an adjective always has an ending."
+   ],
+   [
+    "Ich habe einen neuer Kühlschrank gekauft.",
+    "Ich habe einen neuen Kühlschrank gekauft.",
+    "Akkusativ masculine always ends in -en."
+   ],
+   [
+    "Ich wohne in einem kleine Dorf.",
+    "Ich wohne in einem kleinen Dorf.",
+    "After an article word in the Dativ, the ending is always -en."
+   ],
+   [
+    "Wir haben viele neuen Kollegen.",
+    "Wir haben viele neue Kollegen.",
+    "viele is not an article word, so the plural ending is -e, as in neue Kollegen."
+   ],
+   [
+    "Sehr geehrte Herr Weber,",
+    "Sehr geehrter Herr Weber,",
+    "There is no article and Herr is masculine, so the adjective ends in -er."
+   ],
+   [
+    "Mit freundliche Grüße",
+    "Mit freundlichen Grüßen",
+    "mit takes the Dativ. In the Dativ plural the adjective ends in -en, and the noun adds -n."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often has a gap for an adjective ending, and in Schreiben every ending counts for Formale Richtigkeit. Tip: find the article word, the gender and the case first, then use the tables. Learn the email phrases by heart.",
+  "items": [
+   {
+    "q": "Wir suchen für unser Büro einen ___ Mitarbeiter.",
+    "o": [
+     "zuverlässigen",
+     "zuverlässiger",
+     "zuverlässige"
+    ],
+    "a": 0,
+    "why": "Mitarbeiter is masculine and the object (Akkusativ), and Akkusativ masculine always ends in -en. zuverlässiger is the Nominativ: ein zuverlässiger Mitarbeiter."
+   },
+   {
+    "q": "Ich wohne seit März in einer ___ Wohnung in Leipzig.",
+    "o": [
+     "kleine",
+     "kleinen",
+     "kleiner"
+    ],
+    "a": 1,
+    "why": "in for a place (Wo?) takes the Dativ, and after einer the ending is -en. kleine would be the Nominativ or Akkusativ."
+   },
+   {
+    "q": "Zum Frühstück trinke ich immer ___ Kaffee mit Milch.",
+    "o": [
+     "heißer",
+     "heißes",
+     "heißen"
+    ],
+    "a": 2,
+    "why": "With no article, the adjective shows the case: Kaffee is masculine Akkusativ, so heißen, like den. heißer is the Nominativ."
+   },
+   {
+    "q": "Das Hotel hat ein ___ Restaurant mit Blick auf den See.",
+    "o": [
+     "gutes",
+     "guten",
+     "gute"
+    ],
+    "a": 0,
+    "why": "Restaurant is neuter and ein has no ending, so the adjective shows das with -es. guten would follow einem (Dativ)."
+   },
+   {
+    "q": "Ich freue mich auf Ihre Antwort. Mit ___ Grüßen",
+    "o": [
+     "freundliche",
+     "freundlichen",
+     "freundlicher"
+    ],
+    "a": 1,
+    "why": "mit takes the Dativ, and the Dativ plural without an article ends in -en, like den. freundliche is the plural without mit, as in Liebe Grüße."
+   },
+   {
+    "q": "Auf der Party habe ich viele ___ Leute kennengelernt.",
+    "o": [
+     "netten",
+     "nettes",
+     "nette"
+    ],
+    "a": 2,
+    "why": "viele is not an article word, so the adjective takes the ending without article: nette Leute (Akkusativ plural). netten would follow die or meine."
+   }
+  ]
+ },
+ {
+  "id": "komparation",
+  "group": "Adjektive und Adverbien",
+  "title": "Vergleichen: Komparativ und Superlativ",
+  "level": "A2",
+  "summary": "To compare, add -er (schneller als) or use am …sten (am schnellsten). You need it to compare apartments, jobs, offers and plans in emails and in the oral exam.",
+  "sections": [
+   {
+    "h": "Die Formen: schnell, schneller, am schnellsten",
+    "p": [
+     "Komparativ: add -er. Superlativ: am plus the adjective plus -sten. This works for long words too: interessant, interessanter, am interessantesten.",
+     "After d, t, s, ß or z the Superlativ adds -esten: am ältesten, am heißesten, am kürzesten. Words on -end and -isch only add -sten: am spannendsten, am praktischsten. groß is an exception: am größten.",
+     "Words on -el lose the e in the Komparativ: dunkel, dunkler. teuer and sauer lose it too: teurer, saurer. Other words on -er usually keep it: sauberer, leckerer."
+    ],
+    "table": {
+     "head": [
+      "Grundform",
+      "Komparativ",
+      "Superlativ"
+     ],
+     "rows": [
+      [
+       "schnell",
+       "schneller",
+       "am schnellsten"
+      ],
+      [
+       "billig",
+       "billiger",
+       "am billigsten"
+      ],
+      [
+       "interessant",
+       "interessanter",
+       "am interessantesten"
+      ],
+      [
+       "heiß",
+       "heißer",
+       "am heißesten"
+      ],
+      [
+       "teuer",
+       "teurer",
+       "am teuersten"
+      ],
+      [
+       "dunkel",
+       "dunkler",
+       "am dunkelsten"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Mit Umlaut: alt, älter, am ältesten",
+    "p": [
+     "Many short adjectives with a, o or u take an umlaut in both forms.",
+     "Not all of them do: laut, lauter; toll, toller; klar, klarer. Learn the umlaut words from the table."
+    ],
+    "table": {
+     "head": [
+      "Grundform",
+      "Komparativ",
+      "Superlativ"
+     ],
+     "rows": [
+      [
+       "alt",
+       "älter",
+       "am ältesten"
+      ],
+      [
+       "jung",
+       "jünger",
+       "am jüngsten"
+      ],
+      [
+       "lang",
+       "länger",
+       "am längsten"
+      ],
+      [
+       "kurz",
+       "kürzer",
+       "am kürzesten"
+      ],
+      [
+       "warm",
+       "wärmer",
+       "am wärmsten"
+      ],
+      [
+       "kalt",
+       "kälter",
+       "am kältesten"
+      ],
+      [
+       "stark",
+       "stärker",
+       "am stärksten"
+      ],
+      [
+       "arm",
+       "ärmer",
+       "am ärmsten"
+      ],
+      [
+       "klug",
+       "klüger",
+       "am klügsten"
+      ],
+      [
+       "scharf",
+       "schärfer",
+       "am schärfsten"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Unregelmäßige Formen",
+    "p": [
+     "hoch loses the c in the Komparativ and before an ending: höher, ein hohes Haus. The Superlativ keeps it: am höchsten.",
+     "mehr and weniger never take an ending: mehr Zeit, mit weniger Geld.",
+     "die meisten means most. It needs the article: Die meisten Kollegen kommen mit dem Rad."
+    ],
+    "table": {
+     "head": [
+      "Grundform",
+      "Komparativ",
+      "Superlativ",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "gut",
+       "besser",
+       "am besten",
+       "Das ist die beste Lösung."
+      ],
+      [
+       "viel",
+       "mehr",
+       "am meisten",
+       "Wer hat am meisten gearbeitet?"
+      ],
+      [
+       "gern",
+       "lieber",
+       "am liebsten",
+       "Am liebsten fahre ich mit dem Rad."
+      ],
+      [
+       "groß",
+       "größer",
+       "am größten",
+       "Berlin ist die größte Stadt Deutschlands."
+      ],
+      [
+       "hoch",
+       "höher",
+       "am höchsten",
+       "Die Mieten sind hier höher als auf dem Land."
+      ],
+      [
+       "nah",
+       "näher",
+       "am nächsten",
+       "Wo ist die nächste Haltestelle?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Vergleiche mit als und wie",
+    "p": [
+     "Different: Komparativ plus als. Der Zug ist schneller als der Bus. To make the difference bigger, use viel or noch, not sehr: viel schneller, noch besser.",
+     "The same: so or genauso plus the Grundform plus wie. Not the same: nicht so … wie.",
+     "After als and wie, a pronoun is in the same case as the thing you compare it with: Mein Bruder ist älter als ich.",
+     "If a clause follows, put a comma: Die Reparatur war teurer, als ich dachte.",
+     "immer plus Komparativ means more and more: Die Mieten werden immer höher. For je … desto, see Zweiteilige Konnektoren.",
+     "Some people say größer wie in everyday speech. In the exam it is wrong."
+    ],
+    "ex": [
+     [
+      "Die neue Wohnung ist genauso groß wie die alte.",
+      "The new apartment is just as big as the old one."
+     ],
+     [
+      "Heute ist es nicht so kalt wie gestern.",
+      "Today it isn't as cold as yesterday."
+     ],
+     [
+      "Mit dem Rad bin ich schneller als mit dem Bus.",
+      "I'm faster by bike than by bus."
+     ]
+    ]
+   },
+   {
+    "h": "Vor dem Nomen: der schönste Tag",
+    "p": [
+     "Before a noun, Komparativ and Superlativ get normal adjective endings: eine größere Wohnung, der schönste Tag.",
+     "Before a noun the Superlativ goes with der, die, das or a possessive, not with am: das beste Angebot, mein bester Freund, mein liebstes Hobby.",
+     "After the verb, use am …sten: Dieses Angebot ist am günstigsten.",
+     "A Komparativ with an ending can end in -erer: ein billigerer Flug. That is correct: billiger plus the ending -er."
+    ],
+    "table": {
+     "head": [
+      "Nach dem Verb",
+      "Vor dem Nomen"
+     ],
+     "rows": [
+      [
+       "Der Bus ist billiger.",
+       "Ich nehme den billigeren Bus."
+      ],
+      [
+       "Diese Wohnung ist größer.",
+       "Wir suchen eine größere Wohnung."
+      ],
+      [
+       "Dieses Angebot ist am besten.",
+       "Das ist das beste Angebot."
+      ],
+      [
+       "Im Juli ist es am wärmsten.",
+       "Der Juli ist der wärmste Monat."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Mein Bruder ist älter wie ich.",
+    "Mein Bruder ist älter als ich.",
+    "After a Komparativ, use als. wie goes with so or genauso."
+   ],
+   [
+    "Die Wohnung ist so groß als die alte.",
+    "Die Wohnung ist so groß wie die alte.",
+    "so … wie means the same. als is only for a difference."
+   ],
+   [
+    "Der neue Kurs ist mehr interessant.",
+    "Der neue Kurs ist interessanter.",
+    "German adds -er, even to long words. Don't use mehr with an adjective."
+   ],
+   [
+    "Das ist das am besten Angebot.",
+    "Das ist das beste Angebot.",
+    "Before a noun, use der, die or das plus -ste, not am."
+   ],
+   [
+    "Ich trinke Tee gerner als Kaffee.",
+    "Ich trinke Tee lieber als Kaffee.",
+    "gern is irregular: gern, lieber, am liebsten."
+   ],
+   [
+    "Wir suchen eine größer Wohnung.",
+    "Wir suchen eine größere Wohnung.",
+    "Before a noun, the Komparativ also needs an adjective ending."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often tests als or wie, and the ending of a compared adjective (eine größere Wohnung). In Sprechen Teil 3 you compare options when you plan something together: Samstag ist besser, da haben alle mehr Zeit. Tip: -er goes with als, so goes with wie.",
+  "items": [
+   {
+    "q": "Die neue Wohnung ist viel größer ___ die alte.",
+    "o": [
+     "wie",
+     "als",
+     "so"
+    ],
+    "a": 1,
+    "why": "After a Komparativ (größer) you use als. wie only goes with so or genauso: so groß wie."
+   },
+   {
+    "q": "Leider ist das Hotel nicht so schön ___ auf den Fotos.",
+    "o": [
+     "als",
+     "dass",
+     "wie"
+    ],
+    "a": 2,
+    "why": "so plus the Grundform goes with wie, also in nicht so … wie. als would need a Komparativ: schöner als."
+   },
+   {
+    "q": "Möchtest du Tee oder Kaffee? Ich hätte ___ einen Tee, danke.",
+    "o": [
+     "lieber",
+     "besser",
+     "mehr"
+    ],
+    "a": 0,
+    "why": "lieber is the Komparativ of gern and says what you prefer. besser is the Komparativ of gut and doesn't express a wish."
+   },
+   {
+    "q": "Das ist das ___ Angebot von allen.",
+    "o": [
+     "bessere",
+     "besten",
+     "beste"
+    ],
+    "a": 2,
+    "why": "von allen compares more than two things, so you need the Superlativ with -e after das: das beste Angebot. bessere compares only two things."
+   },
+   {
+    "q": "Wir suchen eine ___ Wohnung, weil wir bald ein Baby bekommen.",
+    "o": [
+     "größer",
+     "größere",
+     "größte"
+    ],
+    "a": 1,
+    "why": "Before a noun the Komparativ needs an ending: eine größere Wohnung. größer has no ending, and the Superlativ größte doesn't go with eine."
+   },
+   {
+    "q": "Die Mieten in München sind ___ als in Leipzig.",
+    "o": [
+     "höher",
+     "hoher",
+     "höchste"
+    ],
+    "a": 0,
+    "why": "als needs the Komparativ, and for hoch it is höher, with an umlaut and without c. hoher is the form before a masculine noun: ein hoher Preis."
+   }
+  ]
+ },
+ {
+  "id": "adverbien",
+  "group": "Adjektive und Adverbien",
+  "title": "Adverbien: Zeit, Ort, Häufigkeit und Art",
+  "level": "A1",
+  "summary": "Adverbs say when, how often, where and how something happens: gestern, oft, oben, gern. They never take an ending. In emails, zuerst, dann, danach and zum Schluss give your text a clear order.",
+  "sections": [
+   {
+    "h": "Adverbien haben keine Endung",
+    "p": [
+     "An adverb tells you when, how often, where or how. It never takes an ending. Only a few adverbs have a Komparativ: oft, öfter; gern, lieber, am liebsten.",
+     "Many adjectives also work as adverbs, without an ending: Sie spricht gut Deutsch. Der Bus fährt heute pünktlich.",
+     "An adverb can start the sentence. The verb stays in position 2, so the subject moves behind it: Morgen habe ich frei.",
+     "For the order of several adverbs in one sentence, see Die Reihenfolge im Satz."
+    ],
+    "ex": [
+     [
+      "Morgen habe ich leider keine Zeit.",
+      "Unfortunately, I don't have time tomorrow."
+     ],
+     [
+      "Ich habe morgen leider keine Zeit.",
+      "Unfortunately, I don't have time tomorrow. (subject first)"
+     ],
+     [
+      "Hoffentlich klappt es mit dem Termin.",
+      "Hopefully the appointment will work out."
+     ]
+    ]
+   },
+   {
+    "h": "Wie oft? immer, oft, manchmal, nie",
+    "p": [
+     "From most to least: immer, meistens, oft, manchmal, selten, nie. ab und zu means now and then.",
+     "nie is already negative, so don't add nicht. noch nie means never before.",
+     "You can also say how often with a time phrase: jeden Tag, einmal pro Woche, zweimal im Monat."
+    ],
+    "table": {
+     "head": [
+      "Adverb",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "immer",
+       "always",
+       "Ich trinke morgens immer einen Kaffee."
+      ],
+      [
+       "meistens",
+       "usually, most of the time",
+       "Meistens fahre ich mit dem Rad zur Arbeit."
+      ],
+      [
+       "normalerweise",
+       "normally",
+       "Normalerweise esse ich in der Kantine."
+      ],
+      [
+       "oft",
+       "often",
+       "Wir gehen oft zusammen ins Kino."
+      ],
+      [
+       "manchmal",
+       "sometimes",
+       "Manchmal arbeite ich von zu Hause."
+      ],
+      [
+       "selten",
+       "rarely",
+       "Ich fahre nur selten mit dem Auto."
+      ],
+      [
+       "nie",
+       "never",
+       "Ich war noch nie in Wien."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Wann? gestern, heute, morgen, bald, sofort",
+    "p": [
+     "Tomorrow morning is morgen früh. In heute Morgen, gestern Abend and morgen Abend the second word has a capital letter.",
+     "Words on -s mean every time: montags (every Monday), morgens (every morning), abends. They are written small and take no am.",
+     "For times with prepositions (am Montag, um 8 Uhr, vor zwei Jahren), see Zeitangaben mit Präpositionen."
+    ],
+    "table": {
+     "head": [
+      "Adverb",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "vorgestern, gestern, heute, morgen, übermorgen",
+       "the day before yesterday, yesterday, today, tomorrow, the day after tomorrow",
+       "Übermorgen fahre ich in den Urlaub."
+      ],
+      [
+       "gestern Abend",
+       "yesterday evening, last night",
+       "Gestern Abend war ich im Kino."
+      ],
+      [
+       "heute Morgen",
+       "this morning",
+       "Heute Morgen hat der Arzt angerufen."
+      ],
+      [
+       "morgen früh",
+       "tomorrow morning",
+       "Morgen früh habe ich einen Termin."
+      ],
+      [
+       "jetzt, gleich, sofort",
+       "now, in a moment, right away",
+       "Ich komme gleich."
+      ],
+      [
+       "bald, später",
+       "soon, later",
+       "Ich melde mich bald."
+      ],
+      [
+       "früher, damals",
+       "in the past, back then",
+       "Früher habe ich in Hamburg gewohnt."
+      ],
+      [
+       "montags, abends",
+       "every Monday, in the evenings",
+       "Montags habe ich Deutschkurs."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "schon, noch, erst und nur",
+    "p": [
+     "schon and noch nicht are a pair: Hast du schon gegessen? Nein, noch nicht.",
+     "noch and nicht mehr are a pair: Wohnst du noch in Hamburg? Nein, nicht mehr. noch ein means one more: Noch einen Kaffee, bitte.",
+     "erst is about time. It means later than expected, or that a number is still growing: Der Kurs beginnt erst um 10 Uhr. Ich bin erst seit drei Monaten hier.",
+     "nur sets a limit: this much and no more. Ich habe nur eine Stunde Zeit. Der Kurs kostet nur 50 Euro.",
+     "erst … dann can also mean first … then: Erst frühstücke ich, dann gehe ich los.",
+     "More on noch nicht and nicht mehr in Verneinung. schon as a small word in speech (Das wird schon!) is in Kleine Wörter."
+    ],
+    "table": {
+     "head": [
+      "Wort",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "schon",
+       "already",
+       "Ich habe die Rechnung schon bezahlt."
+      ],
+      [
+       "noch nicht",
+       "not yet",
+       "Ich habe die Rechnung noch nicht bezahlt."
+      ],
+      [
+       "noch",
+       "still",
+       "Ich wohne noch bei meinen Eltern."
+      ],
+      [
+       "nicht mehr",
+       "no longer, not anymore",
+       "Ich rauche nicht mehr."
+      ],
+      [
+       "erst",
+       "not until, only so far",
+       "Der Arzt hat erst um 15 Uhr Zeit."
+      ],
+      [
+       "nur",
+       "only, no more than",
+       "Ich habe nur zehn Euro dabei."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Wo? und Wohin? hier, dort, oben, unten",
+    "p": [
+     "For a place (Wo?) say oben, unten, draußen. For a direction (Wohin?) say nach oben, nach unten, nach draußen.",
+     "überall means everywhere, irgendwo means somewhere. nirgends (nowhere) is in Verneinung. For zu Hause and nach Hause, see Wohin, wo, woher."
+    ],
+    "table": {
+     "head": [
+      "Wo?",
+      "Wohin?",
+      "Bedeutung"
+     ],
+     "rows": [
+      [
+       "hier",
+       "hierher",
+       "here"
+      ],
+      [
+       "da, dort",
+       "dahin, dorthin",
+       "there"
+      ],
+      [
+       "oben",
+       "nach oben",
+       "upstairs, at the top"
+      ],
+      [
+       "unten",
+       "nach unten",
+       "downstairs, at the bottom"
+      ],
+      [
+       "vorne",
+       "nach vorne",
+       "at the front"
+      ],
+      [
+       "hinten",
+       "nach hinten",
+       "at the back"
+      ],
+      [
+       "draußen",
+       "nach draußen",
+       "outside"
+      ],
+      [
+       "links, rechts",
+       "nach links, nach rechts",
+       "on the left, on the right"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Das Bad ist oben, die Küche ist unten.",
+      "The bathroom is upstairs, the kitchen is downstairs."
+     ],
+     [
+      "Kommen Sie bitte nach vorne.",
+      "Please come to the front."
+     ],
+     [
+      "Gehen Sie an der Ampel nach links.",
+      "Turn left at the traffic light."
+     ]
+    ]
+   },
+   {
+    "h": "Wie? gern, leider und die Reihenfolge in E-Mails",
+    "p": [
+     "gern means you like doing something. It comes after the verb: Ich koche gern. Ich spiele gern Tennis. For lieber and am liebsten, see Vergleichen.",
+     "sehr (very), ziemlich (quite) and zu (too) go before an adjective: Die Wohnung ist ziemlich klein und zu teuer.",
+     "leider (unfortunately), hoffentlich (hopefully), vielleicht (maybe) and zum Glück (luckily) are very useful in emails.",
+     "zuerst, dann, danach and zum Schluss give your email a clear order. They often stand in position 1, so the verb comes right after them: Zuerst möchte ich mich bedanken.",
+     "Don't mix up three words. danach is an adverb (after that). nach is a preposition with the Dativ (nach dem Kurs). nachdem starts a side clause with the verb at the end (nachdem ich gegessen habe)."
+    ],
+    "ex": [
+     [
+      "Zuerst möchte ich mich für Ihre Hilfe bedanken.",
+      "First, I would like to thank you for your help."
+     ],
+     [
+      "Dann habe ich noch eine Frage zum Termin.",
+      "Then I have one more question about the appointment."
+     ],
+     [
+      "Danach können wir zusammen essen gehen.",
+      "After that, we can go out to eat together."
+     ],
+     [
+      "Zum Schluss möchte ich Sie bitten, mir bald zu antworten.",
+      "Finally, I would like to ask you to reply soon."
+     ],
+     [
+      "Leider kann ich am Freitag nicht kommen.",
+      "Unfortunately, I can't come on Friday."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Gestern ich war beim Arzt.",
+    "Gestern war ich beim Arzt.",
+    "An adverb in position 1 pushes the subject behind the verb."
+   ],
+   [
+    "Ich bin nur seit drei Monaten in Deutschland.",
+    "Ich bin erst seit drei Monaten in Deutschland.",
+    "For time that is still running, use erst. nur is for amounts."
+   ],
+   [
+    "Ich habe schon nicht bezahlt.",
+    "Ich habe noch nicht bezahlt.",
+    "Not yet is noch nicht."
+   ],
+   [
+    "Ich rufe Sie morgen Morgen an.",
+    "Ich rufe Sie morgen früh an.",
+    "Tomorrow morning is morgen früh."
+   ],
+   [
+    "Am Montags habe ich Deutschkurs.",
+    "Montags habe ich Deutschkurs.",
+    "montags means every Monday and takes no am. For one Monday, say am Montag."
+   ],
+   [
+    "Kannst du kurz oben kommen?",
+    "Kannst du kurz nach oben kommen?",
+    "For a direction (Wohin?), use nach oben. oben is a place (Wo?)."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 can test pairs like erst or nur and schon or noch, and the verb in position 2 after Gestern, Leider or Danach. In Schreiben, zuerst, dann, danach and zum Schluss make your email easy to follow, and leider is the normal way to give bad news.",
+  "items": [
+   {
+    "q": "Ich kann nicht früher kommen, mein Zug kommt ___ um 18 Uhr an.",
+    "o": [
+     "schon",
+     "nur",
+     "erst"
+    ],
+    "a": 2,
+    "why": "erst means later than you want or expect, so it fits nicht früher. nur would mean at 18 Uhr and at no other time. That doesn't explain why you can't come earlier."
+   },
+   {
+    "q": "Die Fahrkarte war günstig, sie hat ___ zehn Euro gekostet.",
+    "o": [
+     "nur",
+     "erst",
+     "noch"
+    ],
+    "a": 0,
+    "why": "nur sets a limit on an amount: ten euros and no more. erst would mean so far, with more to come, and that doesn't fit a price you already paid."
+   },
+   {
+    "q": "Hast du die Rechnung schon bezahlt? Nein, ___ nicht.",
+    "o": [
+     "schon",
+     "noch",
+     "nur"
+    ],
+    "a": 1,
+    "why": "The negative answer to schon is noch nicht (not yet). schon nicht doesn't mean not yet."
+   },
+   {
+    "q": "Gestern ___ bis 20 Uhr im Büro, deshalb habe ich dich nicht angerufen.",
+    "o": [
+     "ich war",
+     "war ich",
+     "ich bin"
+    ],
+    "a": 1,
+    "why": "Gestern is in position 1, so the verb comes next and the subject follows: war ich. ich bin is wrong twice: wrong order, and gestern needs a past form."
+   },
+   {
+    "q": "Ich bringe schnell den Müll ___.",
+    "o": [
+     "unten",
+     "untere",
+     "nach unten"
+    ],
+    "a": 2,
+    "why": "You bring the trash somewhere, so it is a direction (Wohin?): nach unten. unten answers Wo?, as in Der Müll steht unten."
+   },
+   {
+    "q": "Zuerst gehen wir ins Museum, ___ essen wir in einem Restaurant am Markt.",
+    "o": [
+     "danach",
+     "nachdem",
+     "nach"
+    ],
+    "a": 0,
+    "why": "danach is an adverb in position 1, so the verb comes next: danach essen wir. nachdem starts a side clause with the verb at the end, and nach needs a noun."
+   }
+  ]
+ }
+]

@@ -250,7 +250,7 @@
     "a": false,
     "at": "01:28",
     "ev": "Es tut mir leid, Inge. … Erst lade ich dich ein",
-    "why": "Jacques apologizes to Inge because he invited her and now can't pay. So he invited her, not the other way round.",
+    "why": "Jacques apologizes to Inge because he invited her and now can't pay. So he invited her, not the other way around.",
     "trap": "who",
     "w": [
      [
@@ -562,7 +562,7 @@
     "a": true,
     "at": "01:17",
     "ev": "Meine Eltern dürfen sich jetzt nicht aufregen.",
-    "why": "Selma says her parents must not get upset right now. A moment later she explains why: her father is in hospital again.",
+    "why": "Selma says her parents must not get upset right now. A moment later she explains why: her father is in the hospital again.",
     "trap": "paraphrase",
     "w": [
      [
@@ -682,7 +682,7 @@
     "a": false,
     "at": "01:08",
     "ev": "Der ist immer noch auf der Suche nach ’nem Ausbildungsplatz.",
-    "why": "Sebastian says Nico is still looking for a training place. Immer noch means he has not found one.",
+    "why": "Sebastian says Nico is still looking for an apprenticeship. Immer noch means he has not found one.",
     "trap": "when",
     "w": [
      [
@@ -870,11 +870,11 @@
     ]
    },
    {
-    "s": "Den Unfallbericht wollen sie bei einer Tasse Tee lesen.",
+    "s": "Selmas Mutter lädt Lisa zu einer Tasse Tee ein.",
     "a": true,
-    "at": "00:41",
-    "ev": "Das könnten wir auch bei einer Tasse Tee machen, oder?",
-    "why": "Selma's mother suggests doing it over a cup of tea, and Lisa says gerne. Das in her sentence means reading the report.",
+    "at": "00:45",
+    "ev": "Trinken Sie eine Tasse mit, Frau Brunner?",
+    "why": "Selma's mother suggests doing it over a cup of tea and asks Lisa (Frau Brunner) to have a cup with them. Lisa says gerne.",
     "trap": "paraphrase",
     "w": [
      [
@@ -1024,7 +1024,7 @@
     "a": true,
     "at": "00:36",
     "ev": "Sport war früher mein Lieblingsfach. … Meine Lieblingsfächer waren Deutsch und Geschichte.",
-    "why": "Sebastian's favorite subject was sport, but Nina's were German and history. So their favorites were different.",
+    "why": "Sebastian's favorite subject was PE (sports), but Nina's were German and history. So their favorites were different.",
     "trap": "paraphrase",
     "w": [
      [

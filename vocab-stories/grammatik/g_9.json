@@ -1,0 +1,1685 @@
+[
+ {
+  "id": "praep-zeit",
+  "group": "Präpositionen",
+  "title": "Zeitangaben mit Präpositionen",
+  "level": "A1",
+  "summary": "Time phrases use fixed prepositions: am for days and dates, um for clock times, im for months and seasons, and seit, vor or in for spans of time. Some time words take no preposition at all: nächste Woche, letzten Montag.",
+  "sections": [
+   {
+    "h": "Wann? am, um, im",
+    "p": [
+     "For a point in time, German uses three short words: am for days and dates, um for clock times, im for months and seasons.",
+     "am is short for an dem, im is short for in dem. In time phrases you almost always use the short form.",
+     "Exception: die Nacht takes in. So it is in der Nacht, but am Morgen, am Vormittag, am Nachmittag and am Abend.",
+     "A year alone needs no preposition: 2025 bin ich umgezogen. You can also say im Jahr 2025. Never in 2025, that is English.",
+     "Holidays: an Weihnachten and zu Weihnachten are both correct."
+    ],
+    "table": {
+     "head": [
+      "Präposition",
+      "Wofür?",
+      "Beispiele"
+     ],
+     "rows": [
+      [
+       "am",
+       "days, parts of the day, dates, das Wochenende",
+       "am Montag, am Abend, am 3. Mai, am Wochenende"
+      ],
+      [
+       "um",
+       "clock times",
+       "um 8 Uhr, um halb neun"
+      ],
+      [
+       "gegen",
+       "around a clock time",
+       "gegen 18 Uhr"
+      ],
+      [
+       "im",
+       "months, seasons, im Jahr + year",
+       "im Mai, im Sommer, im Jahr 2025"
+      ],
+      [
+       "in",
+       "die Nacht and other periods with an article",
+       "in der Nacht, in der Pause, in den Ferien"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Hätten Sie am Donnerstag um 15 Uhr Zeit?",
+      "Would you have time on Thursday at 3 p.m.?"
+     ],
+     [
+      "Im Winter fahre ich gern Ski.",
+      "In winter I like to go skiing."
+     ],
+     [
+      "Ich komme gegen 18 Uhr nach Hause.",
+      "I will get home around 6 p.m."
+     ]
+    ]
+   },
+   {
+    "h": "seit, vor und in mit Dativ",
+    "p": [
+     "seit, vor and in all take the Dativ. In the Dativ plural the noun ends in -n: seit zwei Jahren, vor drei Tagen. A plural that already ends in -n stays the same: in fünf Minuten.",
+     "seit: it started in the past and is still true now. Use the Präsens: Ich wohne seit 2020 in Köln.",
+     "vor: ago. The event is over, so use the Perfekt or the Präteritum: Ich bin vor zwei Jahren umgezogen.",
+     "in: from now into the future. Use the Präsens: Der Kurs beginnt in einer Woche.",
+     "With a negation, seit also works with the Perfekt: Ich habe ihn seit Monaten nicht gesehen."
+    ],
+    "table": {
+     "head": [
+      "Präposition",
+      "Bedeutung",
+      "Zeitform",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "seit",
+       "since, for (still true)",
+       "Präsens",
+       "Ich arbeite seit einem Jahr bei einer Bank."
+      ],
+      [
+       "vor",
+       "ago",
+       "Perfekt, Präteritum",
+       "Ich habe vor einem Jahr dort angefangen."
+      ],
+      [
+       "in",
+       "in (from now)",
+       "Präsens",
+       "In einem Monat habe ich Urlaub."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Englisch for: seit, für oder ohne Präposition?",
+    "p": [
+     "English for has three German versions. Still going on: seit + Präsens. Finished: no preposition, just the length of time in the Akkusativ. Planned from the start: für + Akkusativ."
+    ],
+    "ex": [
+     [
+      "Ich lerne seit zwei Jahren Deutsch.",
+      "I have been learning German for two years. (still going on)"
+     ],
+     [
+      "Ich habe zwei Jahre in Wien gewohnt.",
+      "I lived in Vienna for two years. (finished)"
+     ],
+     [
+      "Ich fahre für eine Woche nach Wien.",
+      "I am going to Vienna for a week. (planned)"
+     ],
+     [
+      "Wir haben eine Stunde auf den Bus gewartet.",
+      "We waited for the bus for an hour. (finished)"
+     ]
+    ]
+   },
+   {
+    "h": "von … bis, ab, bis, vor, nach, zwischen",
+    "p": [
+     "bis stands alone before words without an article: bis Freitag, bis 18 Uhr, bis morgen. Before an article it becomes bis zum or bis zur: bis zum Wochenende, bis zur Prüfung.",
+     "ab names a start point, usually in the future: Ab Montag arbeite ich Teilzeit. For a start in the past that is still true, use seit: Seit Montag arbeite ich Teilzeit.",
+     "vor has two meanings. With a length of time it means ago: vor zwei Wochen. With an event or a clock time it means before: vor dem Kurs, vor 9 Uhr. nach means after: nach dem Kurs.",
+     "während (during) takes the Genitiv: während des Kurses. See Präpositionen mit Genitiv.",
+     "The questions are Wann? Seit wann? Ab wann? Bis wann? and Wie lange?"
+    ],
+    "table": {
+     "head": [
+      "Präposition",
+      "Bedeutung",
+      "Beispiele"
+     ],
+     "rows": [
+      [
+       "von … bis",
+       "from … to",
+       "von Montag bis Freitag, von 9 bis 17 Uhr, vom 3. bis zum 7. Mai"
+      ],
+      [
+       "ab + Dativ",
+       "from … on",
+       "ab Montag, ab dem 1. Juni, ab 18 Uhr"
+      ],
+      [
+       "bis",
+       "until, by",
+       "bis Freitag, bis 18 Uhr, bis zum Wochenende"
+      ],
+      [
+       "vor + Dativ",
+       "before",
+       "vor dem Termin, vor der Prüfung, vor 9 Uhr"
+      ],
+      [
+       "nach + Dativ",
+       "after",
+       "nach dem Essen, nach der Arbeit, nach 20 Uhr"
+      ],
+      [
+       "zwischen + Dativ",
+       "between",
+       "zwischen 9 und 11 Uhr, zwischen den Kursen"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Bitte schicken Sie mir die Unterlagen bis Freitag.",
+      "Please send me the documents by Friday."
+     ],
+     [
+      "Die Praxis ist von Montag bis Donnerstag geöffnet.",
+      "The practice is open from Monday to Thursday."
+     ]
+    ]
+   },
+   {
+    "h": "Ohne Präposition: nächste Woche, letzten Montag",
+    "p": [
+     "Time words with nächst-, letzt-, jed- or dies- take no preposition. They stand in the Akkusativ: masculine -en, feminine -e, neuter -es. ganz- comes with the article: den ganzen Tag, die ganze Woche, das ganze Jahr.",
+     "With a preposition the Dativ is also correct: am nächsten Montag, in der nächsten Woche.",
+     "After heute, gestern and morgen, the part of the day takes no preposition: heute Abend, gestern Nachmittag, morgen Vormittag. Tomorrow morning is morgen früh.",
+     "With -s, days and parts of the day mean every time: montags (every Monday), abends (every evening). They are written small.",
+     "Anfang, Mitte and Ende take no preposition either: Anfang Juni, Mitte Juli, Ende Mai."
+    ],
+    "table": {
+     "head": [
+      "Wort",
+      "der Monat (m)",
+      "die Woche (f)",
+      "das Jahr (n)"
+     ],
+     "rows": [
+      [
+       "nächst-",
+       "nächsten Monat",
+       "nächste Woche",
+       "nächstes Jahr"
+      ],
+      [
+       "letzt-",
+       "letzten Monat",
+       "letzte Woche",
+       "letztes Jahr"
+      ],
+      [
+       "jed-",
+       "jeden Monat",
+       "jede Woche",
+       "jedes Jahr"
+      ],
+      [
+       "dies-",
+       "diesen Monat",
+       "diese Woche",
+       "dieses Jahr"
+      ],
+      [
+       "ganz-",
+       "den ganzen Monat",
+       "die ganze Woche",
+       "das ganze Jahr"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Letzten Freitag war ich krank.",
+      "Last Friday I was sick."
+     ],
+     [
+      "Wir sehen uns nächste Woche.",
+      "See you next week."
+     ],
+     [
+      "Ich habe montags immer Deutschkurs.",
+      "I always have German class on Mondays."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich habe am 10 Uhr einen Termin.",
+    "Ich habe um 10 Uhr einen Termin.",
+    "Clock times take um. am is for days and dates."
+   ],
+   [
+    "Wir sind in 2020 nach Berlin gezogen.",
+    "Wir sind 2020 nach Berlin gezogen.",
+    "A year alone takes no preposition. Or say im Jahr 2020."
+   ],
+   [
+    "Ich wohne seit zwei Jahre in Berlin.",
+    "Ich wohne seit zwei Jahren in Berlin.",
+    "seit, vor and in take the Dativ, so the plural gets -n."
+   ],
+   [
+    "Ich lerne schon für drei Jahre Deutsch.",
+    "Ich lerne schon seit drei Jahren Deutsch.",
+    "It is still going on, so use seit + Präsens."
+   ],
+   [
+    "Ich bin seit zwei Jahren nach Deutschland gekommen.",
+    "Ich bin vor zwei Jahren nach Deutschland gekommen.",
+    "Coming here is a finished event, so use vor (ago). seit is for something that is still true."
+   ],
+   [
+    "Können wir uns in nächste Woche treffen?",
+    "Können wir uns nächste Woche treffen?",
+    "nächste Woche needs no preposition. With in it would be in der nächsten Woche."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often gaps a time preposition in an email: am, um, seit, vor or ab. In Schreiben you need them to suggest or move an appointment. Tip: ask if it is a day or date (am), a clock time (um), still true (seit + Präsens) or finished (vor + Perfekt).",
+  "items": [
+   {
+    "q": "Mein Deutschkurs beginnt heute ___ 18 Uhr.",
+    "o": [
+     "am",
+     "um",
+     "im"
+    ],
+    "a": 1,
+    "why": "Clock times take um: um 18 Uhr. am is for days and dates (am Montag, am 3. Mai), im for months and seasons."
+   },
+   {
+    "q": "Ich wohne ___ drei Jahren in Leipzig und fühle mich hier sehr wohl.",
+    "o": [
+     "seit",
+     "vor",
+     "für"
+    ],
+    "a": 0,
+    "why": "It started in the past and is still true (wohne, Präsens), so seit + Dativ. vor means ago and needs a past tense: Ich bin vor drei Jahren hergezogen."
+   },
+   {
+    "q": "Ich habe ___ einer Woche einen Brief vom Finanzamt bekommen.",
+    "o": [
+     "seit",
+     "ab",
+     "vor"
+    ],
+    "a": 2,
+    "why": "Getting a letter is a finished event in the Perfekt, so vor (ago). seit is only for something that is still going on."
+   },
+   {
+    "q": "Mein Termin beim Bürgeramt ist ___ 4. März.",
+    "o": [
+     "im",
+     "am",
+     "um"
+    ],
+    "a": 1,
+    "why": "Dates take am: am 4. März (am vierten März). im is only for the month alone: im März."
+   },
+   {
+    "q": "___ nächster Woche arbeite ich nur noch vormittags.",
+    "o": [
+     "Seit",
+     "Am",
+     "Ab"
+    ],
+    "a": 2,
+    "why": "nächste Woche is in the future, so the start point takes ab. seit is only for a start in the past that is still true."
+   },
+   {
+    "q": "Ich habe ___ Montag beim Arzt angerufen.",
+    "o": [
+     "letzten",
+     "letzter",
+     "letztem"
+    ],
+    "a": 0,
+    "why": "A time word without a preposition stands in the Akkusativ: letzten Montag (masculine -en). letzter is the Nominativ and letztem the Dativ, so both are wrong here."
+   }
+  ]
+ },
+ {
+  "id": "praep-ort",
+  "group": "Präpositionen",
+  "title": "Wohin, wo, woher: in, nach, zu, bei, aus, von",
+  "level": "A1",
+  "summary": "The question decides the preposition: wohin (where to), wo (where) or woher (where from). Cities, countries with an article, buildings and people each have their own set: nach Berlin, in die Schweiz, ins Kino, zum Arzt, bei Anna, aus Spanien.",
+  "sections": [
+   {
+    "h": "Drei Fragen: Wohin? Wo? Woher?",
+    "p": [
+     "Wohin? asks for the goal of a movement (gehen, fahren, fliegen, ziehen). Wo? asks for the place where something is or happens (sein, wohnen, arbeiten, bleiben). Woher? asks where someone or something comes from.",
+     "Each kind of place has its own three prepositions. Learn each row of the table as a set.",
+     "nach, zu, bei, aus and von always take the Dativ. in takes the Akkusativ for wohin and the Dativ for wo."
+    ],
+    "table": {
+     "head": [
+      "Ort",
+      "Wohin?",
+      "Wo?",
+      "Woher?"
+     ],
+     "rows": [
+      [
+       "Stadt, Land ohne Artikel",
+       "nach Berlin, nach Spanien",
+       "in Berlin, in Spanien",
+       "aus Berlin, aus Spanien"
+      ],
+      [
+       "Land mit Artikel",
+       "in die Schweiz, in die USA",
+       "in der Schweiz, in den USA",
+       "aus der Schweiz, aus den USA"
+      ],
+      [
+       "Gebäude, Raum (hinein)",
+       "ins Kino, ins Büro",
+       "im Kino, im Büro",
+       "aus dem Kino, aus dem Büro"
+      ],
+      [
+       "Person, Praxis, Firma",
+       "zu Anna, zum Arzt, zu Siemens",
+       "bei Anna, beim Arzt, bei Siemens",
+       "von Anna, vom Arzt, von Siemens"
+      ],
+      [
+       "Platz, Haltestelle",
+       "zum Bahnhof, zur Haltestelle",
+       "am Bahnhof, an der Haltestelle",
+       "vom Bahnhof, von der Haltestelle"
+      ],
+      [
+       "Zuhause",
+       "nach Hause",
+       "zu Hause",
+       "von zu Hause"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Städte und Länder: nach, in, aus",
+    "p": [
+     "Cities and most countries have no article: Berlin, Deutschland, Spanien, Österreich. Wohin? nach. Wo? in. Woher? aus.",
+     "Some countries have an article: die Schweiz, die Türkei, die Ukraine, and the plurals die USA and die Niederlande. Wohin? in + Akkusativ: in die Schweiz. Wo? in + Dativ: in der Schweiz. Woher? aus + Dativ: aus der Schweiz.",
+     "nach is also used for directions: nach links, nach rechts, nach oben, nach Süden. von and nach together describe a route: von Berlin nach Prag."
+    ],
+    "ex": [
+     [
+      "Im Sommer fliegen wir nach Portugal.",
+      "In summer we are flying to Portugal."
+     ],
+     [
+      "Meine Kollegin zieht in die Schweiz.",
+      "My colleague is moving to Switzerland."
+     ],
+     [
+      "Sie wohnt jetzt in den USA.",
+      "She lives in the USA now."
+     ],
+     [
+      "Ich komme aus der Türkei, mein Mann kommt aus Italien.",
+      "I am from Turkey, my husband is from Italy."
+     ]
+    ]
+   },
+   {
+    "h": "Personen und Firmen: zu, bei, von",
+    "p": [
+     "For people: zu answers wohin, bei answers wo and von answers woher. All three take the Dativ: zu meiner Schwester, bei meiner Schwester, von meiner Schwester.",
+     "The same goes for doctors, shops named after a job, and companies: zum Arzt, beim Friseur, vom Bäcker, bei Siemens.",
+     "bei also means at someone's home or working for a company: Ich wohne bei meinen Eltern. Ich arbeite bei einer Versicherung.",
+     "Short forms: zum = zu dem, zur = zu der, beim = bei dem, vom = von dem."
+    ],
+    "table": {
+     "head": [
+      "Wohin?",
+      "Wo?",
+      "Woher?"
+     ],
+     "rows": [
+      [
+       "Ich gehe zu meiner Schwester.",
+       "Ich bin bei meiner Schwester.",
+       "Ich komme von meiner Schwester."
+      ],
+      [
+       "Ich muss zum Arzt.",
+       "Ich bin beim Arzt.",
+       "Ich komme gerade vom Arzt."
+      ],
+      [
+       "Ich gehe zum Friseur.",
+       "Ich sitze beim Friseur.",
+       "Ich komme vom Friseur."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich wohne noch bei meinen Eltern.",
+      "I still live with my parents."
+     ],
+     [
+      "Seit März arbeite ich bei einer Versicherung.",
+      "I have worked for an insurance company since March."
+     ],
+     [
+      "Kommst du heute Abend zu uns?",
+      "Are you coming over to our place tonight?"
+     ]
+    ]
+   },
+   {
+    "h": "Gebäude und Plätze: in oder zu?",
+    "p": [
+     "Going into a building or an area: in + Akkusativ: ins Kino, ins Krankenhaus, in die Stadt, in den Park. Being there: in + Dativ: im Kino, in der Stadt.",
+     "Going to a place, a stop or an event: zu + Dativ: zum Bahnhof, zur Haltestelle, zur Party. Being there: an or auf: am Bahnhof, an der Haltestelle, auf der Party.",
+     "For many buildings both are correct: zum Supermarkt or in den Supermarkt, zur Schule or in die Schule. in says that you go inside.",
+     "The full rules for in, an and auf with Akkusativ or Dativ are in Wechselpräpositionen."
+    ],
+    "ex": [
+     [
+      "Wollen wir heute Abend ins Kino gehen?",
+      "Shall we go to the movies tonight?"
+     ],
+     [
+      "Ich warte am Bahnhof auf dich.",
+      "I am waiting for you at the station."
+     ],
+     [
+      "Wie komme ich zum Rathaus?",
+      "How do I get to the town hall?"
+     ]
+    ]
+   },
+   {
+    "h": "zu Hause und nach Hause",
+    "p": [
+     "nach Hause answers wohin: Ich gehe nach Hause. zu Hause answers wo: Ich bin zu Hause. Woher? von zu Hause.",
+     "Verbs of staying take zu Hause: sein, bleiben, arbeiten, wohnen. Verbs of movement take nach Hause: gehen, fahren, kommen, laufen.",
+     "These are fixed phrases with an old ending: Hause. Write them as two words with a capital H.",
+     "For someone else's home, use the person: Ich gehe zu Anna. Ich bin bei Anna. You can add the phrase: Ich bin bei Anna zu Hause."
+    ],
+    "ex": [
+     [
+      "Heute arbeite ich zu Hause.",
+      "Today I am working from home."
+     ],
+     [
+      "Nach dem Kurs fahre ich direkt nach Hause.",
+      "After the course I am going straight home."
+     ],
+     [
+      "Ich bin gerade bei Anna zu Hause.",
+      "I am at Anna's place right now."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Morgen fahre ich zu Hamburg.",
+    "Morgen fahre ich nach Hamburg.",
+    "Cities and countries without an article take nach, not zu."
+   ],
+   [
+    "Nächste Woche fliege ich nach die Türkei.",
+    "Nächste Woche fliege ich in die Türkei.",
+    "A country with an article takes in + Akkusativ."
+   ],
+   [
+    "Heute Nachmittag gehe ich nach meiner Ärztin.",
+    "Heute Nachmittag gehe ich zu meiner Ärztin.",
+    "People take zu for wohin and bei for wo, never nach."
+   ],
+   [
+    "Ich bleibe heute nach Hause.",
+    "Ich bleibe heute zu Hause.",
+    "bleiben is about a place, not a movement, so zu Hause."
+   ],
+   [
+    "Meine Schwester arbeitet in Siemens.",
+    "Meine Schwester arbeitet bei Siemens.",
+    "With the name of a company, you work bei."
+   ],
+   [
+    "Mein Kollege kommt von der Ukraine.",
+    "Mein Kollege kommt aus der Ukraine.",
+    "Origin from a country or a city takes aus."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often gaps nach, zu, bei or in, for example in an email about a trip or a move. In Schreiben and Sprechen you say where you go, where you are and where you come from. Tip: first ask wohin, wo or woher, then check if the place is a city, a country with an article, a building or a person.",
+  "items": [
+   {
+    "q": "Mein Bruder hat eine Stelle in Wien gefunden und zieht im Mai ___ Österreich.",
+    "o": [
+     "in",
+     "nach",
+     "zu"
+    ],
+    "a": 1,
+    "why": "Österreich is a country without an article, so wohin takes nach. in Österreich answers wo?, not wohin?"
+   },
+   {
+    "q": "Mein Kollege fliegt morgen ___ die USA.",
+    "o": [
+     "nach",
+     "zu",
+     "in"
+    ],
+    "a": 2,
+    "why": "die USA has an article, so wohin takes in + Akkusativ: in die USA. nach is only for places without an article."
+   },
+   {
+    "q": "Ich habe starke Zahnschmerzen und muss heute noch ___ Zahnarzt.",
+    "o": [
+     "zum",
+     "beim",
+     "nach"
+    ],
+    "a": 0,
+    "why": "You go to a person or a practice, so wohin takes zu: zum Zahnarzt. beim Zahnarzt answers wo?, as in Ich bin beim Zahnarzt."
+   },
+   {
+    "q": "Ruf mich einfach an. Ich bin den ganzen Abend ___ Hause.",
+    "o": [
+     "nach",
+     "zu",
+     "bei"
+    ],
+    "a": 1,
+    "why": "Ich bin answers wo?, so zu Hause. nach Hause is for a movement: Ich gehe nach Hause."
+   },
+   {
+    "q": "Bis ich eine eigene Wohnung finde, wohne ich ___ meiner Tante.",
+    "o": [
+     "bei",
+     "zu",
+     "nach"
+    ],
+    "a": 0,
+    "why": "wohnen answers wo?, and wo with a person takes bei: bei meiner Tante. zu is for going there: Ich fahre zu meiner Tante."
+   },
+   {
+    "q": "Unsere neue Nachbarin kommt ___ der Türkei.",
+    "o": [
+     "von",
+     "nach",
+     "aus"
+    ],
+    "a": 2,
+    "why": "Origin from a country takes aus: aus der Türkei. von is for people and places you come back from, like vom Arzt."
+   }
+  ]
+ },
+ {
+  "id": "zahlen-zeit",
+  "group": "Wörter und Zahlen",
+  "title": "Zahlen, Datum und Uhrzeit",
+  "level": "A1",
+  "summary": "Numbers, dates and clock times come up in every appointment, price and form. This page shows how to say and write them: einundzwanzig, am dritten Mai, halb drei, 2,50 €.",
+  "sections": [
+   {
+    "h": "Grundzahlen",
+    "p": [
+     "From 21 to 99 the unit comes first, joined with und: 21 is einundzwanzig, 58 is achtundfünfzig.",
+     "Numbers below a million are written as one word: 2.345 is zweitausenddreihundertfünfundvierzig. Million and Milliarde are separate nouns: drei Millionen Menschen. Careful: eine Milliarde is a billion.",
+     "German uses a dot for thousands and a comma for decimals: 1.500 Euro, 2,5 Kilo (zwei Komma fünf).",
+     "On the phone people often say zwo instead of zwei, so it does not sound like drei."
+    ],
+    "table": {
+     "head": [
+      "Zahl",
+      "auf Deutsch",
+      "Achtung"
+     ],
+     "rows": [
+      [
+       "1",
+       "eins",
+       "before a noun: ein, eine (ein Kind, eine Stunde)"
+      ],
+      [
+       "16, 17",
+       "sechzehn, siebzehn",
+       "no s in sechzehn, no en in siebzehn"
+      ],
+      [
+       "21, 35",
+       "einundzwanzig, fünfunddreißig",
+       "the unit first, then und. ein, not eins"
+      ],
+      [
+       "30",
+       "dreißig",
+       "with ß, not z"
+      ],
+      [
+       "60, 70",
+       "sechzig, siebzig",
+       "like 16 and 17"
+      ],
+      [
+       "101, 1.250",
+       "hunderteins, tausendzweihundertfünfzig",
+       "one word"
+      ],
+      [
+       "1.000.000",
+       "eine Million, zwei Millionen",
+       "a noun, written separately"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Ordnungszahlen und Datum",
+    "p": [
+     "Ordinals: from 1 to 19 add -te, from 20 add -ste: der vierte, der neunzehnte, der zwanzigste, der einunddreißigste. Irregular: der erste, der dritte, der siebte, der achte.",
+     "In writing, an ordinal is a number with a dot: der 3. Oktober. It takes adjective endings: Heute ist der dritte Oktober. Am dritten Oktober ist ein Feiertag.",
+     "Ask for the date with Der Wievielte ist heute? or Welches Datum ist heute? For when, use am: am 14. März, vom 3. bis zum 7. Mai.",
+     "Ordinals also count floors and points: im dritten Stock, zum ersten Mal, erstens, zweitens."
+    ],
+    "table": {
+     "head": [
+      "Zahl",
+      "Heute ist (Nominativ)",
+      "am (Dativ)"
+     ],
+     "rows": [
+      [
+       "1.",
+       "der erste Mai",
+       "am ersten Mai"
+      ],
+      [
+       "2.",
+       "der zweite Juni",
+       "am zweiten Juni"
+      ],
+      [
+       "3.",
+       "der dritte Juli",
+       "am dritten Juli"
+      ],
+      [
+       "7.",
+       "der siebte August",
+       "am siebten August"
+      ],
+      [
+       "8.",
+       "der achte September",
+       "am achten September"
+      ],
+      [
+       "20.",
+       "der zwanzigste Oktober",
+       "am zwanzigsten Oktober"
+      ],
+      [
+       "31.",
+       "der einunddreißigste Dezember",
+       "am einunddreißigsten Dezember"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Jahreszahlen und das Datum im Brief",
+    "p": [
+     "Years from 1100 to 1999 are said in hundreds: 1989 is neunzehnhundertneunundachtzig. From 2000 on they are said in thousands: 2027 is zweitausendsiebenundzwanzig.",
+     "A year alone has no preposition: 2019 bin ich nach Deutschland gekommen. Or say im Jahr 2019.",
+     "In a letter, the place and the date go at the top right: Berlin, 14.03.2027 or Berlin, 14. März 2027. The older form Berlin, den 14.03.2027 is also correct. The telc exam email needs no place and date line.",
+     "The day comes before the month: 05.03.2027 is March 5, not May 3."
+    ],
+    "ex": [
+     [
+      "Ich bin am 2. Februar 1990 in Lyon geboren.",
+      "I was born on February 2, 1990 in Lyon."
+     ],
+     [
+      "Ich bin 1998 nach Deutschland gekommen.",
+      "I came to Germany in 1998."
+     ],
+     [
+      "Der Kurs dauert vom 6. bis zum 24. April.",
+      "The course runs from April 6 to April 24."
+     ]
+    ]
+   },
+   {
+    "h": "Die Uhrzeit",
+    "p": [
+     "There are two ways to tell the time. The official way uses 24 hours. You hear it at stations, in announcements and for appointments. In everyday speech people use 12 hours with nach, vor, Viertel and halb.",
+     "halb always points to the next hour: halb neun is 8:30, not 9:30.",
+     "Before Uhr, eins becomes ein: Es ist ein Uhr. Without Uhr: Es ist eins.",
+     "Uhr is a time on the clock. A length of time is Stunde: Der Kurs beginnt um 9 Uhr und dauert drei Stunden.",
+     "Ask Wie spät ist es? or Wie viel Uhr ist es? For an event, ask Um wie viel Uhr? or Wann?",
+     "In the east and south of Germany and in Austria you also hear viertel neun (8:15) and dreiviertel neun (8:45). B1: verstehen."
+    ],
+    "table": {
+     "head": [
+      "Uhr",
+      "offiziell",
+      "im Alltag"
+     ],
+     "rows": [
+      [
+       "8:00",
+       "acht Uhr",
+       "acht (Uhr)"
+      ],
+      [
+       "8:05",
+       "acht Uhr fünf",
+       "fünf nach acht"
+      ],
+      [
+       "8:15",
+       "acht Uhr fünfzehn",
+       "Viertel nach acht"
+      ],
+      [
+       "8:20",
+       "acht Uhr zwanzig",
+       "zwanzig nach acht, zehn vor halb neun"
+      ],
+      [
+       "8:30",
+       "acht Uhr dreißig",
+       "halb neun"
+      ],
+      [
+       "8:45",
+       "acht Uhr fünfundvierzig",
+       "Viertel vor neun"
+      ],
+      [
+       "20:35",
+       "zwanzig Uhr fünfunddreißig",
+       "fünf nach halb neun"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Preise, Prozent und Mengen",
+    "p": [
+     "Prices: say the euros, then the cents, without the word Cent: 2,50 € is zwei Euro fünfzig. Only amounts under one euro use Cent: 80 Cent.",
+     "Euro, Cent, Prozent, Kilo and Gramm have no plural form after a number: zehn Euro, drei Kilo, 20 Prozent.",
+     "Amounts go straight before the noun, without von: zwei Kilo Kartoffeln, ein Liter Milch, 200 Gramm Käse. Feminine words like Flasche and Tasse do take a plural: zwei Flaschen Wasser.",
+     "Half is die Hälfte as a noun and halb as an adjective: die Hälfte der Kosten, ein halbes Kilo.",
+     "How often: einmal, zweimal, dreimal pro Woche."
+    ],
+    "table": {
+     "head": [
+      "geschrieben",
+      "gesprochen"
+     ],
+     "rows": [
+      [
+       "2,50 €",
+       "zwei Euro fünfzig"
+      ],
+      [
+       "1,00 €",
+       "ein Euro"
+      ],
+      [
+       "0,80 €",
+       "achtzig Cent"
+      ],
+      [
+       "19,99 €",
+       "neunzehn Euro neunundneunzig"
+      ],
+      [
+       "25 %",
+       "fünfundzwanzig Prozent"
+      ],
+      [
+       "1,5 l",
+       "eins Komma fünf Liter, eineinhalb Liter"
+      ],
+      [
+       "1/3, 1/4",
+       "ein Drittel, ein Viertel"
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Der Termin ist um halb neun, also um 9:30 Uhr.",
+    "Der Termin ist um halb neun, also um 8:30 Uhr.",
+    "halb neun is half an hour before nine."
+   ],
+   [
+    "Ich habe zwei Uhr auf den Bus gewartet.",
+    "Ich habe zwei Stunden auf den Bus gewartet.",
+    "Uhr is a time on the clock. A length of time is Stunden."
+   ],
+   [
+    "Es ist eins Uhr.",
+    "Es ist ein Uhr.",
+    "Before Uhr, eins loses the s. Without Uhr: Es ist eins."
+   ],
+   [
+    "Ich bin am dritte Mai geboren.",
+    "Ich bin am dritten Mai geboren.",
+    "After am the ordinal ends in -en: am dritten."
+   ],
+   [
+    "Am zwanzigten Juni habe ich Urlaub.",
+    "Am zwanzigsten Juni habe ich Urlaub.",
+    "From 20 on, ordinals add -st: zwanzigste, einundzwanzigste."
+   ],
+   [
+    "Das kostet zwei Euros fünfzig.",
+    "Das kostet zwei Euro fünfzig.",
+    "Euro has no plural after a number."
+   ]
+  ],
+  "exam": "Numbers, dates and times come up in Hören (appointments, prices, platforms), in Lesen (ads, opening hours) and in Schreiben, where you suggest a day and a time. In Sprechen Teil 3 you plan something with your partner, and „Wann?“ is usually one of the points, so you must say dates and times: am dritten Mai, um halb drei. Tip: halb drei is 2:30, and in a German date the day comes before the month.",
+  "items": [
+   {
+    "q": "Mein Termin beim Arzt ist am ___ Juni.",
+    "o": [
+     "dritte",
+     "dritten",
+     "dritter"
+    ],
+    "a": 1,
+    "why": "After am (an dem) the ordinal takes the ending -en: am dritten Juni. dritte is the form after der: Heute ist der dritte Juni."
+   },
+   {
+    "q": "Heute ist der ___ Oktober.",
+    "o": [
+     "zwanzigsten",
+     "zwanzig",
+     "zwanzigste"
+    ],
+    "a": 2,
+    "why": "A date needs an ordinal, and from 20 on it ends in -ste. After der in the Nominativ it is der zwanzigste. zwanzigsten is the form after am."
+   },
+   {
+    "q": "Wir treffen uns um 14:30 Uhr, also um halb ___.",
+    "o": [
+     "drei",
+     "zwei",
+     "vierzehn"
+    ],
+    "a": 0,
+    "why": "halb points to the next hour, so 14:30 is halb drei. halb zwei would be 13:30, and everyday times only use the numbers 1 to 12."
+   },
+   {
+    "q": "Die Fahrt von Berlin nach München dauert ungefähr vier ___.",
+    "o": [
+     "Uhr",
+     "Stunden",
+     "Zeiten"
+    ],
+    "a": 1,
+    "why": "A length of time is Stunden. Uhr names a time on the clock, as in um vier Uhr."
+   },
+   {
+    "q": "Ein Kaffee kostet hier zwei ___ zwanzig.",
+    "o": [
+     "Euros",
+     "Cent",
+     "Euro"
+    ],
+    "a": 2,
+    "why": "Euro has no plural after a number: zwei Euro zwanzig. The cents follow without the word Cent."
+   },
+   {
+    "q": "Die Apotheke hat Mittagspause und öffnet um ___ Uhr wieder.",
+    "o": [
+     "ein",
+     "eins",
+     "einer"
+    ],
+    "a": 0,
+    "why": "Before Uhr the number is ein, without s: um ein Uhr. eins is only used without Uhr: um eins."
+   }
+  ]
+ },
+ {
+  "id": "wortbildung",
+  "group": "Wörter und Zahlen",
+  "title": "Wortbildung: zusammengesetzte Wörter, Vorsilben und Nachsilben",
+  "level": "A2",
+  "summary": "German builds new words from parts: compounds like der Fahrradschlüssel, nouns with -ung, -heit and -keit, adjectives with -lich, -bar and -los. If you know the parts, you can understand and build many new words.",
+  "sections": [
+   {
+    "h": "Zusammengesetzte Nomen",
+    "p": [
+     "German joins words into one long noun. The last part is the main word. It decides the gender and the plural: das Fahrrad + der Schlüssel = der Fahrradschlüssel, plural die Fahrradschlüssel.",
+     "The first part says what kind: a Fahrradschlüssel is a key for a bike, a Hausschlüssel is a key for a house.",
+     "Often a linking letter joins the parts: -s- (der Arbeitsplatz, der Geburtstag), -n- or -en- (die Straßenbahn), -er- (der Kindergarten). After -ung, -heit, -keit and -ion you almost always add -s-: die Wohnungstür, die Gesundheitskarte, der Informationsabend.",
+     "Sometimes the -e at the end of the first word falls away: die Sprache → der Sprachkurs, die Schule → das Schulbuch.",
+     "A compound is one word, with no space. Very long ones and ones with an abbreviation can take a hyphen: die E-Mail-Adresse."
+    ],
+    "table": {
+     "head": [
+      "Teil 1",
+      "Teil 2",
+      "Kompositum",
+      "Bedeutung"
+     ],
+     "rows": [
+      [
+       "das Fahrrad",
+       "der Schlüssel",
+       "der Fahrradschlüssel",
+       "bike key"
+      ],
+      [
+       "das Haus",
+       "die Tür",
+       "die Haustür",
+       "front door"
+      ],
+      [
+       "die Arbeit",
+       "der Platz",
+       "der Arbeitsplatz",
+       "workplace (with -s-)"
+      ],
+      [
+       "die Straße",
+       "die Bahn",
+       "die Straßenbahn",
+       "streetcar (with -n-)"
+      ],
+      [
+       "das Kind",
+       "der Garten",
+       "der Kindergarten",
+       "kindergarten (with -er-)"
+      ],
+      [
+       "schreiben",
+       "der Tisch",
+       "der Schreibtisch",
+       "desk (verb stem)"
+      ],
+      [
+       "groß",
+       "die Stadt",
+       "die Großstadt",
+       "big city (adjective)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Nomen aus Verben und Adjektiven: -ung, -heit, -keit, das Essen",
+    "p": [
+     "-ung makes a noun from a verb: verb stem + -ung. These nouns are always feminine and take -en in the plural: die Wohnung, die Wohnungen. Not every verb has an -ung noun, so use the ones you know.",
+     "-heit and -keit make nouns from adjectives. They are always feminine. Adjectives on -ig, -lich, -bar and -sam take -keit. Adjectives on -los take -igkeit: arbeitslos → die Arbeitslosigkeit. Most other adjectives take -heit. A few short ones take -igkeit: klein → die Kleinigkeit (small thing), neu → die Neuigkeit (news), müde → die Müdigkeit.",
+     "Every infinitive can be a noun: das Essen, das Lernen. It is always neuter and has a capital letter. You see it a lot after beim and zum: beim Kochen, zum Einkaufen.",
+     "Many short nouns come from a verb stem: der Anruf, der Besuch, der Flug. Some end in -t: die Fahrt, die Ankunft. Learn these with the article. The gender rules are in Nomen: Genus und Plural."
+    ],
+    "table": {
+     "head": [
+      "Endung",
+      "aus",
+      "Beispiele",
+      "Genus"
+     ],
+     "rows": [
+      [
+       "-ung",
+       "Verb",
+       "wohnen → die Wohnung, anmelden → die Anmeldung, einladen → die Einladung",
+       "die"
+      ],
+      [
+       "-heit",
+       "Adjektiv, Nomen",
+       "gesund → die Gesundheit, frei → die Freiheit, das Kind → die Kindheit",
+       "die"
+      ],
+      [
+       "-keit",
+       "Adjektiv auf -ig, -lich, -bar, -sam",
+       "möglich → die Möglichkeit, pünktlich → die Pünktlichkeit, schwierig → die Schwierigkeit",
+       "die"
+      ],
+      [
+       "Infinitiv",
+       "Verb",
+       "essen → das Essen, rauchen → das Rauchen",
+       "das"
+      ],
+      [
+       "Verbstamm",
+       "Verb",
+       "anrufen → der Anruf, besuchen → der Besuch, fliegen → der Flug",
+       "meist der"
+      ],
+      [
+       "-t",
+       "Verb",
+       "fahren → die Fahrt, ankommen → die Ankunft",
+       "die"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Vielen Dank für die Einladung!",
+      "Thank you for the invitation!"
+     ],
+     [
+      "Gibt es eine Möglichkeit, den Termin zu verschieben?",
+      "Is there a way to move the appointment?"
+     ],
+     [
+      "Beim Kochen höre ich gern Musik.",
+      "I like listening to music while I cook."
+     ]
+    ]
+   },
+   {
+    "h": "Personen und Geräte: -er und -in",
+    "p": [
+     "-er turns a verb into the person who does it: lesen → der Leser, fahren → der Fahrer. Some take an umlaut: verkaufen → der Verkäufer, backen → der Bäcker. These nouns are masculine, and the plural has no extra ending: die Fahrer.",
+     "-er also names machines: der Drucker (drucken), der Wecker (wecken), der Fernseher (fernsehen). And people from a city or a country: der Berliner, der Schweizer.",
+     "-in makes the female form: die Lehrerin, plural die Lehrerinnen with double n. Some take an umlaut: der Arzt → die Ärztin, der Koch → die Köchin. Nouns on -e drop the -e: der Kollege → die Kollegin, der Kunde → die Kundin.",
+     "In letters you often name both: Liebe Kolleginnen und Kollegen. Forms like Mitarbeiter*innen or Mitarbeitende also mean both. B1: verstehen."
+    ],
+    "table": {
+     "head": [
+      "Basis",
+      "Mann",
+      "Frau",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "lehren",
+       "der Lehrer",
+       "die Lehrerin",
+       "die Lehrer, die Lehrerinnen"
+      ],
+      [
+       "verkaufen",
+       "der Verkäufer",
+       "die Verkäuferin",
+       "die Verkäufer, die Verkäuferinnen"
+      ],
+      [
+       "backen",
+       "der Bäcker",
+       "die Bäckerin",
+       "die Bäcker, die Bäckerinnen"
+      ],
+      [
+       "Berlin",
+       "der Berliner",
+       "die Berlinerin",
+       "die Berliner, die Berlinerinnen"
+      ],
+      [
+       "der Arzt",
+       "der Arzt",
+       "die Ärztin",
+       "die Ärzte, die Ärztinnen"
+      ],
+      [
+       "der Kollege",
+       "der Kollege",
+       "die Kollegin",
+       "die Kollegen, die Kolleginnen"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Adjektive: -lich, -ig, -bar, -los",
+    "p": [
+     "These endings make adjectives from nouns or verbs. -lich often adds an umlaut: der Tag → täglich, das Jahr → jährlich.",
+     "-bar works like kann + Passiv: Das Wasser ist trinkbar means Das Wasser kann getrunken werden. In emails: Ich bin telefonisch erreichbar.",
+     "-los means without: kostenlos (free of charge), arbeitslos (without a job). Its opposite is often -voll: sinnlos and sinnvoll.",
+     "The new adjectives take normal adjective endings: ein freundlicher Kollege, das kostenlose Angebot."
+    ],
+    "table": {
+     "head": [
+      "Endung",
+      "Bedeutung",
+      "Beispiele"
+     ],
+     "rows": [
+      [
+       "-lich",
+       "like, about, every",
+       "freundlich, beruflich, täglich, monatlich"
+      ],
+      [
+       "-ig",
+       "with, full of",
+       "sonnig, windig, durstig, schmutzig"
+      ],
+      [
+       "-bar",
+       "can be done",
+       "trinkbar, erreichbar, machbar, bezahlbar"
+      ],
+      [
+       "-los",
+       "without",
+       "arbeitslos, kostenlos, problemlos, hilflos"
+      ],
+      [
+       "-isch",
+       "of, typical of",
+       "telefonisch, typisch, europäisch"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Der Eintritt ist für Kinder kostenlos.",
+      "Entry is free for children."
+     ],
+     [
+      "Ich bin ab Montag wieder telefonisch erreichbar.",
+      "From Monday I can be reached by phone again."
+     ],
+     [
+      "Unsere neuen Nachbarn sind sehr freundlich.",
+      "Our new neighbors are very friendly."
+     ]
+    ]
+   },
+   {
+    "h": "Vorsilbe un- und Nachsilbe -chen",
+    "p": [
+     "un- in front of an adjective makes the opposite: freundlich → unfreundlich, pünktlich → unpünktlich, möglich → unmöglich. The stress is on un-. It also works with some nouns: das Glück → das Unglück.",
+     "Not every adjective takes un-. Many basic adjectives have their own opposite: groß and klein, alt and jung.",
+     "-chen makes a small version of a noun. The new noun is always neuter, often has an umlaut, and its plural does not change: das Brot → das Brötchen, die Brötchen. -lein does the same but is rare in everyday German: das Büchlein.",
+     "Some -chen words are normal words now: das Mädchen (girl), das Brötchen (bread roll), das Hähnchen (chicken), das Plätzchen (cookie)."
+    ],
+    "ex": [
+     [
+      "Der Busfahrer war heute sehr unfreundlich.",
+      "The bus driver was very unfriendly today."
+     ],
+     [
+      "Leider ist ein Termin am Montag unmöglich.",
+      "Unfortunately, an appointment on Monday is impossible."
+     ],
+     [
+      "Ich hätte gern sechs Brötchen, bitte.",
+      "I would like six bread rolls, please."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich suche einen neuen Arbeitplatz.",
+    "Ich suche einen neuen Arbeitsplatz.",
+    "die Arbeit takes a linking -s- in compounds: der Arbeitsplatz, der Arbeitsvertrag."
+   ],
+   [
+    "Das Haustür ist kaputt.",
+    "Die Haustür ist kaputt.",
+    "The last part decides the gender: die Tür, so die Haustür."
+   ],
+   [
+    "Danke für deinen Einladung!",
+    "Danke für deine Einladung!",
+    "Nouns on -ung are always feminine: die Einladung, so für deine Einladung."
+   ],
+   [
+    "Beim kochen höre ich gern Radio.",
+    "Beim Kochen höre ich gern Radio.",
+    "A verb used as a noun gets a capital letter, especially after beim and zum."
+   ],
+   [
+    "Liebe Kollegins, vielen Dank für alles!",
+    "Liebe Kolleginnen, vielen Dank für alles!",
+    "The plural of -in is -innen, with double n."
+   ],
+   [
+    "Der kleine Mädchen spielt im Garten.",
+    "Das kleine Mädchen spielt im Garten.",
+    "Nouns on -chen are always neuter, even das Mädchen."
+   ]
+  ],
+  "exam": "Word building helps most in Lesen and Hören: you can understand a long new word from its parts. In Sprachbausteine, the gender of a compound or of an -ung noun decides the right article or ending. Tip: for a compound, look at the last part first.",
+  "items": [
+   {
+    "q": "Wo ist ___ Fahrradschlüssel? Ich finde ihn nirgends.",
+    "o": [
+     "die",
+     "das",
+     "der"
+    ],
+    "a": 2,
+    "why": "In a compound the last part decides the gender: der Schlüssel, so der Fahrradschlüssel. das fits das Fahrrad, but that is only the first part."
+   },
+   {
+    "q": "Vielen Dank für ___ Einladung zu deiner Geburtstagsparty!",
+    "o": [
+     "deine",
+     "deinen",
+     "dein"
+    ],
+    "a": 0,
+    "why": "Nouns on -ung are always feminine, so für + Akkusativ gives deine Einladung. deinen would be masculine, dein neuter."
+   },
+   {
+    "q": "___ Rauchen ist im ganzen Gebäude verboten.",
+    "o": [
+     "Der",
+     "Das",
+     "Die"
+    ],
+    "a": 1,
+    "why": "An infinitive used as a noun is always neuter: das Rauchen, das Essen. der Rauch (smoke) is a different noun."
+   },
+   {
+    "q": "Ich bin morgen leider nur per E-Mail ___.",
+    "o": [
+     "erreichbar",
+     "erreicht",
+     "erreichen"
+    ],
+    "a": 0,
+    "why": "-bar means that something can be done: erreichbar means people can reach me. erreicht is a Partizip and does not fit after ich bin here."
+   },
+   {
+    "q": "Mein Sohn möchte ___ Würstchen mit Pommes.",
+    "o": [
+     "eine",
+     "ein",
+     "einen"
+    ],
+    "a": 1,
+    "why": "Nouns on -chen are always neuter, so the Akkusativ is ein Würstchen. eine looks right because of die Wurst, but -chen changes the gender."
+   },
+   {
+    "q": "Regelmäßiger Sport ist gut für die ___.",
+    "o": [
+     "gesund",
+     "gesünder",
+     "Gesundheit"
+    ],
+    "a": 2,
+    "why": "After the article die you need a noun. -heit turns the adjective gesund into the noun die Gesundheit."
+   }
+  ]
+ },
+ {
+  "id": "brief",
+  "group": "Schreiben",
+  "title": "E-Mails und Briefe: die Sprache für die Prüfung",
+  "level": "A2",
+  "summary": "The telc B1 email needs a fitting greeting, opening, closing and Gruß, the same Sie or du from start to end, and set phrases for each Leitpunkt. This page has the phrases and the rules a grader checks.",
+  "sections": [
+   {
+    "h": "Anrede, Einleitung, Schluss und Gruß",
+    "p": [
+     "Pick the register from the task. A company, an office or someone you do not know: formell. A neighbor, a teacher or a colleague you know: halbformell, still with Sie but with Liebe or Lieber. A friend or family member: informell with du. Careful: telc calls every Sie email in the exam halbformell, even one to a company or a landlord you do not know. For those, use the formell column.",
+     "The email has six parts: Anrede, Einleitung, the four Leitpunkte, Schluss, Gruß and your name. You may answer the Leitpunkte in any order that makes sense. The task also mentions a Betreff (subject line). It is not required for the grade, so a short one is enough: Betreff: Deine Reise.",
+     "Sehr geehrte and liebe go with Frau. Sehr geehrter and lieber go with Herr."
+    ],
+    "table": {
+     "head": [
+      "Teil",
+      "formell (Sie)",
+      "halbformell (Sie)",
+      "informell (du)"
+     ],
+     "rows": [
+      [
+       "Anrede",
+       "Sehr geehrte Frau Weber, / Sehr geehrter Herr Weber,",
+       "Liebe Frau Weber, / Lieber Herr Weber,",
+       "Liebe Anna, / Lieber Tom, / Hallo Anna,"
+      ],
+      [
+       "ohne Namen",
+       "Sehr geehrte Damen und Herren,",
+       "Guten Tag,",
+       "Hallo zusammen,"
+      ],
+      [
+       "Einleitung",
+       "vielen Dank für Ihre E-Mail. / ich schreibe Ihnen wegen …",
+       "vielen Dank für Ihre Nachricht.",
+       "danke für deine Nachricht! / wie geht es dir?"
+      ],
+      [
+       "Schluss",
+       "Ich freue mich auf Ihre Antwort. / Vielen Dank im Voraus.",
+       "Ich freue mich auf Ihre Antwort.",
+       "Ich freue mich auf deine Antwort. / Schreib mir bald!"
+      ],
+      [
+       "Gruß",
+       "Mit freundlichen Grüßen",
+       "Viele Grüße / Herzliche Grüße",
+       "Viele Grüße / Liebe Grüße / Bis bald"
+      ],
+      [
+       "Name",
+       "Vorname und Nachname",
+       "Vorname und Nachname",
+       "Vorname"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Komma und Kleinschreibung nach der Anrede",
+    "p": [
+     "After the greeting comes a comma. The text on the next line starts with a small letter: Liebe Anna, (new line) vielen Dank für deine Nachricht.",
+     "Nouns and the formal Sie, Ihnen and Ihr- keep their capital letter there: Sehr geehrter Herr Maurer, Ihre Nachricht habe ich gestern bekommen.",
+     "Nothing follows the Gruß at the end: no comma and no period. Your name goes on the next line.",
+     "In the greeting it is Herr: Sehr geehrter Herr Maurer. In every case except the Nominativ, Herr becomes Herrn: Ich habe gestern mit Herrn Maurer gesprochen. More in n-Deklination."
+    ],
+    "ex": [
+     [
+      "Liebe Frau Klein, vielen Dank für Ihre schnelle Antwort.",
+      "Dear Ms. Klein, thank you for your quick reply."
+     ],
+     [
+      "Sehr geehrter Herr Maurer, Ihre Nachricht habe ich gestern bekommen.",
+      "Dear Mr. Maurer, I got your message yesterday."
+     ],
+     [
+      "Ich habe gestern mit Herrn Maurer gesprochen.",
+      "I spoke with Mr. Maurer yesterday."
+     ]
+    ]
+   },
+   {
+    "h": "Sie oder du: bis zum Schluss gleich",
+    "p": [
+     "Decide at the start: Sie or du. Then keep it in every line, also in the closing. Liebe Frau Weber with deine Antwort at the end is a mix and costs points.",
+     "The formal Sie, Ihnen and Ihr- always have a capital letter, also in the middle of a sentence. A small sie means she or they.",
+     "Ihnen is only the Dativ pronoun: Ich danke Ihnen. Before a noun you need the possessive Ihr- with the right ending: Ihr Angebot, Ihre E-Mail, Ihren Brief, mit Ihrem Team.",
+     "In du emails, du and dein are usually written small. A capital Du is also allowed in letters."
+    ],
+    "table": {
+     "head": [
+      "Anrede",
+      "Nominativ",
+      "Akkusativ",
+      "Dativ",
+      "Possessiv"
+     ],
+     "rows": [
+      [
+       "formell",
+       "Sie",
+       "Sie",
+       "Ihnen",
+       "Ihr, Ihre, Ihren, Ihrem, Ihrer"
+      ],
+      [
+       "informell, eine Person",
+       "du",
+       "dich",
+       "dir",
+       "dein, deine, deinen, deinem, deiner"
+      ],
+      [
+       "informell, mehrere",
+       "ihr",
+       "euch",
+       "euch",
+       "euer, eure, euren, eurem, eurer"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich danke Ihnen für Ihre schnelle Antwort.",
+      "Thank you for your quick reply. (Sie)"
+     ],
+     [
+      "Ich danke dir für deine schnelle Antwort.",
+      "Thank you for your quick reply. (du)"
+     ],
+     [
+      "Könnten Sie mir bitte Ihre neue Adresse schicken?",
+      "Could you please send me your new address?"
+     ]
+    ]
+   },
+   {
+    "h": "Redemittel: danken, sich entschuldigen, fragen, bitten",
+    "p": [
+     "Write one or two sentences for each Leitpunkt. These phrases are safe to learn by heart.",
+     "In an indirect question the verb goes to the end: Könnten Sie mir sagen, wann der Kurs beginnt? More in Indirekte Fragen."
+    ],
+    "table": {
+     "head": [
+      "Leitpunkt",
+      "formell",
+      "informell"
+     ],
+     "rows": [
+      [
+       "danken",
+       "Vielen Dank für Ihre Hilfe. Ich danke Ihnen für die Einladung.",
+       "Danke für deine Hilfe! Vielen Dank für die Einladung."
+      ],
+      [
+       "sich entschuldigen",
+       "Es tut mir sehr leid, dass ich den Termin vergessen habe. Bitte entschuldigen Sie die Verspätung.",
+       "Tut mir leid, dass ich mich erst jetzt melde. Entschuldige bitte!"
+      ],
+      [
+       "fragen",
+       "Könnten Sie mir bitte sagen, wann der Kurs beginnt? Ich hätte noch eine Frage: Gibt es einen Parkplatz?",
+       "Kannst du mir sagen, wann die Party beginnt? Weißt du, ob Lisa auch kommt?"
+      ],
+      [
+       "um etwas bitten",
+       "Könnten Sie mir bitte die Unterlagen schicken? Ich wäre Ihnen dankbar, wenn Sie mir helfen könnten.",
+       "Kannst du mir bitte helfen? Könntest du mir dein Fahrrad leihen?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Redemittel: vorschlagen, zusagen, absagen, begründen",
+    "p": [
+     "When you say no, give a reason and, if you can, another option: Leider kann ich am Freitag nicht kommen, weil ich arbeiten muss. Wie wäre es mit Montag? Many Leitpunkte ask for advice or your opinion. Advice: Am besten kommst du im Mai. Du solltest bequeme Schuhe mitnehmen. With Sie: Ich empfehle Ihnen, früh zu buchen. Opinion: Ich finde, dass das eine gute Idee ist. Meiner Meinung nach ist das zu teuer."
+    ],
+    "table": {
+     "head": [
+      "Leitpunkt",
+      "formell",
+      "informell"
+     ],
+     "rows": [
+      [
+       "vorschlagen",
+       "Ich schlage vor, dass wir den Termin auf Montag verschieben. Wäre es möglich, dass wir uns am Freitag treffen?",
+       "Wie wäre es mit Samstag? Wollen wir zusammen ins Kino gehen?"
+      ],
+      [
+       "zusagen",
+       "Gern nehme ich an dem Treffen teil. Der Termin passt mir sehr gut.",
+       "Klar, ich komme gern! Samstag passt mir super."
+      ],
+      [
+       "absagen",
+       "Leider kann ich an dem Termin nicht teilnehmen. Ich muss den Termin leider absagen.",
+       "Leider kann ich am Samstag nicht kommen. Schade, an dem Wochenende bin ich nicht da."
+      ],
+      [
+       "begründen",
+       "Der Grund dafür ist, dass ich an diesem Tag arbeiten muss. Ich kann nicht kommen, weil ich krank bin.",
+       "Ich habe nämlich Besuch von meinen Eltern. Ich bin krank, deshalb bleibe ich zu Hause."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Verbindungswörter: außerdem, deshalb, leider",
+    "p": [
+     "Linking words make your email easy to follow. They count in Kommunikative Gestaltung.",
+     "When außerdem, deshalb, trotzdem, leider, dann or zum Schluss start the sentence, the verb comes next, then the subject: Leider kann ich nicht kommen.",
+     "After weil, dass and ob the verb goes to the end: Ich schreibe Ihnen, weil ich eine Frage habe. More in Konnektoren.",
+     "Start your sentences in different ways. If most of your sentences begin with Ich or Wir, you cannot get the top mark in Kommunikative Gestaltung."
+    ],
+    "table": {
+     "head": [
+      "Wort",
+      "Funktion",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "zuerst, dann, danach, zum Schluss",
+       "order of your points",
+       "Zuerst möchte ich mich für die Einladung bedanken."
+      ],
+      [
+       "außerdem",
+       "one more point",
+       "Außerdem möchte ich wissen, ob es einen Parkplatz gibt."
+      ],
+      [
+       "deshalb",
+       "result",
+       "Ich bin krank. Deshalb kann ich nicht kommen."
+      ],
+      [
+       "leider",
+       "bad news",
+       "Leider habe ich am Freitag keine Zeit."
+      ],
+      [
+       "trotzdem",
+       "contrast",
+       "Ich habe wenig Zeit. Trotzdem helfe ich dir gern."
+      ],
+      [
+       "weil, dass, ob",
+       "verb at the end",
+       "Ich kann nicht kommen, weil ich arbeiten muss."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Sehr geehrte Herr Müller,",
+    "Sehr geehrter Herr Müller,",
+    "With Herr it is sehr geehrter (and lieber). With Frau it is sehr geehrte (and liebe)."
+   ],
+   [
+    "Liebe Frau Schmidt, Ich schreibe Ihnen wegen des Kurses.",
+    "Liebe Frau Schmidt, ich schreibe Ihnen wegen des Kurses.",
+    "After the comma of the greeting, the text starts with a small letter."
+   ],
+   [
+    "Ich freue mich auf deine Antwort. Mit freundlichen Grüßen",
+    "Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen",
+    "If the email starts with Sie, the last lines use Sie too."
+   ],
+   [
+    "Können sie mir bitte helfen?",
+    "Können Sie mir bitte helfen?",
+    "The formal Sie always has a capital letter. A small sie means she or they."
+   ],
+   [
+    "Vielen Dank für Ihnen Brief.",
+    "Vielen Dank für Ihren Brief.",
+    "Ihnen means to you. Before a noun you need the possessive Ihr- with the right ending: für Ihren Brief."
+   ],
+   [
+    "Leider ich kann am Freitag nicht kommen.",
+    "Leider kann ich am Freitag nicht kommen.",
+    "When leider, deshalb or außerdem start the sentence, the verb comes next, then the subject."
+   ]
+  ],
+  "exam": "In Schreiben you write one email in 30 minutes and answer all four Leitpunkte, with a fitting greeting, opening, closing and Gruß. Three criteria count the same: Aufgabenbewältigung (all four Leitpunkte), Kommunikative Gestaltung (greeting and Gruß, one register, linking words, varied sentence starts) and Formale Richtigkeit. Sprachbausteine Teil 1 is also a letter. Tip: keep 3 minutes at the end to check Sie or du, Ihr- or dein-, and the verb after leider and deshalb.",
+  "items": [
+   {
+    "q": "Sehr ___ Herr Maurer, vielen Dank für Ihre schnelle Antwort.",
+    "o": [
+     "geehrte",
+     "geehrten",
+     "geehrter"
+    ],
+    "a": 2,
+    "why": "Herr is masculine, so the greeting is Sehr geehrter Herr. Sehr geehrte only goes with Frau or with Damen und Herren."
+   },
+   {
+    "q": "Sehr geehrte Damen und Herren, ___ interessiere mich für Ihren Deutschkurs am Abend.",
+    "o": [
+     "ich",
+     "Ich",
+     "mich"
+    ],
+    "a": 0,
+    "why": "After the comma of the greeting, the text goes on with a small letter: ich. Only nouns and the formal Sie keep the capital."
+   },
+   {
+    "q": "Liebe Frau Klein, ich danke ___ herzlich für die Einladung zum Sommerfest.",
+    "o": [
+     "dir",
+     "Ihnen",
+     "Ihr"
+    ],
+    "a": 1,
+    "why": "Liebe Frau Klein is halbformell, so you use Sie. danken takes the Dativ: Ihnen. dir would be du. Ihr is the possessive (Ihr Brief) and needs a noun, and small ihr would mean her."
+   },
+   {
+    "q": "Lieber Tom, danke für deine Nachricht! Ich freue mich schon auf ___ Besuch.",
+    "o": [
+     "deinen",
+     "Ihren",
+     "dein"
+    ],
+    "a": 0,
+    "why": "The email uses du, so keep dein-. Besuch is masculine and sich freuen auf takes the Akkusativ, so deinen. dein is missing the ending."
+   },
+   {
+    "q": "Ich habe am Samstag einen Termin beim Arzt. ___ kann ich leider nicht zu deiner Party kommen.",
+    "o": [
+     "Trotzdem",
+     "Außerdem",
+     "Deshalb"
+    ],
+    "a": 2,
+    "why": "Not coming is the result of the appointment, so deshalb. Trotzdem would mean in spite of it, and außerdem adds a new point."
+   },
+   {
+    "q": "Es tut mir ___, dass ich erst heute antworte.",
+    "o": [
+     "leider",
+     "leid",
+     "schade"
+    ],
+    "a": 1,
+    "why": "The phrase is es tut mir leid. leider means unfortunately and is a different word: Leider antworte ich erst heute."
+   }
+  ]
+ }
+]

@@ -8,7 +8,7 @@
    "part": 1,
    "title": "Radio, Sprachnachricht und Ansagen",
    "from": "00:48",
-   "to": "09:23",
+   "to": "10:32",
    "intro": "Sie hören fünf kurze Texte: eine Radiomeldung, eine Sprachnachricht, einen Wetterbericht, eine Durchsage im Supermarkt und eine Telefonansage. Sie hören jeden Text zweimal.",
    "items": [
     {
@@ -70,7 +70,7 @@
      "a": true,
      "at": "03:10",
      "ev": "Ich gehe jetzt rein und hole mir Popcorn.",
-     "why": "He complains about standing around in front of the cinema, but he doesn't keep waiting. „Ich gehe jetzt rein“: he goes in now and sends you your ticket.",
+     "why": "He complains about standing around in front of the movie theater, but he doesn't keep waiting. „Ich gehe jetzt rein“: he goes in now and sends you your ticket.",
      "trap": "change",
      "w": [
       [
@@ -154,7 +154,7 @@
      "a": true,
      "at": "06:37",
      "ev": "Apfelkuchen für 3,33 Euro … 3 Mangos für 3,33 Euro",
-     "why": "Both cost 3.33 euros. The 3.50 euros is for one bread and three rolls, and the pears cost 3 euros.",
+     "why": "Both cost 3.33 euros. The 3.50 euros is for a loaf of bread and three rolls, and the pears cost 3 euros.",
      "trap": "number",
      "w": [
       [

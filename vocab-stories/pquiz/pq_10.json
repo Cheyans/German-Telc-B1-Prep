@@ -28,7 +28,7 @@
       "Der Akku ihres Handys war schon ganz leer.",
       "Sie hatte auf dem Handy gar keine mobilen Daten."
      ],
-     "evidence": "Auch über das Handy klappte es nicht, denn ihre mobilen Daten sind auf fünf Gigabyte im Monat beschränkt.",
+     "evidence": "Auch über das Handy klappte es nicht, denn ihre mobilen Daten sind auf fünf Gigabyte monatlich beschränkt, und fast alles war verbraucht.",
      "why": "beschränkt means limited: her plan has only 5 GB of mobile data a month. So she does have mobile data, and the battery comes up later and was only almost empty, with 8 percent left.",
      "trap": "paraphrase",
      "words": [

@@ -1,0 +1,2181 @@
+[
+ {
+  "id": "reflexiv",
+  "group": "Verben",
+  "title": "Reflexive Verben",
+  "level": "A2",
+  "summary": "Reflexive verbs have a pronoun that points back to the subject: Ich freue mich. You need them in almost every email, for example sich bedanken, sich entschuldigen, sich anmelden and sich freuen auf.",
+  "sections": [
+   {
+    "h": "Das Reflexivpronomen",
+    "p": [
+     "A reflexive pronoun points back to the subject. Ich wasche mich means I wash myself.",
+     "For ich, du, wir and ihr, it is the same as the normal object pronoun: mich, dich, uns, euch. For er, sie, es, man, sie (plural) and Sie, it is always sich.",
+     "sich is never written with a capital letter, not even with formal Sie: Setzen Sie sich bitte.",
+     "The Akkusativ and the Dativ forms differ only for ich (mich, mir) and du (dich, dir)."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "Akkusativ",
+      "Dativ",
+      "Beispiel mit Akkusativ",
+      "Beispiel mit Dativ"
+     ],
+     "rows": [
+      [
+       "ich",
+       "mich",
+       "mir",
+       "Ich wasche mich.",
+       "Ich wasche mir die Hände."
+      ],
+      [
+       "du",
+       "dich",
+       "dir",
+       "Du wäschst dich.",
+       "Du wäschst dir die Hände."
+      ],
+      [
+       "er / sie / es / man",
+       "sich",
+       "sich",
+       "Er wäscht sich.",
+       "Er wäscht sich die Hände."
+      ],
+      [
+       "wir",
+       "uns",
+       "uns",
+       "Wir waschen uns.",
+       "Wir waschen uns die Hände."
+      ],
+      [
+       "ihr",
+       "euch",
+       "euch",
+       "Ihr wascht euch.",
+       "Ihr wascht euch die Hände."
+      ],
+      [
+       "sie / Sie",
+       "sich",
+       "sich",
+       "Sie waschen sich.",
+       "Sie waschen sich die Hände."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Akkusativ oder Dativ: mich oder mir?",
+    "p": [
+     "Rule of thumb: the reflexive pronoun is Akkusativ when it is the only object. Ich ziehe mich an.",
+     "It is Dativ when the sentence has another Akkusativ object, often a body part, clothes or a thing: Ich ziehe mir die Jacke an. With body parts, German usually uses the article, not mein: Ich putze mir die Zähne.",
+     "A phrase with a preposition does not count as an object: Ich freue mich auf den Urlaub. Ich interessiere mich für Musik.",
+     "A few verbs take the Dativ even without a second object, for example sich wehtun: Ich habe mir wehgetan.",
+     "Careful with sich vorstellen. Ich stelle mich vor (Akkusativ) means I introduce myself. Ich stelle mir etwas vor (Dativ) means I imagine something. A zu-clause or a dass-clause also counts as the something, so it is mir: Ich kann mir vorstellen, dass es klappt.",
+     "The verbs in this table have a Dativ pronoun plus an Akkusativ object (etwas means something)."
+    ],
+    "table": {
+     "head": [
+      "Verb",
+      "Englisch",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "sich (D) etwas ansehen",
+       "to take a look at",
+       "Ich sehe mir die Wohnung morgen an."
+      ],
+      [
+       "sich (D) etwas merken",
+       "to remember, to keep in mind",
+       "Merk dir bitte die Adresse."
+      ],
+      [
+       "sich (D) etwas überlegen",
+       "to think about, to consider",
+       "Ich überlege mir das noch."
+      ],
+      [
+       "sich (D) etwas vorstellen",
+       "to imagine",
+       "Ich kann mir das gut vorstellen."
+      ],
+      [
+       "sich (D) etwas wünschen",
+       "to wish for",
+       "Was wünschst du dir zum Geburtstag?"
+      ],
+      [
+       "sich (D) etwas leisten",
+       "to afford",
+       "Wir können uns keine teure Wohnung leisten."
+      ],
+      [
+       "sich (D) Sorgen machen",
+       "to worry",
+       "Ich mache mir Sorgen um meine Mutter."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Darf ich mich kurz vorstellen? Mein Name ist Lea Brandt.",
+      "May I briefly introduce myself? My name is Lea Brandt."
+     ],
+     [
+      "Ich kann mir gut vorstellen, in Hamburg zu arbeiten.",
+      "I can easily imagine working in Hamburg."
+     ],
+     [
+      "Ich habe mir beim Fußball das Bein gebrochen.",
+      "I broke my leg playing soccer."
+     ]
+    ]
+   },
+   {
+    "h": "Wichtige reflexive Verben mit Akkusativ",
+    "p": [
+     "These verbs take an Akkusativ pronoun. Many of them are not reflexive in English, so learn them with sich.",
+     "Many have a fixed preposition (in parentheses). The topic Verben mit Präpositionen has the full list."
+    ],
+    "table": {
+     "head": [
+      "Verb",
+      "Englisch",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "sich anmelden (für + A, bei + D)",
+       "to register, to sign up",
+       "Ich möchte mich für den Kurs anmelden."
+      ],
+      [
+       "sich ärgern (über + A)",
+       "to be annoyed",
+       "Ich ärgere mich über den Lärm."
+      ],
+      [
+       "sich bedanken (bei + D, für + A)",
+       "to thank",
+       "Ich bedanke mich für Ihre Hilfe."
+      ],
+      [
+       "sich beeilen",
+       "to hurry",
+       "Wir müssen uns beeilen."
+      ],
+      [
+       "sich beschweren (über + A)",
+       "to complain",
+       "Ich möchte mich über die Heizung beschweren."
+      ],
+      [
+       "sich bewerben (um + A)",
+       "to apply",
+       "Ich bewerbe mich um die Stelle."
+      ],
+      [
+       "sich entschuldigen (für + A)",
+       "to apologize",
+       "Ich entschuldige mich für die Verspätung."
+      ],
+      [
+       "sich erholen",
+       "to recover, to relax",
+       "Hast du dich im Urlaub gut erholt?"
+      ],
+      [
+       "sich erkälten",
+       "to catch a cold",
+       "Ich habe mich erkältet."
+      ],
+      [
+       "sich freuen (auf + A, über + A)",
+       "to look forward to, to be glad about",
+       "Ich freue mich auf Ihre Antwort."
+      ],
+      [
+       "sich fühlen",
+       "to feel",
+       "Ich fühle mich heute nicht wohl."
+      ],
+      [
+       "sich interessieren (für + A)",
+       "to be interested in",
+       "Er interessiert sich für Technik."
+      ],
+      [
+       "sich kümmern (um + A)",
+       "to take care of",
+       "Wer kümmert sich um die Katze?"
+      ],
+      [
+       "sich setzen",
+       "to sit down",
+       "Setzen Sie sich bitte."
+      ],
+      [
+       "sich treffen (mit + D)",
+       "to meet",
+       "Wir treffen uns um acht am Bahnhof."
+      ],
+      [
+       "sich verspäten",
+       "to be late",
+       "Der Zug hat sich verspätet."
+      ],
+      [
+       "sich vorstellen",
+       "to introduce yourself",
+       "Darf ich mich vorstellen?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Reflexiv oder nicht?",
+    "p": [
+     "Many verbs work with and without sich. With sich, the action goes back to the subject. Without sich, it goes to someone or something else.",
+     "With a plural subject, uns, euch and sich can also mean each other. Add gegenseitig to make this clear.",
+     "Some verbs are reflexive in German but not in English: sich beeilen (hurry), sich erholen (relax), sich verspäten (be late), sich erkälten (catch a cold)."
+    ],
+    "ex": [
+     [
+      "Ich ärgere mich über den Fehler.",
+      "I'm annoyed about the mistake."
+     ],
+     [
+      "Der Fehler ärgert mich.",
+      "The mistake annoys me."
+     ],
+     [
+      "Ich stelle Ihnen meinen Kollegen Herrn Yilmaz vor.",
+      "Let me introduce my colleague, Mr. Yilmaz."
+     ],
+     [
+      "Wir kennen uns seit dem Deutschkurs.",
+      "We have known each other since the German course."
+     ],
+     [
+      "Die Nachbarn helfen sich gegenseitig.",
+      "The neighbors help each other."
+     ]
+    ]
+   },
+   {
+    "h": "Die Stellung von sich im Satz",
+    "p": [
+     "sich comes early in the sentence, right after the conjugated verb or after a pronoun subject. It never moves behind the Partizip or the infinitive at the end: Ich muss mich beeilen.",
+     "When another part starts the sentence (inversion), a pronoun subject comes before sich: Am Wochenende erhole ich mich. A noun subject often comes after sich.",
+     "In the Perfekt, reflexive verbs use haben: Ich habe mich beeilt. Exception: when uns or sich means each other, verbs like begegnen keep sein: Wir sind uns im Park begegnet.",
+     "In a zu-infinitive the pronoun still matches the person: Ich versuche, mich zu entspannen. Vergessen Sie nicht, sich anzumelden."
+    ],
+    "table": {
+     "head": [
+      "Satz",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Hauptsatz",
+       "Ich erhole mich am Wochenende."
+      ],
+      [
+       "Inversion",
+       "Am Wochenende erhole ich mich."
+      ],
+      [
+       "Nomen als Subjekt",
+       "Gestern hat sich mein Kollege krankgemeldet."
+      ],
+      [
+       "mit Modalverb",
+       "Ich muss mich am Wochenende erholen."
+      ],
+      [
+       "Perfekt (immer mit haben)",
+       "Ich habe mich am Wochenende gut erholt."
+      ],
+      [
+       "Nebensatz",
+       "…, weil ich mich am Wochenende erholen will."
+      ],
+      [
+       "Imperativ",
+       "Erhol dich gut! Erholen Sie sich gut!"
+      ],
+      [
+       "Infinitiv mit zu",
+       "Ich versuche, mich am Wochenende zu erholen."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich möchte sich für den Kurs anmelden.",
+    "Ich möchte mich für den Kurs anmelden.",
+    "sich is only for er, sie, es, man, sie (plural) and Sie. The subject is ich, so the pronoun is mich."
+   ],
+   [
+    "Ich wasche mich die Hände.",
+    "Ich wasche mir die Hände.",
+    "die Hände is already the Akkusativ object, so the reflexive pronoun is Dativ: mir."
+   ],
+   [
+    "Ich habe mir erkältet.",
+    "Ich habe mich erkältet.",
+    "erkälten has no other object, so the pronoun is Akkusativ: mich."
+   ],
+   [
+    "Ich kann mich das gut vorstellen.",
+    "Ich kann mir das gut vorstellen.",
+    "sich etwas vorstellen (imagine) takes the Dativ: mir. Ich stelle mich vor means I introduce myself."
+   ],
+   [
+    "Könnten Sie Sich bitte kurz vorstellen?",
+    "Könnten Sie sich bitte kurz vorstellen?",
+    "The reflexive pronoun for formal Sie is sich, and it is always lowercase."
+   ],
+   [
+    "Ich freue auf Ihre Antwort.",
+    "Ich freue mich auf Ihre Antwort.",
+    "sich freuen always needs the reflexive pronoun."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often offers mich, mir and sich as options, or tests a reflexive phrase in a formal email (Ich bedanke mich für …, Ich würde mich freuen, wenn …). In Schreiben, check every reflexive verb: the pronoun must match the subject, and with Sie it is sich.",
+  "items": [
+   {
+    "q": "Ich habe leider vergessen, ___ rechtzeitig für die Prüfung anzumelden.",
+    "o": [
+     "sich",
+     "mir",
+     "mich"
+    ],
+    "a": 2,
+    "why": "In the zu-clause the pronoun still matches the subject ich: mich. sich comes from the dictionary form sich anmelden, but it is only for er, sie, es, man and Sie."
+   },
+   {
+    "q": "Nach dem Sport dusche ich und wasche ___ die Haare.",
+    "o": [
+     "mir",
+     "mich",
+     "sich"
+    ],
+    "a": 0,
+    "why": "die Haare is already the Akkusativ object, so the reflexive pronoun is Dativ: mir. mich is right only without a second object: Ich wasche mich."
+   },
+   {
+    "q": "Können Sie ___ bitte bis Freitag bei uns melden?",
+    "o": [
+     "Sie",
+     "sich",
+     "Ihnen"
+    ],
+    "a": 1,
+    "why": "For formal Sie the reflexive pronoun is always sich, in lowercase. Sie and Ihnen are never used to point back to the subject."
+   },
+   {
+    "q": "Ich kann ___ gut vorstellen, nach dem Kurs in Wien zu arbeiten.",
+    "o": [
+     "mich",
+     "mir",
+     "sich"
+    ],
+    "a": 1,
+    "why": "Here sich vorstellen means imagine, and what you imagine is the zu-clause, so the pronoun is Dativ: mir. Ich stelle mich vor (Akkusativ) means I introduce myself."
+   },
+   {
+    "q": "Gestern ___ ich mich bei der Arbeit erkältet.",
+    "o": [
+     "habe",
+     "bin",
+     "war"
+    ],
+    "a": 0,
+    "why": "Reflexive verbs always form the Perfekt with haben: ich habe mich erkältet. bin feels possible because catching a cold is a change, but it is wrong with sich."
+   },
+   {
+    "q": "Mach ___ keine Sorgen, ich rufe dich heute Abend an!",
+    "o": [
+     "dich",
+     "sich",
+     "dir"
+    ],
+    "a": 2,
+    "why": "sich Sorgen machen already has an Akkusativ object (Sorgen), so the pronoun is Dativ: dir. dich would be Akkusativ, and sich does not fit a du imperative."
+   }
+  ]
+ },
+ {
+  "id": "verben-praep",
+  "group": "Verben",
+  "title": "Verben mit Präpositionen",
+  "level": "A2",
+  "summary": "Many German verbs need a fixed preposition, and the preposition decides the case: warten auf + Akkusativ, teilnehmen an + Dativ. Learn verb, preposition and case together, because they rarely match English.",
+  "sections": [
+   {
+    "h": "Die Regel: Verb + Präposition + Kasus",
+    "p": [
+     "The preposition belongs to the verb. You cannot guess it from English: warten auf (wait for), denken an (think of).",
+     "The preposition also fixes the case. mit, von, bei, nach, zu and aus always take the Dativ. für, um and gegen always take the Akkusativ.",
+     "With an, auf, in, über, unter and vor, the verb decides. Rules of thumb: über with a verb is Akkusativ, auf and in are almost always Akkusativ, vor and unter are Dativ. With an you must learn each verb: denken an + A, but teilnehmen an + D.",
+     "In the tables, A means Akkusativ and D means Dativ. A separable prefix or a Partizip still goes to the very end: Ich bereite mich auf die Prüfung vor."
+    ],
+    "table": {
+     "head": [
+      "Präposition",
+      "Kasus",
+      "Beispiele"
+     ],
+     "rows": [
+      [
+       "über",
+       "Akkusativ",
+       "sprechen über, sich ärgern über, nachdenken über"
+      ],
+      [
+       "auf, in",
+       "fast immer Akkusativ",
+       "warten auf, sich freuen auf, hoffen auf, Lust haben auf, sich konzentrieren auf, sich verlassen auf, sich verlieben in"
+      ],
+      [
+       "für, um, gegen",
+       "Akkusativ",
+       "sich interessieren für, sich entschuldigen für, sich kümmern um"
+      ],
+      [
+       "an",
+       "Akkusativ oder Dativ: lernen!",
+       "denken an + A, teilnehmen an + D"
+      ],
+      [
+       "vor, unter",
+       "Dativ",
+       "Angst haben vor, leiden unter"
+      ],
+      [
+       "mit, von, bei, nach, zu, aus",
+       "Dativ",
+       "sprechen mit, träumen von, sich verabschieden von, fragen nach, sich erkundigen nach"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Verben mit Präposition + Akkusativ",
+    "table": {
+     "head": [
+      "Verb",
+      "Präposition",
+      "Englisch",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "achten",
+       "auf + A",
+       "to pay attention to",
+       "Bitte achten Sie auf Ihr Gepäck."
+      ],
+      [
+       "antworten",
+       "auf + A",
+       "to reply to",
+       "Ich antworte gern auf Ihre Fragen."
+      ],
+      [
+       "aufpassen",
+       "auf + A",
+       "to look after",
+       "Kannst du heute auf die Kinder aufpassen?"
+      ],
+      [
+       "sich freuen",
+       "auf + A",
+       "to look forward to",
+       "Ich freue mich auf das Wochenende."
+      ],
+      [
+       "sich vorbereiten",
+       "auf + A",
+       "to prepare for",
+       "Ich bereite mich auf die Prüfung vor."
+      ],
+      [
+       "warten",
+       "auf + A",
+       "to wait for",
+       "Wir warten auf den Techniker."
+      ],
+      [
+       "sich ärgern",
+       "über + A",
+       "to be annoyed about",
+       "Er ärgert sich über die hohen Preise."
+      ],
+      [
+       "sich beschweren",
+       "über + A",
+       "to complain about",
+       "Ich beschwere mich über den schlechten Service."
+      ],
+      [
+       "sich freuen",
+       "über + A",
+       "to be glad about",
+       "Ich freue mich über deine Nachricht."
+      ],
+      [
+       "sich informieren",
+       "über + A",
+       "to find out about",
+       "Ich möchte mich über Ihre Kurse informieren."
+      ],
+      [
+       "nachdenken",
+       "über + A",
+       "to think about",
+       "Ich denke über Ihr Angebot nach."
+      ],
+      [
+       "sprechen, reden, sich unterhalten",
+       "über + A",
+       "to talk about",
+       "Wir sprechen morgen über den Plan."
+      ],
+      [
+       "sich bedanken",
+       "für + A",
+       "to thank for",
+       "Ich bedanke mich für die Einladung."
+      ],
+      [
+       "sich entscheiden",
+       "für + A",
+       "to decide on",
+       "Ich habe mich für das blaue Sofa entschieden."
+      ],
+      [
+       "sich interessieren",
+       "für + A",
+       "to be interested in",
+       "Sie interessiert sich für Kunst."
+      ],
+      [
+       "ausgeben",
+       "für + A",
+       "to spend on",
+       "Wie viel gibst du für Lebensmittel aus?"
+      ],
+      [
+       "bitten",
+       "um + A",
+       "to ask for",
+       "Ich bitte Sie um einen Termin."
+      ],
+      [
+       "sich bewerben",
+       "um + A",
+       "to apply for",
+       "Ich bewerbe mich um die Stelle als Koch."
+      ],
+      [
+       "sich kümmern",
+       "um + A",
+       "to take care of",
+       "Wer kümmert sich um den Hund?"
+      ],
+      [
+       "es geht",
+       "um + A",
+       "it is about",
+       "Im Text geht es um Wohnungen in Berlin."
+      ],
+      [
+       "denken",
+       "an + A",
+       "to think of",
+       "Ich denke oft an meine Familie."
+      ],
+      [
+       "sich erinnern",
+       "an + A",
+       "to remember",
+       "Erinnerst du dich an unseren ersten Kurs?"
+      ],
+      [
+       "sich gewöhnen",
+       "an + A",
+       "to get used to",
+       "Ich habe mich an das Wetter gewöhnt."
+      ],
+      [
+       "sich wenden",
+       "an + A",
+       "to contact, to turn to",
+       "Bitte wenden Sie sich an die Rezeption."
+      ],
+      [
+       "sich verlieben",
+       "in + A",
+       "to fall in love with",
+       "Er hat sich in seine Kollegin verliebt."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Verben mit Präposition + Dativ",
+    "table": {
+     "head": [
+      "Verb",
+      "Präposition",
+      "Englisch",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "teilnehmen",
+       "an + D",
+       "to take part in",
+       "Ich nehme am Deutschkurs teil."
+      ],
+      [
+       "arbeiten",
+       "an + D",
+       "to work on",
+       "Wir arbeiten an einem neuen Projekt."
+      ],
+      [
+       "zweifeln",
+       "an + D",
+       "to doubt",
+       "Ich zweifle nicht an deinem Erfolg."
+      ],
+      [
+       "Angst haben",
+       "vor + D",
+       "to be afraid of",
+       "Mein Sohn hat Angst vor dem Zahnarzt."
+      ],
+      [
+       "sich fürchten",
+       "vor + D",
+       "to be afraid of",
+       "Sie fürchtet sich vor Hunden."
+      ],
+      [
+       "warnen",
+       "vor + D",
+       "to warn about",
+       "Ich warne dich vor dem Hund."
+      ],
+      [
+       "leiden",
+       "unter + D",
+       "to suffer from",
+       "Viele Menschen leiden unter Stress."
+      ],
+      [
+       "sich beschäftigen",
+       "mit + D",
+       "to deal with, to spend time on",
+       "Ich beschäftige mich gern mit Computern."
+      ],
+      [
+       "sprechen, telefonieren, sich unterhalten",
+       "mit + D",
+       "to talk to, to phone",
+       "Ich spreche morgen mit meiner Chefin."
+      ],
+      [
+       "sich treffen, sich verabreden",
+       "mit + D",
+       "to meet, to arrange to meet",
+       "Ich treffe mich heute mit Freunden."
+      ],
+      [
+       "anfangen, aufhören",
+       "mit + D",
+       "to start, to stop",
+       "Wann hörst du mit der Arbeit auf?"
+      ],
+      [
+       "einverstanden sein",
+       "mit + D",
+       "to agree with",
+       "Ich bin mit Ihrem Vorschlag einverstanden."
+      ],
+      [
+       "zufrieden sein",
+       "mit + D",
+       "to be happy with",
+       "Wir sind mit der neuen Wohnung sehr zufrieden."
+      ],
+      [
+       "abhängen",
+       "von + D",
+       "to depend on",
+       "Das hängt vom Wetter ab."
+      ],
+      [
+       "erzählen",
+       "von + D",
+       "to tell about",
+       "Erzähl mal von deinem Urlaub!"
+      ],
+      [
+       "halten",
+       "von + D",
+       "to think of (opinion)",
+       "Was hältst du von meiner Idee?"
+      ],
+      [
+       "träumen",
+       "von + D",
+       "to dream of",
+       "Ich träume von einem Haus am See."
+      ],
+      [
+       "sich bedanken, sich entschuldigen",
+       "bei + D",
+       "to thank, to apologize to",
+       "Ich entschuldige mich bei Ihnen für den Fehler."
+      ],
+      [
+       "sich beschweren",
+       "bei + D",
+       "to complain to",
+       "Ich habe mich beim Vermieter beschwert."
+      ],
+      [
+       "helfen",
+       "bei + D",
+       "to help with",
+       "Kannst du mir beim Umzug helfen?"
+      ],
+      [
+       "fragen",
+       "nach + D",
+       "to ask about",
+       "Ein Tourist fragt nach dem Weg."
+      ],
+      [
+       "suchen",
+       "nach + D",
+       "to look for",
+       "Ich suche nach einer günstigen Wohnung."
+      ],
+      [
+       "einladen",
+       "zu + D",
+       "to invite to",
+       "Ich lade dich zu meiner Party ein."
+      ],
+      [
+       "gratulieren",
+       "zu + D",
+       "to congratulate on",
+       "Wir gratulieren dir zum Geburtstag."
+      ],
+      [
+       "bestehen",
+       "aus + D",
+       "to consist of",
+       "Die Wohnung besteht aus drei Zimmern."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Fragen und Antworten: worauf, darauf, auf wen, auf ihn",
+    "p": [
+     "For a thing, ask with wo + preposition and answer with da + preposition: Worauf wartest du? Auf das Paket. Ich warte schon seit Montag darauf.",
+     "For a person, ask with preposition + wen (Akkusativ) or wem (Dativ). Answer with preposition + pronoun: Auf wen wartest du? Auf Lisa. Ich warte auf sie.",
+     "If the preposition starts with a vowel, add an r: worauf, woran, worüber, worum, darauf, daran, darüber, darum.",
+     "Auf was? and Über was? are common in speech. In writing and in the exam, use worauf and worüber.",
+     "A da-word can also point forward to a whole clause: Ich freue mich darauf, Sie bald kennenzulernen. Ich habe nicht daran gedacht, dass heute Feiertag ist."
+    ],
+    "table": {
+     "head": [
+      "Präposition",
+      "Frage: Sache",
+      "Antwort: Sache",
+      "Frage: Person",
+      "Antwort: Person"
+     ],
+     "rows": [
+      [
+       "auf + A",
+       "worauf?",
+       "darauf",
+       "auf wen?",
+       "auf ihn / sie"
+      ],
+      [
+       "über + A",
+       "worüber?",
+       "darüber",
+       "über wen?",
+       "über ihn / sie"
+      ],
+      [
+       "an + A",
+       "woran?",
+       "daran",
+       "an wen?",
+       "an ihn / sie"
+      ],
+      [
+       "an + D",
+       "woran?",
+       "daran",
+       "an wem?",
+       "an ihm / ihr"
+      ],
+      [
+       "um + A",
+       "worum?",
+       "darum",
+       "um wen?",
+       "um ihn / sie"
+      ],
+      [
+       "für + A",
+       "wofür?",
+       "dafür",
+       "für wen?",
+       "für ihn / sie"
+      ],
+      [
+       "mit + D",
+       "womit?",
+       "damit",
+       "mit wem?",
+       "mit ihm / ihr"
+      ],
+      [
+       "von + D",
+       "wovon?",
+       "davon",
+       "von wem?",
+       "von ihm / ihr"
+      ],
+      [
+       "nach + D",
+       "wonach?",
+       "danach",
+       "nach wem?",
+       "nach ihm / ihr"
+      ],
+      [
+       "zu + D",
+       "wozu?",
+       "dazu",
+       "zu wem?",
+       "zu ihm / ihr"
+      ],
+      [
+       "vor + D",
+       "wovor?",
+       "davor",
+       "vor wem?",
+       "vor ihm / ihr"
+      ],
+      [
+       "bei + D",
+       "wobei?",
+       "dabei",
+       "bei wem?",
+       "bei ihm / ihr"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Worüber habt ihr in der Besprechung gesprochen? Über den neuen Dienstplan.",
+      "What did you talk about in the meeting? The new shift schedule."
+     ],
+     [
+      "Mit wem hast du telefoniert? Mit meiner Vermieterin.",
+      "Who did you talk to on the phone? My landlady."
+     ],
+     [
+      "Denkst du an den Termin morgen? Ja, ich denke daran.",
+      "Will you remember the appointment tomorrow? Yes, I will."
+     ],
+     [
+      "Denkst du oft an deine Eltern? Ja, ich denke oft an sie.",
+      "Do you often think of your parents? Yes, I often think of them."
+     ]
+    ]
+   },
+   {
+    "h": "Achtung: Paare, die man leicht verwechselt",
+    "p": [
+     "Some verbs change their meaning with another preposition, or with no preposition. These pairs are favorite exam gaps."
+    ],
+    "table": {
+     "head": [
+      "Verb",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "sich freuen auf + A",
+       "looking forward to something in the future",
+       "Ich freue mich auf die Ferien."
+      ],
+      [
+       "sich freuen über + A",
+       "glad about something you have or that happened",
+       "Ich freue mich über dein Geschenk."
+      ],
+      [
+       "sprechen mit + D",
+       "the person you talk to",
+       "Ich spreche mit dem Arzt."
+      ],
+      [
+       "sprechen über + A",
+       "the topic you talk about",
+       "Wir sprechen über die Ergebnisse."
+      ],
+      [
+       "denken an + A",
+       "to think of, to not forget",
+       "Denk bitte an den Termin!"
+      ],
+      [
+       "nachdenken über + A",
+       "to think something over",
+       "Ich denke über das Angebot nach."
+      ],
+      [
+       "antworten + D",
+       "to answer a person",
+       "Ich antworte Ihnen morgen."
+      ],
+      [
+       "antworten auf + A",
+       "to answer a question or a letter",
+       "Ich antworte gern auf Ihre E-Mail."
+      ],
+      [
+       "fragen nach + D",
+       "to ask for information",
+       "Er fragt nach dem Preis."
+      ],
+      [
+       "bitten um + A",
+       "to ask for something you want to get",
+       "Er bittet um Hilfe."
+      ],
+      [
+       "sich erinnern an + A",
+       "to remember",
+       "Ich erinnere mich gut an den Tag."
+      ],
+      [
+       "jemanden erinnern an + A",
+       "to remind someone about",
+       "Erinnern Sie mich bitte an den Termin!"
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich warte für den Bus.",
+    "Ich warte auf den Bus.",
+    "warten takes auf + Akkusativ. Don't translate the English for."
+   ],
+   [
+    "Ich freue mich über deinen Besuch nächste Woche.",
+    "Ich freue mich auf deinen Besuch nächste Woche.",
+    "The visit is in the future, so it is sich freuen auf. über is for something you already have or that already happened."
+   ],
+   [
+    "Ich möchte an den Kurs teilnehmen.",
+    "Ich möchte am Kurs teilnehmen.",
+    "teilnehmen an takes the Dativ: an dem, short am Kurs."
+   ],
+   [
+    "Ich bitte Sie für einen Termin.",
+    "Ich bitte Sie um einen Termin.",
+    "bitten takes um + Akkusativ, even though English says ask for."
+   ],
+   [
+    "Danke für das Paket! Ich habe mich sehr über es gefreut.",
+    "Danke für das Paket! Ich habe mich sehr darüber gefreut.",
+    "For a thing, use a da-word. A preposition + es is not possible."
+   ],
+   [
+    "Wartest du auf Lisa? Ja, ich warte darauf.",
+    "Wartest du auf Lisa? Ja, ich warte auf sie.",
+    "Lisa is a person, so keep the preposition and use a pronoun: auf sie. darauf is only for things."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often gaps the preposition (Ich freue mich … Ihre Antwort) or a da-word (Ich habe mich sehr darüber gefreut). In Schreiben, phrases like sich bedanken für, sich entschuldigen für, sich freuen auf and teilnehmen an come up in almost every email, so learn them as whole phrases with the case.",
+  "items": [
+   {
+    "q": "Ich warte schon seit zwei Wochen ___ eine Antwort von Ihnen.",
+    "o": [
+     "für",
+     "auf",
+     "an"
+    ],
+    "a": 1,
+    "why": "warten always takes auf + Akkusativ: auf eine Antwort. für is the English for, but German does not use it with warten."
+   },
+   {
+    "q": "Leider kann ich nicht an ___ Ausflug am Freitag teilnehmen.",
+    "o": [
+     "den",
+     "dem",
+     "der"
+    ],
+    "a": 1,
+    "why": "teilnehmen an takes the Dativ, and Ausflug is masculine: an dem (am) Ausflug. den is the Akkusativ, which is right for denken an, not for teilnehmen an."
+   },
+   {
+    "q": "___ interessieren Sie sich besonders? Für Sport oder für Musik?",
+    "o": [
+     "Wofür",
+     "Für wen",
+     "Worauf"
+    ],
+    "a": 0,
+    "why": "sich interessieren takes für, and the answer is a thing (Sport, Musik), so the question is wofür. Für wen asks about a person."
+   },
+   {
+    "q": "Hast du schon mit deinem Vermieter gesprochen? Nein, ich spreche morgen ___.",
+    "o": [
+     "mit ihm",
+     "damit",
+     "mit ihn"
+    ],
+    "a": 0,
+    "why": "Der Vermieter is a person, so keep the preposition and use a pronoun. mit takes the Dativ: mit ihm. damit is only for things."
+   },
+   {
+    "q": "___ wartest du? Auf deine Schwester?",
+    "o": [
+     "Worauf",
+     "Auf wem",
+     "Auf wen"
+    ],
+    "a": 2,
+    "why": "The answer is a person, so the question is preposition + wen. warten auf takes the Akkusativ: auf wen, not auf wem. Worauf asks about a thing."
+   },
+   {
+    "q": "Vielen Dank für die schönen Blumen! Ich freue mich sehr ___.",
+    "o": [
+     "darauf",
+     "dafür",
+     "darüber"
+    ],
+    "a": 2,
+    "why": "You already have the flowers, so it is sich freuen über: darüber. darauf would mean you are looking forward to something that comes later."
+   }
+  ]
+ },
+ {
+  "id": "verben-kasus",
+  "group": "Verben",
+  "title": "Verben mit Dativ und Akkusativ",
+  "level": "A1",
+  "summary": "Most verbs take an Akkusativ object, but some common verbs take the Dativ (helfen, danken, gefallen), and verbs of giving take both: a Dativ for the person and an Akkusativ for the thing.",
+  "sections": [
+   {
+    "h": "Die Grundregel: wen oder wem?",
+    "p": [
+     "Most verbs with one object take the Akkusativ. Ask wen? or was?: Ich besuche meinen Onkel. Ich kaufe einen Tisch.",
+     "Some common verbs take the Dativ. Ask wem?: Ich helfe meinem Onkel.",
+     "Verbs of giving, sending, showing and telling often have two objects: the person in the Dativ and the thing in the Akkusativ: Ich schicke meinem Onkel ein Paket.",
+     "The case comes from the German verb, not from English. In English, help someone looks like a normal object, but helfen takes the Dativ."
+    ],
+    "table": {
+     "head": [
+      "Verben",
+      "Kasus",
+      "Frage",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "besuchen, kaufen, sehen, fragen, anrufen …",
+       "Akkusativ",
+       "wen? was?",
+       "Ich rufe meinen Onkel an."
+      ],
+      [
+       "helfen, danken, gefallen …",
+       "Dativ",
+       "wem?",
+       "Ich helfe meinem Onkel."
+      ],
+      [
+       "geben, schicken, zeigen …",
+       "Dativ + Akkusativ",
+       "wem? + was?",
+       "Ich schicke meinem Onkel ein Paket."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Die Formen im Akkusativ und Dativ",
+    "p": [
+     "For the articles, only the masculine changes from Nominativ to Akkusativ (der becomes den). In the Dativ, every article changes. Pronouns change in both cases, except sie, es and Sie, which stay the same in the Akkusativ.",
+     "The Dativ plural adds -n to the noun if it does not already end in -n or -s: den Kindern, but den Autos.",
+     "More on articles and endings: see the topic Die vier Fälle."
+    ],
+    "table": {
+     "head": [
+      "Nominativ",
+      "Akkusativ",
+      "Dativ"
+     ],
+     "rows": [
+      [
+       "der / ein / mein Freund",
+       "den / einen / meinen Freund",
+       "dem / einem / meinem Freund"
+      ],
+      [
+       "die / eine / meine Freundin",
+       "die / eine / meine Freundin",
+       "der / einer / meiner Freundin"
+      ],
+      [
+       "das / ein / mein Kind",
+       "das / ein / mein Kind",
+       "dem / einem / meinem Kind"
+      ],
+      [
+       "die / meine Kinder",
+       "die / meine Kinder",
+       "den / meinen Kindern"
+      ],
+      [
+       "ich / du",
+       "mich / dich",
+       "mir / dir"
+      ],
+      [
+       "er / sie / es",
+       "ihn / sie / es",
+       "ihm / ihr / ihm"
+      ],
+      [
+       "wir / ihr",
+       "uns / euch",
+       "uns / euch"
+      ],
+      [
+       "sie / Sie",
+       "sie / Sie",
+       "ihnen / Ihnen"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Verben mit Dativ",
+    "p": [
+     "These verbs take a Dativ object. Learn them as a list, because English gives no hint.",
+     "With gefallen, schmecken, passen, gehören, fehlen and wehtun, the thing is the subject and the person is in the Dativ. The verb agrees with the thing: Die Schuhe gefallen mir.",
+     "antworten and danken take the Dativ for the person and a preposition for the thing: Ich antworte Ihnen auf Ihre Frage. Ich danke Ihnen für Ihre Hilfe. glauben takes the Dativ for a person and the Akkusativ for a thing: Ich glaube dir. Ich glaube das nicht.",
+     "Some phrases with sein or es also put the person in the Dativ: Mir ist kalt. Es geht mir gut. Es tut mir leid."
+    ],
+    "table": {
+     "head": [
+      "Verb",
+      "Englisch",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "antworten",
+       "to answer",
+       "Bitte antworten Sie mir bis Freitag."
+      ],
+      [
+       "danken",
+       "to thank",
+       "Ich danke Ihnen für Ihre Hilfe."
+      ],
+      [
+       "fehlen",
+       "to be missing",
+       "Mir fehlt noch ein Formular."
+      ],
+      [
+       "folgen",
+       "to follow",
+       "Bitte folgen Sie mir."
+      ],
+      [
+       "gefallen",
+       "to like (to be pleasing)",
+       "Die Wohnung gefällt mir sehr."
+      ],
+      [
+       "gehören",
+       "to belong to",
+       "Gehört der Schlüssel Ihnen?"
+      ],
+      [
+       "gelingen",
+       "to work out, to succeed",
+       "Der Kuchen ist mir gut gelungen."
+      ],
+      [
+       "glauben",
+       "to believe (a person)",
+       "Ich glaube dir."
+      ],
+      [
+       "gratulieren",
+       "to congratulate",
+       "Ich gratuliere dir zum Geburtstag."
+      ],
+      [
+       "helfen",
+       "to help",
+       "Kannst du mir beim Umzug helfen?"
+      ],
+      [
+       "leidtun",
+       "to be sorry",
+       "Es tut mir leid."
+      ],
+      [
+       "passen",
+       "to fit, to suit",
+       "Der Termin am Montag passt mir gut."
+      ],
+      [
+       "raten",
+       "to advise",
+       "Ich rate dir, früh zu buchen."
+      ],
+      [
+       "schaden",
+       "to harm",
+       "Rauchen schadet der Gesundheit."
+      ],
+      [
+       "schmecken",
+       "to taste (good)",
+       "Schmeckt dir die Suppe?"
+      ],
+      [
+       "stehen",
+       "to suit (clothes)",
+       "Die Jacke steht dir gut."
+      ],
+      [
+       "vertrauen",
+       "to trust",
+       "Ich vertraue meiner Ärztin."
+      ],
+      [
+       "wehtun",
+       "to hurt",
+       "Mir tut der Rücken weh."
+      ],
+      [
+       "zuhören",
+       "to listen to",
+       "Hör mir bitte zu!"
+      ],
+      [
+       "zustimmen",
+       "to agree with",
+       "Da stimme ich Ihnen zu."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Verben mit Dativ und Akkusativ: jemandem etwas geben",
+    "p": [
+     "These verbs have two objects: the person (wem?) in the Dativ and the thing (was?) in the Akkusativ.",
+     "Most of them also work with only the thing: Ich schicke das Paket. Add the person in the Dativ when you need it: Ich schicke dir das Paket."
+    ],
+    "table": {
+     "head": [
+      "Verb",
+      "Englisch",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "anbieten",
+       "to offer",
+       "Darf ich Ihnen einen Kaffee anbieten?"
+      ],
+      [
+       "bringen",
+       "to bring",
+       "Der Kellner bringt den Gästen die Speisekarte."
+      ],
+      [
+       "empfehlen",
+       "to recommend",
+       "Ich empfehle Ihnen dieses Hotel."
+      ],
+      [
+       "erklären",
+       "to explain",
+       "Kannst du mir das erklären?"
+      ],
+      [
+       "erzählen",
+       "to tell",
+       "Erzähl mir alles!"
+      ],
+      [
+       "geben",
+       "to give",
+       "Geben Sie mir bitte die Rechnung."
+      ],
+      [
+       "kaufen",
+       "to buy",
+       "Ich kaufe meinem Sohn ein Fahrrad."
+      ],
+      [
+       "leihen",
+       "to lend",
+       "Kannst du mir dein Auto leihen?"
+      ],
+      [
+       "mitteilen",
+       "to inform, to let know",
+       "Bitte teilen Sie uns Ihre neue Adresse mit."
+      ],
+      [
+       "sagen",
+       "to say, to tell",
+       "Sag mir bitte die Wahrheit."
+      ],
+      [
+       "schenken",
+       "to give as a present",
+       "Wir schenken unserer Lehrerin Blumen."
+      ],
+      [
+       "schicken",
+       "to send",
+       "Ich schicke Ihnen die Unterlagen per E-Mail."
+      ],
+      [
+       "schreiben",
+       "to write",
+       "Ich schreibe meiner Freundin eine Karte."
+      ],
+      [
+       "wünschen",
+       "to wish",
+       "Ich wünsche dir viel Erfolg!"
+      ],
+      [
+       "zeigen",
+       "to show",
+       "Können Sie mir den Weg zeigen?"
+      ],
+      [
+       "zurückgeben",
+       "to give back",
+       "Gib mir bitte mein Buch zurück."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Die Reihenfolge der Objekte",
+    "p": [
+     "Short words come first: a pronoun stands before a noun, whatever its case.",
+     "Two nouns: Dativ before Akkusativ. Two pronouns: Akkusativ before Dativ. A good model is es ihm: Ich gebe es ihm.",
+     "The same order applies in side clauses: …, weil ich es ihm schon gegeben habe.",
+     "In texts you may also see the Akkusativ noun first when it is already known: Ich habe das Buch einer Freundin geliehen. The normal order is always correct."
+    ],
+    "table": {
+     "head": [
+      "Objekte",
+      "Regel",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "zwei Nomen",
+       "Dativ vor Akkusativ",
+       "Ich gebe dem Kunden die Rechnung."
+      ],
+      [
+       "Pronomen und Nomen",
+       "Pronomen zuerst",
+       "Ich gebe ihm die Rechnung."
+      ],
+      [
+       "Nomen und Pronomen",
+       "Pronomen zuerst",
+       "Ich gebe sie dem Kunden."
+      ],
+      [
+       "zwei Pronomen",
+       "Akkusativ vor Dativ",
+       "Ich gebe sie ihm."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich helfe dich beim Umzug.",
+    "Ich helfe dir beim Umzug.",
+    "helfen takes the Dativ: dir, not dich."
+   ],
+   [
+    "Ich gefalle die Wohnung.",
+    "Die Wohnung gefällt mir.",
+    "With gefallen, the thing is the subject and the person is in the Dativ."
+   ],
+   [
+    "Ich rufe Ihnen morgen an.",
+    "Ich rufe Sie morgen an.",
+    "anrufen takes the Akkusativ: Sie, not Ihnen."
+   ],
+   [
+    "Kann ich dir etwas fragen?",
+    "Kann ich dich etwas fragen?",
+    "fragen takes the Akkusativ for the person: dich."
+   ],
+   [
+    "Ich danke Sie für die Einladung.",
+    "Ich danke Ihnen für die Einladung.",
+    "danken takes the Dativ: Ihnen."
+   ],
+   [
+    "Ich schicke Ihnen sie morgen.",
+    "Ich schicke sie Ihnen morgen.",
+    "With two pronouns, the Akkusativ comes first: sie Ihnen."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often offers pairs like mir and mich or Sie and Ihnen after verbs such as helfen, danken, gefallen and anrufen. In Schreiben, check the pronoun after every verb: Ich danke Ihnen, Ich rufe Sie an, Ich schicke Ihnen die Unterlagen.",
+  "items": [
+   {
+    "q": "Vielen Dank, dass Sie ___ beim Ausfüllen des Formulars geholfen haben.",
+    "o": [
+     "mich",
+     "ich",
+     "mir"
+    ],
+    "a": 2,
+    "why": "helfen takes the Dativ, so the person is mir. mich is the Akkusativ, and helfen never takes it."
+   },
+   {
+    "q": "Ich rufe ___ morgen Vormittag an, um einen Termin zu vereinbaren.",
+    "o": [
+     "Sie",
+     "Ihnen",
+     "Ihr"
+    ],
+    "a": 0,
+    "why": "anrufen takes the Akkusativ: Ich rufe Sie an. Ihnen is the Dativ and a very common mistake with anrufen."
+   },
+   {
+    "q": "Die neuen Schuhe ___ mir leider nicht.",
+    "o": [
+     "gefällt",
+     "gefallen",
+     "gefalle"
+    ],
+    "a": 1,
+    "why": "With gefallen, the thing is the subject. Die Schuhe is plural, so the verb is gefallen. gefällt would need one thing: Der Schuh gefällt mir."
+   },
+   {
+    "q": "Können Sie bitte ___ Vermieter den Schlüssel geben?",
+    "o": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "a": 0,
+    "why": "geben has two objects: the person in the Dativ (dem Vermieter) and the thing in the Akkusativ (den Schlüssel). den Vermieter would give the sentence two Akkusativ objects."
+   },
+   {
+    "q": "Das Buch von Herrn Lang? Ich habe ___ schon gestern zurückgegeben.",
+    "o": [
+     "ihm es",
+     "ihn ihm",
+     "es ihm"
+    ],
+    "a": 2,
+    "why": "With two pronouns, the Akkusativ comes first: es ihm. Das Buch is neuter, so the pronoun is es, not ihn."
+   },
+   {
+    "q": "Der Lehrer erklärt ___ die neue Grammatik noch einmal.",
+    "o": [
+     "die Schüler",
+     "den Schülern",
+     "der Schüler"
+    ],
+    "a": 1,
+    "why": "erklären takes the person in the Dativ. The Dativ plural is den + noun + n: den Schülern. die Schüler would be a second Akkusativ."
+   }
+  ]
+ },
+ {
+  "id": "konjunktiv2",
+  "group": "Verben",
+  "title": "Konjunktiv II: würde, hätte, wäre, könnte",
+  "level": "A2",
+  "summary": "The Konjunktiv II is the form for polite requests, wishes, advice and things that are not real: Könnten Sie …? Ich würde gern … Wenn ich Zeit hätte, … You need it in every formal email and in the oral exam.",
+  "sections": [
+   {
+    "h": "Die Formen",
+    "p": [
+     "For haben, sein, werden and most modal verbs, take the Präteritum and add an umlaut: hatte → hätte, war → wäre, wurde → würde, konnte → könnte, musste → müsste, durfte → dürfte.",
+     "sollte (sollen) and wollte (wollen) have no umlaut, so they look like the Präteritum. The context shows the meaning: Du solltest mehr schlafen.",
+     "ich and er/sie/es always have the same form: ich wäre, er wäre, ich könnte, sie könnte. sollte and dürfte take the same endings as könnte: du solltest, wir dürften.",
+     "möchte is the Konjunktiv II of mögen. That is why it sounds polite.",
+     "For most other verbs, use würde + Infinitiv at the end: Ich würde gern mitkommen.",
+     "B1: verstehen: some verbs have their own form, for example käme (kommen), ginge (gehen), gäbe (geben), wüsste (wissen). You will read es gäbe and ich wüsste gern."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "werden",
+      "haben",
+      "sein",
+      "können",
+      "müssen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "würde",
+       "hätte",
+       "wäre",
+       "könnte",
+       "müsste"
+      ],
+      [
+       "du",
+       "würdest",
+       "hättest",
+       "wärst",
+       "könntest",
+       "müsstest"
+      ],
+      [
+       "er / sie / es",
+       "würde",
+       "hätte",
+       "wäre",
+       "könnte",
+       "müsste"
+      ],
+      [
+       "wir",
+       "würden",
+       "hätten",
+       "wären",
+       "könnten",
+       "müssten"
+      ],
+      [
+       "ihr",
+       "würdet",
+       "hättet",
+       "wärt",
+       "könntet",
+       "müsstet"
+      ],
+      [
+       "sie / Sie",
+       "würden",
+       "hätten",
+       "wären",
+       "könnten",
+       "müssten"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Höflich bitten und fragen",
+    "p": [
+     "In emails, on the phone and at the counter, the Konjunktiv II makes a request polite. Könnten Sie …? and Würden Sie …? sound softer than Können Sie …?",
+     "Useful email phrases: Ich würde mich freuen, wenn … Ich wäre Ihnen dankbar, wenn … Wäre es möglich, …?"
+    ],
+    "table": {
+     "head": [
+      "direkt",
+      "höflich mit Konjunktiv II"
+     ],
+     "rows": [
+      [
+       "Geben Sie mir die Rechnung.",
+       "Könnten Sie mir bitte die Rechnung geben?"
+      ],
+      [
+       "Ich will einen Termin.",
+       "Ich hätte gern einen Termin."
+      ],
+      [
+       "Kann ich kurz Ihr Telefon benutzen?",
+       "Dürfte ich kurz Ihr Telefon benutzen?"
+      ],
+      [
+       "Ist das möglich?",
+       "Wäre das möglich?"
+      ],
+      [
+       "Haben Sie kurz Zeit?",
+       "Hätten Sie kurz Zeit?"
+      ],
+      [
+       "Antworten Sie bitte schnell.",
+       "Ich würde mich über eine schnelle Antwort freuen."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Könnten Sie mir bitte sagen, wann der Kurs beginnt?",
+      "Could you please tell me when the course starts?"
+     ],
+     [
+      "Wäre es möglich, den Termin auf Donnerstag zu verschieben?",
+      "Would it be possible to move the appointment to Thursday?"
+     ],
+     [
+      "Ich wäre Ihnen dankbar, wenn Sie mir die Unterlagen schicken könnten.",
+      "I would be grateful if you could send me the documents."
+     ]
+    ]
+   },
+   {
+    "h": "Wünsche, Ratschläge und Vorschläge",
+    "p": [
+     "For a wish, use gern with würde, hätte or wäre: Ich würde gern …, Ich hätte gern …, Ich wäre gern …",
+     "For advice, use sollte, or An deiner Stelle würde ich … (If I were you, I would …).",
+     "For a suggestion, use könnte or wäre: Wir könnten …, Wie wäre es mit …? This is very useful in Sprechen Teil 3.",
+     "An unreal wish can be a wenn-clause on its own, with doch or nur: Wenn ich nur mehr Zeit hätte!"
+    ],
+    "table": {
+     "head": [
+      "Funktion",
+      "Redemittel",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Wunsch",
+       "Ich würde gern …",
+       "Ich würde gern im Ausland arbeiten."
+      ],
+      [
+       "Wunsch",
+       "Ich hätte gern …",
+       "Ich hätte gern mehr Zeit für meine Familie."
+      ],
+      [
+       "Wunsch",
+       "Ich wäre gern …",
+       "Ich wäre jetzt gern am Meer."
+      ],
+      [
+       "Rat",
+       "Du solltest … / Sie sollten …",
+       "Du solltest mehr schlafen."
+      ],
+      [
+       "Rat",
+       "An deiner Stelle würde ich …",
+       "An deiner Stelle würde ich zum Arzt gehen."
+      ],
+      [
+       "Vorschlag",
+       "Wir könnten …",
+       "Wir könnten am Samstag zusammen kochen."
+      ],
+      [
+       "Vorschlag",
+       "Wie wäre es mit …?",
+       "Wie wäre es mit einem Picknick im Park?"
+      ],
+      [
+       "Vorschlag",
+       "Hättest du Lust, … zu …?",
+       "Hättest du Lust, am Sonntag ins Kino zu gehen?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Irreale Bedingungen: Wenn ich Zeit hätte, …",
+    "p": [
+     "For a condition that is not real now, use the Konjunktiv II in both clauses: Wenn ich Zeit hätte, würde ich dich besuchen. This means: I don't have time.",
+     "wenn sends the verb to the end. If the wenn-clause comes first, the main clause starts with the verb: Wenn ich Zeit hätte, würde ich …",
+     "Use the short forms hätte, wäre, könnte and müsste. würde haben and würde sein are possible but sound clumsy.",
+     "B1: verstehen: the wenn-clause can also start with the verb, without wenn: Hätte ich Zeit, würde ich kommen."
+    ],
+    "table": {
+     "head": [
+      "Bedingung",
+      "Beispiel",
+      "Bedeutung"
+     ],
+     "rows": [
+      [
+       "real (Indikativ)",
+       "Wenn ich Zeit habe, komme ich.",
+       "Maybe I will have time."
+      ],
+      [
+       "irreal (Konjunktiv II)",
+       "Wenn ich Zeit hätte, würde ich kommen.",
+       "I don't have time."
+      ],
+      [
+       "irreal, Vergangenheit",
+       "Wenn ich Zeit gehabt hätte, wäre ich gekommen.",
+       "I didn't have time. B1: verstehen"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Wenn ich ein Auto hätte, müsste ich nicht so früh aufstehen.",
+      "If I had a car, I wouldn't have to get up so early."
+     ],
+     [
+      "Wenn die Wohnung größer wäre, würden wir sie sofort nehmen.",
+      "If the apartment were bigger, we would take it right away."
+     ],
+     [
+      "Ich würde gern mitkommen, wenn ich nicht arbeiten müsste.",
+      "I'd like to come along if I didn't have to work."
+     ]
+    ]
+   },
+   {
+    "h": "Die Vergangenheit: hätte gemacht, wäre gefahren",
+    "p": [
+     "B1: verstehen. For the past, use hätte or wäre plus the Partizip II. Choose hätte or wäre as in the Perfekt: ich habe gemacht → ich hätte gemacht, ich bin gefahren → ich wäre gefahren.",
+     "It often expresses regret, or something that almost happened: Fast hätte ich den Zug verpasst."
+    ],
+    "ex": [
+     [
+      "Wenn ich das gewusst hätte, hätte ich dich angerufen.",
+      "If I had known that, I would have called you."
+     ],
+     [
+      "Wir wären gern gekommen, aber wir waren krank.",
+      "We would have liked to come, but we were sick."
+     ],
+     [
+      "Fast hätte ich den Zug verpasst.",
+      "I almost missed the train."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Wenn ich Zeit habe, würde ich dich besuchen.",
+    "Wenn ich Zeit hätte, würde ich dich besuchen.",
+    "Don't mix real and unreal. Unreal takes the Konjunktiv II in both clauses: hätte … würde."
+   ],
+   [
+    "Konnten Sie mir bitte die Rechnung schicken?",
+    "Könnten Sie mir bitte die Rechnung schicken?",
+    "Without the umlaut, konnten is the Präteritum (past). The polite form is könnten."
+   ],
+   [
+    "Wenn ich hätte mehr Zeit, würde ich mehr Sport machen.",
+    "Wenn ich mehr Zeit hätte, würde ich mehr Sport machen.",
+    "wenn sends the verb to the end of its clause."
+   ],
+   [
+    "Wenn ich reich wäre, ich würde ein Haus kaufen.",
+    "Wenn ich reich wäre, würde ich ein Haus kaufen.",
+    "After the wenn-clause, the main clause starts with the verb: wäre, würde."
+   ],
+   [
+    "Ich würde froh, wenn Sie mir helfen könnten.",
+    "Ich wäre froh, wenn Sie mir helfen könnten.",
+    "würde needs an infinitive at the end. With an adjective like froh or dankbar, use wäre."
+   ]
+  ],
+  "exam": "In Schreiben, polite forms like Könnten Sie …? and Ich würde mich freuen, wenn … improve your email. Sprachbausteine Teil 1 often asks for würde, hätte or wäre, and in Schreiben the main clause after a wenn-clause starts with the verb (Wenn ich Zeit hätte, würde ich …). In Sprechen Teil 3, make suggestions with Wir könnten … and Wie wäre es mit …?",
+  "items": [
+   {
+    "q": "___ Sie mir bitte sagen, wann das Büro morgen geöffnet ist?",
+    "o": [
+     "Würden",
+     "Wären",
+     "Hätten"
+    ],
+    "a": 0,
+    "why": "sagen is an infinitive at the end, so the verb in front must take an infinitive: Würden Sie mir sagen …? wären and hätten cannot go with an infinitive here."
+   },
+   {
+    "q": "Wenn ich mehr Geld ___, würde ich mir eine größere Wohnung suchen.",
+    "o": [
+     "habe",
+     "hätte",
+     "hatte"
+    ],
+    "a": 1,
+    "why": "The main clause has würde, so the condition is unreal and needs the Konjunktiv II: hätte. hatte without the umlaut is the Präteritum, and habe makes the condition real."
+   },
+   {
+    "q": "Ich ___ Ihnen sehr dankbar, wenn Sie mir bald antworten könnten.",
+    "o": [
+     "würde",
+     "hätte",
+     "wäre"
+    ],
+    "a": 2,
+    "why": "dankbar is an adjective, so it goes with sein: Ich wäre Ihnen dankbar. würde would need an infinitive at the end."
+   },
+   {
+    "q": "Wenn das Wetter besser wäre, ___ an den See fahren.",
+    "o": [
+     "wir würden",
+     "würden wir",
+     "wir werden"
+    ],
+    "a": 1,
+    "why": "After a wenn-clause, the main clause starts with the conjugated verb: würden wir. wir würden puts the subject in the verb's place."
+   },
+   {
+    "q": "Wenn ich das früher gewusst ___, hätte ich dir natürlich geholfen.",
+    "o": [
+     "wäre",
+     "würde",
+     "hätte"
+    ],
+    "a": 2,
+    "why": "For the past, use hätte or wäre + Partizip II, as in the Perfekt. wissen takes haben (ich habe gewusst), so it is gewusst hätte."
+   },
+   {
+    "q": "___ du Lust, am Sonntag mit uns wandern zu gehen?",
+    "o": [
+     "Hättest",
+     "Würdest",
+     "Wärst"
+    ],
+    "a": 0,
+    "why": "The phrase is Lust haben, so the polite form is Hättest du Lust …? Würdest would need an infinitive, and Lust sein does not exist."
+   }
+  ]
+ },
+ {
+  "id": "passiv",
+  "group": "Verben",
+  "title": "Passiv",
+  "level": "B1",
+  "summary": "The Passiv puts the action in focus, not the person who does it: Das Paket wird morgen geliefert. You meet it in rules, signs, instructions and news, and you should be able to form it in the Präsens and the Präteritum.",
+  "sections": [
+   {
+    "h": "Aktiv und Passiv",
+    "p": [
+     "In the Aktiv, the person who acts is the subject. In the Passiv, the thing that is done is in focus, and the person often disappears.",
+     "Form: werden in position 2 and the Partizip II at the end: Die Heizung wird repariert.",
+     "The Akkusativ object of the active sentence becomes the subject, so it changes to the Nominativ: Man repariert den Aufzug. → Der Aufzug wird repariert.",
+     "To say who does it, use von + Dativ: Die Heizung wird vom Hausmeister repariert. B1: verstehen: for a cause or a means, texts also use durch + Akkusativ: Die Straße wurde durch den Sturm beschädigt."
+    ],
+    "table": {
+     "head": [
+      "Aktiv",
+      "Passiv"
+     ],
+     "rows": [
+      [
+       "Der Hausmeister repariert die Heizung.",
+       "Die Heizung wird vom Hausmeister repariert."
+      ],
+      [
+       "Man sortiert die Briefe.",
+       "Die Briefe werden sortiert."
+      ],
+      [
+       "Die Firma liefert den Schrank am Montag.",
+       "Der Schrank wird am Montag geliefert."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Die Formen: Präsens, Präteritum, Perfekt",
+    "p": [
+     "Präsens: werden + Partizip II. Präteritum: wurde + Partizip II. For the past, the Präteritum is very common, also in speech: Ich wurde gestern operiert.",
+     "Perfekt: sein + Partizip II + worden. In the Passiv it is worden, not geworden: Das Paket ist geliefert worden.",
+     "In a side clause, the conjugated verb goes to the very end: …, weil die Straße repariert wird. …, dass das Paket geliefert worden ist.",
+     "Most passive sentences are in the 3rd person (wird, werden, wurde, wurden). The other persons matter when you write about yourself: Ich wurde zum Vorstellungsgespräch eingeladen."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "Präsens",
+      "Präteritum",
+      "Perfekt"
+     ],
+     "rows": [
+      [
+       "ich",
+       "werde eingeladen",
+       "wurde eingeladen",
+       "bin eingeladen worden"
+      ],
+      [
+       "du",
+       "wirst eingeladen",
+       "wurdest eingeladen",
+       "bist eingeladen worden"
+      ],
+      [
+       "er / sie / es",
+       "wird eingeladen",
+       "wurde eingeladen",
+       "ist eingeladen worden"
+      ],
+      [
+       "wir",
+       "werden eingeladen",
+       "wurden eingeladen",
+       "sind eingeladen worden"
+      ],
+      [
+       "ihr",
+       "werdet eingeladen",
+       "wurdet eingeladen",
+       "seid eingeladen worden"
+      ],
+      [
+       "sie / Sie",
+       "werden eingeladen",
+       "wurden eingeladen",
+       "sind eingeladen worden"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Der Kurs wird jeden Dienstag angeboten.",
+      "The course is offered every Tuesday."
+     ],
+     [
+      "Mein Fahrrad wurde gestern gestohlen.",
+      "My bike was stolen yesterday."
+     ],
+     [
+      "Ist die Rechnung schon bezahlt worden?",
+      "Has the bill been paid yet?"
+     ]
+    ]
+   },
+   {
+    "h": "Passiv mit Modalverb: muss repariert werden",
+    "p": [
+     "The modal verb is in position 2. At the end come the Partizip II and then werden: Das Formular muss ausgefüllt werden.",
+     "This form is common in rules and instructions: what must, can or may not be done.",
+     "In a side clause, the modal verb goes to the very end: …, weil das Auto repariert werden muss.",
+     "For the past, put the modal verb in the Präteritum: Das Auto musste repariert werden."
+    ],
+    "ex": [
+     [
+      "Der Antrag muss bis Ende des Monats abgegeben werden.",
+      "The application must be handed in by the end of the month."
+     ],
+     [
+      "Hier darf nicht geparkt werden.",
+      "Parking is not allowed here."
+     ],
+     [
+      "Kann die Rechnung auch online bezahlt werden?",
+      "Can the bill be paid online, too?"
+     ],
+     [
+      "Die Heizung sollte so schnell wie möglich repariert werden.",
+      "The heating should be repaired as soon as possible."
+     ]
+    ]
+   },
+   {
+    "h": "Wann benutzt man das Passiv?",
+    "p": [
+     "Use the Passiv when the action matters more than the person: processes, instructions, rules, signs and news.",
+     "If there is no Akkusativ object, the sentence has no subject. Then the conjugated verb is always singular, for example wird or wurde: Hier wird nicht geraucht. Am Sonntag wird nicht gearbeitet.",
+     "In emails, the Passiv helps you complain politely without blaming a person: Mir wurde gesagt, dass … Die Reparatur wurde mir für Montag versprochen.",
+     "Don't overuse it. In everyday speech, man + Aktiv is often more natural: Hier raucht man nicht."
+    ],
+    "ex": [
+     [
+      "Zuerst werden die Kartoffeln geschält, dann werden sie gekocht.",
+      "First the potatoes are peeled, then they are boiled."
+     ],
+     [
+      "Hier wird nicht geraucht.",
+      "No smoking here."
+     ],
+     [
+      "In der Innenstadt wurde gestern ein neues Museum eröffnet.",
+      "A new museum was opened downtown yesterday."
+     ],
+     [
+      "Mir wurde gesagt, dass die Reparatur nur zwei Tage dauert.",
+      "I was told that the repair would only take two days."
+     ]
+    ]
+   },
+   {
+    "h": "Zustandspassiv: ist geöffnet",
+    "p": [
+     "B1: verstehen. sein + Partizip II describes a state, the result of an action: Das Fenster ist geöffnet. It is open now.",
+     "werden + Partizip II describes the action itself: Das Fenster wird geöffnet. Someone is opening it.",
+     "You see the Zustandspassiv on signs and in notices: Geöffnet. Geschlossen. Alle Plätze sind besetzt.",
+     "Careful: ist geöffnet (a state now) is not the same as ist geöffnet worden (Perfekt Passiv, an action in the past)."
+    ],
+    "table": {
+     "head": [
+      "Vorgang (werden)",
+      "Zustand (sein)"
+     ],
+     "rows": [
+      [
+       "Das Geschäft wird um 20 Uhr geschlossen.",
+       "Das Geschäft ist sonntags geschlossen."
+      ],
+      [
+       "Der Tisch wird für uns reserviert.",
+       "Der Tisch ist reserviert."
+      ],
+      [
+       "Die Rechnung wird heute bezahlt.",
+       "Die Rechnung ist schon bezahlt."
+      ],
+      [
+       "Das Fenster wird geöffnet.",
+       "Das Fenster ist geöffnet."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Das Paket ist gestern geliefert geworden.",
+    "Das Paket ist gestern geliefert worden.",
+    "In the Passiv Perfekt it is worden, not geworden."
+   ],
+   [
+    "Die Briefe wird jeden Morgen sortiert.",
+    "Die Briefe werden jeden Morgen sortiert.",
+    "werden agrees with the subject. die Briefe is plural, so werden."
+   ],
+   [
+    "Das Auto muss werden repariert.",
+    "Das Auto muss repariert werden.",
+    "With a modal verb, werden comes last, after the Partizip II."
+   ],
+   [
+    "Den Brief wurde gestern geschickt.",
+    "Der Brief wurde gestern geschickt.",
+    "The Akkusativ object of the active sentence becomes the subject, so it is Nominativ: der Brief."
+   ],
+   [
+    "Die Wohnung wurde von den Vermieter renoviert.",
+    "Die Wohnung wurde vom Vermieter renoviert.",
+    "von takes the Dativ: von dem, short vom Vermieter."
+   ],
+   [
+    "Morgen wird das Zimmer putzen.",
+    "Morgen wird das Zimmer geputzt.",
+    "The Passiv needs the Partizip II. werden + Infinitiv is the Futur, so it would mean the room will clean."
+   ]
+  ],
+  "exam": "Leseverstehen texts like rules, signs and news are full of the Passiv: Die Kurse werden am Abend angeboten. In Sprachbausteine Teil 1, typical gaps are wird, werden, wurde or worden. In Schreiben, a sentence like Mir wurde gesagt, dass … is useful in a complaint.",
+  "items": [
+   {
+    "q": "Die Briefe ___ jeden Morgen um acht Uhr verteilt.",
+    "o": [
+     "wird",
+     "werden",
+     "wurde"
+    ],
+    "a": 1,
+    "why": "die Briefe is plural, so werden must be plural too: werden. wird and wurde are singular forms."
+   },
+   {
+    "q": "Das Paket ist leider noch nicht geliefert ___.",
+    "o": [
+     "geworden",
+     "werden",
+     "worden"
+    ],
+    "a": 2,
+    "why": "The Passiv Perfekt is sein + Partizip II + worden. geworden is only for werden as a full verb (become): Er ist Arzt geworden."
+   },
+   {
+    "q": "Das Formular muss bis Freitag ausgefüllt ___.",
+    "o": [
+     "werden",
+     "worden",
+     "wird"
+    ],
+    "a": 0,
+    "why": "With a modal verb, the Passiv ends with Partizip II + werden: muss ausgefüllt werden. wird is wrong because muss is already the conjugated verb."
+   },
+   {
+    "q": "Die Wohnung wurde letztes Jahr ___ Vermieter renoviert.",
+    "o": [
+     "von den",
+     "vom",
+     "von der"
+    ],
+    "a": 1,
+    "why": "The person who does the action comes with von + Dativ. Vermieter is masculine, so it is von dem, short vom. von den would need the plural den Vermietern."
+   },
+   {
+    "q": "Gestern wurde ___ Brief an die Firma geschickt.",
+    "o": [
+     "der",
+     "den",
+     "dem"
+    ],
+    "a": 0,
+    "why": "In the Passiv, the thing that is done is the subject, so it is Nominativ: der Brief. den Brief is right only in the active sentence: Ich habe den Brief geschickt."
+   },
+   {
+    "q": "Hier ___ nicht geraucht. Bitte gehen Sie zum Rauchen nach draußen.",
+    "o": [
+     "werden",
+     "ist",
+     "wird"
+    ],
+    "a": 2,
+    "why": "This sentence has no subject, so werden is in the 3rd person singular: Hier wird nicht geraucht. werden would need a plural subject."
+   }
+  ]
+ }
+]

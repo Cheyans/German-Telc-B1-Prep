@@ -12,7 +12,7 @@
    "Mehr Unfälle auf dem Schulweg als im letzten Jahr",
    "Sicherer Schulweg: Die letzten Meter zu Fuß",
    "Wer ein Lastenrad kauft, bekommt Geld von der Stadt",
-   "Weidenbrücke wird repariert: Autofahrer müssen Umweg fahren",
+   "Alte Brücke wird repariert: Autofahrer müssen Umweg fahren",
    "Ab Dezember fahren Busse am Wochenende auch nachts",
    "Autos dürfen ab sofort nicht mehr in die Altstadt"
   ],
@@ -30,7 +30,7 @@
    {
     "text": "Gute Nachricht für alle, die am Wochenende lange unterwegs sind: Ab dem 1. Dezember fahren in Linz vier Buslinien jeden Freitag und Samstag die ganze Nacht. Die Busse kommen dann jede halbe Stunde. Bisher fuhr der letzte Bus kurz nach Mitternacht, und viele junge Leute mussten ein teures Taxi nehmen. Für die Nachtfahrten braucht man kein extra Ticket, es gelten die normalen Fahrkarten. Von Sonntag bis Donnerstag ändert sich nichts.",
     "a": 8,
-    "why": "From 1 December four bus lines run all night on Fridays and Saturdays: headline i. Headline a is wrong: the text says the normal tickets are valid, so you need no extra ticket."
+    "why": "From December 1, four bus lines run all night on Fridays and Saturdays: headline i. Headline a is wrong: the text says the normal tickets are valid, so you need no extra ticket."
    },
    {
     "text": "Wie soll der Verkehr in der Altstadt in Zukunft aussehen? Das wollte die Stadt Regensburg wissen und hat im Herbst 2.000 Einwohnerinnen und Einwohner befragt. Das Ergebnis: 62 Prozent wünschen sich weniger Autos in den engen Straßen und dafür mehr Platz für Fußgänger und mehr Bäume. Nur ein Viertel möchte, dass alles so bleibt, wie es ist. Viele Geschäftsleute haben aber Angst, dass dann weniger Kunden kommen. Der Stadtrat will im nächsten Jahr über einen Plan sprechen. Bis dahin ändert sich nichts.",
@@ -40,7 +40,7 @@
    {
     "text": "Jeden Morgen das gleiche Bild vor der Grundschule am Lindenplatz in Bielefeld: Viele Eltern bringen ihre Kinder mit dem Auto bis direkt vor das Schultor. Dort wird es dann eng und gefährlich, besonders für die Kinder, die zu Fuß kommen. Jetzt gibt es zwei „Elternhaltestellen“ etwa 300 Meter von der Schule entfernt. Dort können Eltern kurz halten und ihre Kinder aussteigen lassen. Den Rest des Weges gehen die Kinder gemeinsam zu Fuß. Die Schule hofft, dass es so weniger gefährliche Situationen gibt.",
     "a": 5,
-    "why": "Parents now stop 300 metres away and the children walk the last part together, which makes the way to school safer: headline f. Headline e is wrong: the text gives no accident numbers at all."
+    "why": "Parents now stop 300 meters away and the children walk the last part together, which makes the way to school safer: headline f. Headline e is wrong: the text gives no accident numbers at all."
    }
   ]
  },
@@ -56,7 +56,7 @@
     "o": [
      "Die meisten Angestellten arbeiten nur noch zu Hause.",
      "Etwa ein Viertel der Beschäftigten arbeitet mindestens einmal pro Woche zu Hause.",
-     "Jeder vierte Beschäftigte arbeitet jeden Tag zu Hause."
+     "Jeder vierte Beschäftigte arbeitet inzwischen an allen fünf Arbeitstagen zu Hause."
     ],
     "a": 1,
     "why": "The text says about one in four employees works at home at least one day a week. Option c uses the same words, but says every day, which the text does not say.",
@@ -197,7 +197,7 @@
    {
     "s": "Sie möchten am Wochenende einen Kurs besuchen, in dem Sie lernen, mit dem Smartphone schönere Fotos zu machen.",
     "a": -1,
-    "why": "No ad fits: the weekend photo course in ad f is only for cameras, not for smartphones. Ads e and i use phones, but not at the weekend. So the answer is x."
+    "why": "No ad fits: the weekend photo course in ad f is only for cameras, not for smartphones. Ads e and i use phones, but not on the weekend. So the answer is x."
    },
    {
     "s": "Sie arbeiten im Büro und kennen sich gut mit dem Computer aus. Sie möchten abends zu Hause lernen, besser mit Tabellen zu arbeiten.",
@@ -207,7 +207,7 @@
    {
     "s": "Ihre Schwester hat gerade ein Baby bekommen und möchte lernen, was man bei einem Notfall mit einem kleinen Kind tun muss.",
     "a": 2,
-    "why": "Ad c is a first aid course for parents about emergencies with babies, such as fever or choking. Ad h is also first aid, but it is the general course for the driving licence."
+    "why": "Ad c is a first aid course for parents about emergencies with babies, such as fever or choking. Ad h is also first aid, but it is the general course for a driver's license."
    },
    {
     "s": "Sie haben die Schule ohne Abschluss verlassen und möchten ihn jetzt nachholen. Sie arbeiten jeden Tag von 7 bis 15 Uhr.",
@@ -252,7 +252,7 @@
    {
     "text": "Die Klasse 7b einer Gesamtschule in Duisburg hat am Freitag einen besonderen Ausflug gemacht: Statt Unterricht im Klassenzimmer gab es Müllsammeln am Ufer des Kiessees. In nur drei Stunden haben die 26 Schülerinnen und Schüler über 80 Kilo Abfall gefunden, vor allem Plastikflaschen, Zigarettenkippen und Verpackungen. „Wir wussten nicht, dass so viel Müll im Gras liegt“, sagt die 13-jährige Leonie. Die Klasse möchte jetzt bei der Stadt mehr Mülleimer am See beantragen.",
     "a": 7,
-    "why": "A school class collected over 80 kilos of rubbish on the shore of the lake: headline h. Headline c names the same lake, but the text says nothing about a swimming ban."
+    "why": "A school class collected over 80 kilos of trash on the shore of the lake: headline h. Headline c names the same lake, but the text says nothing about a swimming ban."
    },
    {
     "text": "Seit sechs Wochen hat es in Leipzig kaum geregnet. Besonders die jungen Bäume an den Straßen leiden unter der Trockenheit, denn ihre Wurzeln sind noch kurz. Die Stadt bittet deshalb die Bürgerinnen und Bürger um Hilfe: Wer einen Baum vor seinem Haus hat, soll ihm zweimal pro Woche einen Eimer Wasser geben. Am besten gießt man abends, wenn es nicht mehr so heiß ist. Die Mitarbeiter der Stadt schaffen es nicht, alle Bäume allein zu versorgen.",
@@ -276,7 +276,7 @@
      "viele Wohnungen nicht zu ihren Bewohnern passen."
     ],
     "a": 2,
-    "why": "Many people live in flats that no longer suit them: too big for older people, too small for families. Option a is wrong: rents rose faster than wages, but the text does not say that wages fell.",
+    "why": "Many people live in apartments that no longer suit them: too big for older people, too small for families. Option a is wrong: rents rose faster than wages, but the text does not say that wages fell.",
     "ev": "Gleichzeitig leben viele Menschen in Wohnungen, die nicht mehr zu ihnen passen"
    },
    {
@@ -287,7 +287,7 @@
      "wohnte mit drei Kindern auf 55 Quadratmetern."
     ],
     "a": 0,
-    "why": "The parents looked for a bigger flat for two years without success. Option b is wrong: Anna Okafor says they never had a chance at the viewings.",
+    "why": "The parents looked for a bigger apartment for two years without success. Option b is wrong: Anna Okafor says they never had a chance at the viewings.",
     "ev": "Zwei Jahre lang haben die Eltern eine größere Wohnung gesucht, ohne Erfolg."
    },
    {
@@ -298,18 +298,18 @@
      "können auch private Vermieter mitmachen."
     ],
     "a": 1,
-    "why": "The housing company may not raise the rent when people swap, so the rent stays the same. Option a is wrong: the tenants must organise and pay for the move themselves.",
+    "why": "The housing company may not raise the rent when people swap, so the rent stays the same. Option a is wrong: the tenants must organize and pay for the move themselves.",
     "ev": "Die Wohnungsgesellschaft darf die Miete dabei nicht erhöhen."
    },
    {
     "q": "Frau Lange wollte ihre Wohnung tauschen, weil …",
     "o": [
      "ihre Tochter in der Nähe wohnt.",
-     "ihre Miete zu hoch war.",
+     "die Miete für die große Wohnung zu hoch für sie war.",
      "ihr das Treppensteigen immer schwerer fiel."
     ],
     "a": 2,
-    "why": "She lived on the third floor without a lift, and the stairs got harder every day. Option b is wrong: she says the rent was never the problem.",
+    "why": "She lived on the third floor without an elevator, and the stairs got harder every day. Option b is wrong: she says the rent was never the problem.",
     "ev": "Aber die Treppen wurden jeden Tag schwerer."
    },
    {
@@ -320,7 +320,7 @@
      "der Mieterverein die Börse zu negativ sieht."
     ],
     "a": 0,
-    "why": "The writer agrees with the tenants' association: the exchange helps some people, but only new affordable flats solve the real problem. Option c is wrong because the writer says the spokesman is right.",
+    "why": "The writer agrees with the tenants' association: the exchange helps some people, but only new affordable apartments solve the real problem. Option c is wrong because the writer says the spokesman is right.",
     "ev": "Das eigentliche Problem löst sie aber nicht."
    }
   ]
@@ -384,7 +384,7 @@
    {
     "s": "Sie möchten mit Ihrem Hund ein paar Tage im Zelt übernachten. Baden gehen möchten Sie auch.",
     "a": 2,
-    "why": "Ad c is a campsite for tents by a lake, and dogs are welcome. Ad i is near the beach, but pets are not allowed and it is a flat, not a place for a tent."
+    "why": "Ad c is a campsite for tents by a lake, and dogs are welcome. Ad i is near the beach, but pets are not allowed and it is an apartment, not a place for a tent."
    },
    {
     "s": "Sie möchten mit einer Freundin am Abend eine Führung durch die Stadt machen. Ihre Freundin spricht nur Englisch.",
@@ -394,7 +394,7 @@
    {
     "s": "Sie möchten mit Ihrer Familie (zwei Erwachsene, zwei Kinder) eine Woche am Meer verbringen. Haustiere haben Sie keine.",
     "a": 8,
-    "why": "Ad i is a flat for up to four people near the beach, and the minimum stay of seven nights fits one week. Ad e is for families too, but it is in the mountains, not by the sea."
+    "why": "Ad i is an apartment for up to four people near the beach, and the minimum stay of seven nights fits one week. Ad e is for families too, but it is in the mountains, not by the sea."
    },
    {
     "s": "Sie möchten am Sonntag zum ersten Mal ein E-Bike ausprobieren, und zwar auf einer geführten Tour. Ein eigenes Rad haben Sie nicht.",
@@ -454,7 +454,7 @@
    {
     "text": "Wer am Wochenende plötzlich hohes Fieber oder starke Ohrenschmerzen hat, musste in Augsburg bisher oft stundenlang in der Notaufnahme des Klinikums warten. Ab dem 1. April gibt es direkt neben dem Krankenhaus eine Notfallpraxis. Sie ist samstags und sonntags von 9 bis 21 Uhr geöffnet. Dort behandeln Hausärzte Patienten, die nicht lebensgefährlich krank sind. Bei schweren Unfällen oder Herzproblemen bleibt die Notaufnahme wie bisher rund um die Uhr der richtige Ort.",
     "a": 4,
-    "why": "From 1 April a new practice next to the hospital treats people at the weekend who are not seriously ill: headline e. Headline b is wrong: the emergency room stays open day and night as before."
+    "why": "From April 1, a new practice next to the hospital treats people on the weekend who are not seriously ill: headline e. Headline b is wrong: the emergency room stays open day and night as before."
    },
    {
     "text": "Fast zwei Drittel der Jugendlichen in Bremen schlafen unter der Woche weniger als acht Stunden pro Nacht. Das zeigt eine Umfrage an zwölf Schulen mit 1.200 Schülerinnen und Schülern zwischen 13 und 17 Jahren. Ärzte empfehlen für dieses Alter acht bis neun Stunden Schlaf. Viele Befragte sagen, dass sie abends im Bett noch lange am Handy sind. Wer zu wenig schläft, kann sich in der Schule schlechter konzentrieren und wird öfter krank, sagen die Fachleute.",
@@ -474,7 +474,7 @@
    {
     "text": "An einer Gesamtschule in Kiel kann man seit diesem Schuljahr keine Limonade und keine Cola mehr kaufen. Stattdessen hat die Schule drei Wasserspender aufgestellt. Dort können alle Schülerinnen und Schüler kostenlos Wasser holen, mit oder ohne Kohlensäure. Die Idee kam vom Schülerrat. „Wir wollten, dass an unserer Schule weniger Zucker getrunken wird“, sagt die 16-jährige Schülersprecherin Aylin. Das Geld für die Wasserspender haben die Eltern bei einem Schulfest gesammelt.",
     "a": 2,
-    "why": "The school no longer sells lemonade or cola and offers free water instead: headline c. Headline h is wrong: pupils do not have to bring water, they can get it free from the water dispensers."
+    "why": "The school no longer sells lemonade or cola and offers free water instead: headline c. Headline h is wrong: students do not have to bring water, they can get it free from the water dispensers."
    }
   ]
  }

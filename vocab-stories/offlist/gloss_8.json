@@ -1,0 +1,1094 @@
+{
+ "flexiblere": {
+  "d": "flexibel",
+  "g": "more flexible",
+  "k": "word"
+ },
+ "frag": {
+  "d": "nachfragen",
+  "g": "to ask again, to check",
+  "k": "word"
+ },
+ "französischen": {
+  "d": "französisch",
+  "g": "French",
+  "k": "word"
+ },
+ "freitagabends": {
+  "d": "freitagabends",
+  "g": "on Friday evenings",
+  "k": "word"
+ },
+ "freitagnachmittags": {
+  "d": "freitagnachmittags",
+  "g": "on Friday afternoons",
+  "k": "word"
+ },
+ "frühestens": {
+  "d": "frühestens",
+  "g": "at the earliest",
+  "k": "word"
+ },
+ "fünfjähriger": {
+  "d": "fünfjährig",
+  "g": "five-year-old",
+  "k": "word"
+ },
+ "fünfzehnten": {
+  "d": "fünfzehnt-",
+  "g": "fifteenth",
+  "k": "word",
+  "base": "fünfzehn"
+ },
+ "Ganze": {
+  "d": "das Ganze",
+  "g": "the whole thing",
+  "k": "word",
+  "base": "ganz"
+ },
+ "gastfreundlich": {
+  "d": "gastfreundlich",
+  "g": "hospitable, welcoming",
+  "k": "word"
+ },
+ "geerbt": {
+  "d": "erben",
+  "g": "to inherit",
+  "k": "word"
+ },
+ "gefundene": {
+  "d": "finden",
+  "g": "found",
+  "k": "word"
+ },
+ "gefälligst": {
+  "d": "gefälligst",
+  "g": "you'd better (annoyed, impatient)",
+  "k": "word"
+ },
+ "gehn": {
+  "d": "gehen",
+  "g": "to go",
+  "k": "word"
+ },
+ "geklebten": {
+  "d": "kleben",
+  "g": "glued",
+  "k": "word"
+ },
+ "gemeinnütziger": {
+  "d": "gemeinnützig",
+  "g": "nonprofit, charitable",
+  "k": "word"
+ },
+ "geparktes": {
+  "d": "parken",
+  "g": "parked",
+  "k": "word"
+ },
+ "geplanten": {
+  "d": "planen",
+  "g": "planned",
+  "k": "word"
+ },
+ "geplatzten": {
+  "d": "platzen",
+  "g": "failed, that fell through (deal)",
+  "k": "word"
+ },
+ "gesünderes": {
+  "d": "gesund",
+  "g": "healthier",
+  "k": "word"
+ },
+ "glasklar": {
+  "d": "glasklar",
+  "g": "crystal clear",
+  "k": "word"
+ },
+ "gleichaltrigen": {
+  "d": "gleichaltrig",
+  "g": "of the same age",
+  "k": "word"
+ },
+ "Goldenen": {
+  "d": "Zum Goldenen Hirsch",
+  "g": "name of a restaurant (Golden Stag)",
+  "k": "name"
+ },
+ "grade": {
+  "d": "grade = gerade",
+  "g": "just (now)",
+  "k": "word"
+ },
+ "grillieren": {
+  "d": "grillieren",
+  "g": "to grill, to barbecue (Swiss)",
+  "k": "word"
+ },
+ "großartig": {
+  "d": "großartig",
+  "g": "great, wonderful",
+  "k": "word"
+ },
+ "günstigste": {
+  "d": "günstig",
+  "g": "cheapest",
+  "k": "word"
+ },
+ "hauptberuflich": {
+  "d": "hauptberuflich",
+  "g": "as one's main job",
+  "k": "word"
+ },
+ "hellwach": {
+  "d": "hellwach",
+  "g": "wide awake",
+  "k": "word"
+ },
+ "heraus": {
+  "d": "aus … heraus",
+  "g": "from (inside)",
+  "k": "word"
+ },
+ "herausgewachsen": {
+  "d": "herauswachsen (aus + Dat.)",
+  "g": "to outgrow",
+  "k": "word"
+ },
+ "Hiermit": {
+  "d": "hiermit",
+  "g": "hereby, with this",
+  "k": "word"
+ },
+ "hineinkommt": {
+  "d": "hineinkommen",
+  "g": "to get in",
+  "k": "word"
+ },
+ "hinnehmen": {
+  "d": "hinnehmen",
+  "g": "to accept, to put up with",
+  "k": "word"
+ },
+ "hinzubringen": {
+  "d": "hinbringen",
+  "g": "to take (someone) there",
+  "k": "word"
+ },
+ "humorvoll": {
+  "d": "humorvoll",
+  "g": "with a good sense of humor",
+  "k": "word"
+ },
+ "identisch": {
+  "d": "identisch",
+  "g": "identical, the same",
+  "k": "word"
+ },
+ "irgendwelchen": {
+  "d": "irgendwelche",
+  "g": "some (or other), any",
+  "k": "word"
+ },
+ "irgendwie": {
+  "d": "irgendwie",
+  "g": "somehow",
+  "k": "word"
+ },
+ "italienischen": {
+  "d": "italienisch",
+  "g": "Italian",
+  "k": "word"
+ },
+ "jetzige": {
+  "d": "jetzig",
+  "g": "current, present",
+  "k": "word"
+ },
+ "kauf": {
+  "d": "kaufen",
+  "g": "to buy",
+  "k": "word"
+ },
+ "kernige": {
+  "d": "kernig",
+  "g": "hearty",
+  "k": "word"
+ },
+ "gekippt": {
+  "d": "kippen",
+  "g": "tilted open (window)",
+  "k": "word"
+ },
+ "Klassische": {
+  "d": "klassisch",
+  "g": "classic, traditional",
+  "k": "word"
+ },
+ "kneten": {
+  "d": "kneten",
+  "g": "to knead, to model clay",
+  "k": "word"
+ },
+ "kommunizieren": {
+  "d": "kommunizieren",
+  "g": "to communicate",
+  "k": "word"
+ },
+ "kompakt": {
+  "d": "kompakt",
+  "g": "compact, condensed",
+  "k": "word"
+ },
+ "krankmelden": {
+  "d": "sich krankmelden",
+  "g": "to call in sick",
+  "k": "word"
+ },
+ "kratzt": {
+  "d": "kratzen",
+  "g": "to scratch",
+  "k": "word"
+ },
+ "Kreatives": {
+  "d": "(etwas) Kreatives",
+  "g": "something creative",
+  "k": "word",
+  "base": "kreativ"
+ },
+ "kurzfristig": {
+  "d": "kurzfristig",
+  "g": "on short notice, last-minute",
+  "k": "word"
+ },
+ "kündbar": {
+  "d": "kündbar",
+  "g": "can be canceled",
+  "k": "word"
+ },
+ "laufende": {
+  "d": "laufen",
+  "g": "running loose, off-leash",
+  "k": "word"
+ },
+ "lebensgefährlich": {
+  "d": "lebensgefährlich",
+  "g": "life-threateningly, critically",
+  "k": "word"
+ },
+ "leidende": {
+  "d": "Not leiden",
+  "g": "in need, suffering hardship",
+  "k": "word",
+  "base": "leiden"
+ },
+ "lockert": {
+  "d": "auflockern",
+  "g": "to break up, to lift (fog)",
+  "k": "word"
+ },
+ "losfährt": {
+  "d": "losfahren",
+  "g": "to leave, to set off",
+  "k": "word"
+ },
+ "losgeschickt": {
+  "d": "losschicken",
+  "g": "to send off, to ship",
+  "k": "word"
+ },
+ "loszufahren": {
+  "d": "losfahren",
+  "g": "to leave, to set off",
+  "k": "word"
+ },
+ "lässiger": {
+  "d": "lässig",
+  "g": "casual, relaxed (fit)",
+  "k": "word"
+ },
+ "gelötet": {
+  "d": "löten",
+  "g": "to solder",
+  "k": "word"
+ },
+ "Mecklenburgischen": {
+  "d": "die Mecklenburgische Seenplatte",
+  "g": "a lake district in northern Germany",
+  "k": "name"
+ },
+ "mediterran": {
+  "d": "mediterran",
+  "g": "Mediterranean",
+  "k": "word"
+ },
+ "mitbekommen": {
+  "d": "mitbekommen",
+  "g": "to notice, to catch",
+  "k": "word"
+ },
+ "mitbeteiligt": {
+  "d": "mitbeteiligt sein",
+  "g": "to be involved along with others",
+  "k": "word"
+ },
+ "mitgekommen": {
+  "d": "mitkommen",
+  "g": "to keep up (in class)",
+  "k": "word"
+ },
+ "mitgespielt": {
+  "d": "mitspielen",
+  "g": "to take part, to act",
+  "k": "word"
+ },
+ "mitgesprochen": {
+  "d": "mitsprechen",
+  "g": "to say along (with someone)",
+  "k": "word"
+ },
+ "mitreden": {
+  "d": "mitreden",
+  "g": "to have a say",
+  "k": "word"
+ },
+ "mittrainieren": {
+  "d": "mittrainieren",
+  "g": "to train with the group",
+  "k": "word"
+ },
+ "mitunter": {
+  "d": "mitunter",
+  "g": "at times, occasionally",
+  "k": "word"
+ },
+ "mitzubringen": {
+  "d": "mitbringen",
+  "g": "to bring (along)",
+  "k": "word"
+ },
+ "mitzuhelfen": {
+  "d": "mithelfen",
+  "g": "to help out, to pitch in",
+  "k": "word"
+ },
+ "multiplizieren": {
+  "d": "multiplizieren",
+  "g": "to multiply",
+  "k": "word"
+ },
+ "munter": {
+  "d": "munter",
+  "g": "lively, in good spirits",
+  "k": "word"
+ },
+ "möglicherweise": {
+  "d": "möglicherweise",
+  "g": "possibly, perhaps",
+  "k": "word"
+ },
+ "nebeneinander": {
+  "d": "nebeneinander",
+  "g": "next to each other",
+  "k": "word"
+ },
+ "nervst": {
+  "d": "nerven",
+  "g": "to annoy, to bug",
+  "k": "word"
+ },
+ "Neue": {
+  "d": "der/die Neue, -n",
+  "g": "newcomer, new member",
+  "k": "word",
+  "base": "neu"
+ },
+ "neunjährige": {
+  "d": "neunjährig",
+  "g": "nine-year-old",
+  "k": "word"
+ },
+ "orientalisch": {
+  "d": "orientalisch",
+  "g": "Middle Eastern (cuisine)",
+  "k": "word"
+ },
+ "passenden": {
+  "d": "passen",
+  "g": "suitable, matching",
+  "k": "word"
+ },
+ "pendeln": {
+  "d": "pendeln",
+  "g": "to commute",
+  "k": "word"
+ },
+ "pensionierte": {
+  "d": "pensionieren",
+  "g": "retired",
+  "k": "word"
+ },
+ "geplatzt": {
+  "d": "platzen",
+  "g": "to fall through (deal)",
+  "k": "word"
+ },
+ "plaudern": {
+  "d": "plaudern",
+  "g": "to chat",
+  "k": "word"
+ },
+ "profitieren": {
+  "d": "profitieren (von + Dat.)",
+  "g": "to benefit (from)",
+  "k": "word"
+ },
+ "rasch": {
+  "d": "rasch",
+  "g": "quickly",
+  "k": "word"
+ },
+ "rauskomme": {
+  "d": "rauskommen",
+  "g": "to get out (of the house)",
+  "k": "word",
+  "base": "raus"
+ },
+ "reinkommt": {
+  "d": "reinkommen",
+  "g": "to get in",
+  "k": "word",
+  "base": "rein"
+ },
+ "reinste": {
+  "d": "rein (das reinste …)",
+  "g": "a real, a regular (museum)",
+  "k": "word"
+ },
+ "repariere": {
+  "d": "reparieren",
+  "g": "to repair, to fix",
+  "k": "word"
+ },
+ "restlichen": {
+  "d": "restlich",
+  "g": "remaining, the rest of",
+  "k": "word"
+ },
+ "richte": {
+  "d": "sich richten (nach + Dat.)",
+  "g": "to go by, to adapt to",
+  "k": "word"
+ },
+ "Rudern": {
+  "d": "das Rudern",
+  "g": "rowing",
+  "k": "word"
+ },
+ "Sanfte": {
+  "d": "sanft",
+  "g": "gentle",
+  "k": "word"
+ },
+ "geschmückt": {
+  "d": "schmücken",
+  "g": "to decorate",
+  "k": "word"
+ },
+ "schont": {
+  "d": "schonen",
+  "g": "to save, to conserve",
+  "k": "word"
+ },
+ "geschraubt": {
+  "d": "schrauben",
+  "g": "to screw (things together)",
+  "k": "word"
+ },
+ "schreib": {
+  "d": "schreiben",
+  "g": "to write",
+  "k": "word"
+ },
+ "schreibst": {
+  "d": "schreiben",
+  "g": "to write",
+  "k": "word"
+ },
+ "Schönste": {
+  "d": "das Schönste",
+  "g": "the best thing, the nicest part",
+  "k": "word",
+  "base": "schön"
+ },
+ "sechswöchigen": {
+  "d": "sechswöchig",
+  "g": "six-week",
+  "k": "word"
+ },
+ "sechzehnter": {
+  "d": "sechzehnt-",
+  "g": "sixteenth",
+  "k": "word",
+  "base": "sechzehn"
+ },
+ "sensibel": {
+  "d": "sensibel",
+  "g": "sensitive",
+  "k": "word"
+ },
+ "somit": {
+  "d": "somit",
+  "g": "thus, therefore",
+  "k": "word"
+ },
+ "sommerliche": {
+  "d": "sommerlich",
+  "g": "summery, summer-like",
+  "k": "word"
+ },
+ "sorgfältig": {
+  "d": "sorgfältig",
+  "g": "careful, thorough",
+  "k": "word"
+ },
+ "Sowas": {
+  "d": "sowas = so etwas",
+  "g": "something like that",
+  "k": "word",
+  "base": "etwas"
+ },
+ "Spazieren": {
+  "d": "das Spazieren",
+  "g": "walking, going for walks",
+  "k": "word",
+  "base": "spazieren gehen"
+ },
+ "spielende": {
+  "d": "spielen",
+  "g": "playing",
+  "k": "word"
+ },
+ "staut": {
+  "d": "sich stauen",
+  "g": "to back up (traffic)",
+  "k": "word"
+ },
+ "steuern": {
+  "d": "steuern",
+  "g": "to control, to steer",
+  "k": "word"
+ },
+ "stockender": {
+  "d": "stocken",
+  "g": "slow-moving, stop-and-go",
+  "k": "word"
+ },
+ "streckt": {
+  "d": "strecken",
+  "g": "to stretch (out)",
+  "k": "word"
+ },
+ "gestrickt": {
+  "d": "stricken",
+  "g": "to knit",
+  "k": "word"
+ },
+ "studiere": {
+  "d": "studieren",
+  "g": "to study (at university)",
+  "k": "word"
+ },
+ "störend": {
+  "d": "stören",
+  "g": "annoying, disturbing",
+  "k": "word"
+ },
+ "stürmen": {
+  "d": "stürmen",
+  "g": "to be stormy",
+  "k": "word"
+ },
+ "superinteressant": {
+  "d": "superinteressant",
+  "g": "super interesting",
+  "k": "word"
+ },
+ "superätzend": {
+  "d": "superätzend",
+  "g": "really awful, the worst (slang)",
+  "k": "word"
+ },
+ "tageweise": {
+  "d": "tageweise",
+  "g": "by the day",
+  "k": "word"
+ },
+ "tapezieren": {
+  "d": "tapezieren",
+  "g": "to wallpaper, to hang wallpaper",
+  "k": "word"
+ },
+ "touristischen": {
+  "d": "touristisch",
+  "g": "tourist, for tourists",
+  "k": "word"
+ },
+ "trauen": {
+  "d": "sich (Dat.) etwas zutrauen",
+  "g": "to feel up to (something)",
+  "k": "word",
+  "base": ""
+ },
+ "tust": {
+  "d": "tun",
+  "g": "to do",
+  "k": "word"
+ },
+ "ultralangweilig": {
+  "d": "ultralangweilig",
+  "g": "super boring, deadly dull",
+  "k": "word"
+ },
+ "umzuschauen": {
+  "d": "sich umschauen",
+  "g": "to look around",
+  "k": "word"
+ },
+ "umzutauschen": {
+  "d": "umtauschen",
+  "g": "to exchange (an item)",
+  "k": "word"
+ },
+ "unangenehm": {
+  "d": "unangenehm",
+  "g": "unpleasant",
+  "k": "word"
+ },
+ "unfair": {
+  "d": "unfair",
+  "g": "unfair",
+  "k": "word"
+ },
+ "ungerecht": {
+  "d": "ungerecht",
+  "g": "unfair, unjust",
+  "k": "word"
+ },
+ "unhöflich": {
+  "d": "unhöflich",
+  "g": "impolite, rude",
+  "k": "word"
+ },
+ "uninteressant": {
+  "d": "uninteressant",
+  "g": "uninteresting, boring",
+  "k": "word"
+ },
+ "unmöglich": {
+  "d": "unmöglich",
+  "g": "impossible",
+  "k": "word"
+ },
+ "unregelmäßigen": {
+  "d": "unregelmäßig",
+  "g": "irregular",
+  "k": "word"
+ },
+ "unsensibel": {
+  "d": "unsensibel",
+  "g": "insensitive",
+  "k": "word"
+ },
+ "unwahrscheinlich": {
+  "d": "unwahrscheinlich",
+  "g": "unlikely",
+  "k": "word"
+ },
+ "unwohl": {
+  "d": "unwohl (sich unwohl fühlen)",
+  "g": "uncomfortable, ill at ease",
+  "k": "word"
+ },
+ "unüblich": {
+  "d": "unüblich",
+  "g": "unusual, uncommon",
+  "k": "word"
+ },
+ "vegan": {
+  "d": "vegan",
+  "g": "vegan",
+  "k": "word"
+ },
+ "verdien": {
+  "d": "verdienen",
+  "g": "to earn",
+  "k": "word"
+ },
+ "vereinzelt": {
+  "d": "vereinzelt",
+  "g": "isolated, here and there",
+  "k": "word"
+ },
+ "vergessene": {
+  "d": "vergessen",
+  "g": "forgotten",
+  "k": "word"
+ },
+ "vergleichbar": {
+  "d": "vergleichbar (mit + Dat.)",
+  "g": "comparable (to)",
+  "k": "word"
+ },
+ "verkauften": {
+  "d": "verkaufen",
+  "g": "to sell",
+  "k": "word"
+ },
+ "verklebt": {
+  "d": "verkleben",
+  "g": "glued (together)",
+  "k": "word"
+ },
+ "verknallt": {
+  "d": "sich verknallen (in + Akk.)",
+  "g": "to have a crush (on)",
+  "k": "word"
+ },
+ "verkürzen": {
+  "d": "verkürzen",
+  "g": "to shorten",
+  "k": "word"
+ },
+ "vermiete": {
+  "d": "vermieten",
+  "g": "to rent out, to sublet",
+  "k": "word"
+ },
+ "Vermisste": {
+  "d": "vermissen",
+  "g": "missing",
+  "k": "word"
+ },
+ "verschenken": {
+  "d": "verschenken",
+  "g": "to give away (for free)",
+  "k": "word"
+ },
+ "verschluckt": {
+  "d": "sich verschlucken",
+  "g": "to choke (on food or drink)",
+  "k": "word"
+ },
+ "verschraubt": {
+  "d": "verschrauben",
+  "g": "screwed together",
+  "k": "word"
+ },
+ "versperren": {
+  "d": "versperren",
+  "g": "to block",
+  "k": "word"
+ },
+ "verspäten": {
+  "d": "sich verspäten",
+  "g": "to be late",
+  "k": "word"
+ },
+ "verstimmt": {
+  "d": "verstimmen",
+  "g": "out of tune",
+  "k": "word"
+ },
+ "verstopft": {
+  "d": "verstopfen",
+  "g": "clogged, blocked",
+  "k": "word"
+ },
+ "verständnisvoll": {
+  "d": "verständnisvoll",
+  "g": "understanding",
+  "k": "word"
+ },
+ "vertragen": {
+  "d": "sich vertragen",
+  "g": "to make up, to get along",
+  "k": "word"
+ },
+ "verunsichern": {
+  "d": "verunsichern",
+  "g": "to unsettle, to make unsure",
+  "k": "word"
+ },
+ "verzögert": {
+  "d": "(sich) verzögern",
+  "g": "to be delayed",
+  "k": "word"
+ },
+ "vielfältige": {
+  "d": "vielfältig",
+  "g": "varied, diverse",
+  "k": "word"
+ },
+ "vierjährigen": {
+  "d": "vierjährig",
+  "g": "four-year-old",
+  "k": "word"
+ },
+ "vietnamesisch": {
+  "d": "vietnamesisch",
+  "g": "Vietnamese, Vietnamese-style",
+  "k": "word"
+ },
+ "vorab": {
+  "d": "vorab",
+  "g": "beforehand, in advance",
+  "k": "word"
+ },
+ "vorbeibringen": {
+  "d": "vorbeibringen",
+  "g": "to drop off, to bring by",
+  "k": "word"
+ },
+ "vorhanden": {
+  "d": "vorhanden",
+  "g": "available, provided",
+  "k": "word"
+ },
+ "vorherige": {
+  "d": "vorherig",
+  "g": "prior, in advance",
+  "k": "word"
+ },
+ "Vorsitzenden": {
+  "d": "der/die Vorsitzende, -n",
+  "g": "chair, president (of a club)",
+  "k": "word"
+ },
+ "Wart": {
+  "d": "warten",
+  "g": "to wait",
+  "k": "word"
+ },
+ "wegfahren": {
+  "d": "wegfahren",
+  "g": "to move (a car) away",
+  "k": "word"
+ },
+ "weggefahren": {
+  "d": "wegfahren",
+  "g": "to drive off, to leave",
+  "k": "word"
+ },
+ "wegzulegen": {
+  "d": "weglegen",
+  "g": "to put away, to put down",
+  "k": "word"
+ },
+ "weglegt": {
+  "d": "weglegen",
+  "g": "to put away, to put down",
+  "k": "word"
+ },
+ "weggezogen": {
+  "d": "wegziehen",
+  "g": "to move away",
+  "k": "word"
+ },
+ "wegzufahren": {
+  "d": "wegfahren",
+  "g": "to move (a car) away",
+  "k": "word"
+ },
+ "weitergemacht": {
+  "d": "weitermachen",
+  "g": "to carry on, to continue",
+  "k": "word"
+ },
+ "weitergekommen": {
+  "d": "weiterkommen",
+  "g": "to make progress",
+  "k": "word"
+ },
+ "weiterlernen": {
+  "d": "weiterlernen",
+  "g": "to keep studying",
+  "k": "word"
+ },
+ "weitermachen": {
+  "d": "weitermachen",
+  "g": "to carry on, to continue",
+  "k": "word"
+ },
+ "weitersuchen": {
+  "d": "weitersuchen",
+  "g": "to keep looking",
+  "k": "word"
+ },
+ "wiederkommst": {
+  "d": "wiederkommen",
+  "g": "to come back",
+  "k": "word"
+ },
+ "wiedersehen": {
+  "d": "wiedersehen",
+  "g": "to see again",
+  "k": "word"
+ },
+ "wiederzusehen": {
+  "d": "wiedersehen",
+  "g": "to see again",
+  "k": "word"
+ },
+ "winterlich": {
+  "d": "winterlich",
+  "g": "wintry",
+  "k": "word"
+ },
+ "wirfst": {
+  "d": "werfen",
+  "g": "to throw, to put (in)",
+  "k": "word"
+ },
+ "wohlfühlen": {
+  "d": "sich wohlfühlen",
+  "g": "to feel at home",
+  "k": "word"
+ },
+ "wohlgefühlt": {
+  "d": "sich wohlfühlen",
+  "g": "to feel comfortable, at home",
+  "k": "word"
+ },
+ "wünsch": {
+  "d": "sich wünschen",
+  "g": "to wish (for), to want",
+  "k": "word"
+ },
+ "zerrissene": {
+  "d": "zerreißen",
+  "g": "torn, ripped",
+  "k": "word"
+ },
+ "zieh": {
+  "d": "ausziehen",
+  "g": "to move out",
+  "k": "word"
+ },
+ "zuallererst": {
+  "d": "zuallererst",
+  "g": "first of all",
+  "k": "word"
+ },
+ "zugestiegenen": {
+  "d": "zusteigen",
+  "g": "newly boarded (passengers)",
+  "k": "word"
+ },
+ "zunehmend": {
+  "d": "zunehmen",
+  "g": "increasingly",
+  "k": "word"
+ },
+ "zurückgebracht": {
+  "d": "zurückbringen",
+  "g": "to bring back, to return",
+  "k": "word"
+ },
+ "zurückkaufen": {
+  "d": "zurückkaufen",
+  "g": "to buy back",
+  "k": "word"
+ },
+ "zurückkommt": {
+  "d": "zurückkommen",
+  "g": "to come back, to return",
+  "k": "word"
+ },
+ "zurücklegen": {
+  "d": "zurücklegen",
+  "g": "to put aside (for someone)",
+  "k": "word"
+ },
+ "zurückrufen": {
+  "d": "zurückrufen",
+  "g": "to call back",
+  "k": "word"
+ },
+ "zurückschauen": {
+  "d": "zurückschauen",
+  "g": "to look back",
+  "k": "word"
+ },
+ "zusammenpackt": {
+  "d": "zusammenpacken",
+  "g": "to pack up",
+  "k": "word"
+ },
+ "zusammenpassen": {
+  "d": "zusammenpassen",
+  "g": "to go well together, to match",
+  "k": "word"
+ },
+ "zusammengesetzt": {
+  "d": "zusammensetzen",
+  "g": "to assemble, to put together",
+  "k": "word"
+ },
+ "Öffnung": {
+  "d": "die Öffnung, -en",
+  "g": "opening (to the public)",
+  "k": "word"
+ },
+ "Öffnungszeiten": {
+  "d": "die Öffnungszeit, -en",
+  "g": "opening hours",
+  "k": "word"
+ },
+ "Öllampen": {
+  "d": "die Öllampe, -n",
+  "g": "oil lamp",
+  "k": "word"
+ },
+ "Überhangmandate": {
+  "d": "das Überhangmandat, -e",
+  "g": "overhang seat (German elections)",
+  "k": "word"
+ },
+ "Übersetzungs-Apps": {
+  "d": "die Übersetzungs-App, -s",
+  "g": "translation app",
+  "k": "word"
+ },
+ "äußerst": {
+  "d": "äußerst",
+  "g": "extremely",
+  "k": "word"
+ },
+ "ökologische": {
+  "d": "ökologisch",
+  "g": "ecological, eco-friendly",
+  "k": "word"
+ },
+ "überfliegen": {
+  "d": "überfliegen",
+  "g": "to fly over",
+  "k": "word"
+ },
+ "übergeben": {
+  "d": "übergeben",
+  "g": "to hand over",
+  "k": "word"
+ },
+ "überlassen": {
+  "d": "überlassen",
+  "g": "to leave (something) to (someone)",
+  "k": "word"
+ },
+ "überraschend": {
+  "d": "überraschen",
+  "g": "unexpectedly, by surprise",
+  "k": "word"
+ }
+}

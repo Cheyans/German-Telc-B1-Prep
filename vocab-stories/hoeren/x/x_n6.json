@@ -6,11 +6,11 @@
   "to": "01:25",
   "items": [
    {
-    "s": "Die Gastgeber finden auch die Menschen in Deutschland gastfreundlich.",
+    "s": "Der Gastgeber findet auch die Menschen in Deutschland gastfreundlich.",
     "a": true,
     "at": "00:28",
     "ev": "Aber ... in Deutschland auch.",
-    "why": "To the question if all people in Syria are this hospitable, the answer is „Ja“, then „Aber ... in Deutschland auch“. So the hosts find people in Germany hospitable too.",
+    "why": "To the question if all people in Syria are this hospitable, the answer is „Ja“, then „Aber ... in Deutschland auch“. So the host finds people in Germany hospitable too.",
     "trap": "flip",
     "w": [
      [
@@ -56,11 +56,11 @@
     ]
    },
    {
-    "s": "Die Gastgeber finden es gut, dass Nico sich informiert hat.",
+    "s": "Der Gastgeber findet es gut, dass Nico sich informiert hat.",
     "a": true,
     "at": "00:56",
     "ev": "Aber es ist toll, dass du dich informiert hast.",
-    "why": "After the small correction, the host adds „Aber es ist toll, dass du dich informiert hast“. The hosts are pleased, not annoyed.",
+    "why": "After the small correction, the host adds „Aber es ist toll, dass du dich informiert hast“. The host is pleased, not annoyed.",
     "trap": "flip",
     "w": [
      [
@@ -390,12 +390,12 @@
   "to": "01:43",
   "items": [
    {
-    "s": "Laut Jacques war nur sein Name gelogen.",
+    "s": "Jacques sagt, dass er aus Frankreich kommt.",
     "a": false,
-    "at": "00:17",
-    "ev": "Ich bin nicht Jacques, ich habe keine Restaurants",
-    "why": "Jacques admits more than his name: he has no restaurants, and he does not come from France either. So „nur“ is wrong.",
-    "trap": "overstate",
+    "at": "00:22",
+    "ev": "und ich komme auch nicht aus Frankreich.",
+    "why": "Jacques admits that he is not Jacques and has no restaurants, „und ich komme auch nicht aus Frankreich“. The French name was part of the lie.",
+    "trap": "negation",
     "w": [
      [
       "wütend",
@@ -854,7 +854,7 @@
     ]
    },
    {
-    "s": "Wer die Überhangmandate erklärt, versteht sie selbst nicht ganz genau.",
+    "s": "Sebastian sagt, dass er die Überhangmandate selbst nicht genau versteht.",
     "a": true,
     "at": "01:40",
     "ev": "Aber so genau versteh ich das auch nicht.",
@@ -906,12 +906,12 @@
     "a": true,
     "at": "01:04",
     "ev": "Und je mehr Arbeiter, desto mehr Arbeiterjungs, die frech werden konnten.",
-    "why": "„Je mehr Arbeiter, desto mehr Arbeiterjungs, die frech werden konnten“: more workers meant more cheeky boys. The statement says the same in other words.",
+    "why": "„Je mehr Arbeiter, desto mehr Arbeiterjungs, die frech werden konnten“: more workers meant more boys who could get sassy. The statement says the same in other words.",
     "trap": "paraphrase",
     "w": [
      [
       "frech",
-      "cheeky"
+      "sassy, rude"
      ],
      [
       "das Kraftwerk",
@@ -924,7 +924,7 @@
     "a": false,
     "at": "01:13",
     "ev": "Als ich mit dem Studium angefangen habe.",
-    "why": "She moved away „als ich mit dem Studium angefangen habe“, when she started university. „Nach dem Studium“ is the wrong time.",
+    "why": "She moved away „als ich mit dem Studium angefangen habe“, when she started college. „Nach dem Studium“ is the wrong time.",
     "trap": "when",
     "w": [
      [
@@ -986,7 +986,7 @@
     "a": false,
     "at": "00:21",
     "ev": "werden ökologische Wohnungen für verschiedene Generationen gebaut.",
-    "why": "The new eco flats are built „für verschiedene Generationen“, for different generations. So they are not only for young families.",
+    "why": "The new eco apartments are built „für verschiedene Generationen“, for different generations. So they are not only for young families.",
     "trap": "overstate",
     "w": [
      [
@@ -1004,6 +1004,24 @@
     ]
    },
    {
+    "s": "Laut Selma hat man die Kohle im Ruhrgebiet um 1900 entdeckt.",
+    "a": false,
+    "at": "00:34",
+    "ev": "um 1800 entdeckte man im Ruhrgebiet große Kohlevorkommen.",
+    "why": "Selma says „um 1800 entdeckte man im Ruhrgebiet große Kohlevorkommen“. So the coal was found around 1800, not 1900.",
+    "trap": "number",
+    "w": [
+     [
+      "das Zeitalter",
+      "era, age"
+     ],
+     [
+      "das Kohlevorkommen",
+      "coal deposit"
+     ]
+    ]
+   },
+   {
     "s": "Während des Aufschwungs lebten im Ruhrgebiet fast sechs Millionen Menschen.",
     "a": true,
     "at": "00:45",
@@ -1016,10 +1034,6 @@
       "economic boom"
      ],
      [
-      "das Kohlevorkommen",
-      "coal deposit"
-     ],
-     [
       "der Bergbau",
       "mining"
      ]
@@ -1030,7 +1044,7 @@
     "a": true,
     "at": "01:02",
     "ev": "Zufrieden? Selma, achte auf deinen Ton!",
-    "why": "After her long explanation, Selma asks „Zufrieden?“, happy now? Her mother hears the cheeky tone and answers „Selma, achte auf deinen Ton!“",
+    "why": "After her long explanation, Selma asks „Zufrieden?“, happy now? Her mother hears the sassy tone and answers „Selma, achte auf deinen Ton!“",
     "trap": "paraphrase",
     "w": [
      [
@@ -1039,7 +1053,7 @@
      ],
      [
       "der Schrebergarten",
-      "allotment garden"
+      "community garden plot"
      ],
      [
       "das Bergwerk",
@@ -1058,20 +1072,6 @@
      [
       "Achte auf deinen Ton!",
       "Watch your tone!"
-     ]
-    ]
-   },
-   {
-    "s": "Die Mutter fragt: „Und wer versteht mich?“",
-    "a": false,
-    "at": "01:13",
-    "ev": "Und wer versteht mich?",
-    "why": "It is Selma who asks „Und wer versteht mich?“. She answers her mother, who has just said „Du musst mich und deinen Vater verstehen“.",
-    "trap": "who",
-    "w": [
-     [
-      "Und wer versteht mich?",
-      "And who understands me? (a complaint)"
      ]
     ]
    }

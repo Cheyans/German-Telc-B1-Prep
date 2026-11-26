@@ -1,0 +1,1411 @@
+[
+ {
+  "id": "temporal",
+  "group": "Satzbau",
+  "title": "Zeit-Nebensätze: als, wenn, während, bevor, nachdem",
+  "level": "A2",
+  "summary": "Time clauses say when something happens: als, wenn, während, bevor, nachdem, seit, bis, sobald. They are side clauses, so the verb goes to the end, and each word has its own rule for the tense.",
+  "sections": [
+   {
+    "h": "Die Zeit-Konnektoren auf einen Blick",
+    "p": [
+     "All these words start a side clause. The conjugated verb goes to the end. If the side clause comes first, the main clause starts with its verb (Verb, Verb). The full word order is on the page Nebensätze.",
+     "The third column shows the tense in the side clause. This is the part learners get wrong most often."
+    ],
+    "table": {
+     "head": [
+      "Konnektor",
+      "Bedeutung",
+      "Zeitform im Nebensatz",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "als",
+       "when (one time in the past)",
+       "past, mostly Präteritum",
+       "Als ich in Berlin ankam, regnete es."
+      ],
+      [
+       "wenn",
+       "when, whenever; if",
+       "any tense",
+       "Wenn ich Zeit habe, gehe ich schwimmen."
+      ],
+      [
+       "während",
+       "while (at the same time)",
+       "same tense as the main clause",
+       "Während ich koche, hört meine Tochter Musik."
+      ],
+      [
+       "bevor",
+       "before",
+       "same tense as the main clause",
+       "Bevor ich zum Arzt gehe, rufe ich in der Praxis an."
+      ],
+      [
+       "nachdem",
+       "after",
+       "one step further back: Perfekt or Plusquamperfekt",
+       "Nachdem ich gegessen hatte, ging ich los."
+      ],
+      [
+       "seit, seitdem",
+       "since (and still now)",
+       "Präsens if it still goes on",
+       "Seit ich in Berlin wohne, fahre ich Fahrrad."
+      ],
+      [
+       "bis",
+       "until",
+       "like the main clause",
+       "Warten Sie bitte, bis der Arzt Sie aufruft."
+      ],
+      [
+       "sobald",
+       "as soon as",
+       "Präsens, or Perfekt if it must be finished first",
+       "Sobald ich die Unterlagen habe, schicke ich sie Ihnen."
+      ],
+      [
+       "solange",
+       "as long as",
+       "same tense as the main clause",
+       "Solange du Fieber hast, bleibst du zu Hause."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "als oder wenn?",
+    "p": [
+     "English uses when for both. German asks: did it happen once in the past? Then use als. A period in the past counts as once too: Als ich ein Kind war, …",
+     "Everything else takes wenn: things that happen again and again (also in the past, often with immer wenn or jedes Mal, wenn) and single events in the present or future.",
+     "wenn also means if (a condition): Wenn es regnet, bleiben wir zu Hause. The question word when? is wann, not wenn."
+    ],
+    "table": {
+     "head": [
+      "Wie oft?",
+      "Vergangenheit",
+      "Gegenwart und Zukunft"
+     ],
+     "rows": [
+      [
+       "einmal",
+       "als",
+       "wenn"
+      ],
+      [
+       "immer wieder",
+       "wenn (immer wenn)",
+       "wenn"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Als ich 2019 nach Deutschland kam, konnte ich kein Deutsch.",
+      "When I came to Germany in 2019, I couldn't speak any German."
+     ],
+     [
+      "Immer wenn ich in Hamburg war, habe ich meine Tante besucht.",
+      "Whenever I was in Hamburg, I visited my aunt."
+     ],
+     [
+      "Wenn der Kurs nächste Woche beginnt, bin ich wieder in Berlin.",
+      "When the course starts next week, I'll be back in Berlin."
+     ]
+    ]
+   },
+   {
+    "h": "nachdem und die Zeitform",
+    "p": [
+     "With nachdem, the side clause happened first. So it goes one step further back in time than the main clause.",
+     "Main clause in the present or future: Perfekt after nachdem. Main clause in the past (Präteritum or Perfekt): Plusquamperfekt after nachdem, so hatte or war plus Partizip II. The forms are on the page Plusquamperfekt.",
+     "With während, bevor, bis and solange, both clauses normally have the same tense. während can also mean whereas (a contrast): Während ich gern koche, isst mein Mann lieber im Restaurant. B1: verstehen."
+    ],
+    "table": {
+     "head": [
+      "Hauptsatz",
+      "Nebensatz mit nachdem",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Präsens oder Futur",
+       "Perfekt",
+       "Nachdem ich die Prüfung gemacht habe, fahre ich in Urlaub."
+      ],
+      [
+       "Präteritum oder Perfekt",
+       "Plusquamperfekt",
+       "Nachdem ich die Prüfung gemacht hatte, fuhr ich in Urlaub."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Nachdem wir den Vertrag unterschrieben hatten, bekamen wir die Schlüssel.",
+      "After we had signed the contract, we got the keys."
+     ],
+     [
+      "Während ich auf den Bus warte, lese ich die Nachrichten.",
+      "While I wait for the bus, I read the news."
+     ],
+     [
+      "Bevor Sie das Formular abschicken, prüfen Sie bitte alle Angaben.",
+      "Before you send the form, please check all the details."
+     ]
+    ]
+   },
+   {
+    "h": "seit, seitdem, bis und sobald",
+    "p": [
+     "seit and seitdem mean the same. Something started in the past and is still true. If it still goes on, use the Präsens in both clauses, just like with seit + Dativ (Ich wohne seit drei Jahren hier). If the side clause is one finished event, use the Perfekt there: seit ich umgezogen bin.",
+     "bis means until: the main clause goes on up to that moment.",
+     "sobald means as soon as. It is very common for the future and in emails. Use the Perfekt when the side clause must be finished first."
+    ],
+    "ex": [
+     [
+      "Seit ich in der neuen Firma arbeite, habe ich weniger Stress.",
+      "Since I started working at the new company, I've had less stress."
+     ],
+     [
+      "Seitdem ich umgezogen bin, brauche ich nur zehn Minuten zur Arbeit.",
+      "Since I moved, it only takes me ten minutes to get to work."
+     ],
+     [
+      "Ich bleibe im Büro, bis die Kollegin zurückkommt.",
+      "I'll stay in the office until my colleague comes back."
+     ],
+     [
+      "Sobald ich die Rechnung bekommen habe, überweise ich das Geld.",
+      "As soon as I've received the bill, I'll transfer the money."
+     ]
+    ]
+   },
+   {
+    "h": "Konnektor, Präposition oder Adverb?",
+    "p": [
+     "Many time words come in three forms. Look at what follows the gap. A clause with the verb at the end needs the connector. A noun needs the preposition. If the verb comes right after the word, you need the adverb.",
+     "seitdem can also be an adverb (since then): Ich bin 2020 umgezogen. Seitdem wohne ich in Köln."
+    ],
+    "table": {
+     "head": [
+      "Konnektor (Verb am Ende)",
+      "Präposition + Nomen",
+      "Adverb (Verb direkt danach)"
+     ],
+     "rows": [
+      [
+       "Bevor ich esse, wasche ich mir die Hände.",
+       "Vor dem Essen wasche ich mir die Hände.",
+       "Vorher wasche ich mir die Hände."
+      ],
+      [
+       "Nachdem ich gegessen habe, gehe ich spazieren.",
+       "Nach dem Essen gehe ich spazieren.",
+       "Danach gehe ich spazieren."
+      ],
+      [
+       "Während ich esse, lese ich Zeitung.",
+       "Während des Essens lese ich Zeitung.",
+       "Gleichzeitig lese ich Zeitung."
+      ],
+      [
+       "Seit ich in Köln wohne, fahre ich Rad.",
+       "Seit dem Umzug fahre ich Rad.",
+       "Seitdem fahre ich Rad."
+      ],
+      [
+       "Bis der Bus kommt, warte ich hier.",
+       "Bis zum Abend warte ich hier.",
+       "Bis dahin warte ich hier."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Wenn ich gestern nach Hause kam, war niemand da.",
+    "Als ich gestern nach Hause kam, war niemand da.",
+    "One time in the past takes als."
+   ],
+   [
+    "Als ich morgen Zeit habe, rufe ich dich an.",
+    "Wenn ich morgen Zeit habe, rufe ich dich an.",
+    "For the present and the future, always use wenn."
+   ],
+   [
+    "Nachdem ich gegessen habe, ging ich los.",
+    "Nachdem ich gegessen hatte, ging ich los.",
+    "The main clause is in the past, so nachdem takes the Plusquamperfekt."
+   ],
+   [
+    "Nachdem dem Essen gehen wir spazieren.",
+    "Nach dem Essen gehen wir spazieren.",
+    "Before a noun, use the preposition nach. nachdem needs a clause."
+   ],
+   [
+    "Seit ich in Berlin gewohnt habe, fahre ich Fahrrad.",
+    "Seit ich in Berlin wohne, fahre ich Fahrrad.",
+    "You still live there, so seit takes the Präsens."
+   ],
+   [
+    "Während ich warte, ich lese ein Buch.",
+    "Während ich warte, lese ich ein Buch.",
+    "After a side clause, the main clause starts with its verb."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often has a gap for als or wenn, or for nachdem, nach or danach. Look at what comes after the gap: a verb at the end, a noun, or the verb right away. In Schreiben, one or two time clauses (Sobald ich …, Nachdem ich …) show that you can link ideas.",
+  "items": [
+   {
+    "q": "___ ich gestern beim Arzt war, musste ich lange warten.",
+    "o": [
+     "Wenn",
+     "Als",
+     "Wann"
+    ],
+    "a": 1,
+    "why": "It happened once, in the past (gestern), so als is right. Wenn would mean every time, and wann is a question word."
+   },
+   {
+    "q": "Immer ___ es regnet, bringe ich meine Tochter mit dem Auto zur Schule.",
+    "o": [
+     "wenn",
+     "als",
+     "seit"
+    ],
+    "a": 0,
+    "why": "It happens again and again, so wenn is right. als is only for one time in the past."
+   },
+   {
+    "q": "Nachdem wir die Wohnung besichtigt ___, haben wir den Vertrag unterschrieben.",
+    "o": [
+     "haben",
+     "hatten",
+     "hätten"
+    ],
+    "a": 1,
+    "why": "The main clause is in the past (haben unterschrieben), so nachdem goes one step back to the Plusquamperfekt: hatten besichtigt. haben would be the same tense as the main clause."
+   },
+   {
+    "q": "___ dem Kurs gehen wir oft noch zusammen einen Kaffee trinken.",
+    "o": [
+     "Nachdem",
+     "Danach",
+     "Nach"
+    ],
+    "a": 2,
+    "why": "A noun follows (dem Kurs), so you need the preposition nach + Dativ. Nachdem needs a clause with the verb at the end, and after Danach the verb would come next."
+   },
+   {
+    "q": "Seit ich in Leipzig ___, gehe ich jeden Samstag auf den Markt.",
+    "o": [
+     "wohne",
+     "gewohnt habe",
+     "wohnte"
+    ],
+    "a": 0,
+    "why": "I still live in Leipzig, so seit takes the Präsens, like the main clause. The Perfekt or Präteritum is only for one finished event, as in seit ich umgezogen bin."
+   },
+   {
+    "q": "___ ich die Unterlagen bekommen habe, schicke ich Ihnen die Rechnung.",
+    "o": [
+     "Als",
+     "Während",
+     "Sobald"
+    ],
+    "a": 2,
+    "why": "First I get the papers, then I send the bill: sobald (as soon as) with the Perfekt. Als is only for the past, and während needs two things at the same time."
+   }
+  ]
+ },
+ {
+  "id": "grund-ziel",
+  "group": "Satzbau",
+  "title": "Grund, Gegengrund, Ziel und Folge",
+  "level": "A2",
+  "summary": "These words link a reason (weil, da, denn, deshalb), a contrast that does not stop something (obwohl, trotzdem, trotz), a goal (damit, um … zu) and a result (sodass, so … dass). The exam tests which word fits the meaning and the word order around the gap.",
+  "sections": [
+   {
+    "h": "Vier Bedeutungen, vier Wortarten",
+    "p": [
+     "Most meanings have up to four kinds of words: a side-clause word (verb at the end), a word at position 0 (the verb stays in position 2), an adverb (the verb comes right after it) and a preposition (a noun follows). The word order for each type is on the page Konnektoren. Here the question is the meaning."
+    ],
+    "table": {
+     "head": [
+      "Bedeutung",
+      "Nebensatz (Verb am Ende)",
+      "Position 0",
+      "Adverb (Verb danach)",
+      "Präposition + Nomen"
+     ],
+     "rows": [
+      [
+       "Grund (because)",
+       "weil, da",
+       "denn",
+       "deshalb, deswegen, darum, daher (that's why: the result follows)",
+       "wegen + Genitiv"
+      ],
+      [
+       "Gegengrund (although)",
+       "obwohl",
+       "aber",
+       "trotzdem",
+       "trotz + Genitiv"
+      ],
+      [
+       "Ziel (so that, in order to)",
+       "damit; um … zu (zu + Infinitiv am Ende)",
+       "",
+       "",
+       "für + Akkusativ"
+      ],
+      [
+       "Folge (so, as a result)",
+       "sodass; so … dass",
+       "",
+       "also, deshalb",
+       ""
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich bleibe heute zu Hause, weil ich krank bin.",
+      "I'm staying home today because I'm sick."
+     ],
+     [
+      "Ich bleibe heute zu Hause, denn ich bin krank.",
+      "I'm staying home today, because I'm sick."
+     ],
+     [
+      "Ich bin krank, deshalb bleibe ich heute zu Hause.",
+      "I'm sick, so I'm staying home today."
+     ],
+     [
+      "Wegen meiner Erkältung bleibe ich heute zu Hause.",
+      "Because of my cold, I'm staying home today."
+     ]
+    ]
+   },
+   {
+    "h": "Grund: weil, da, denn, deshalb",
+    "p": [
+     "weil and da both start a side clause with the verb at the end. weil answers the question Warum? and can stand alone as an answer: Weil ich arbeiten muss.",
+     "da is a bit more formal. It usually comes first, when the reason is already known: Da Sie am Montag keine Zeit haben, schlage ich Dienstag vor.",
+     "denn also gives a reason, but the verb stays in position 2. A denn clause always comes after the thing it explains.",
+     "deshalb (or deswegen, darum, daher) works the other way round: first the reason, then deshalb and the result.",
+     "wegen + Genitiv is the preposition: wegen des Streiks. In speech people often use the Dativ (wegen dem Streik), but write the Genitiv."
+    ],
+    "ex": [
+     [
+      "Da der Kurs ausfällt, bekommen Sie Ihr Geld zurück.",
+      "Since the course is canceled, you'll get your money back."
+     ],
+     [
+      "Warum haben Sie nicht angerufen? Weil mein Handy kaputt war.",
+      "Why didn't you call? Because my phone was broken."
+     ],
+     [
+      "Mein Zug hatte Verspätung, deshalb bin ich zu spät gekommen.",
+      "My train was late, so I arrived late."
+     ]
+    ]
+   },
+   {
+    "h": "Gegengrund: obwohl, trotzdem, trotz",
+    "p": [
+     "Something happens, but you would expect the opposite. That is a Gegengrund (a reason against).",
+     "obwohl (although) starts a side clause with the verb at the end. After an obwohl clause, the main clause starts with its verb. Don't add aber.",
+     "trotzdem (still, anyway) is an adverb. It points back to the sentence before, and that sentence must give the reason against.",
+     "trotz + Genitiv is the preposition before a noun: trotz des Regens. In speech you also hear the Dativ, but write the Genitiv. More on the page Präpositionen mit Genitiv."
+    ],
+    "ex": [
+     [
+      "Obwohl ich lange gelernt habe, war die Prüfung schwer für mich.",
+      "Although I studied for a long time, the exam was hard for me."
+     ],
+     [
+      "Die Wohnung ist klein. Trotzdem möchten wir sie nehmen.",
+      "The apartment is small. We still want to take it."
+     ],
+     [
+      "Trotz des schlechten Wetters hat das Fest stattgefunden.",
+      "Despite the bad weather, the party took place."
+     ]
+    ]
+   },
+   {
+    "h": "Ziel: damit oder um … zu?",
+    "p": [
+     "Both say what something is for. They answer the question Wozu?",
+     "Same subject in both parts: use um … zu. The second part has no subject, and zu + Infinitiv goes to the end. With a separable verb, zu goes inside: um früh anzukommen. More on the page Infinitiv mit zu.",
+     "Different subjects: you must use damit, with a subject and the verb at the end. damit with the same subject is also correct, but um … zu is shorter.",
+     "können is fine in a damit clause (damit ich arbeiten kann). wollen and möchten are not, because damit already says that you want it."
+    ],
+    "table": {
+     "head": [
+      "Subjekt",
+      "Konnektor",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "gleich (ich, ich)",
+       "um … zu (oder damit)",
+       "Ich lerne jeden Tag, um die Prüfung zu bestehen."
+      ],
+      [
+       "verschieden (ich, du)",
+       "nur damit",
+       "Ich spreche langsam, damit du mich verstehst."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich schreibe Ihnen, um einen Termin zu vereinbaren.",
+      "I'm writing to you to make an appointment."
+     ],
+     [
+      "Könnten Sie mir die Unterlagen schicken, damit ich sie vor dem Termin lesen kann?",
+      "Could you send me the documents so that I can read them before the appointment?"
+     ],
+     [
+      "Wir stehen früh auf, um den ersten Zug zu erreichen.",
+      "We get up early to catch the first train."
+     ]
+    ]
+   },
+   {
+    "h": "Folge: sodass und so … dass",
+    "p": [
+     "sodass gives the result of the main clause. It comes after the main clause and sends the verb to the end. You may also write so dass.",
+     "so … dass: so stands before an adjective or adverb in the main clause, and the result clause starts with dass alone.",
+     "Don't mix up damit and sodass. damit is a goal that someone plans. sodass is a result that just happens."
+    ],
+    "ex": [
+     [
+      "Der Zug hatte eine Stunde Verspätung, sodass ich den Termin verpasst habe.",
+      "The train was an hour late, so I missed the appointment."
+     ],
+     [
+      "Die Musik war so laut, dass wir nicht schlafen konnten.",
+      "The music was so loud that we couldn't sleep."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich lerne Deutsch, damit ich die Prüfung bestehen möchte.",
+    "Ich lerne Deutsch, um die Prüfung zu bestehen.",
+    "The goal is already in damit and um … zu, so no wollen or möchten."
+   ],
+   [
+    "Ich gebe dir meine Nummer, um mich anzurufen.",
+    "Ich gebe dir meine Nummer, damit du mich anrufst.",
+    "The subject changes (ich, du), so use damit. um … zu only works with the same subject."
+   ],
+   [
+    "Ich habe Kopfschmerzen, denn ich gehe zum Arzt.",
+    "Ich habe Kopfschmerzen, deshalb gehe ich zum Arzt.",
+    "The second part is the result, not the reason, so use deshalb."
+   ],
+   [
+    "Obwohl es regnet, aber wir gehen spazieren.",
+    "Obwohl es regnet, gehen wir spazieren.",
+    "After the obwohl clause, the main clause starts with its verb. No aber."
+   ],
+   [
+    "Trotz es regnet, gehen wir spazieren.",
+    "Obwohl es regnet, gehen wir spazieren.",
+    "trotz needs a noun (trotz des Regens). Before a clause, use obwohl."
+   ],
+   [
+    "Ich war so müde, sodass ich sofort eingeschlafen bin.",
+    "Ich war so müde, dass ich sofort eingeschlafen bin.",
+    "With so before the adjective, the result clause starts with dass alone."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often asks for weil or deshalb, obwohl, trotzdem or trotz, damit or um. First check the meaning, then what follows the gap: a noun needs wegen or trotz, the verb right after the gap needs deshalb or trotzdem, a verb at the end needs weil, obwohl or damit. In Schreiben, Ich schreibe Ihnen, um … zu … is a good first sentence.",
+  "items": [
+   {
+    "q": "Ich kann morgen nicht zum Kurs kommen, ___ ich einen Termin beim Arzt habe.",
+    "o": [
+     "deshalb",
+     "weil",
+     "denn"
+    ],
+    "a": 1,
+    "why": "The verb habe is at the end, so you need a side-clause word: weil. With denn the verb would stay in position 2 (denn ich habe …)."
+   },
+   {
+    "q": "Ich bin heute sehr müde. ___ gehe ich am Abend zum Sport.",
+    "o": [
+     "Obwohl",
+     "Trotz",
+     "Trotzdem"
+    ],
+    "a": 2,
+    "why": "The verb gehe comes right after the gap, so you need the adverb trotzdem. Obwohl would send the verb to the end, and trotz needs a noun."
+   },
+   {
+    "q": "___ des starken Regens hat das Konzert im Park stattgefunden.",
+    "o": [
+     "Trotz",
+     "Obwohl",
+     "Trotzdem"
+    ],
+    "a": 0,
+    "why": "A noun in the Genitiv follows (des starken Regens), so you need the preposition trotz. Obwohl and Trotzdem cannot stand before a noun."
+   },
+   {
+    "q": "Ich schreibe Ihnen, ___ mich für den Deutschkurs im Mai anzumelden.",
+    "o": [
+     "damit",
+     "um",
+     "weil"
+    ],
+    "a": 1,
+    "why": "There is no subject, and anzumelden is zu + Infinitiv, so it is um … zu. damit and weil need a subject and a conjugated verb."
+   },
+   {
+    "q": "Ich gebe Ihnen meine Handynummer, ___ Sie mich jederzeit erreichen können.",
+    "o": [
+     "damit",
+     "um",
+     "denn"
+    ],
+    "a": 0,
+    "why": "The subject changes (ich, Sie), so the goal needs damit. um … zu has no subject, and after denn the verb would be in position 2."
+   },
+   {
+    "q": "Die Wohnung war so teuer, ___ wir sie nicht nehmen konnten.",
+    "o": [
+     "sodass",
+     "dass",
+     "damit"
+    ],
+    "a": 1,
+    "why": "so already stands before the adjective (so teuer), so the result clause starts with dass alone. damit would mean a goal, not a result."
+   }
+  ]
+ },
+ {
+  "id": "indirekte-fragen",
+  "group": "Satzbau",
+  "title": "Indirekte Fragen mit ob und W-Wörtern",
+  "level": "A2",
+  "summary": "An indirect question puts a question inside a sentence: Können Sie mir sagen, wann der Kurs beginnt? It is the polite way to ask in emails and at the counter, and the verb goes to the end.",
+  "sections": [
+   {
+    "h": "So wird aus einer Frage eine indirekte Frage",
+    "p": [
+     "Start with an intro such as Können Sie mir sagen, … or Ich möchte wissen, … Then the question follows as a side clause: first the question word (or ob), and the conjugated verb at the end.",
+     "Put a comma before the indirect question. If the whole sentence is a question (Wissen Sie, …?), it ends with a question mark. If it is a statement (Ich weiß nicht, …), it ends with a period.",
+     "Modal verbs and separable verbs follow the side-clause rules: ob ich einen Termin machen muss, wann der Zug abfährt."
+    ],
+    "table": {
+     "head": [
+      "Direkte Frage",
+      "Indirekte Frage"
+     ],
+     "rows": [
+      [
+       "Wann beginnt der Kurs?",
+       "Können Sie mir sagen, wann der Kurs beginnt?"
+      ],
+      [
+       "Wo ist die Anmeldung?",
+       "Wissen Sie, wo die Anmeldung ist?"
+      ],
+      [
+       "Wie viel kostet das Zimmer?",
+       "Ich möchte wissen, wie viel das Zimmer kostet."
+      ],
+      [
+       "Kommt der Techniker heute?",
+       "Ich weiß nicht, ob der Techniker heute kommt."
+      ],
+      [
+       "Muss ich einen Termin machen?",
+       "Könnten Sie mir sagen, ob ich einen Termin machen muss?"
+      ],
+      [
+       "Wann fährt der Zug ab?",
+       "Weißt du, wann der Zug abfährt?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "W-Wort oder ob?",
+    "p": [
+     "A W-question (wann, wo, wie, was, warum, wer, wie lange, welcher …) keeps its question word.",
+     "A yes/no question has no question word. In the indirect question it gets ob (whether).",
+     "A preposition stays in front of the question word: Mit wem …? becomes Ich weiß nicht, mit wem …",
+     "When you report someone's question, change the person: Kommst du mit? becomes Sie fragt, ob ich mitkomme.",
+     "The indirect question can also come first. Then the main clause starts with its verb: Ob das stimmt, weiß ich nicht."
+    ],
+    "ex": [
+     [
+      "Ich weiß nicht, mit wem ich sprechen soll.",
+      "I don't know who to talk to."
+     ],
+     [
+      "Können Sie mir sagen, ob das Angebot noch gilt?",
+      "Can you tell me whether the offer is still valid?"
+     ],
+     [
+      "Wissen Sie, welche Unterlagen ich mitbringen muss?",
+      "Do you know which documents I have to bring?"
+     ],
+     [
+      "Meine Kollegin hat gefragt, ob ich am Freitag mitkomme.",
+      "My colleague asked whether I'm coming along on Friday."
+     ]
+    ]
+   },
+   {
+    "h": "Höflich fragen in E-Mails",
+    "p": [
+     "In a formal email, an indirect question is more polite than a direct one. Könnten and würde (Konjunktiv II) make it even softer."
+    ],
+    "table": {
+     "head": [
+      "Einleitung",
+      "Stil"
+     ],
+     "rows": [
+      [
+       "Könnten Sie mir bitte sagen, …?",
+       "formell, sehr höflich"
+      ],
+      [
+       "Könnten Sie mir bitte mitteilen, …?",
+       "formell, typisch für E-Mails"
+      ],
+      [
+       "Ich würde gern wissen, …",
+       "formell, höflich"
+      ],
+      [
+       "Darf ich fragen, …?",
+       "formell, höflich"
+      ],
+      [
+       "Können Sie mir sagen, …?",
+       "neutral"
+      ],
+      [
+       "Weißt du, …? Kannst du mir sagen, …?",
+       "informell"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Könnten Sie mir bitte mitteilen, bis wann ich mich anmelden muss?",
+      "Could you please let me know by when I have to register?"
+     ],
+     [
+      "Ich würde gern wissen, ob es noch freie Plätze gibt.",
+      "I would like to know whether there are still places available."
+     ],
+     [
+      "Darf ich fragen, warum meine Bestellung noch nicht angekommen ist?",
+      "May I ask why my order hasn't arrived yet?"
+     ],
+     [
+      "Ich bin nicht sicher, ob ich den Termin am Freitag schaffe.",
+      "I'm not sure whether I can make the appointment on Friday."
+     ]
+    ]
+   },
+   {
+    "h": "ob, wenn oder wann?",
+    "p": [
+     "English uses if for two different things. German does not.",
+     "ob means whether: an open yes/no question. Test: if you can say whether (or not) in English, use ob.",
+     "wenn means if (a condition) or when (every time, or once in the future). Something follows from it: Wenn …, dann …",
+     "wann is the question word when? It asks for the time, also in indirect questions."
+    ],
+    "table": {
+     "head": [
+      "Wort",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "ob",
+       "whether (yes or no?)",
+       "Ich weiß nicht, ob ich morgen Zeit habe."
+      ],
+      [
+       "wenn",
+       "if (condition), when (every time, or once in the future)",
+       "Wenn ich morgen Zeit habe, rufe ich dich an."
+      ],
+      [
+       "wann",
+       "when? (asks for the time)",
+       "Ich weiß nicht, wann ich morgen Zeit habe."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Können Sie mir sagen, wann beginnt der Kurs?",
+    "Können Sie mir sagen, wann der Kurs beginnt?",
+    "In an indirect question, the verb goes to the end."
+   ],
+   [
+    "Ich möchte wissen, wenn das Zimmer noch frei ist.",
+    "Ich möchte wissen, ob das Zimmer noch frei ist.",
+    "For a yes/no question, use ob (whether), not wenn."
+   ],
+   [
+    "Ich weiß nicht, dass er heute kommt.",
+    "Ich weiß nicht, ob er heute kommt.",
+    "dass gives a fact. An open yes/no question needs ob."
+   ],
+   [
+    "Ich weiß nicht, ob ich muss einen Termin machen.",
+    "Ich weiß nicht, ob ich einen Termin machen muss.",
+    "The conjugated verb (muss) goes to the very end, after the infinitive."
+   ],
+   [
+    "Ich weiß nicht, wenn der Kurs beginnt.",
+    "Ich weiß nicht, wann der Kurs beginnt.",
+    "To ask for the time, use the question word wann."
+   ],
+   [
+    "Können Sie mir sagen, wann der Zug fährt ab?",
+    "Können Sie mir sagen, wann der Zug abfährt?",
+    "A separable verb joins up again at the end."
+   ]
+  ],
+  "exam": "In Schreiben you often have to ask for information. An indirect question (Könnten Sie mir bitte sagen, ob …?) is polite and shows good word order. In Sprachbausteine Teil 1 the gap is often ob, wann, wenn or dass: an open yes/no question needs ob.",
+  "items": [
+   {
+    "q": "Ich weiß noch nicht, ___ ich am Samstag Zeit habe.",
+    "o": [
+     "dass",
+     "ob",
+     "wenn"
+    ],
+    "a": 1,
+    "why": "Ich weiß noch nicht introduces an open yes/no question (Habe ich Zeit?), so it needs ob. wenn is if as a condition, not whether."
+   },
+   {
+    "q": "Könnten Sie mir sagen, wann der Bus zum Flughafen ___?",
+    "o": [
+     "fährt ab",
+     "abfährt",
+     "abfahren"
+    ],
+    "a": 1,
+    "why": "In the indirect question the verb goes to the end, and the separable verb joins up there: abfährt. fährt ab is main-clause word order."
+   },
+   {
+    "q": "Wissen Sie, ob man vor dem Haus ___?",
+    "o": [
+     "parken darf",
+     "darf parken",
+     "parken dürfen"
+    ],
+    "a": 0,
+    "why": "In the indirect question the conjugated verb (darf) goes to the very end, after the infinitive. dürfen does not match the subject man."
+   },
+   {
+    "q": "Können Sie mir sagen, ___ die Reparatur ungefähr kosten wird?",
+    "o": [
+     "ob",
+     "wann",
+     "wie viel"
+    ],
+    "a": 2,
+    "why": "kosten needs an amount, so the question word is wie viel. ob would only work for a yes/no question, and wann asks for a time."
+   },
+   {
+    "q": "Die Kundin hat gefragt, ___ wir auch am Samstag geöffnet haben.",
+    "o": [
+     "wenn",
+     "dass",
+     "ob"
+    ],
+    "a": 2,
+    "why": "She asked a yes/no question (Haben Sie am Samstag geöffnet?), so the reported question starts with ob. wenn would be a condition (if, in case), and after fragen, dass is wrong."
+   },
+   {
+    "q": "Ich möchte gern wissen, ___ ich die Bestätigung für meine Anmeldung bekomme.",
+    "o": [
+     "wann",
+     "wenn",
+     "als"
+    ],
+    "a": 0,
+    "why": "You ask for the time, so you need the question word wann. wenn and als also mean when, but they are not question words."
+   }
+  ]
+ },
+ {
+  "id": "relativsaetze",
+  "group": "Satzbau",
+  "title": "Relativsätze",
+  "level": "A2",
+  "summary": "A relative clause describes a noun more closely: der Kollege, der mir geholfen hat. The relative pronoun takes its gender and number from the noun, its case from its role in the relative clause, and the verb goes to the end.",
+  "sections": [
+   {
+    "h": "So baut man einen Relativsatz",
+    "p": [
+     "Step 1: find the noun you describe. Its gender and number (der, die, das or plural) choose the column in the table below.",
+     "Step 2: ask what the pronoun does in the relative clause. Subject: Nominativ. Object: Akkusativ or Dativ, as the verb needs. After a preposition: the case of the preposition. The case of the noun in the main clause does not matter.",
+     "Step 3: the conjugated verb goes to the end. Put commas around the relative clause. It usually comes right after the noun."
+    ],
+    "ex": [
+     [
+      "Das ist der Kollege, der mir beim Umzug geholfen hat.",
+      "That's the colleague who helped me with the move."
+     ],
+     [
+      "Das ist der Kollege, den ich gestern angerufen habe.",
+      "That's the colleague I called yesterday."
+     ],
+     [
+      "Das ist der Kollege, dem ich meinen Schlüssel gegeben habe.",
+      "That's the colleague I gave my key to."
+     ],
+     [
+      "Die Wohnung, die wir besichtigt haben, ist leider schon vermietet.",
+      "The apartment that we viewed has unfortunately already been rented out."
+     ]
+    ]
+   },
+   {
+    "h": "Die Formen",
+    "p": [
+     "The relative pronoun looks like the definite article (der, die, das), with three special forms: denen in the Dativ Plural, and the Genitiv forms dessen and deren.",
+     "Memory aid: denen is den plus -en, deren is der plus -en, dessen is des plus -sen. Write deren with one r."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "feminin",
+      "neutral",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "der",
+       "die",
+       "das",
+       "die"
+      ],
+      [
+       "Akkusativ",
+       "den",
+       "die",
+       "das",
+       "die"
+      ],
+      [
+       "Dativ",
+       "dem",
+       "der",
+       "dem",
+       "denen"
+      ],
+      [
+       "Genitiv",
+       "dessen",
+       "deren",
+       "dessen",
+       "deren"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Dativ und Genitiv",
+    "p": [
+     "Dativ: the verb in the relative clause needs it (helfen, danken, gehören, gefallen, passen, or geben with a person).",
+     "Genitiv: dessen and deren mean whose. The noun after them has no article: der Nachbar, dessen Tochter …",
+     "The owner decides the form, not the thing owned: dessen for a masculine or neuter owner, deren for a feminine or plural owner."
+    ],
+    "ex": [
+     [
+      "Die Nachbarn, denen ich manchmal helfe, sind sehr nett.",
+      "The neighbors I sometimes help are very nice."
+     ],
+     [
+      "Mein Nachbar, dessen Tochter in meinem Kurs ist, kommt aus Polen.",
+      "My neighbor, whose daughter is in my course, is from Poland."
+     ],
+     [
+      "Die Firma, deren Angebot wir bekommen haben, ist sehr bekannt.",
+      "The company whose offer we received is very well known."
+     ]
+    ]
+   },
+   {
+    "h": "Relativsatz mit Präposition",
+    "p": [
+     "If the verb in the relative clause needs a preposition (sprechen mit, sich anmelden für, wohnen bei, warten auf), the preposition comes first, then the relative pronoun.",
+     "The preposition decides the case: mit + Dativ (mit dem, mit der, mit denen), für + Akkusativ (für den, für die, für das).",
+     "The preposition never goes to the end, as it can in English (the man I talked to)."
+    ],
+    "ex": [
+     [
+      "Das ist die Kollegin, mit der ich das Projekt mache.",
+      "That's the colleague I'm doing the project with."
+     ],
+     [
+      "Der Kurs, für den ich mich angemeldet habe, beginnt im März.",
+      "The course I signed up for starts in March."
+     ],
+     [
+      "Die Leute, bei denen ich wohne, sind sehr freundlich.",
+      "The people I live with are very friendly."
+     ]
+    ]
+   },
+   {
+    "h": "wo und was",
+    "p": [
+     "wo can replace a preposition + pronoun for places: das Café, wo wir uns kennengelernt haben (= in dem). Both are correct. After the name of a city or country, use wo: in Wien, wo ich studiert habe.",
+     "was is the relative word after alles, etwas, nichts, vieles and das: alles, was ich weiß. After etwas you will also read das. That is correct too, but was is the safe choice.",
+     "was can also refer to a whole sentence: Sie hat die Prüfung bestanden, was mich sehr freut. B1: verstehen."
+    ],
+    "ex": [
+     [
+      "Das ist das Café, wo wir uns kennengelernt haben.",
+      "That's the café where we met."
+     ],
+     [
+      "Alles, was Sie brauchen, finden Sie auf unserer Website.",
+      "You'll find everything you need on our website."
+     ],
+     [
+      "Gibt es etwas, was ich für Sie tun kann?",
+      "Is there anything I can do for you?"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Die Kollegin, die ich habe gestern getroffen, arbeitet in Hamburg.",
+    "Die Kollegin, die ich gestern getroffen habe, arbeitet in Hamburg.",
+    "The conjugated verb goes to the end of the relative clause."
+   ],
+   [
+    "Ich kenne den Mann, den in Berlin wohnt.",
+    "Ich kenne den Mann, der in Berlin wohnt.",
+    "The case comes from the relative clause: der Mann wohnt (Nominativ). den Mann in the main clause does not matter."
+   ],
+   [
+    "Die Nachbarn, den ich geholfen habe, haben mir Blumen geschenkt.",
+    "Die Nachbarn, denen ich geholfen habe, haben mir Blumen geschenkt.",
+    "helfen takes the Dativ, and the Dativ Plural is denen."
+   ],
+   [
+    "Die Firma, dessen Chef ich kenne, sucht neue Leute.",
+    "Die Firma, deren Chef ich kenne, sucht neue Leute.",
+    "The owner (die Firma) is feminine, so whose is deren."
+   ],
+   [
+    "Das ist der Kurs, den ich mich angemeldet habe für.",
+    "Das ist der Kurs, für den ich mich angemeldet habe.",
+    "The preposition comes before the relative pronoun, never at the end."
+   ],
+   [
+    "Alles, das ich weiß, habe ich dir gesagt.",
+    "Alles, was ich weiß, habe ich dir gesagt.",
+    "After alles, use was."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often has a gap for the relative pronoun, mostly den, dem, denen, dessen or a form after a preposition. First note the gender and number of the noun in the main clause. Then read only the relative clause and ask what case its verb or preposition needs. In Schreiben, one relative clause (der Kurs, den ich besucht habe) is an easy way to show B1 grammar.",
+  "items": [
+   {
+    "q": "Ich suche die E-Mail, ___ du mir letzte Woche geschickt hast.",
+    "o": [
+     "der",
+     "die",
+     "den"
+    ],
+    "a": 1,
+    "why": "die E-Mail is feminine, and in the relative clause it is the object (du hast die E-Mail geschickt): die. den would be masculine, and der is the feminine Dativ."
+   },
+   {
+    "q": "Wie heißt der Kollege, ___ du den Schlüssel gegeben hast?",
+    "o": [
+     "der",
+     "den",
+     "dem"
+    ],
+    "a": 2,
+    "why": "You gave the key to the colleague (jemandem etwas geben), so you need the Dativ: dem. The Akkusativ object is already den Schlüssel, so den is wrong."
+   },
+   {
+    "q": "Das sind die Leute, ___ die Wohnung über uns gehört.",
+    "o": [
+     "denen",
+     "die",
+     "deren"
+    ],
+    "a": 0,
+    "why": "gehören takes the Dativ (die Wohnung gehört den Leuten), and the Dativ Plural relative pronoun is denen. die would be Nominativ or Akkusativ, but die Wohnung is the subject, and deren (whose) needs a noun without an article."
+   },
+   {
+    "q": "Mein Nachbar, ___ Hund jeden Morgen bellt, ist sehr nett.",
+    "o": [
+     "der",
+     "dessen",
+     "deren"
+    ],
+    "a": 1,
+    "why": "The dog belongs to the neighbor, so you need whose. The owner is masculine: dessen. deren is for a feminine or plural owner."
+   },
+   {
+    "q": "Der Kurs, für ___ ich mich angemeldet habe, beginnt erst im Mai.",
+    "o": [
+     "den",
+     "dem",
+     "der"
+    ],
+    "a": 0,
+    "why": "für always takes the Akkusativ, and der Kurs is masculine: für den. dem would be the Dativ."
+   },
+   {
+    "q": "Das ist alles, ___ ich im Moment über den Termin weiß.",
+    "o": [
+     "das",
+     "was",
+     "wo"
+    ],
+    "a": 1,
+    "why": "After alles, the relative word is was. das is for a neuter noun, as in das Formular, das ich brauche."
+   }
+  ]
+ },
+ {
+  "id": "infinitiv-zu",
+  "group": "Satzbau",
+  "title": "Infinitiv mit zu",
+  "level": "A2",
+  "summary": "Many verbs and phrases take a second verb as zu + Infinitiv at the end: Ich versuche, pünktlich zu sein. You also need it after um, ohne and statt, but never after modal verbs, lassen and werden.",
+  "sections": [
+   {
+    "h": "Die Grundregel",
+    "p": [
+     "zu + Infinitiv goes to the very end of its part of the sentence. This part has no subject of its own. Who does it is clear from the main clause: usually its subject (Ich versuche, … means I do it). After bitten, empfehlen or erlauben, it is the other person (Ich bitte Sie, mich zurückzurufen means you call back).",
+     "With the same subject, zu + Infinitiv often replaces a dass clause: Ich hoffe, dass ich bald eine Arbeit finde can become Ich hoffe, bald eine Arbeit zu finden.",
+     "Comma: always with um, ohne and statt, after a noun (Ich habe keine Lust, …) and when es in the main clause points to the zu part (Es ist wichtig, …). After a verb like vergessen or hoffen, you also need the comma when the zu part has more words than zu + Infinitiv: Ich habe vergessen, die Karte mitzubringen. This is the official rule since 2024. The comma is optional only in a few cases, so always put it. With brauchen … zu there is no comma."
+    ],
+    "ex": [
+     [
+      "Ich habe vergessen, meine Versichertenkarte mitzubringen.",
+      "I forgot to bring my health insurance card."
+     ],
+     [
+      "Wir hoffen, bald eine größere Wohnung zu finden.",
+      "We hope to find a bigger apartment soon."
+     ],
+     [
+      "Es ist nicht leicht, in Berlin eine Wohnung zu finden.",
+      "It isn't easy to find an apartment in Berlin."
+     ]
+    ]
+   },
+   {
+    "h": "Nach welchen Verben und Ausdrücken?",
+    "p": [
+     "Verbs with a preposition often put a da-word before the zu part: Ich freue mich darauf, Sie bald zu sehen. More on the page Verben mit Präpositionen."
+    ],
+    "table": {
+     "head": [
+      "Gruppe",
+      "Beispiele",
+      "Satz"
+     ],
+     "rows": [
+      [
+       "Verben",
+       "anfangen, aufhören, beginnen, versuchen, vergessen, hoffen, vorhaben, planen, beschließen, vorschlagen, sich freuen",
+       "Ich habe vor, im Sommer einen Kurs zu machen."
+      ],
+      [
+       "Verben mit Person",
+       "bitten, empfehlen, erlauben, verbieten, raten",
+       "Der Arzt hat mir empfohlen, mehr Sport zu machen."
+      ],
+      [
+       "Nomen + haben",
+       "Lust haben, Zeit haben, die Möglichkeit haben, Angst haben",
+       "Ich habe keine Zeit, dich abzuholen."
+      ],
+      [
+       "Es ist + Adjektiv",
+       "Es ist wichtig, schwer, leicht, schön, verboten, möglich, nötig",
+       "Es ist verboten, hier zu rauchen."
+      ],
+      [
+       "sein + Adjektiv",
+       "bereit sein, froh sein",
+       "Ich bin bereit, am Samstag zu arbeiten."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Trennbare Verben und sich",
+    "p": [
+     "With a separable verb, zu goes between the prefix and the verb, all in one word: anzurufen, mitzubringen, einzukaufen.",
+     "With an inseparable verb (be-, ver-, er-, ent- …), zu stays in front as a separate word: zu besuchen, zu verstehen.",
+     "A reflexive pronoun matches the person who does it: Ich habe vergessen, mich anzumelden. Du hast vergessen, dich anzumelden."
+    ],
+    "table": {
+     "head": [
+      "Infinitiv",
+      "mit zu"
+     ],
+     "rows": [
+      [
+       "anrufen",
+       "anzurufen"
+      ],
+      [
+       "mitbringen",
+       "mitzubringen"
+      ],
+      [
+       "einkaufen",
+       "einzukaufen"
+      ],
+      [
+       "kennenlernen",
+       "kennenzulernen"
+      ],
+      [
+       "besuchen",
+       "zu besuchen"
+      ],
+      [
+       "verstehen",
+       "zu verstehen"
+      ],
+      [
+       "sich anmelden",
+       "mich, dich, sich … anzumelden"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Vergiss nicht, Brot einzukaufen!",
+      "Don't forget to buy bread!"
+     ],
+     [
+      "Ich habe versucht, Sie gestern anzurufen.",
+      "I tried to call you yesterday."
+     ],
+     [
+      "Ich freue mich, Sie kennenzulernen.",
+      "I'm glad to meet you."
+     ]
+    ]
+   },
+   {
+    "h": "um … zu, ohne … zu, statt … zu",
+    "p": [
+     "These three start a zu part with its own meaning. The subject must be the same in both parts.",
+     "With different subjects, use damit for a goal (see Grund, Gegengrund, Ziel und Folge), and ohne dass or statt dass (B1: verstehen)."
+    ],
+    "table": {
+     "head": [
+      "Konnektor",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "um … zu",
+       "in order to",
+       "Ich gehe zur Post, um ein Paket abzuholen."
+      ],
+      [
+       "ohne … zu",
+       "without (doing)",
+       "Er ist gegangen, ohne sich zu verabschieden."
+      ],
+      [
+       "statt … zu (anstatt … zu)",
+       "instead of (doing)",
+       "Statt den Bus zu nehmen, bin ich zu Fuß gegangen."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "nicht brauchen zu",
+    "p": [
+     "nicht brauchen + zu means you don't have to. It is the same as nicht müssen: Du musst nicht kommen. = Du brauchst nicht zu kommen. It does not mean nicht dürfen (must not).",
+     "It also works with kein and nur: Sie brauchen keinen Termin zu machen. Sie brauchen nur zu unterschreiben.",
+     "In speech many people drop the zu (Du brauchst nicht kommen). In writing, keep it."
+    ],
+    "ex": [
+     [
+      "Sie brauchen keinen Termin zu machen. Kommen Sie einfach vorbei.",
+      "You don't need to make an appointment. Just drop by."
+     ],
+     [
+      "Du brauchst mich nicht abzuholen, ich nehme ein Taxi.",
+      "You don't need to pick me up, I'll take a taxi."
+     ]
+    ]
+   },
+   {
+    "h": "Infinitiv ohne zu: Modalverben, lassen, werden",
+    "p": [
+     "Modal verbs (können, müssen, dürfen, sollen, wollen, möchten), lassen and werden take the plain infinitive, without zu.",
+     "The same goes for gehen (Ich gehe einkaufen), bleiben (Bleiben Sie bitte sitzen) and sehen or hören (Ich höre die Kinder lachen)."
+    ],
+    "table": {
+     "head": [
+      "mit zu",
+      "ohne zu"
+     ],
+     "rows": [
+      [
+       "Ich versuche, morgen zu kommen.",
+       "Ich kann morgen kommen."
+      ],
+      [
+       "Ich habe keine Lust, heute zu kochen.",
+       "Ich möchte heute nicht kochen."
+      ],
+      [
+       "Wir haben vor, im Mai umzuziehen.",
+       "Wir werden im Mai umziehen."
+      ],
+      [
+       "Es ist nötig, das Auto zu reparieren.",
+       "Ich lasse das Auto reparieren."
+      ],
+      [
+       "Du brauchst nicht zu kommen.",
+       "Du musst nicht kommen."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich habe vergessen, dich zu anrufen.",
+    "Ich habe vergessen, dich anzurufen.",
+    "With a separable verb, zu goes between the prefix and the verb."
+   ],
+   [
+    "Ich kann morgen nicht zu kommen.",
+    "Ich kann morgen nicht kommen.",
+    "Modal verbs never take zu."
+   ],
+   [
+    "Es ist wichtig, pünktlich sein.",
+    "Es ist wichtig, pünktlich zu sein.",
+    "After Es ist wichtig, the verb needs zu."
+   ],
+   [
+    "Ich versuche zu den Termin verschieben.",
+    "Ich versuche, den Termin zu verschieben.",
+    "zu stands right before the infinitive at the end, not after the main verb."
+   ],
+   [
+    "Ich lerne Deutsch, um ich in Deutschland arbeiten kann.",
+    "Ich lerne Deutsch, um in Deutschland arbeiten zu können.",
+    "um … zu has no subject, and zu + Infinitiv goes to the end."
+   ],
+   [
+    "Du brauchst nicht kommen.",
+    "Du brauchst nicht zu kommen.",
+    "In writing, nicht brauchen takes zu."
+   ]
+  ],
+  "exam": "In Schreiben, zu + Infinitiv makes your sentences more varied: Ich habe vor, …, Es ist mir wichtig, …, Ich schreibe Ihnen, um … zu … In Sprachbausteine Teil 1, first look for a modal verb, lassen or werden: then there is no zu.",
+  "items": [
+   {
+    "q": "Ich habe leider vergessen, die Unterlagen ___.",
+    "o": [
+     "mitbringen",
+     "mitzubringen",
+     "mitgebracht"
+    ],
+    "a": 1,
+    "why": "vergessen takes zu + Infinitiv, and with a separable verb zu goes inside: mitzubringen. mitbringen without zu only works after a modal verb."
+   },
+   {
+    "q": "Sie ___ keinen Termin zu vereinbaren, die Beratung ist offen für alle.",
+    "o": [
+     "müssen",
+     "dürfen",
+     "brauchen"
+    ],
+    "a": 2,
+    "why": "zu + Infinitiv follows, so the verb must be brauchen: Sie brauchen keinen Termin zu vereinbaren means you don't have to make one. müssen and dürfen take the infinitive without zu."
+   },
+   {
+    "q": "Ich werde Sie morgen früh ___.",
+    "o": [
+     "anrufen",
+     "anzurufen",
+     "angerufen"
+    ],
+    "a": 0,
+    "why": "werden (Futur) takes the plain infinitive, like a modal verb: anrufen. anzurufen would need a verb like versuchen or vergessen."
+   },
+   {
+    "q": "Sie hat den Vertrag unterschrieben, ohne ihn genau ___.",
+    "o": [
+     "lesen",
+     "zu lesen",
+     "gelesen"
+    ],
+    "a": 1,
+    "why": "ohne starts a zu part, so the infinitive needs zu: ohne ihn genau zu lesen. Without zu it would only be right after a modal verb."
+   },
+   {
+    "q": "Wir lassen die Heizung morgen ___.",
+    "o": [
+     "repariert",
+     "zu reparieren",
+     "reparieren"
+    ],
+    "a": 2,
+    "why": "lassen takes the plain infinitive, like a modal verb: reparieren lassen. zu reparieren would need a verb like versuchen."
+   },
+   {
+    "q": "Hast du Lust, am Samstag mit uns ins Kino ___?",
+    "o": [
+     "zu gehen",
+     "gehen",
+     "gegangen"
+    ],
+    "a": 0,
+    "why": "Lust haben takes zu + Infinitiv: zu gehen. The plain infinitive gehen would only be right after a modal verb (Willst du … gehen?)."
+   }
+  ]
+ }
+]

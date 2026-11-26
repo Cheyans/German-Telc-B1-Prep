@@ -9,15 +9,15 @@
   var BOX_DAYS = [0, 1, 3, 7, 14, 30, 60];
   var WORDS_PER_TAG = 5, EXTRA_PER_DAY = 3, MAX_REVIEWS = 30, NO_NEW_ABOVE = 40, LETTERS = "abcdefghijklmno";
   var TRAPS = {
-    when: "plan vs. done, or the wrong day or time",
-    who: "the right fact, but the wrong person",
+    when: "plan or done? which day or time?",
+    who: "who says or does it?",
     number: "a number, time, price or place",
     change: "a correction or a change of plan",
     flip: "aber, trotzdem, doch: the sentence turns",
     overstate: "immer, nur, alle, vor allem",
     negation: "nicht or kein comes late in the sentence",
     paraphrase: "the same meaning in other words",
-    "same-word": "the same word, but a different claim"
+    "same-word": "the same word as in the audio: check what is claimed"
   };
   var fromDay = false, sess = null, ctxTag = 0, TAGS = null, TW = null;
 
@@ -73,6 +73,7 @@
   function tagOfX(id) { return tagData().xi[id] || 0; }
   function wordStart() { var w = plan().w0; return typeof w === "number" && w >= 1 ? w : Infinity; }
   function setWordStart(k) { var p = plan(); if (typeof p.w0 !== "number" || p.w0 < 1) { p.w0 = k; TW = null; save(); } }
+  function canonId(id) { return (DATA.alias || {})[id] || id; }
   function tagWordsAll() {
     var w0 = wordStart();
     if (TW && TW.w0 === w0) return TW.map;
@@ -82,7 +83,7 @@
       for (var i = 0; i < pw.length && out.length < WORDS_PER_TAG; i++) if (!used[pw[i]]) { used[pw[i]] = 1; out.push(pw[i]); }
       while (out.length < WORDS_PER_TAG && gi < G.length) { var id = G[gi++]; if (!used[id]) { used[id] = 1; out.push(id); } }
       if (!out.length) break;
-      map[k] = out;
+      map[k] = out.map(canonId).filter(function (id, j, a) { return a.indexOf(id) === j; });
     }
     TW = { w0: w0, map: map };
     return map;
@@ -108,11 +109,15 @@
     save();
     return p.cur.k;
   }
-  function mergeCur(b) {
-    if (!validCur(b)) return;
+  function mergeCur(b, w0) {
     var p = plan(), a = p.cur, t = todayStr();
     function eff(c) { return c.d === t ? c.k : rollTag(c); }
-    if (!validCur(a) || eff(b) > eff(a)) p.cur = { d: b.d, k: b.k, w: !!b.w };
+    var ahead = validCur(b) && (!validCur(a) || eff(b) >= eff(a));
+    if (typeof w0 === "number" && w0 >= 1 && w0 !== p.w0 && (typeof p.w0 !== "number" || p.w0 < 1 || ahead)) { p.w0 = w0; TW = null; }
+    if (!validCur(b)) return;
+    var ea = validCur(a) ? eff(a) : 0, eb = eff(b);
+    if (!validCur(a) || eb > ea) p.cur = { d: b.d, k: b.k, w: !!b.w };
+    else if (eb === ea && b.d === t && b.w && !(a.d === t && a.w)) p.cur = { d: t, k: eb, w: true };
     else if (a.d === b.d && a.k === b.k && b.w) a.w = true;
   }
   function taskFinished(t, val, tags) {
@@ -184,6 +189,14 @@
     var w = DATA.words[key];
     return w ? { de: w.d, head: w.d.split(",")[0], en: w.g, lvl: w.l } : null;
   }
+  var HIDE_SKIP = /^(der|die|das|den|dem|des|ein|eine|einen|einem|einer|sich|etw|etwas|jdn|jdm|jemand|jemanden|jemandem|mit|für|von|auf|über|und|oder)$/i;
+  function hideAnswer(en, head) {
+    var toks = (head.match(/[A-Za-zÄÖÜäöüß]{3,}/g) || []).filter(function (t) { return !HIDE_SKIP.test(t); });
+    var cut = en.search(/[(;]/);
+    if (!toks.length || cut < 0) return en;
+    var re = new RegExp("(^|[^A-Za-zÄÖÜäöüß])(" + toks.map(function (t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }).join("|") + ")(?![A-Za-zÄÖÜäöüß])", "gi");
+    return en.slice(0, cut) + en.slice(cut).replace(re, "$1…");
+  }
   function offKey(form) {
     var O = DATA.off || {}, c = [form, form.toLowerCase(), form.charAt(0).toUpperCase() + form.slice(1)];
     for (var i = 0; i < c.length; i++) if (O[c[i]]) return c[i];
@@ -220,38 +233,63 @@
   }
 
   var exCache = {};
+  var ABBR_RE = /(?:^|[\s(„])(?:z\.\s?B|d\.\s?h|u\.\s?a|bzw|usw|ca|Nr|Dr|Hr|Fr|Str|Tel|inkl|evtl|ggf|vgl|etc|Mio|Mrd)$/;
+  var ORD_NEXT = /^(?:Januar|Jänner|Februar|Feber|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|Jahrhunderts?|OG|UG|EG|Stock|Stockwerk|Etage|Klasse|Platz|Mal|Lektion|Kapitel|Geburtstag|Semester|Liga|Reihe|Teil|Modul|Woche|Monat|Tag)\b/;
+  var ORD_PREV = /(?:^|[\s(„])(?:am|zum|vom|im|ab|der|die|das|dem|den|des|ein|eine|einem|einen|einer|jeden|jedem|jeder|jede|seinem|seinen|seiner|ihrem|ihren|ihrer|unserem|unseren|unserer|meinem|meinen|meiner)\s+\d{1,2}$/i;
+  function ordinalDot(text, i, j) {
+    var num = /(\d+)$/.exec(text.slice(Math.max(0, i - 12), i));
+    if (!num || num[1].length > 2 || j >= text.length) return false;
+    var next = text.slice(j).replace(/^[\s„"«(]+/, "");
+    return !/^[A-ZÄÖÜ]/.test(next) || ORD_NEXT.test(next) || ORD_PREV.test(text.slice(Math.max(0, i - 24), i));
+  }
+  function sentEnd(text, i) {
+    var c = text.charAt(i), j = i + 1;
+    if (c !== "." && c !== "!" && c !== "?") return 0;
+    if (c === "." && (/(^|[\s(„.])[A-Za-zÄÖÜäöü]$/.test(text.slice(Math.max(0, i - 3), i)) || ABBR_RE.test(text.slice(Math.max(0, i - 8), i)))) return 0;
+    while (/[“”«»"')]/.test(text.charAt(j))) j++;
+    if (!(j >= text.length || /\s/.test(text.charAt(j)))) return 0;
+    if (c === "." && j === i + 1 && /\d/.test(text.charAt(i - 1)) && ordinalDot(text, i, j)) return 0;
+    return j;
+  }
   function sentenceAround(text, at, len) {
-    var s = 0, e = text.length, i;
-    for (i = at - 1; i > 0; i--) if (/[.!?]/.test(text.charAt(i)) && /\s/.test(text.charAt(i + 1))) { s = i + 2; break; }
-    for (i = at + len; i < text.length; i++) if (/[.!?]/.test(text.charAt(i))) { e = i + 1; if (/[“”«»"]/.test(text.charAt(e))) e++; break; }
-    if (e - s > 240) { s = Math.max(s, at - 100); e = Math.min(e, at + len + 100); }
-    return [s, e];
+    var s = 0, e = text.length, i, j, cs = false, ce = false;
+    for (i = at - 1; i > 0; i--) if ((j = sentEnd(text, i))) { s = j; while (/\s/.test(text.charAt(s))) s++; break; }
+    for (i = at + len; i < text.length; i++) if ((j = sentEnd(text, i))) { e = j; break; }
+    if (e - s > 240) {
+      if (at - s > 100) { s = at - 100; while (s < at && !/\s/.test(text.charAt(s - 1))) s++; cs = true; }
+      if (e - at - len > 100) { e = at + len + 100; while (e > at + len && !/\s/.test(text.charAt(e))) e--; ce = true; }
+    }
+    return [s, e, cs, ce];
   }
   function exampleFor(key) {
     if (exCache[key] !== undefined) return exCache[key];
     var off = key.indexOf("o:") === 0, form = off ? key.slice(2) : "", res = "";
     var re = off ? new RegExp("(^|[^A-Za-zÄÖÜäöüß])(" + form.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")(?![A-Za-zÄÖÜäöüß])", "i") : null;
     search:
-    for (var i = 0; i < DATA.stories.length; i++) {
-      var ps = DATA.stories[i].p;
-      for (var j = 0; j < ps.length; j++) {
-        var text = "", at = -1, len = 0;
-        ps[j].forEach(function (sg) {
-          if (typeof sg === "string") {
-            if (off && at < 0) { var m = re.exec(sg); if (m) { at = text.length + m.index + m[1].length; len = m[2].length; } }
-            text += sg;
-          } else {
-            if (!off && at < 0 && sg[1] && sg[1].split(",").indexOf(key) >= 0) { at = text.length; len = sg[0].length; }
-            text += sg[0];
+    for (var pass = 0; pass < 2; pass++) {
+      for (var i = 0; i < DATA.stories.length; i++) {
+        var ps = DATA.stories[i].p;
+        for (var j = 0; j < ps.length; j++) {
+          var text = "", at = -1, len = 0;
+          ps[j].forEach(function (sg) {
+            if (typeof sg === "string") {
+              if (off && at < 0) { var m = re.exec(sg); if (m) { at = text.length + m.index + m[1].length; len = m[2].length; } }
+              text += sg;
+            } else {
+              var weak = sg[2] === "c" || sg[2] === "v";
+              if (!off && at < 0 && sg[1] && (pass || !weak) && sg[1].split(",").indexOf(key) >= 0) { at = text.length; len = sg[0].length; }
+              text += sg[0];
+            }
+          });
+          if (at >= 0) {
+            var r = sentenceAround(text, at, len);
+            var snip = text.slice(r[0], r[1]), open = (snip.match(/„/g) || []).length - (snip.match(/“/g) || []).length;
+            res = (r[2] ? "… " : "") + esc(text.slice(r[0], at)) + "<b>" + esc(text.slice(at, at + len)) + "</b>" + esc(text.slice(at + len, r[1])) + (r[3] || open > 0 ? " …" : "") + (open > 0 ? "“" : "");
+            break search;
           }
-        });
-        if (at >= 0) {
-          var r = sentenceAround(text, at, len);
-          var snip = text.slice(r[0], r[1]), open = (snip.match(/„/g) || []).length - (snip.match(/“/g) || []).length;
-          res = (r[0] > 0 && text.charAt(r[0] - 1) !== " " ? "…" : "") + esc(text.slice(r[0], at)) + "<b>" + esc(text.slice(at, at + len)) + "</b>" + esc(text.slice(at + len, r[1])) + (open > 0 ? " …“" : "");
-          break search;
         }
       }
+      if (off) break;
     }
     exCache[key] = res;
     return res;
@@ -308,13 +346,13 @@
       wordsFinished(tag, { r: 0, n: 0 });
       h += wordsSummary(); done = true;
     } else if (sess.i >= sess.q.length) {
-      wordsFinished(tag, { r: sess.r, n: sess.n });
+      if (!sess.fin) { sess.fin = true; wordsFinished(tag, { r: sess.r, n: sess.n }); }
       h += wordsSummary(); done = true;
     } else {
       var c = sess.q[sess.i], info = cardInfo(c.k), e = state.srs[c.k], prod = c.m === "rev" && e && e[0] >= 3;
       if (sess.undo) h += '<div class="undo">„' + esc(sess.undo.head) + '“ wird nicht mehr geübt. <a href="#" id="wUndo">Rückgängig</a></div>';
       h += '<div class="sub">Karte ' + (sess.i + 1) + " von " + sess.q.length + (c.m === "new" ? " · neues Wort" : c.m === "again" ? " · noch einmal" : " · Wiederholung") + "</div>";
-      h += '<div class="wcard"><div class="wfront">' + esc(prod ? info.en : info.head) + "</div>";
+      h += '<div class="wcard"><div class="wfront">' + esc(prod ? hideAnswer(info.en, info.head) : info.head) + "</div>";
       if (!sess.open) h += '<div class="wask">' + (prod ? "Wie heißt das auf Deutsch? Mit Artikel und Plural, wenn es ein Nomen ist." : "Was bedeutet das? Denk zuerst nach.") + '</div><div class="wbtns"><button id="wShow">Zeigen</button></div>';
       else {
         var ex = exampleFor(c.k);
@@ -538,8 +576,17 @@
   function sbTextHtml(S) {
     return esc(S.text).split(/\n\s*\n/).map(function (para) { return "<p>" + para.replace(/\n/g, "<br>").replace(/\{(\d+)\}/g, function (m, n) { return '<span class="gap" data-n="' + n + '">' + n + "</span>"; }) + "</p>"; }).join("");
   }
+  function upperFirst(w) { return w ? w.charAt(0).toUpperCase() + w.slice(1) : w; }
+  function sbCaps(S) {
+    var caps = {};
+    S.text.split(/\n\s*\n/).forEach(function (para) {
+      var re = /\{(\d+)\}/g, m;
+      while ((m = re.exec(para))) { var before = para.slice(0, m.index).replace(/\s+$/, ""); if (!before || /[.!?][“”"»«)]*$/.test(before)) caps[m[1]] = true; }
+    });
+    return caps;
+  }
   function showSB(S) {
-    var sb1 = S.kind === "sb1", prev = state.rres[S.id];
+    var sb1 = S.kind === "sb1", prev = state.rres[S.id], caps = sbCaps(S);
     var h = '<article class="sbz">' + backLink() + "<h2>Lesen · Sprachbausteine Teil " + (sb1 ? 1 : 2) + '</h2><div class="sub">' + esc(S.title) + " · " + esc(S.theme) + " · etwa 10 Minuten</div>";
     h += '<div class="task"><p>' + (sb1 ? "Lesen Sie den Text und schließen Sie die Lücken 21 bis 30. Welche Lösung (a, b oder c) ist jeweils richtig?" : "Lesen Sie den Text und schließen Sie die Lücken 31 bis 40. Benutzen Sie die Wörter a bis o. Jedes Wort passt nur einmal in den Text.") + "</p></div>";
     h += '<div class="sbtext">' + sbTextHtml(S) + "</div>";
@@ -547,7 +594,7 @@
     h += '<section class="quiz" id="sbq"><h3>' + (sb1 ? "Welche Lösung passt?" : "Welches Wort passt?") + '</h3><p class="hint">' + EXAM_HINT + "</p>" + lastHtml(prev && prev.r, S.gaps.length);
     S.gaps.forEach(function (g, k) {
       h += '<div class="qq' + (sb1 ? "" : " mq") + '" data-k="' + k + '"><div class="qt"><b>Lücke ' + g.n + "</b></div>";
-      if (sb1) h += '<div class="opts">' + g.o.map(function (o, j) { return '<button class="opt" data-j="' + j + '"><b>' + "abc".charAt(j) + ')</b> <span class="ot">' + esc(o) + "</span></button>"; }).join("") + "</div>";
+      if (sb1) h += '<div class="opts">' + g.o.map(function (o, j) { return '<button class="opt" data-j="' + j + '"><b>' + "abc".charAt(j) + ')</b> <span class="ot">' + esc(caps[g.n] ? upperFirst(o) : o) + "</span></button>"; }).join("") + "</div>";
       else h += '<div class="lets">' + S.words.map(function (w, i) { return '<button class="opt let" data-l="' + LETTERS.charAt(i) + '" title="' + esc(w) + '">' + LETTERS.charAt(i) + "</button>"; }).join("") + "</div>";
       h += '<div class="fb"></div></div>';
     });
@@ -555,12 +602,12 @@
     main.innerHTML = h;
     wireBack(); wireMore();
     if (!sb1) pickNames(document.getElementById("sbq"));
-    var items = S.gaps.map(function (g) { return sb1 ? { a: g.a, o: g.o.map(function (o) { return [o]; }), why: g.why } : { a: LETTERS.charAt(g.a), w: S.words[g.a], why: g.why }; });
+    var items = S.gaps.map(function (g) { return sb1 ? { a: g.a, o: g.o.map(function (o) { return [caps[g.n] ? upperFirst(o) : o]; }), why: g.why } : { a: LETTERS.charAt(g.a), w: S.words[g.a], why: g.why }; });
     examQuiz(S.id, [{ sec: document.getElementById("sbq"), kind: sb1 ? "abc" : "match", items: items, lab: "" }], document.getElementById("sbcheck"), function (r) {
       state.rres[S.id] = { r: r[0], d: todayStr() };
       taskFinished("l", S.id, [tagOfX(S.id)]);
       var fill = {};
-      S.gaps.forEach(function (g) { fill[g.n] = sb1 ? g.o[g.a] : S.words[g.a]; });
+      S.gaps.forEach(function (g) { var w = sb1 ? g.o[g.a] : S.words[g.a]; fill[g.n] = caps[g.n] ? upperFirst(w) : w; });
       each(main.querySelectorAll(".sbtext .gap"), function (sp) { sp.textContent = fill[sp.getAttribute("data-n")]; sp.classList.add("filled"); });
       addNextBar(main.querySelector(".checkbar"));
     }, { ev: function (it) { return '<div class="why">' + (it.w ? "<b>" + esc(it.a + ") " + it.w) + "</b>: " : "") + esc(it.why) + "</div>"; }, again: function () { showReadTask(S.id); } });
@@ -875,6 +922,79 @@
       var link = it.ev ? '<a class="showev" href="#" data-to="ev' + it.k + '">Stelle im Text zeigen</a>' : k === "lv3" && it.a !== "x" ? '<a class="showad" href="#" data-to="ad-' + it.a + '">Anzeige ' + it.a + " zeigen</a>" : "";
       return (it.ev ? '<div class="ev">„' + esc(it.ev) + "“</div>" : "") + '<div class="why">' + (it.w ? "<b>" + esc(it.a + ") " + it.w) + "</b>: " : "") + esc(it.why) + "</div>" + link;
     }, again: function () { showReadTask(V.id); } });
+    window.scrollTo(0, 0);
+  }
+
+  var GR_GROUPS = ["Satzbau", "Verben", "Nomen und Pronomen", "Adjektive und Adverbien", "Präpositionen", "Wörter und Zahlen", "Schreiben"];
+  function grList() { return DATA.gram || []; }
+  function grById(id) { var G = grList(); for (var i = 0; i < G.length; i++) if (G[i].id === id) return G[i]; return null; }
+  function grRes(id) { return (state.gram || {})[id]; }
+  function grLink(T) {
+    var r = grRes(T.id);
+    return '<li><a href="#" class="toGr" data-g="' + esc(T.id) + '">' + esc(T.title) + '</a> <span class="lvl lvl-' + esc(T.level) + '">' + esc(T.level) + "</span>" + (r && r.r ? ' <span class="meta">✓ ' + total(r.r) + "/" + r.r.length + "</span>" : "") + "</li>";
+  }
+  function wireGr() {
+    each(main.querySelectorAll(".toGr"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showGrammar(a.getAttribute("data-g")); }); });
+    each(main.querySelectorAll(".toSyn"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showSyntax(); }); });
+    each(main.querySelectorAll(".toGrIdx"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showGrammar(); }); });
+  }
+  function showGrammar(id) {
+    var T = id ? grById(id) : null;
+    setRoute("#/grammatik" + (T ? "/" + T.id : ""));
+    current = null; hideCard(); setNav("bSyn");
+    if (T) { showGrTopic(T); return; }
+    var G = grList(), done = G.filter(function (t) { return grRes(t.id); }).length;
+    var h = '<article class="gram"><h2>Grammatik</h2><p class="hint">Die ganze Grammatik bis B1 für die telc-Prüfung. Jedes Thema hat die Regel, Tabellen, Beispiele, typische Fehler, einen Tipp für die Prüfung und einen kurzen Test mit 6 Aufgaben wie in den Sprachbausteinen.' + (G.length ? " " + done + " von " + G.length + " Themen getestet." : "") + "</p>";
+    h += '<input id="grq" type="search" placeholder="Thema suchen, zum Beispiel Perfekt, weil, Dativ …" aria-label="Thema suchen"><div id="grlist">';
+    GR_GROUPS.forEach(function (g) {
+      var items = G.filter(function (t) { return t.group === g; });
+      if (!items.length && g !== "Satzbau") return;
+      h += '<section class="grgroup" data-group="' + esc(g) + '"><h3>' + esc(g) + '</h3><ul class="grtopics">' + items.map(grLink).join("");
+      if (g === "Satzbau") h += '<li><a href="#" class="toSyn">Konnektoren-Liste mit Beispielen und Übung (20 Lücken)</a> <span class="lvl lvl-B1">B1</span></li>';
+      h += "</ul></section>";
+    });
+    h += "</div></article>";
+    main.innerHTML = h;
+    wireGr();
+    var q = document.getElementById("grq");
+    q.addEventListener("input", function () {
+      var t = q.value.trim().toLowerCase();
+      each(main.querySelectorAll(".grtopics li"), function (li) {
+        var a = li.querySelector("a"), T = a.getAttribute("data-g") ? grById(a.getAttribute("data-g")) : null;
+        var hay = (a.textContent + " " + (T ? T.summary + " " + T.sections.map(function (s) { return s.h + " " + (s.p || []).join(" ") + " " + ((s.table || {}).rows || []).map(function (r) { return r.join(" "); }).join(" "); }).join(" ") : "Konnektoren weil deshalb obwohl trotzdem denn Verbposition")).toLowerCase();
+        li.style.display = !t || hay.indexOf(t) >= 0 ? "" : "none";
+      });
+      each(main.querySelectorAll(".grgroup"), function (s) { s.style.display = [].some.call(s.querySelectorAll("li"), function (li) { return li.style.display !== "none"; }) ? "" : "none"; });
+    });
+    window.scrollTo(0, 0);
+  }
+  function grTable(tb) {
+    return '<div class="gtwrap"><table class="gt"><tr>' + tb.head.map(function (c) { return "<th>" + esc(c) + "</th>"; }).join("") + "</tr>" + tb.rows.map(function (r) { return "<tr>" + r.map(function (c) { return "<td>" + esc(c) + "</td>"; }).join("") + "</tr>"; }).join("") + "</table></div>";
+  }
+  function showGrTopic(T) {
+    var G = grList(), i = G.indexOf(T), prev = state.gram && state.gram[T.id];
+    var h = '<article class="gram gtopic"><div class="dayback"><a href="#" class="toGrIdx">← Grammatik</a></div><h2>' + esc(T.title) + '</h2><div class="sub">' + esc(T.group) + ' · <span class="lvl lvl-' + esc(T.level) + '">' + esc(T.level) + "</span></div>";
+    h += '<p class="gsum">' + esc(T.summary) + "</p>";
+    T.sections.forEach(function (s) {
+      h += '<section class="gsec"><h3>' + esc(s.h) + "</h3>" + (s.p || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + (s.table ? grTable(s.table) : "") + ((s.ex || []).length ? '<ul class="gex">' + s.ex.map(function (e) { return "<li><b>" + esc(e[0]) + '</b><span class="en">' + esc(e[1]) + "</span></li>"; }).join("") + "</ul>" : "") + "</section>";
+    });
+    if ((T.mistakes || []).length) h += '<section class="gsec"><h3>Typische Fehler</h3><ul class="gmis">' + T.mistakes.map(function (m) { return '<li><span class="gno">✗ ' + esc(m[0]) + '</span><span class="gyes">✓ ' + esc(m[1]) + '</span><span class="gnote">' + esc(m[2]) + "</span></li>"; }).join("") + "</ul></section>";
+    if (T.exam) h += '<div class="pbox gexam"><b>In der Prüfung:</b> ' + esc(T.exam) + "</div>";
+    h += '<section class="quiz" id="grq"><h3>Kurz testen</h3><p class="hint">' + EXAM_HINT + "</p>" + lastHtml(prev && prev.r, T.items.length);
+    T.items.forEach(function (it, k) {
+      h += '<div class="qq" data-k="' + k + '"><div class="qt"><b>' + (k + 1) + ".</b> " + esc(it.q).replace("___", '<span class="gap">…</span>') + '</div><div class="opts">' + it.o.map(function (o, j) { return '<button class="opt" data-j="' + j + '"><b>' + "abc".charAt(j) + ')</b> <span class="ot">' + esc(o) + "</span></button>"; }).join("") + '</div><div class="fb"></div></div>';
+    });
+    h += '<div class="score"></div></section>' + checkBar("grcheck");
+    h += '<div class="daynav grnav">' + (i > 0 ? '<button class="small toGr" data-g="' + esc(G[i - 1].id) + '">‹ ' + esc(G[i - 1].title) + "</button>" : "<span></span>") + '<a href="#" class="toGrIdx">Alle Themen</a>' + (i >= 0 && i < G.length - 1 ? '<button class="small toGr" data-g="' + esc(G[i + 1].id) + '">' + esc(G[i + 1].title) + " ›</button>" : "<span></span>") + "</div></article>";
+    main.innerHTML = h;
+    wireGr();
+    var items = T.items.map(function (it) { return { a: it.a, o: it.o.map(function (o) { return [o]; }), why: it.why }; });
+    examQuiz(T.id, [{ sec: document.getElementById("grq"), kind: "abc", items: items, lab: "" }], document.getElementById("grcheck"), function (r) {
+      if (!state.gram) state.gram = {};
+      state.gram[T.id] = { r: r[0], d: todayStr() };
+      save();
+      each(main.querySelectorAll("#grq .qq"), function (box) { var it = T.items[+box.getAttribute("data-k")], g = box.querySelector(".gap"); if (g && it) { g.textContent = it.o[it.a]; g.classList.add("filled"); } });
+    }, { ev: function (it) { return '<div class="why">' + esc(it.why) + "</div>"; }, again: function () { showGrammar(T.id); } });
     window.scrollTo(0, 0);
   }
 

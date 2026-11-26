@@ -1,0 +1,1606 @@
+[
+ {
+  "id": "nomen",
+  "group": "Nomen und Pronomen",
+  "title": "Nomen: Genus und Plural",
+  "level": "A1",
+  "summary": "Every German noun has a gender (der, die or das) and its own plural form. The gender decides the article, the adjective ending and the pronoun, so learn every noun with its article and plural.",
+  "sections": [
+   {
+    "h": "Der, die, das: das Genus",
+    "p": [
+     "In the singular, every noun is masculine (der), feminine (die) or neuter (das). Things have a gender too: der Tisch, die Lampe, das Bett.",
+     "The gender decides the article, the adjective ending and the pronoun. A der-noun becomes er, a die-noun becomes sie, a das-noun becomes es. This is true for things too.",
+     "The grammar gender wins over the real gender: das Mädchen (the girl), das Kind, die Person (also for a man).",
+     "In the plural, all nouns take die. So learn every noun as a set of three: article, noun, plural. For example: die Wohnung, die Wohnungen."
+    ],
+    "ex": [
+     [
+      "Der Kühlschrank ist neu. Er war nicht teuer.",
+      "The fridge is new. It wasn't expensive."
+     ],
+     [
+      "Die Wohnung ist hell. Sie hat einen Balkon.",
+      "The apartment is bright. It has a balcony."
+     ],
+     [
+      "Das Handy ist kaputt. Es geht nicht mehr an.",
+      "The cell phone is broken. It won't turn on anymore."
+     ]
+    ]
+   },
+   {
+    "h": "Endungen zeigen das Genus",
+    "p": [
+     "Many endings show the gender. The rules in this table almost always work. The last column lists the exceptions and look-alikes you will meet at B1.",
+     "The rules are for real endings. Words where the letters belong to the root don't count: der Raum, der Baum, der Sprung, der Kuchen."
+    ],
+    "table": {
+     "head": [
+      "Endung",
+      "Genus",
+      "Beispiele",
+      "Achtung"
+     ],
+     "rows": [
+      [
+       "-ung, -heit, -keit, -schaft",
+       "die",
+       "die Wohnung, die Gesundheit, die Möglichkeit, die Mannschaft",
+       "keine Ausnahmen"
+      ],
+      [
+       "-ion, -tät, -ik",
+       "die",
+       "die Information, die Universität, die Musik",
+       "das Stadion, das Plastik"
+      ],
+      [
+       "-ei, -ie, -ur",
+       "die",
+       "die Bäckerei, die Familie, die Kultur",
+       "das Ei, das Knie, das Abitur, der Flur"
+      ],
+      [
+       "-in (bei Frauen)",
+       "die",
+       "die Lehrerin, die Ärztin, die Kollegin",
+       "nicht bei Sachen: der Termin, das Benzin"
+      ],
+      [
+       "-e",
+       "meist die",
+       "die Schule, die Reise, die Woche",
+       "männliche Personen: der Kollege, der Kunde; auch der Name, der Käse, das Ende, das Auge, das Interesse, das Gemüse"
+      ],
+      [
+       "-chen, -lein",
+       "das",
+       "das Mädchen, das Brötchen, das Büchlein",
+       "keine Ausnahmen"
+      ],
+      [
+       "-ment, -um",
+       "das",
+       "das Dokument, das Medikament, das Museum, das Zentrum",
+       "der Moment"
+      ],
+      [
+       "Infinitiv als Nomen",
+       "das",
+       "das Essen, das Leben, das Treffen",
+       "keine Ausnahmen"
+      ],
+      [
+       "-ling, -ismus",
+       "der",
+       "der Frühling, der Lehrling, der Tourismus",
+       "keine Ausnahmen"
+      ],
+      [
+       "-er (Person oder Gerät aus einem Verb)",
+       "der",
+       "der Lehrer, der Fahrer, der Drucker, der Wecker",
+       "andere -er-Wörter haben jedes Genus: die Mutter, die Butter, das Zimmer, das Fenster"
+      ],
+      [
+       "Tage, Monate, Jahreszeiten",
+       "der",
+       "der Montag, der Mai, der Sommer",
+       "das Frühjahr"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Zusammengesetzte Nomen: das letzte Wort entscheidet",
+    "p": [
+     "In a compound noun, the last part decides the gender and the plural. The first part only adds meaning.",
+     "Sometimes an -s- or -n- joins the parts: der Arbeitsvertrag, die Krankenkasse. More in Wortbildung."
+    ],
+    "ex": [
+     [
+      "das Haus + die Tür = die Haustür",
+      "the front door"
+     ],
+     [
+      "die Kinder + der Garten = der Kindergarten",
+      "the kindergarten"
+     ],
+     [
+      "die Arbeit + der Vertrag = der Arbeitsvertrag, die Arbeitsverträge",
+      "the employment contract, the employment contracts"
+     ],
+     [
+      "der Bus + die Haltestelle = die Bushaltestelle",
+      "the bus stop"
+     ]
+    ]
+   },
+   {
+    "h": "Der Plural: sechs Typen",
+    "p": [
+     "The plural article is always die in the Nominativ and Akkusativ (Dativ den, Genitiv der, see Kasus). The noun itself has one of six plural forms.",
+     "A dictionary shows the plural after the comma: der Tag, -e means die Tage. The sign ¨ means an umlaut: a, o, u become ä, ö, ü.",
+     "The rules of thumb in the last column help, but they are not perfect. Check every new noun in the dictionary.",
+     "Some words change their ending: das Museum, die Museen; das Zentrum, die Zentren; die Firma, die Firmen; das Thema, die Themen. Nouns on -nis add -se: das Ergebnis, die Ergebnisse."
+    ],
+    "table": {
+     "head": [
+      "Endung",
+      "Wörterbuch",
+      "Plural",
+      "Oft bei"
+     ],
+     "rows": [
+      [
+       "-e",
+       "der Tag, -e",
+       "die Tage",
+       "many der- and das-nouns: der Termin (die Termine), das Problem (die Probleme)"
+      ],
+      [
+       "¨-e",
+       "der Zug, ¨-e",
+       "die Züge",
+       "many short der-nouns and some die-nouns: der Arzt (die Ärzte), die Stadt (die Städte)"
+      ],
+      [
+       "-er, ¨-er",
+       "das Buch, ¨-er",
+       "die Bücher",
+       "many short das-nouns: das Kind (die Kinder), das Haus (die Häuser), also der Mann (die Männer)"
+      ],
+      [
+       "-n, -en",
+       "die Wohnung, -en",
+       "die Wohnungen",
+       "almost all die-nouns: die Lampe (die Lampen), die Frau (die Frauen); -in becomes -innen: die Ärztinnen; also der Kollege (die Kollegen)"
+      ],
+      [
+       "-s",
+       "das Hotel, -s",
+       "die Hotels",
+       "words from English or French and words on -a, -i, -o, -u, -y: das Handy, das Büro, das Auto, die Oma"
+      ],
+      [
+       "keine Endung, manchmal ¨",
+       "das Zimmer, -",
+       "die Zimmer",
+       "der- and das-nouns on -er, -el, -en, -chen: der Koffer, der Schlüssel, das Mädchen; some add an umlaut: der Vater (die Väter); only two die-nouns: die Mutter (die Mütter), die Tochter (die Töchter)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Nur Plural oder nur Singular",
+    "p": [
+     "Some nouns are plural in German but singular in English, and some are the other way round. The verb must match the German noun."
+    ],
+    "ex": [
+     [
+      "Die Möbel sind ziemlich alt.",
+      "The furniture is pretty old."
+     ],
+     [
+      "Alle Informationen stehen auf unserer Website.",
+      "All the information is on our website."
+     ],
+     [
+      "Die Ferien beginnen im Juli.",
+      "The school vacation starts in July."
+     ],
+     [
+      "Meine Brille ist kaputt.",
+      "My glasses are broken."
+     ],
+     [
+      "Die Polizei ist sofort gekommen.",
+      "The police came right away."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich habe das Rechnung schon bezahlt.",
+    "Ich habe die Rechnung schon bezahlt.",
+    "Nouns on -ung are always die."
+   ],
+   [
+    "Das Haustür ist offen.",
+    "Die Haustür ist offen.",
+    "In a compound the last noun decides: die Tür, so die Haustür."
+   ],
+   [
+    "Die Wohnung hat drei Zimmern.",
+    "Die Wohnung hat drei Zimmer.",
+    "Zimmer has no plural ending. The -n comes only in the Dativ plural: in drei Zimmern."
+   ],
+   [
+    "In unserem Team sind vier Kolleginen.",
+    "In unserem Team sind vier Kolleginnen.",
+    "-in doubles the n in the plural: die Kolleginnen."
+   ],
+   [
+    "Ich habe zwei Handies.",
+    "Ich habe zwei Handys.",
+    "German has no -ies plural: die Handys, die Hobbys, die Partys."
+   ],
+   [
+    "Meine Brille sind kaputt.",
+    "Meine Brille ist kaputt.",
+    "die Brille is singular in German, but glasses is plural in English. So the German verb is singular: ist."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 rarely asks for der, die or das alone, but many gaps (articles, possessives, adjective endings, pronouns) depend on the gender and number of a noun. So find the noun first and check its gender. In Schreiben, wrong articles and plurals count under Formale Richtigkeit, so learn every new noun with its article and plural.",
+  "items": [
+   {
+    "q": "___ Bestellung ist heute angekommen.",
+    "o": [
+     "Der",
+     "Die",
+     "Das"
+    ],
+    "a": 1,
+    "why": "Nouns on -ung are always feminine: die Bestellung. As the subject it is Nominativ, and der is only the feminine Dativ or Genitiv."
+   },
+   {
+    "q": "Wie heißt ___ Mädchen auf dem Foto?",
+    "o": [
+     "der",
+     "die",
+     "das"
+    ],
+    "a": 2,
+    "why": "Nouns on -chen are always neuter: das Mädchen. The grammar gender counts, not the real one, so die is wrong."
+   },
+   {
+    "q": "___ Kindergarten öffnet schon um sieben Uhr.",
+    "o": [
+     "Der",
+     "Die",
+     "Das"
+    ],
+    "a": 0,
+    "why": "In a compound, the last part decides: der Garten, so der Kindergarten. Die and Das would come from die Kinder or das Kind, the first part."
+   },
+   {
+    "q": "In unserer Wohnung gibt es drei ___.",
+    "o": [
+     "Zimmer",
+     "Zimmern",
+     "Zimmers"
+    ],
+    "a": 0,
+    "why": "das Zimmer has no plural ending: drei Zimmer. es gibt takes the Akkusativ, and Zimmern is only the Dativ plural (in drei Zimmern)."
+   },
+   {
+    "q": "Berlin und Hamburg sind große ___.",
+    "o": [
+     "Stadt",
+     "Städte",
+     "Städten"
+    ],
+    "a": 1,
+    "why": "die Stadt has an umlaut plural: die Städte. Städten is the Dativ plural (in vielen Städten), but here the noun is Nominativ after sind."
+   },
+   {
+    "q": "Im Deutschkurs sind zwölf ___.",
+    "o": [
+     "Teilnehmerin",
+     "Teilnehmern",
+     "Teilnehmerinnen"
+    ],
+    "a": 2,
+    "why": "Female nouns on -in take -nen in the plural: die Teilnehmerinnen. Teilnehmern is the Dativ plural of der Teilnehmer, but the subject needs the Nominativ."
+   }
+  ]
+ },
+ {
+  "id": "kasus",
+  "group": "Nomen und Pronomen",
+  "title": "Die vier Fälle: Nominativ, Akkusativ, Dativ, Genitiv",
+  "level": "A1",
+  "summary": "German has four cases. The case shows the job of a noun in the sentence, and you see it mostly in the article: der, den, dem, des. You need it in almost every sentence.",
+  "sections": [
+   {
+    "h": "Wer? Wen? Wem? Wessen?",
+    "p": [
+     "The case shows who does what to whom. You see it mostly in the article, sometimes also on the noun.",
+     "Ask the question for each noun. The question word tells you the case."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "Frage",
+      "Rolle im Satz",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "Wer? Was?",
+       "the subject: who or what does something",
+       "Der Vermieter ruft an."
+      ],
+      [
+       "Akkusativ",
+       "Wen? Was?",
+       "the direct object: who or what the action goes to",
+       "Ich rufe den Vermieter an."
+      ],
+      [
+       "Dativ",
+       "Wem?",
+       "often the person who gets something; also after Dativ verbs and some prepositions",
+       "Ich schreibe dem Vermieter eine E-Mail."
+      ],
+      [
+       "Genitiv",
+       "Wessen?",
+       "the owner: whose?",
+       "Das ist die Nummer des Vermieters."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Der bestimmte Artikel",
+    "p": [
+     "Learn this table by heart. You need it for articles, pronouns and adjective endings.",
+     "Only the masculine changes from Nominativ to Akkusativ: der becomes den. Feminine, neuter and plural look the same in both cases.",
+     "der has three jobs: masculine Nominativ, feminine Dativ and Genitiv, and plural Genitiv. The verb and the noun tell you which one.",
+     "In the Genitiv, masculine and neuter nouns add -s or -es. In the Dativ plural, the noun adds -n."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "feminin",
+      "neutral",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "der Tisch",
+       "die Lampe",
+       "das Bett",
+       "die Stühle"
+      ],
+      [
+       "Akkusativ",
+       "den Tisch",
+       "die Lampe",
+       "das Bett",
+       "die Stühle"
+      ],
+      [
+       "Dativ",
+       "dem Tisch",
+       "der Lampe",
+       "dem Bett",
+       "den Stühlen"
+      ],
+      [
+       "Genitiv",
+       "des Tisches",
+       "der Lampe",
+       "des Bettes",
+       "der Stühle"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Der unbestimmte Artikel und kein",
+    "p": [
+     "The endings of ein copy the last letter of the definite article: den → einen, dem → einem, der → einer, die → eine, des → eines.",
+     "Three forms have no ending: ein in the masculine Nominativ, and in the neuter Nominativ and Akkusativ.",
+     "ein has no plural. Use no article (Ich brauche Stühle) or kein (Ich habe keine Stühle). kein and the possessives (mein, Ihr, unser …) take the same endings, see Artikelwörter."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "feminin",
+      "neutral",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "ein Tisch",
+       "eine Lampe",
+       "ein Bett",
+       "keine Stühle"
+      ],
+      [
+       "Akkusativ",
+       "einen Tisch",
+       "eine Lampe",
+       "ein Bett",
+       "keine Stühle"
+      ],
+      [
+       "Dativ",
+       "einem Tisch",
+       "einer Lampe",
+       "einem Bett",
+       "keinen Stühlen"
+      ],
+      [
+       "Genitiv",
+       "eines Tisches",
+       "einer Lampe",
+       "eines Bettes",
+       "keiner Stühle"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Was bestimmt den Kasus?",
+    "p": [
+     "Three things decide the case: the job of the noun, the verb and the preposition.",
+     "After a preposition, the preposition decides: mit dem Bus, für den Kurs, wegen des Wetters. Only the Wechselpräpositionen (in, an, auf …) can take both cases: wohin? Akkusativ, wo? Dativ. See the topics on Präpositionen and on Verben mit Dativ und Akkusativ.",
+     "Time phrases with no preposition are in the Akkusativ: nächsten Montag, jeden Tag."
+    ],
+    "table": {
+     "head": [
+      "Was entscheidet?",
+      "Kasus",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "das Subjekt",
+       "Nominativ",
+       "Der Zug kommt um acht Uhr an."
+      ],
+      [
+       "sein, werden, bleiben",
+       "Nominativ",
+       "Herr Brandt ist der neue Chef."
+      ],
+      [
+       "die meisten Verben: haben, brauchen, kaufen, suchen …",
+       "Akkusativ",
+       "Ich suche einen Parkplatz."
+      ],
+      [
+       "es gibt",
+       "Akkusativ",
+       "Hier gibt es einen Aufzug."
+      ],
+      [
+       "Dativ-Verben: helfen, danken, gefallen, gehören, antworten …",
+       "Dativ",
+       "Die Wohnung gefällt meinem Mann."
+      ],
+      [
+       "geben, schicken, zeigen, erklären …",
+       "Dativ (Person) + Akkusativ (Sache)",
+       "Ich schicke dem Vermieter einen Brief."
+      ],
+      [
+       "eine Präposition",
+       "je nach Präposition",
+       "mit dem Bus, für den Kurs, wegen des Wetters"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Dativ Plural: das Nomen bekommt -n",
+    "p": [
+     "In the Dativ plural, the article is den (or meinen, keinen …) and the noun adds -n.",
+     "If the plural already ends in -n, nothing changes. Plurals on -s never add -n."
+    ],
+    "table": {
+     "head": [
+      "Nominativ Plural",
+      "Dativ Plural"
+     ],
+     "rows": [
+      [
+       "die Kinder",
+       "mit den Kindern"
+      ],
+      [
+       "die Tage",
+       "nach zwei Tagen"
+      ],
+      [
+       "die Jahre",
+       "seit drei Jahren"
+      ],
+      [
+       "die Zimmer",
+       "in allen Zimmern"
+      ],
+      [
+       "die Kolleginnen",
+       "mit den Kolleginnen"
+      ],
+      [
+       "die Autos",
+       "mit den Autos"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Genitiv: -s oder -es, im Alltag oft von + Dativ",
+    "p": [
+     "The Genitiv answers wessen? (whose?). Masculine and neuter nouns add -s: des Vaters, des Autos. They add -es after s, ß, x and z, and often after short nouns: des Hauses, des Platzes, des Tages.",
+     "Feminine and plural nouns add nothing: der Firma, der Kinder. n-nouns add -n or -en, not -s: des Kollegen. Only der Name and a few others add -ns: des Namens. See n-Deklination.",
+     "Names just add -s, normally with no apostrophe: Annas Wohnung, Peters Auto.",
+     "In speech, people often use von + Dativ instead: das Auto von meinem Bruder. This is correct too. In formal emails the Genitiv sounds better, and after wegen, trotz and während the exam expects it."
+    ],
+    "ex": [
+     [
+      "Wie ist die Adresse der Firma?",
+      "What is the company's address?"
+     ],
+     [
+      "Das ist das Fahrrad meines Sohnes.",
+      "That is my son's bike."
+     ],
+     [
+      "Das ist das Fahrrad von meinem Sohn.",
+      "The same sentence in everyday speech."
+     ],
+     [
+      "Annas Mann arbeitet bei einer Bank.",
+      "Anna's husband works at a bank."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich habe ein Termin beim Arzt.",
+    "Ich habe einen Termin beim Arzt.",
+    "der Termin is masculine, and haben takes the Akkusativ: einen."
+   ],
+   [
+    "Es gibt ein Supermarkt in der Nähe.",
+    "Es gibt einen Supermarkt in der Nähe.",
+    "es gibt always takes the Akkusativ."
+   ],
+   [
+    "Die Wohnung gefällt mein Mann.",
+    "Die Wohnung gefällt meinem Mann.",
+    "With gefallen, the person who likes something is in the Dativ."
+   ],
+   [
+    "Ich fahre mit meine Kinder in den Urlaub.",
+    "Ich fahre mit meinen Kindern in den Urlaub.",
+    "mit takes the Dativ. Dativ plural: meinen, and the noun adds -n."
+   ],
+   [
+    "Das ist das Auto von mein Bruder.",
+    "Das ist das Auto von meinem Bruder.",
+    "von always takes the Dativ."
+   ],
+   [
+    "Der Name des Firma ist Müller GmbH.",
+    "Der Name der Firma ist Müller GmbH.",
+    "die Firma is feminine. The feminine Genitiv is der Firma, with no -s."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 tests the case in almost every text: an article or ending after a verb or a preposition (mit dem, für den, wegen des). Before you choose, look at the word before the gap and the noun after it: which verb or preposition, which gender, singular or plural? In Schreiben, check every mit, bei, von and zu and every plural after them.",
+  "items": [
+   {
+    "q": "Ich brauche ___ neuen Termin beim Zahnarzt.",
+    "o": [
+     "einen",
+     "ein",
+     "einem"
+    ],
+    "a": 0,
+    "why": "brauchen takes the Akkusativ, and der Termin is masculine: einen neuen Termin. For a masculine noun, ein is only Nominativ and einem is Dativ."
+   },
+   {
+    "q": "Wir wohnen seit drei ___ in dieser Wohnung.",
+    "o": [
+     "Jahre",
+     "Jahres",
+     "Jahren"
+    ],
+    "a": 2,
+    "why": "seit takes the Dativ, and in the Dativ plural the noun adds -n: seit drei Jahren. Jahre is the Nominativ or Akkusativ plural."
+   },
+   {
+    "q": "Kannst du ___ Nachbarin bitte den Schlüssel geben?",
+    "o": [
+     "die",
+     "der",
+     "den"
+    ],
+    "a": 1,
+    "why": "With geben, the person who gets something is in the Dativ. The feminine Dativ is der: der Nachbarin. die would be Nominativ or Akkusativ."
+   },
+   {
+    "q": "Das ist die Telefonnummer ___ Hausmeisters.",
+    "o": [
+     "der",
+     "dem",
+     "des"
+    ],
+    "a": 2,
+    "why": "Whose number? That is the Genitiv. der Hausmeister is masculine: des Hausmeisters, with -s on the noun. dem is Dativ."
+   },
+   {
+    "q": "Das Haus gehört ___ Eltern meiner Frau.",
+    "o": [
+     "den",
+     "die",
+     "der"
+    ],
+    "a": 0,
+    "why": "gehören takes the Dativ, and the Dativ plural article is den: den Eltern. die is Nominativ or Akkusativ, and der is the Genitiv plural."
+   },
+   {
+    "q": "Herr Krüger ist ___ neue Kollege aus München.",
+    "o": [
+     "den",
+     "der",
+     "dem"
+    ],
+    "a": 1,
+    "why": "After sein the noun stays in the Nominativ: der neue Kollege. sein has no object, so den is wrong."
+   }
+  ]
+ },
+ {
+  "id": "n-deklination",
+  "group": "Nomen und Pronomen",
+  "title": "n-Deklination",
+  "level": "A2",
+  "summary": "A small group of masculine nouns adds -n or -en in every case except the Nominativ singular: der Kollege, den Kollegen. You need them at work and in emails, above all Herr: Ich habe mit Herrn Weber gesprochen.",
+  "sections": [
+   {
+    "h": "Die Regel: -n überall, nur nicht im Nominativ Singular",
+    "p": [
+     "Some masculine nouns add -n or -en in the Akkusativ, Dativ and Genitiv singular and in the whole plural. Only the Nominativ singular has no ending.",
+     "Nouns on -e add -n: Kollege, Kollegen. Herr and Nachbar also add only -n (Herrn, Nachbarn), but the plural of Herr is Herren. The others add -en: Student, Studenten; Mensch, Menschen.",
+     "In the Genitiv they add -n or -en, not -s: des Kollegen, des Studenten.",
+     "das Herz (dem Herzen, von Herzen) is a rare neuter one. B1: verstehen."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "Kollege",
+      "Student",
+      "Herr"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "der Kollege",
+       "der Student",
+       "der Herr"
+      ],
+      [
+       "Akkusativ",
+       "den Kollegen",
+       "den Studenten",
+       "den Herrn"
+      ],
+      [
+       "Dativ",
+       "dem Kollegen",
+       "dem Studenten",
+       "dem Herrn"
+      ],
+      [
+       "Genitiv",
+       "des Kollegen",
+       "des Studenten",
+       "des Herrn"
+      ],
+      [
+       "Plural",
+       "die Kollegen",
+       "die Studenten",
+       "die Herren"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Die wichtigsten Nomen",
+    "p": [
+     "Most of these nouns are male people. The ending helps mostly with people: der Student, der Kandidat. Most things on -ent and -at are normal: der Moment, der Monat, der Salat (den Monat, des Monats). der Automat is an exception."
+    ],
+    "table": {
+     "head": [
+      "Gruppe",
+      "Nomen",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "male people (and some animals) on -e",
+       "der Kollege, der Kunde, der Junge, der Neffe, der Experte, der Franzose",
+       "Ich frage einen Kollegen."
+      ],
+      [
+       "on -ent and -ant",
+       "der Student, der Patient, der Präsident, der Praktikant",
+       "Der Arzt untersucht den Patienten."
+      ],
+      [
+       "on -ist, -at and -graf",
+       "der Tourist, der Polizist, der Journalist, der Kandidat, der Fotograf",
+       "Ich zeige dem Touristen den Weg."
+      ],
+      [
+       "a few short nouns",
+       "der Mensch, der Herr, der Nachbar",
+       "Ich helfe meinem Nachbarn."
+      ],
+      [
+       "Genitiv on -ns",
+       "der Name, der Buchstabe, der Gedanke",
+       "Wie schreibt man den Namen?"
+      ],
+      [
+       "a thing, not a person",
+       "der Automat, der Fahrkartenautomat",
+       "Ich kaufe die Karte am Automaten."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Herr und Name in E-Mails",
+    "p": [
+     "Herr is in almost every formal email. The greeting is Nominativ, so it is Herr: Sehr geehrter Herr Weber. As an object or after a preposition it is Herrn: Ich frage Herrn Weber, mit Herrn Weber, an Herrn Weber. As the subject or after sein it stays Herr: Morgen kommt Herr Weber. Das ist Herr Weber.",
+     "Name, Buchstabe and Gedanke add -n, and -ns in the Genitiv: den Namen, dem Namen, des Namens."
+    ],
+    "ex": [
+     [
+      "Sehr geehrter Herr Weber,",
+      "Dear Mr. Weber,"
+     ],
+     [
+      "Ich habe gestern mit Herrn Weber telefoniert.",
+      "I talked to Mr. Weber on the phone yesterday."
+     ],
+     [
+      "Bitte geben Sie Herrn Weber diese Unterlagen.",
+      "Please give Mr. Weber these documents."
+     ],
+     [
+      "Sehr geehrte Damen und Herren,",
+      "Dear Sir or Madam,"
+     ],
+     [
+      "Unter welchem Namen haben Sie reserviert?",
+      "What name is the reservation under?"
+     ]
+    ]
+   },
+   {
+    "h": "Nicht verwechseln",
+    "p": [
+     "The female forms are normal nouns: die Kollegin, der Kollegin, die Kolleginnen. They never add -n in the singular.",
+     "Masculine things on -e are normal too: der Käse, den Käse. The exceptions you need are der Name, der Buchstabe and der Gedanke.",
+     "der Deutsche, der Bekannte and der Angestellte look similar, but they take adjective endings: ein Deutscher, ein Bekannter. See Adjektive und Partizipien als Nomen.",
+     "In speech you sometimes hear den Nachbar or dem Student. In the exam, always write the -n."
+    ],
+    "ex": [
+     [
+      "Ich frage meinen Kollegen.",
+      "I ask my colleague (a man)."
+     ],
+     [
+      "Ich frage meine Kollegin.",
+      "I ask my colleague (a woman)."
+     ],
+     [
+      "Ich kaufe den Käse auf dem Markt.",
+      "I buy the cheese at the market."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Sehr geehrter Herrn Weber,",
+    "Sehr geehrter Herr Weber,",
+    "The greeting is Nominativ, so Herr. Herrn is for the Akkusativ, Dativ and Genitiv: Ich frage Herrn Weber, mit Herrn Weber."
+   ],
+   [
+    "Ich habe mit Herr Weber gesprochen.",
+    "Ich habe mit Herrn Weber gesprochen.",
+    "mit takes the Dativ, and Herr adds -n: mit Herrn Weber."
+   ],
+   [
+    "Ich rufe den Kunde morgen an.",
+    "Ich rufe den Kunden morgen an.",
+    "Kunde is an n-noun: den Kunden in the Akkusativ."
+   ],
+   [
+    "Der Arzt gibt dem Patient ein Rezept.",
+    "Der Arzt gibt dem Patienten ein Rezept.",
+    "Patient is an n-noun, like most male people on -ent: dem Patienten. Things on -ent are normal: einen Moment."
+   ],
+   [
+    "Das ist das Büro des Kollegens.",
+    "Das ist das Büro des Kollegen.",
+    "n-nouns add no -s in the Genitiv. Only the Name group has -ns."
+   ],
+   [
+    "Ich habe den Name vergessen.",
+    "Ich habe den Namen vergessen.",
+    "Name adds -n too: den Namen, dem Namen, des Namens."
+   ]
+  ],
+  "exam": "In Schreiben, a formal email often names a man: Sehr geehrter Herr … in the greeting, but Ich habe mit Herrn … gesprochen in the text. Sprachbausteine Teil 1 sometimes puts an n-noun in a gap (den Kunden, dem Patienten). Tip: for a male person on -e, -ent, -ant or -ist, write -(e)n everywhere except der … in the Nominativ singular.",
+  "items": [
+   {
+    "q": "Gestern habe ich lange mit ___ Schulz telefoniert.",
+    "o": [
+     "Herr",
+     "Herrn",
+     "Herren"
+    ],
+    "a": 1,
+    "why": "mit takes the Dativ, and Herr adds -n in the singular: mit Herrn Schulz. Herren is the plural, as in Damen und Herren."
+   },
+   {
+    "q": "Mein ___ hilft mir oft im Garten.",
+    "o": [
+     "Nachbar",
+     "Nachbarn",
+     "Nachbarin"
+    ],
+    "a": 0,
+    "why": "The noun is the subject, so it is Nominativ singular, the only form with no -n: mein Nachbar. Nachbarin is feminine and would need meine."
+   },
+   {
+    "q": "Können Sie bitte den ___ zurückrufen? Er wartet auf Ihren Anruf.",
+    "o": [
+     "Kunde",
+     "Kundin",
+     "Kunden"
+    ],
+    "a": 2,
+    "why": "zurückrufen takes the Akkusativ, and Kunde is an n-noun: den Kunden. Kunde with no -n is only the Nominativ singular."
+   },
+   {
+    "q": "Die Schreibweise des ___ ist leider falsch.",
+    "o": [
+     "Name",
+     "Namens",
+     "Namen"
+    ],
+    "a": 1,
+    "why": "This is the Genitiv, and Name is special: des Namens, with -ns. Namen is the form for the Akkusativ, the Dativ and the plural."
+   },
+   {
+    "q": "Die Polizistin erklärt dem ___ den Weg zum Hotel.",
+    "o": [
+     "Touristen",
+     "Tourist",
+     "Touristin"
+    ],
+    "a": 0,
+    "why": "dem shows the Dativ, and Tourist is an n-noun: dem Touristen. Tourist with no -n is only the Nominativ singular."
+   },
+   {
+    "q": "Wir suchen ab März einen ___ für drei Monate.",
+    "o": [
+     "Praktikant",
+     "Praktikantin",
+     "Praktikanten"
+    ],
+    "a": 2,
+    "why": "suchen takes the Akkusativ: einen Praktikanten. Nouns on -ant are n-nouns, so Praktikant with no ending is only the Nominativ."
+   }
+  ]
+ },
+ {
+  "id": "artikelwoerter",
+  "group": "Nomen und Pronomen",
+  "title": "Artikelwörter: dieser, jeder, welcher, mein, kein",
+  "level": "A1",
+  "summary": "Article words stand before a noun in place of der or ein: dieser, jeder, welcher, alle, kein and the possessives (mein, Ihr, unser …). Some take the endings of der, the others the endings of ein.",
+  "sections": [
+   {
+    "h": "Zwei Familien: der-Wörter und ein-Wörter",
+    "p": [
+     "der-words take the endings of der, die, das: dieser, jeder, welcher and alle (plural only). Only das becomes -es: dieses, jedes, welches.",
+     "ein-words take the endings of ein: kein and the possessives mein, dein, sein, ihr, unser, euer, Ihr.",
+     "The two families differ in three places: the masculine Nominativ, and the neuter Nominativ and Akkusativ. There, ein-words have no ending (mein Termin, mein Ticket), but der-words do (dieser Termin, dieses Ticket). This also changes the adjective ending after them, see Adjektivendungen.",
+     "jener (that) and mancher (some) work like dieser. B1: verstehen."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "feminin",
+      "neutral",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "dieser Termin",
+       "diese Woche",
+       "dieses Jahr",
+       "diese Tage"
+      ],
+      [
+       "Akkusativ",
+       "diesen Termin",
+       "diese Woche",
+       "dieses Jahr",
+       "diese Tage"
+      ],
+      [
+       "Dativ",
+       "diesem Termin",
+       "dieser Woche",
+       "diesem Jahr",
+       "diesen Tagen"
+      ],
+      [
+       "Genitiv",
+       "dieses Termins",
+       "dieser Woche",
+       "dieses Jahres",
+       "dieser Tage"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "ein-Wörter: mein und kein",
+    "p": [
+     "kein and all the possessives take these endings. Only the first part changes (mein, Ihr, unser, kein). The ending stays the same.",
+     "kein is the negative of ein, and unlike ein it has a plural: keine Kinder. When to use kein and when nicht: see Verneinung.",
+     "Without a noun (Das ist meiner.) the forms change a little: see the topic on man, jemand, niemand."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "feminin",
+      "neutral",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "mein Bruder",
+       "meine Schwester",
+       "mein Kind",
+       "meine Eltern"
+      ],
+      [
+       "Akkusativ",
+       "meinen Bruder",
+       "meine Schwester",
+       "mein Kind",
+       "meine Eltern"
+      ],
+      [
+       "Dativ",
+       "meinem Bruder",
+       "meiner Schwester",
+       "meinem Kind",
+       "meinen Eltern"
+      ],
+      [
+       "Genitiv",
+       "meines Bruders",
+       "meiner Schwester",
+       "meines Kindes",
+       "meiner Eltern"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Alle Possessivartikel",
+    "p": [
+     "The first part shows the owner: mein = my, sein = his or its, ihr = her or their, Ihr = your (formal). The ending shows the noun after it: its gender, number and case.",
+     "In Frau Roth sucht ihren Schlüssel, ihr- is for Frau Roth and -en is for den Schlüssel (masculine Akkusativ).",
+     "euer usually drops its second e when it gets an ending: eure, euren, eurem. unser normally keeps it: unsere, unserem.",
+     "The table shows the Nominativ. For the other cases, add the endings from the table above."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "der Schlüssel",
+      "die Tasche",
+      "das Handy",
+      "die Unterlagen (Pl.)"
+     ],
+     "rows": [
+      [
+       "ich",
+       "mein",
+       "meine",
+       "mein",
+       "meine"
+      ],
+      [
+       "du",
+       "dein",
+       "deine",
+       "dein",
+       "deine"
+      ],
+      [
+       "er, es",
+       "sein",
+       "seine",
+       "sein",
+       "seine"
+      ],
+      [
+       "sie (Sg.)",
+       "ihr",
+       "ihre",
+       "ihr",
+       "ihre"
+      ],
+      [
+       "wir",
+       "unser",
+       "unsere",
+       "unser",
+       "unsere"
+      ],
+      [
+       "ihr",
+       "euer",
+       "eure",
+       "euer",
+       "eure"
+      ],
+      [
+       "sie (Pl.)",
+       "ihr",
+       "ihre",
+       "ihr",
+       "ihre"
+      ],
+      [
+       "Sie",
+       "Ihr",
+       "Ihre",
+       "Ihr",
+       "Ihre"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Frau Roth sucht ihren Schlüssel.",
+      "Ms. Roth is looking for her key."
+     ],
+     [
+      "Herr Roth sucht seine Brille.",
+      "Mr. Roth is looking for his glasses."
+     ],
+     [
+      "Wo habt ihr euer Auto geparkt?",
+      "Where did you guys park your car?"
+     ],
+     [
+      "Vielen Dank für Ihre Nachricht.",
+      "Thank you for your message."
+     ]
+    ]
+   },
+   {
+    "h": "jeder, alle und welcher",
+    "p": [
+     "jeder means each or every. It goes with a singular noun and a singular verb: Jeder Teilnehmer bekommt …",
+     "alle means all. It goes with a plural noun and a plural verb: Alle Teilnehmer bekommen … There is no plural of jeder, so in the plural you use alle.",
+     "With no preposition, time phrases are in the Akkusativ: jeden Tag, jeden Montag, jede Woche, jedes Jahr. With a preposition the case changes: an jedem Montag.",
+     "welcher asks which one. It takes the same endings: Welcher Bus? Welche Größe? Mit welchem Zug?"
+    ],
+    "ex": [
+     [
+      "Jeder Teilnehmer bekommt ein Zertifikat.",
+      "Every participant gets a certificate."
+     ],
+     [
+      "Alle Teilnehmer bekommen ein Zertifikat.",
+      "All participants get a certificate."
+     ],
+     [
+      "Ich gehe jeden Montag zum Deutschkurs.",
+      "I go to German class every Monday."
+     ],
+     [
+      "Welcher Termin passt Ihnen besser?",
+      "Which appointment works better for you?"
+     ],
+     [
+      "In welcher Straße wohnen Sie?",
+      "What street do you live on?"
+     ]
+    ]
+   },
+   {
+    "h": "ihr- oder ihnen? Ihr- oder Ihnen?",
+    "p": [
+     "This is the most common mix-up. Ask a question. Wessen? (whose?) needs the possessive ihr- or Ihr-, with the ending its noun needs (Ihr Brief, Ihren Brief). Wem? (to whom?) needs a pronoun: ihr (to her), ihnen (to them) or Ihnen (to you).",
+     "The possessive belongs to a noun and takes its ending: Ihre E-Mail, Ihren Brief, mit Ihrem Kollegen. Forms like Ihnem or Ihner don't exist.",
+     "With a capital, Ihr- means your (formal). Small ihr- means her or their."
+    ],
+    "ex": [
+     [
+      "Ich danke Ihnen für Ihren Brief.",
+      "Thank you for your letter."
+     ],
+     [
+      "Frau Lang ist krank. Ich bringe ihr ihre Post.",
+      "Ms. Lang is sick. I'm bringing her her mail."
+     ],
+     [
+      "Die Kinder warten. Ich gebe ihnen ihre Jacken.",
+      "The children are waiting. I'm giving them their jackets."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Vielen Dank für Ihnen Brief.",
+    "Vielen Dank für Ihren Brief.",
+    "Whose letter? That needs the possessive Ihr- with -en (der Brief, Akkusativ). Ihnen is only the pronoun (to you)."
+   ],
+   [
+    "Ich habe kein Zeit.",
+    "Ich habe keine Zeit.",
+    "die Zeit is feminine, so keine."
+   ],
+   [
+    "Ich bin mit meine Arbeit zufrieden.",
+    "Ich bin mit meiner Arbeit zufrieden.",
+    "mit takes the Dativ, and the feminine Dativ ending is -er."
+   ],
+   [
+    "Wir kommen mit unsere Kinder.",
+    "Wir kommen mit unseren Kindern.",
+    "Dativ plural: unseren, and the noun adds -n."
+   ],
+   [
+    "Welche Bus fährt zum Bahnhof?",
+    "Welcher Bus fährt zum Bahnhof?",
+    "der Bus is masculine, so welcher, like der."
+   ],
+   [
+    "Jeder Teilnehmer müssen ein Formular ausfüllen.",
+    "Jeder Teilnehmer muss ein Formular ausfüllen.",
+    "jeder takes a singular verb. In the plural, use alle: Alle Teilnehmer müssen …"
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often has a gap for a possessive, kein or a der-word: Ihre, Ihren, Ihrem, keinen, jeden. Find the noun after the gap, check its gender, number and case, then choose the ending. In Schreiben, check every Ihr: a capital letter for formal you, and an ending that fits the noun (für Ihren Brief, in Ihrer E-Mail).",
+  "items": [
+   {
+    "q": "Vielen Dank für ___ schnelle Antwort.",
+    "o": [
+     "Ihnen",
+     "Ihren",
+     "Ihre"
+    ],
+    "a": 2,
+    "why": "Whose answer? That needs the possessive. die Antwort is feminine Akkusativ after für: Ihre. Ihren is for masculine nouns, and Ihnen is the pronoun (to you)."
+   },
+   {
+    "q": "Ich fahre ___ Tag mit dem Fahrrad zur Arbeit.",
+    "o": [
+     "jeden",
+     "jede",
+     "jedem"
+    ],
+    "a": 0,
+    "why": "A time phrase with no preposition is in the Akkusativ, and der Tag is masculine: jeden Tag. jedem would need a preposition, as in an jedem Tag."
+   },
+   {
+    "q": "Leider haben wir heute Abend ___ Tisch mehr frei.",
+    "o": [
+     "kein",
+     "keinen",
+     "keine"
+    ],
+    "a": 1,
+    "why": "haben takes the Akkusativ, and der Tisch is masculine: keinen. kein without an ending is only for the masculine Nominativ or the neuter Nominativ and Akkusativ."
+   },
+   {
+    "q": "Meine Eltern haben ein Haus am See. ___ Garten ist sehr groß.",
+    "o": [
+     "Ihr",
+     "Ihre",
+     "Ihnen"
+    ],
+    "a": 0,
+    "why": "Whose garden? The parents', so the possessive ihr-, with a capital only because it starts the sentence. der Garten is masculine Nominativ, so there is no ending. Ihnen is a pronoun."
+   },
+   {
+    "q": "Wir feiern mit ___ Freunden im Restaurant.",
+    "o": [
+     "unserem",
+     "unseren",
+     "unsere"
+    ],
+    "a": 1,
+    "why": "mit takes the Dativ, and Freunden is plural: unseren. unserem is the singular Dativ for der- and das-nouns."
+   },
+   {
+    "q": "___ Teilnehmer bekommen am Ende ein Zertifikat.",
+    "o": [
+     "Jeder",
+     "Jede",
+     "Alle"
+    ],
+    "a": 2,
+    "why": "The verb bekommen is plural, so the subject is plural: Alle Teilnehmer. Jeder goes with a singular verb: Jeder Teilnehmer bekommt …"
+   }
+  ]
+ },
+ {
+  "id": "pronomen",
+  "group": "Nomen und Pronomen",
+  "title": "Personalpronomen und Reflexivpronomen",
+  "level": "A1",
+  "summary": "Pronouns replace nouns and change with the case, just like articles: er, ihn, ihm. This topic also covers sich, the small word es (es gibt, es regnet) and the formal Sie and Ihnen with a capital letter.",
+  "sections": [
+   {
+    "h": "Die Formen: Nominativ, Akkusativ, Dativ",
+    "p": [
+     "Learn the three columns together. Only wir and ihr have the same form in the Akkusativ and the Dativ: uns, euch.",
+     "sie can mean she, they or, with a capital, formal you. The verb and the context tell you which one.",
+     "ihr has two jobs in this table: you (several people, Nominativ) and to her (Dativ of sie). The possessive ihr- (her, their) is a third one, see Artikelwörter."
+    ],
+    "table": {
+     "head": [
+      "Nominativ",
+      "Akkusativ",
+      "Dativ",
+      "Englisch"
+     ],
+     "rows": [
+      [
+       "ich",
+       "mich",
+       "mir",
+       "I, me"
+      ],
+      [
+       "du",
+       "dich",
+       "dir",
+       "you (informal, one person)"
+      ],
+      [
+       "er",
+       "ihn",
+       "ihm",
+       "he, him, it (der-noun)"
+      ],
+      [
+       "sie",
+       "sie",
+       "ihr",
+       "she, her, it (die-noun)"
+      ],
+      [
+       "es",
+       "es",
+       "ihm",
+       "it (das-noun)"
+      ],
+      [
+       "wir",
+       "uns",
+       "uns",
+       "we, us"
+      ],
+      [
+       "ihr",
+       "euch",
+       "euch",
+       "you (informal, several people)"
+      ],
+      [
+       "sie",
+       "sie",
+       "ihnen",
+       "they, them"
+      ],
+      [
+       "Sie",
+       "Sie",
+       "Ihnen",
+       "you (formal, one or more)"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Das Pronomen ersetzt ein Nomen",
+    "p": [
+     "A pronoun takes the gender and number of the noun it replaces. Its case comes from its job in the new sentence. This works for things too: der Termin becomes er or ihn.",
+     "Use the last letter of the article: der → er, die → sie, das → es, den → ihn, dem → ihm. With a feminine noun in the Dativ, der → ihr. In the plural, die → sie and den (Dativ) → ihnen.",
+     "A pronoun usually comes before a noun in the middle of the sentence: Ich gebe ihm den Schlüssel. For the order of two objects, see Die Reihenfolge im Satz."
+    ],
+    "table": {
+     "head": [
+      "mit Nomen",
+      "mit Pronomen"
+     ],
+     "rows": [
+      [
+       "Der Termin passt mir nicht.",
+       "Er passt mir nicht."
+      ],
+      [
+       "Ich verschiebe den Termin.",
+       "Ich verschiebe ihn."
+      ],
+      [
+       "Ich helfe dem Kollegen.",
+       "Ich helfe ihm."
+      ],
+      [
+       "Ich antworte der Kollegin.",
+       "Ich antworte ihr."
+      ],
+      [
+       "Ich bezahle die Rechnungen.",
+       "Ich bezahle sie."
+      ],
+      [
+       "Ich danke den Nachbarn.",
+       "Ich danke ihnen."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Reflexivpronomen: mich, dich, sich",
+    "p": [
+     "Use a reflexive pronoun when the object is the same person as the subject. Ich wasche mich means I wash myself. Ich wasche das Auto is about something else.",
+     "For ich, du, wir and ihr, the reflexive pronoun is the normal pronoun. For er, sie, es, sie (Pl.) and Sie, it is always sich. sich is written small, also next to Sie.",
+     "When the sentence has another object in the Akkusativ, the reflexive pronoun is Dativ: Ich wasche mir die Hände. You only see this with ich and du: mich or mir, dich or dir.",
+     "Which verbs are reflexive: see Reflexive Verben."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "Akkusativ",
+      "Dativ"
+     ],
+     "rows": [
+      [
+       "ich",
+       "mich",
+       "mir"
+      ],
+      [
+       "du",
+       "dich",
+       "dir"
+      ],
+      [
+       "er, sie, es",
+       "sich",
+       "sich"
+      ],
+      [
+       "wir",
+       "uns",
+       "uns"
+      ],
+      [
+       "ihr",
+       "euch",
+       "euch"
+      ],
+      [
+       "sie (Pl.), Sie",
+       "sich",
+       "sich"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich melde mich für den Kurs an.",
+      "I'm signing up for the course."
+     ],
+     [
+      "Ich kaufe mir ein neues Fahrrad.",
+      "I'm buying myself a new bike."
+     ],
+     [
+      "Wir treffen uns um acht vor dem Kino.",
+      "We're meeting at eight in front of the movie theater."
+     ],
+     [
+      "Bitte setzen Sie sich.",
+      "Please have a seat."
+     ]
+    ]
+   },
+   {
+    "h": "Sie und du in E-Mails",
+    "p": [
+     "Formal you is Sie (Nominativ and Akkusativ) and Ihnen (Dativ). They always have a capital letter, also in the middle of a sentence. So does the possessive: Ihre E-Mail.",
+     "Small sie and ihnen mean she, they or them. A wrong capital changes the meaning.",
+     "Informal du, dich, dir and dein are written small. In letters and emails you may also write Du with a capital. Both are correct.",
+     "Keep the same form from the greeting to the end. Don't switch between Sie and du."
+    ],
+    "ex": [
+     [
+      "Können Sie mir bitte einen neuen Termin geben?",
+      "Could you please give me a new appointment?"
+     ],
+     [
+      "Ich danke Ihnen für Ihre Hilfe.",
+      "Thank you for your help."
+     ],
+     [
+      "Meine Kollegen helfen mir oft. Ich danke ihnen.",
+      "My colleagues often help me. I thank them."
+     ]
+    ]
+   },
+   {
+    "h": "Das kleine Wort es",
+    "p": [
+     "es replaces a das-noun: Das Formular ist online. Sie können es ausdrucken.",
+     "es is also a subject with no real meaning. German needs it in many phrases: es gibt (there is, there are), es regnet, es ist kalt, es ist acht Uhr, es geht mir gut, es tut mir leid.",
+     "es gibt takes the Akkusativ and stays singular, also with a plural noun: Es gibt zwei Supermärkte.",
+     "In these phrases, es stays when another word comes first. It then stands after the verb: Heute regnet es. Mir geht es gut. In der Nähe gibt es keinen Parkplatz. For how you feel, use mir and no es: Mir ist kalt. Mir ist schlecht. Ich bin kalt is wrong here."
+    ],
+    "ex": [
+     [
+      "Es gibt hier leider keinen Aufzug.",
+      "Unfortunately, there's no elevator here."
+     ],
+     [
+      "Heute regnet es den ganzen Tag.",
+      "It's raining all day today."
+     ],
+     [
+      "Wie geht es Ihnen? Danke, es geht mir gut.",
+      "How are you? I'm fine, thanks."
+     ],
+     [
+      "Es tut mir leid, dass ich zu spät komme.",
+      "I'm sorry I'm late."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Der Termin passt mir nicht. Können wir es verschieben?",
+    "Der Termin passt mir nicht. Können wir ihn verschieben?",
+    "der Termin is masculine, so ihn. es is only for das-nouns."
+   ],
+   [
+    "Meine Kollegin hat Geburtstag. Ich schenke sie Blumen.",
+    "Meine Kollegin hat Geburtstag. Ich schenke ihr Blumen.",
+    "The person who gets something is in the Dativ: der Kollegin, so ihr."
+   ],
+   [
+    "Es geht mich gut.",
+    "Es geht mir gut.",
+    "In es geht … gut, the person is in the Dativ: mir, dir, Ihnen."
+   ],
+   [
+    "Wir treffen sich um acht.",
+    "Wir treffen uns um acht.",
+    "sich is only for er, sie, es, sie (Pl.) and Sie. With wir it is uns."
+   ],
+   [
+    "Liebe Frau Lang, können sie mir bitte helfen?",
+    "Liebe Frau Lang, können Sie mir bitte helfen?",
+    "Formal Sie needs a capital letter. Small sie means she or they."
+   ],
+   [
+    "Bitte melden Sie Sich bis Freitag an.",
+    "Bitte melden Sie sich bis Freitag an.",
+    "sich is always small, also next to Sie."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often tests a pronoun after a verb or a preposition: Ich danke Ihnen, Können Sie mir …, Wir freuen uns. In Schreiben, check that Sie, Ihnen and Ihr keep their capital letter and that you don't switch between Sie and du. Read your email once at the end just for these words.",
+  "items": [
+   {
+    "q": "Der Drucker ist kaputt. Kannst du ___ bitte reparieren?",
+    "o": [
+     "es",
+     "ihn",
+     "ihm"
+    ],
+    "a": 1,
+    "why": "der Drucker is masculine, and reparieren takes the Akkusativ: ihn. es would be for a das-noun, and ihm is the Dativ."
+   },
+   {
+    "q": "Meine Kollegin hat heute Geburtstag. Ich gratuliere ___ in der Pause.",
+    "o": [
+     "sie",
+     "ihnen",
+     "ihr"
+    ],
+    "a": 2,
+    "why": "gratulieren takes the Dativ, and the Dativ of sie (one woman) is ihr. sie is Nominativ or Akkusativ, and ihnen is for several people."
+   },
+   {
+    "q": "Guten Tag, Frau Lang! Wie geht es ___?",
+    "o": [
+     "Sie",
+     "Ihnen",
+     "Ihr"
+    ],
+    "a": 1,
+    "why": "In es geht …, the person is in the Dativ, and the formal Dativ is Ihnen. Sie is Nominativ or Akkusativ, and Ihr is the possessive (your)."
+   },
+   {
+    "q": "Wir müssen ___ beeilen, der Zug fährt gleich ab.",
+    "o": [
+     "uns",
+     "sich",
+     "euch"
+    ],
+    "a": 0,
+    "why": "The subject is wir, so the reflexive pronoun is uns. sich is only for er, sie, es, sie (Pl.) and Sie, and euch goes with ihr."
+   },
+   {
+    "q": "Bitte melden Sie ___ bis Freitag für den Kurs an.",
+    "o": [
+     "Ihnen",
+     "Sie",
+     "sich"
+    ],
+    "a": 2,
+    "why": "sich anmelden is reflexive, and with Sie the reflexive pronoun is sich, written small. Ihnen is Dativ, and a second Sie is not possible here."
+   },
+   {
+    "q": "In unserer Straße ___ es zwei Supermärkte.",
+    "o": [
+     "gibt",
+     "geben",
+     "gebt"
+    ],
+    "a": 0,
+    "why": "es gibt is always singular, because es is the subject. zwei Supermärkte is the Akkusativ object, so the plural geben is wrong."
+   }
+  ]
+ }
+]

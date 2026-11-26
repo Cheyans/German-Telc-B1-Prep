@@ -180,7 +180,7 @@
      "für"
     ],
     "a": 0,
-    "why": "sich freuen auf + Akkusativ is for something in the future, like a visit in August. sich freuen über is for something that is already here or has happened. für does not go with sich freuen."
+    "why": "sich freuen auf + Akkusativ is for something in the future, like a visit in August. sich freuen über is for something that is already here or has happened. sich freuen für is only for a person (Ich freue mich für dich), not for a visit."
    }
   ]
  },
@@ -189,7 +189,7 @@
   "kind": "sb2",
   "theme": "Bahn",
   "title": "Brief an eine Bahngesellschaft",
-  "text": "Sehr geehrte Damen und Herren,\n\nam 12. Oktober bin ich {31} Köln nach Leipzig gefahren. Laut Fahrplan sollte mein Zug um 14:20 Uhr in Leipzig ankommen. Er ist aber erst {32} 16:45 Uhr angekommen, also mit fast zweieinhalb Stunden Verspätung.\n\nDer Grund war eine Signalstörung. {33} haben wir im Zug lange keine Informationen bekommen. Wir standen über eine Stunde auf freier Strecke und wussten nicht, {34} lange wir noch warten mussten. {35} der Verspätung habe ich meinen Anschlusszug nach Dresden verpasst und musste in Leipzig übernachten.\n\nSoviel ich weiß, bekommt man bei einer Verspätung von mehr als zwei Stunden die Hälfte des Fahrpreises {36}. Meine Fahrkarte hat 89 Euro gekostet. Ich bitte Sie deshalb, mir 44,50 Euro zu erstatten. Außerdem möchte ich fragen, {37} Sie auch die Kosten für das Hotel übernehmen oder nicht. Eine Kopie der Fahrkarte und die Hotelrechnung finden Sie {38} Anhang.\n\nBitte überweisen Sie den Betrag {39} mein Konto. Ich erwarte Ihre Antwort bis {40} des Monats.\n\nMit freundlichen Grüßen\nTobias Wendler",
+  "text": "Sehr geehrte Damen und Herren,\n\nam 12. Oktober bin ich {31} Köln nach Leipzig gefahren. Laut Fahrplan sollte mein Zug um 21:20 Uhr in Leipzig ankommen. Er ist aber erst {32} 23:45 Uhr angekommen, also mit fast zweieinhalb Stunden Verspätung.\n\nDer Grund war eine Signalstörung. {33} haben wir im Zug lange keine Informationen bekommen. Wir standen über eine Stunde auf freier Strecke und wussten nicht, {34} lange wir noch warten mussten. {35} der Verspätung habe ich meinen Anschlusszug nach Dresden verpasst und musste in Leipzig übernachten.\n\nSoviel ich weiß, bekommt man bei einer Verspätung von mehr als zwei Stunden die Hälfte des Fahrpreises {36}. Meine Fahrkarte hat 89 Euro gekostet. Ich bitte Sie deshalb, mir 44,50 Euro zu erstatten. Außerdem möchte ich fragen, {37} Sie auch die Kosten für das Hotel übernehmen oder nicht. Eine Kopie der Fahrkarte und die Hotelrechnung finden Sie {38} Anhang.\n\nBitte überweisen Sie den Betrag {39} mein Konto. Ich erwarte Ihre Antwort bis {40} des Monats.\n\nMit freundlichen Grüßen\nTobias Wendler",
   "words": [
    "auf",
    "Bescheid",
@@ -216,7 +216,7 @@
    {
     "n": 32,
     "a": 9,
-    "why": "um + a clock time says exactly when: um 16:45 Uhr. im is never used with clock times, and zwischen would need two times."
+    "why": "um + a clock time says exactly when: um 23:45 Uhr. im is never used with clock times, and zwischen would need two times."
    },
    {
     "n": 33,
@@ -265,7 +265,7 @@
   "kind": "sb1",
   "theme": "Umtausch",
   "title": "E-Mail an eine Ladenbesitzerin",
-  "text": "Liebe Frau Brandt,\n\nam Samstag habe ich in Ihrem Laden eine Winterjacke für meinen Sohn Jonas gekauft. Leider ist sie zu klein, {21} ich die Größe vorher genau geprüft habe. Die Jacke ist wirklich viel kleiner, {22} ich dachte. Die Farbe gefällt {23} aber sehr gut, deshalb möchte er genau dieses Modell behalten. Er braucht die Jacke dringend, denn er fährt nächste Woche mit seiner {24} Klasse in die Berge.\n\nHaben Sie das Modell vielleicht noch in Größe 152? Dann wäre ich Ihnen sehr dankbar, wenn Sie mir eine Jacke in dieser Größe bis Freitag zurücklegen {25}.\n\nIhre Kollegin hat mir am Telefon gesagt, dass reduzierte Ware nicht umgetauscht {26}. Unsere Jacke war aber nicht reduziert, und den Kassenbon habe ich natürlich noch. Ich habe mich übrigens sehr {27} gefreut, wie freundlich sie war.\n\nGestern {28} ich leider keine Zeit, weil ich bis spät arbeiten musste. Ich komme aber am Freitag gegen 17 Uhr in den Laden, {29} die Jacke umzutauschen. Ich bedanke mich schon jetzt {30} Ihre Hilfe.\n\nViele Grüße\nAylin Demir",
+  "text": "Liebe Frau Brandt,\n\nam Samstag habe ich in Ihrem Laden eine Winterjacke für meinen Sohn Jonas gekauft. Leider ist sie zu klein, {21} ich die Größe vorher genau geprüft habe. Die Jacke ist wirklich viel kleiner, {22} ich dachte. Die Farbe gefällt {23} aber sehr gut, deshalb möchte er genau dieses Modell behalten. Er braucht die Jacke dringend, denn er fährt nächste Woche mit seiner {24} Klasse in die Berge.\n\nHaben Sie das Modell vielleicht noch in Größe 152? Dann wäre ich Ihnen sehr dankbar, wenn Sie mir eine Jacke in dieser Größe bis Freitag zurücklegen {25}.\n\nIhre Kollegin hat mir am Telefon gesagt, dass reduzierte Ware nicht umgetauscht {26}. Unsere Jacke war aber nicht reduziert, und den Kassenbon habe ich natürlich noch. Ich habe mich übrigens sehr {27} gefreut, wie freundlich sie war.\n\nGestern {28} ich leider keine Zeit, weil ich bis spät arbeiten musste. Ich komme aber am Freitag gegen 17 Uhr in den Laden, {29} die Jacke umzutauschen. Ich bedanke mich schon jetzt {30} Ihre Hilfe.\n\nViele Grüße\nDerya Aksoy",
   "gaps": [
    {
     "n": 21,
@@ -411,7 +411,7 @@
    {
     "n": 34,
     "a": 10,
-    "why": "obwohl starts a clause with the verb at the end (kaputt war) and shows a contrast: the box was broken, but she took the package. trotz is a preposition and would need trotz des kaputten Kartons."
+    "why": "obwohl starts a clause with the verb at the end (kaputt war) and shows a contrast: the box was broken, but he took the package. trotz is a preposition and would need trotz des kaputten Kartons."
    },
    {
     "n": 35,

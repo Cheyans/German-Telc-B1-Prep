@@ -1,0 +1,1092 @@
+{
+ "Paddel": {
+  "d": "das Paddel, -",
+  "g": "paddle",
+  "k": "word"
+ },
+ "Paderborner": {
+  "d": "Paderborner (Adj.)",
+  "g": "of Paderborn, a city in Germany",
+  "k": "name"
+ },
+ "Paketaufkleber": {
+  "d": "der Paketaufkleber, -",
+  "g": "shipping label (for a package)",
+  "k": "word"
+ },
+ "Palme": {
+  "d": "die Palme, -n",
+  "g": "palm (plant)",
+  "k": "word"
+ },
+ "Partnersuche": {
+  "d": "die Partnersuche",
+  "g": "looking for a partner (dating)",
+  "k": "word"
+ },
+ "Passanten": {
+  "d": "der Passant, -en",
+  "g": "passerby",
+  "k": "word"
+ },
+ "Paten": {
+  "d": "der Pate, -n",
+  "g": "mentor (volunteer for a child)",
+  "k": "word"
+ },
+ "Pausenaufsicht": {
+  "d": "die Pausenaufsicht, -en",
+  "g": "supervision during recess (at school)",
+  "k": "word"
+ },
+ "Personalausweises": {
+  "d": "der Personalausweis, -e",
+  "g": "national ID card",
+  "k": "word"
+ },
+ "Perspektive": {
+  "d": "die Perspektive, -n",
+  "g": "prospects (for the future)",
+  "k": "word"
+ },
+ "Pfeffermühle": {
+  "d": "Pfeffermühle",
+  "g": "cooking school name (pepper mill)",
+  "k": "name"
+ },
+ "Pferdekutschen": {
+  "d": "die Pferdekutsche, -n",
+  "g": "horse-drawn carriage",
+  "k": "word"
+ },
+ "Pianist": {
+  "d": "der Pianist, -en",
+  "g": "pianist",
+  "k": "word"
+ },
+ "Planeten": {
+  "d": "der Planet, -en",
+  "g": "planet (Earth)",
+  "k": "word"
+ },
+ "Po": {
+  "d": "der Po, -s",
+  "g": "butt, bottom",
+  "k": "word"
+ },
+ "Popcorn": {
+  "d": "das Popcorn",
+  "g": "popcorn",
+  "k": "word"
+ },
+ "Portal": {
+  "d": "das Portal, -e",
+  "g": "(online) portal",
+  "k": "word"
+ },
+ "Porträts": {
+  "d": "das Porträt, -s",
+  "g": "portrait (photo of a person)",
+  "k": "word"
+ },
+ "Postbote": {
+  "d": "der Postbote, -n",
+  "g": "mail carrier",
+  "k": "word"
+ },
+ "Premiere": {
+  "d": "die Premiere, -n",
+  "g": "premiere, opening night",
+  "k": "word"
+ },
+ "Premium": {
+  "d": "Premium",
+  "g": "name of a TV package",
+  "k": "name"
+ },
+ "Probe": {
+  "d": "die Probe, -n",
+  "g": "rehearsal (choir practice)",
+  "k": "word"
+ },
+ "Programmvorschau": {
+  "d": "die Programmvorschau, -en",
+  "g": "preview of upcoming shows",
+  "k": "word"
+ },
+ "Pünktlichkeit": {
+  "d": "die Pünktlichkeit",
+  "g": "punctuality, being on time",
+  "k": "word"
+ },
+ "Radverleih": {
+  "d": "der Radverleih, -e",
+  "g": "bike rental",
+  "k": "word"
+ },
+ "Rate": {
+  "d": "raten",
+  "g": "to guess (guess what!)",
+  "k": "word"
+ },
+ "Referenzen": {
+  "d": "die Referenz, -en",
+  "g": "reference (from past clients)",
+  "k": "word"
+ },
+ "Regengüsse": {
+  "d": "der Regenguss, ¨-e",
+  "g": "downpour, heavy shower",
+  "k": "word"
+ },
+ "Regensburger": {
+  "d": "Regensburger (Adj.)",
+  "g": "of Regensburg, a city in Bavaria",
+  "k": "name"
+ },
+ "Rehe": {
+  "d": "das Reh, -e",
+  "g": "deer (roe deer)",
+  "k": "word"
+ },
+ "Renovierte": {
+  "d": "renovieren",
+  "g": "renovated",
+  "k": "word"
+ },
+ "Restaurantbesitzer": {
+  "d": "der Restaurantbesitzer, -",
+  "g": "restaurant owner",
+  "k": "word"
+ },
+ "Rohr": {
+  "d": "das Rohr, -e",
+  "g": "pipe",
+  "k": "word"
+ },
+ "Route": {
+  "d": "die Route, -n",
+  "g": "route",
+  "k": "word"
+ },
+ "Rutsche": {
+  "d": "die Rutsche, -n",
+  "g": "(water) slide",
+  "k": "word"
+ },
+ "Räumungen": {
+  "d": "die Räumung, -en",
+  "g": "clearing out (apartments, basements)",
+  "k": "word"
+ },
+ "Rückruf": {
+  "d": "der Rückruf, -e",
+  "g": "callback, return call",
+  "k": "word"
+ },
+ "Rücktritt": {
+  "d": "der Rücktritt, -e",
+  "g": "quitting, retirement (of the band)",
+  "k": "word"
+ },
+ "Sahnehaube": {
+  "d": "Sahnehaube",
+  "g": "cake shop name (whipped cream topping)",
+  "k": "name"
+ },
+ "Sammlungen": {
+  "d": "die Sammlung, -en",
+  "g": "collection",
+  "k": "word"
+ },
+ "Sanftes": {
+  "d": "sanft",
+  "g": "gentle",
+  "k": "word"
+ },
+ "Saunen": {
+  "d": "die Sauna, Saunen",
+  "g": "sauna",
+  "k": "word"
+ },
+ "schlafe": {
+  "d": "schlafen",
+  "g": "to sleep (in)",
+  "k": "word"
+ },
+ "Schlaflabor": {
+  "d": "das Schlaflabor, -e",
+  "g": "sleep lab",
+  "k": "word"
+ },
+ "Schlagerplatten": {
+  "d": "die Schlagerplatte, -n",
+  "g": "record of German pop hits",
+  "k": "word"
+ },
+ "Schlimmes": {
+  "d": "(etwas) Schlimmes",
+  "g": "something bad",
+  "k": "word",
+  "base": "schlimm"
+ },
+ "Schneiderin": {
+  "d": "die Schneiderin, -nen",
+  "g": "seamstress, tailor (woman)",
+  "k": "word"
+ },
+ "Schoß": {
+  "d": "der Schoß, ¨-e",
+  "g": "lap",
+  "k": "word"
+ },
+ "Schulenglisch": {
+  "d": "das Schulenglisch",
+  "g": "English learned in school",
+  "k": "word"
+ },
+ "Schulferien": {
+  "d": "die Schulferien (Pl.)",
+  "g": "school vacation",
+  "k": "word"
+ },
+ "Schuljahres": {
+  "d": "das Schuljahr, -e",
+  "g": "school year",
+  "k": "word"
+ },
+ "Schulsprecher": {
+  "d": "der Schulsprecher, -",
+  "g": "student body president",
+  "k": "word"
+ },
+ "Schwimmer": {
+  "d": "der Schwimmer, -",
+  "g": "swimmer",
+  "k": "word"
+ },
+ "Schwäche": {
+  "d": "die Schwäche, -n",
+  "g": "weakness",
+  "k": "word"
+ },
+ "Schülersprecherin": {
+  "d": "die Schülersprecherin, -nen",
+  "g": "student body president (female)",
+  "k": "word"
+ },
+ "Screenshot": {
+  "d": "der Screenshot, -s",
+  "g": "screenshot",
+  "k": "word"
+ },
+ "Seenplatte": {
+  "d": "die Seenplatte, -n",
+  "g": "lake district (Mecklenburg Lake District)",
+  "k": "word"
+ },
+ "Sekt": {
+  "d": "der Sekt",
+  "g": "sparkling wine",
+  "k": "word"
+ },
+ "Selbstabholer": {
+  "d": "der Selbstabholer, -",
+  "g": "person who picks it up themselves",
+  "k": "word"
+ },
+ "Selfie-Stick": {
+  "d": "der Selfie-Stick, -s",
+  "g": "selfie stick",
+  "k": "word"
+ },
+ "Seniorentreff": {
+  "d": "der Seniorentreff, -s",
+  "g": "senior center (meeting place)",
+  "k": "word"
+ },
+ "Sitzungen": {
+  "d": "die Sitzung, -en",
+  "g": "meeting (formal session)",
+  "k": "word"
+ },
+ "Softwareunternehmen": {
+  "d": "das Softwareunternehmen, -",
+  "g": "software company",
+  "k": "word"
+ },
+ "Solarzellen": {
+  "d": "die Solarzelle, -n",
+  "g": "solar cell, solar panel",
+  "k": "word"
+ },
+ "Sonnenquelle": {
+  "d": "Sonnenquelle",
+  "g": "thermal spa name (sun spring)",
+  "k": "name"
+ },
+ "Sounds": {
+  "d": "Sounds",
+  "g": "name of a radio show",
+  "k": "name"
+ },
+ "Soziologie": {
+  "d": "die Soziologie",
+  "g": "sociology",
+  "k": "word"
+ },
+ "Spendenlauf": {
+  "d": "der Spendenlauf, ¨-e",
+  "g": "charity run",
+  "k": "word"
+ },
+ "Spielebox": {
+  "d": "die Spielebox",
+  "g": "a board game library in Vienna",
+  "k": "name"
+ },
+ "Sponsoren": {
+  "d": "der Sponsor, -en",
+  "g": "sponsor",
+  "k": "word"
+ },
+ "Sportprogramms": {
+  "d": "das Sportprogramm, -e",
+  "g": "sports program",
+  "k": "word"
+ },
+ "Sprachferien": {
+  "d": "die Sprachferien (Pl.)",
+  "g": "language-learning vacation",
+  "k": "word"
+ },
+ "Sprachforscher": {
+  "d": "der Sprachforscher, -",
+  "g": "linguist, language researcher",
+  "k": "word"
+ },
+ "Sprechzeiten": {
+  "d": "die Sprechzeit, -en",
+  "g": "office hours",
+  "k": "word"
+ },
+ "Springen": {
+  "d": "das Springen",
+  "g": "jumping",
+  "k": "word"
+ },
+ "Spüle": {
+  "d": "die Spüle, -n",
+  "g": "(kitchen) sink",
+  "k": "word"
+ },
+ "Stadtbücherei": {
+  "d": "die Stadtbücherei, -en",
+  "g": "city library, public library",
+  "k": "word"
+ },
+ "Stadtsoziologie": {
+  "d": "die Stadtsoziologie",
+  "g": "urban sociology",
+  "k": "word"
+ },
+ "Stadtteiltreff": {
+  "d": "der Stadtteiltreff, -s",
+  "g": "neighborhood community center",
+  "k": "word"
+ },
+ "Starnberger": {
+  "d": "der Starnberger See",
+  "g": "Lake Starnberg, near Munich",
+  "k": "name"
+ },
+ "Steingasse": {
+  "d": "die Steingasse",
+  "g": "a street in the city center",
+  "k": "name"
+ },
+ "Stichelei": {
+  "d": "Die Stichelei",
+  "g": "comedy group name (teasing digs)",
+  "k": "name"
+ },
+ "Stiftung": {
+  "d": "die Stiftung, -en",
+  "g": "foundation (charity)",
+  "k": "word"
+ },
+ "Stoffbeutel": {
+  "d": "der Stoffbeutel, -",
+  "g": "cloth bag, tote bag",
+  "k": "word"
+ },
+ "Sturmwarnung": {
+  "d": "die Sturmwarnung, -en",
+  "g": "storm warning",
+  "k": "word"
+ },
+ "Stände": {
+  "d": "der Stand, ¨-e",
+  "g": "stand, stall (at a market)",
+  "k": "word"
+ },
+ "Stückchen": {
+  "d": "das Stückchen, -",
+  "g": "a little bit, a short way",
+  "k": "word"
+ },
+ "Stühlinger": {
+  "d": "der Stühlinger",
+  "g": "a district of Freiburg",
+  "k": "name"
+ },
+ "Süssigkeiten": {
+  "d": "die Süßigkeit, -en (Schweiz: Süssigkeit)",
+  "g": "candy, sweet treats",
+  "k": "word"
+ },
+ "Tageblatts": {
+  "d": "das Tageblatt, ¨-er",
+  "g": "daily newspaper (often in names)",
+  "k": "word"
+ },
+ "Tagesfahrt": {
+  "d": "die Tagesfahrt, -en",
+  "g": "day trip",
+  "k": "word"
+ },
+ "Tauschbörse": {
+  "d": "die Tauschbörse, -n",
+  "g": "swap platform (for apartments)",
+  "k": "word"
+ },
+ "Teilnehmenden": {
+  "d": "der/die Teilnehmende, -n",
+  "g": "participant",
+  "k": "word"
+ },
+ "Temperaturschwankungen": {
+  "d": "die Temperaturschwankung, -en",
+  "g": "temperature swing, fluctuation",
+  "k": "word"
+ },
+ "Tennispokale": {
+  "d": "der Tennispokal, -e",
+  "g": "tennis trophy",
+  "k": "word"
+ },
+ "Tennisvereins": {
+  "d": "der Tennisverein, -e",
+  "g": "tennis club",
+  "k": "word"
+ },
+ "Tenor": {
+  "d": "der Tenor, ¨-e",
+  "g": "tenor (singing voice)",
+  "k": "word"
+ },
+ "Treppensteigen": {
+  "d": "das Treppensteigen",
+  "g": "climbing stairs",
+  "k": "word"
+ },
+ "Tribüne": {
+  "d": "die Tribüne, -n",
+  "g": "grandstand, stands",
+  "k": "word"
+ },
+ "Ukrainer": {
+  "d": "der Ukrainer, -",
+  "g": "Ukrainian (man)",
+  "k": "word"
+ },
+ "Umbau": {
+  "d": "der Umbau, -ten",
+  "g": "reorganization, restructuring",
+  "k": "word"
+ },
+ "Umgang": {
+  "d": "der Umgang (mit + Dat.)",
+  "g": "dealing with, handling",
+  "k": "word"
+ },
+ "Unsinn": {
+  "d": "der Unsinn",
+  "g": "nonsense",
+  "k": "word"
+ },
+ "Verben": {
+  "d": "das Verb, -en",
+  "g": "verb",
+  "k": "word"
+ },
+ "Vergiss": {
+  "d": "vergessen",
+  "g": "to forget",
+  "k": "word"
+ },
+ "Verrücktes": {
+  "d": "(etwas) Verrücktes",
+  "g": "something crazy",
+  "k": "word",
+  "base": "verrückt"
+ },
+ "Verspannungen": {
+  "d": "die Verspannung, -en",
+  "g": "muscle tension, tight muscles",
+  "k": "word"
+ },
+ "Verstärker": {
+  "d": "der Verstärker, -",
+  "g": "amplifier",
+  "k": "word"
+ },
+ "Vertrieb": {
+  "d": "der Vertrieb",
+  "g": "sales (department)",
+  "k": "word"
+ },
+ "Volldampf": {
+  "d": "mit Volldampf",
+  "g": "at full steam, full speed",
+  "k": "word",
+  "base": ""
+ },
+ "Volleyballturnier": {
+  "d": "das Volleyballturnier, -e",
+  "g": "volleyball tournament",
+  "k": "word"
+ },
+ "Vorkenntnissen": {
+  "d": "die Vorkenntnisse (Pl.)",
+  "g": "prior knowledge, previous experience",
+  "k": "word"
+ },
+ "Vorlesungen": {
+  "d": "die Vorlesung, -en",
+  "g": "lecture (at a university)",
+  "k": "word"
+ },
+ "Vorstand": {
+  "d": "der Vorstand, ¨-e",
+  "g": "board, executive committee",
+  "k": "word"
+ },
+ "Wachliegen": {
+  "d": "das Wachliegen",
+  "g": "lying awake",
+  "k": "word"
+ },
+ "Wahlbenachrichtigung": {
+  "d": "die Wahlbenachrichtigung, -en",
+  "g": "voter notification card",
+  "k": "word"
+ },
+ "Warnung": {
+  "d": "die Warnung, -en",
+  "g": "warning",
+  "k": "word"
+ },
+ "Weiden": {
+  "d": "Weiden",
+  "g": "a town in Bavaria",
+  "k": "name"
+ },
+ "Weite": {
+  "d": "die Weite, -n",
+  "g": "width, fit (of clothes)",
+  "k": "word"
+ },
+ "Welser": {
+  "d": "Welser (Adj.)",
+  "g": "of Wels, a city in Austria",
+  "k": "name"
+ },
+ "Westend": {
+  "d": "das Westend",
+  "g": "a city district (West End)",
+  "k": "name"
+ },
+ "Wiedereinsteiger": {
+  "d": "der Wiedereinsteiger, -",
+  "g": "person returning to work",
+  "k": "word"
+ },
+ "Wiehre": {
+  "d": "die Wiehre",
+  "g": "a district of Freiburg",
+  "k": "name"
+ },
+ "Winzern": {
+  "d": "der Winzer, -",
+  "g": "winemaker, wine grower",
+  "k": "word"
+ },
+ "Wissenslücken": {
+  "d": "die Wissenslücke, -n",
+  "g": "gap in knowledge",
+  "k": "word"
+ },
+ "Wohnmobil": {
+  "d": "das Wohnmobil, -e",
+  "g": "RV, motor home",
+  "k": "word"
+ },
+ "Wohnpartnerschaften": {
+  "d": "die Wohnpartnerschaft, -en",
+  "g": "home-share (students with seniors)",
+  "k": "word"
+ },
+ "Wohnungssuche": {
+  "d": "die Wohnungssuche",
+  "g": "apartment hunting",
+  "k": "word"
+ },
+ "Wohnungstausch": {
+  "d": "der Wohnungstausch",
+  "g": "apartment swap",
+  "k": "word"
+ },
+ "Wortschatz": {
+  "d": "der Wortschatz, ¨-e",
+  "g": "vocabulary",
+  "k": "word"
+ },
+ "Wurzeln": {
+  "d": "die Wurzel, -n",
+  "g": "root (of a plant)",
+  "k": "word"
+ },
+ "Würstchen": {
+  "d": "das Würstchen, -",
+  "g": "(small) sausage, hot dog",
+  "k": "word"
+ },
+ "Würzen": {
+  "d": "das Würzen",
+  "g": "seasoning (adding spices)",
+  "k": "word"
+ },
+ "Würzburger": {
+  "d": "Würzburger (Adj.)",
+  "g": "of Würzburg, a city in Bavaria",
+  "k": "name"
+ },
+ "Zahnambulatorium": {
+  "d": "das Zahnambulatorium, Zahnambulatorien",
+  "g": "dental clinic (Austrian)",
+  "k": "word"
+ },
+ "Zahnprothese": {
+  "d": "die Zahnprothese, -n",
+  "g": "dentures",
+  "k": "word"
+ },
+ "Zaubern": {
+  "d": "das Zaubern",
+  "g": "doing magic tricks",
+  "k": "word"
+ },
+ "Zeyneps": {
+  "d": "Zeynep",
+  "g": "a woman's first name",
+  "k": "name"
+ },
+ "Ziffern": {
+  "d": "die Ziffer, -n",
+  "g": "digit",
+  "k": "word"
+ },
+ "Zigarettenkippen": {
+  "d": "die Zigarettenkippe, -n",
+  "g": "cigarette butt",
+  "k": "word"
+ },
+ "Zivilcourage": {
+  "d": "die Zivilcourage",
+  "g": "moral courage, standing up for others",
+  "k": "word"
+ },
+ "Zoom": {
+  "d": "Zoom",
+  "g": "name of a teen radio show",
+  "k": "name"
+ },
+ "Zubereitung": {
+  "d": "die Zubereitung, -en",
+  "g": "preparation (of food)",
+  "k": "word"
+ },
+ "Zutritt": {
+  "d": "der Zutritt",
+  "g": "admission, entry",
+  "k": "word"
+ },
+ "abgebaut": {
+  "d": "abbauen",
+  "g": "taken down, dismantled",
+  "k": "word"
+ },
+ "abgebucht": {
+  "d": "abbuchen",
+  "g": "to debit (from an account)",
+  "k": "word"
+ },
+ "abdecken": {
+  "d": "abdecken",
+  "g": "to cover (up)",
+  "k": "word"
+ },
+ "abgedruckt": {
+  "d": "abdrucken",
+  "g": "to print, to publish",
+  "k": "word"
+ },
+ "abfliegt": {
+  "d": "abfliegen",
+  "g": "to fly out, to depart",
+  "k": "word"
+ },
+ "abreisen": {
+  "d": "abreisen",
+  "g": "to leave, to depart",
+  "k": "word"
+ },
+ "abschaffen": {
+  "d": "abschaffen",
+  "g": "to abolish, to get rid of",
+  "k": "word"
+ },
+ "abschaltet": {
+  "d": "abschalten",
+  "g": "to switch off, to unwind",
+  "k": "word"
+ },
+ "abgeschoben": {
+  "d": "abschieben",
+  "g": "to push off, to send away",
+  "k": "word"
+ },
+ "abzuwarten": {
+  "d": "abwarten",
+  "g": "to wait (and see)",
+  "k": "word"
+ },
+ "abzubuchen": {
+  "d": "abbuchen",
+  "g": "to debit (from an account)",
+  "k": "word"
+ },
+ "achtjährige": {
+  "d": "achtjährig",
+  "g": "eight-year-old",
+  "k": "word"
+ },
+ "anbauen": {
+  "d": "anbauen",
+  "g": "to grow (vegetables)",
+  "k": "word"
+ },
+ "anbrennt": {
+  "d": "anbrennen",
+  "g": "to burn (food)",
+  "k": "word"
+ },
+ "angebrannt": {
+  "d": "anbrennen",
+  "g": "to burn (food), to scorch",
+  "k": "word"
+ },
+ "angesagt": {
+  "d": "ansagen",
+  "g": "forecast, predicted",
+  "k": "word"
+ },
+ "aufheizen": {
+  "d": "aufheizen",
+  "g": "to warm up, to heat up",
+  "k": "word"
+ },
+ "aufteilen": {
+  "d": "aufteilen",
+  "g": "to split, to share",
+  "k": "word"
+ },
+ "aufzuteilen": {
+  "d": "aufteilen",
+  "g": "to divide, to split (up)",
+  "k": "word"
+ },
+ "ausgeschlossen": {
+  "d": "ausschließen",
+  "g": "excluded, left out",
+  "k": "word"
+ },
+ "ausgezogen": {
+  "d": "ausziehen",
+  "g": "to move out",
+  "k": "word"
+ },
+ "auskennst": {
+  "d": "sich auskennen (mit)",
+  "g": "to know a lot about",
+  "k": "word"
+ },
+ "ausläuft": {
+  "d": "auslaufen",
+  "g": "to expire, to run out",
+  "k": "word"
+ },
+ "ausliegt": {
+  "d": "ausliegen",
+  "g": "to be laid out (for you)",
+  "k": "word"
+ },
+ "ausnahmsweise": {
+  "d": "ausnahmsweise",
+  "g": "for once, as an exception",
+  "k": "word"
+ },
+ "auspacken": {
+  "d": "auspacken",
+  "g": "to unpack, to take out",
+  "k": "word"
+ },
+ "aussteigen": {
+  "d": "aussteigen",
+  "g": "to get out (of a car)",
+  "k": "word"
+ },
+ "auswirkt": {
+  "d": "sich auswirken (auf + Akk.)",
+  "g": "to affect, to have an effect",
+  "k": "word"
+ },
+ "Bauen": {
+  "d": "bauen",
+  "g": "to build",
+  "k": "word"
+ },
+ "Befragte": {
+  "d": "der/die Befragte, -n",
+  "g": "respondent, person surveyed",
+  "k": "word"
+ },
+ "befreundet": {
+  "d": "befreundet sein (mit)",
+  "g": "to be friends (with)",
+  "k": "word"
+ },
+ "befristeten": {
+  "d": "befristen",
+  "g": "fixed-term, temporary",
+  "k": "word"
+ },
+ "begeben": {
+  "d": "sich begeben",
+  "g": "to proceed (to), to go (formal)",
+  "k": "word"
+ },
+ "behebe": {
+  "d": "beheben",
+  "g": "to fix, to correct",
+  "k": "word"
+ },
+ "belegt": {
+  "d": "belegen",
+  "g": "occupied, already booked",
+  "k": "word"
+ },
+ "beliefern": {
+  "d": "beliefern",
+  "g": "to deliver to, to supply",
+  "k": "word"
+ },
+ "Benehmen": {
+  "d": "das Benehmen",
+  "g": "manners, behavior",
+  "k": "word"
+ },
+ "beurteilen": {
+  "d": "beurteilen",
+  "g": "to judge, to assess",
+  "k": "word"
+ },
+ "bewahre": {
+  "d": "aufbewahren",
+  "g": "to keep, to store",
+  "k": "word"
+ },
+ "bewundert": {
+  "d": "bewundern",
+  "g": "to admire",
+  "k": "word"
+ },
+ "bleib": {
+  "d": "bleiben",
+  "g": "to stay (spoken short form)",
+  "k": "word"
+ },
+ "bleibst": {
+  "d": "bleiben",
+  "g": "to stay",
+  "k": "word"
+ },
+ "blockiert": {
+  "d": "blockieren",
+  "g": "blocked",
+  "k": "word"
+ },
+ "boten": {
+  "d": "anbieten",
+  "g": "to offer",
+  "k": "word"
+ },
+ "brauch": {
+  "d": "brauchen",
+  "g": "to need (spoken short form)",
+  "k": "word"
+ },
+ "bügelt": {
+  "d": "bügeln",
+  "g": "to iron",
+  "k": "word"
+ },
+ "bügle": {
+  "d": "bügeln",
+  "g": "to iron",
+  "k": "word"
+ },
+ "danke": {
+  "d": "danke",
+  "g": "thanks, thank you",
+  "k": "word"
+ },
+ "dazugegeben": {
+  "d": "dazugeben",
+  "g": "to chip in, to contribute",
+  "k": "word"
+ },
+ "dazukamen": {
+  "d": "dazukommen",
+  "g": "to join, to come along",
+  "k": "word"
+ },
+ "dazuverdienen": {
+  "d": "dazuverdienen",
+  "g": "to earn extra (money)",
+  "k": "word"
+ },
+ "deutschsprachige": {
+  "d": "deutschsprachig",
+  "g": "German-language",
+  "k": "word"
+ },
+ "Deutschsprechen": {
+  "d": "das Deutschsprechen",
+  "g": "speaking German",
+  "k": "word"
+ },
+ "doof": {
+  "d": "doof",
+  "g": "stupid, dumb (casual)",
+  "k": "word"
+ },
+ "dreijährigen": {
+  "d": "dreijährig",
+  "g": "three-year-old",
+  "k": "word"
+ },
+ "duales": {
+  "d": "dual (ein duales Studium)",
+  "g": "work-study (college plus job training)",
+  "k": "word"
+ },
+ "durchgefallen": {
+  "d": "durchfallen",
+  "g": "to fail (a test)",
+  "k": "word"
+ },
+ "durchgesetzt": {
+  "d": "sich durchsetzen (gegen)",
+  "g": "to win (against), to prevail",
+  "k": "word"
+ },
+ "durchzulesen": {
+  "d": "durchlesen",
+  "g": "to read through",
+  "k": "word"
+ },
+ "einatmen": {
+  "d": "einatmen",
+  "g": "to breathe in",
+  "k": "word"
+ },
+ "einwöchigen": {
+  "d": "einwöchig",
+  "g": "one-week, week-long",
+  "k": "word"
+ },
+ "Einzige": {
+  "d": "das Einzige",
+  "g": "the only thing",
+  "k": "word",
+  "base": "einzig-"
+ },
+ "eklig": {
+  "d": "eklig",
+  "g": "gross, disgusting",
+  "k": "word"
+ },
+ "englischsprachige": {
+  "d": "englischsprachig",
+  "g": "English-language",
+  "k": "word"
+ },
+ "entlehnen": {
+  "d": "entlehnen",
+  "g": "to borrow (Austrian)",
+  "k": "word"
+ },
+ "erhältlich": {
+  "d": "erhältlich",
+  "g": "available (to buy)",
+  "k": "word"
+ },
+ "Erlernen": {
+  "d": "das Erlernen",
+  "g": "learning (a skill)",
+  "k": "word"
+ },
+ "erstaunliche": {
+  "d": "erstaunlich",
+  "g": "amazing, astonishing",
+  "k": "word"
+ },
+ "erstaunt": {
+  "d": "erstaunen",
+  "g": "amazed, surprised",
+  "k": "word"
+ },
+ "erstmal": {
+  "d": "erstmal = erst einmal",
+  "g": "first (of all), for now",
+  "k": "word"
+ },
+ "find": {
+  "d": "finden",
+  "g": "to think (spoken short form)",
+  "k": "word"
+ },
+ "fitter": {
+  "d": "fit",
+  "g": "fitter, in better shape",
+  "k": "word"
+ },
+ "flieg": {
+  "d": "wegfliegen",
+  "g": "to fly away (spoken short form)",
+  "k": "word",
+  "base": "fliegen"
+ }
+}

@@ -84,6 +84,8 @@ async page => {
   ok("Back returns to the word list with the search still filled in", (await page.$eval("#search", e => e.value)) === "Arzt" && (await where()).hash === "#/wortliste");
 
   await page.click("#bSyn");
+  ok("the Grammatik button opens #/grammatik", (await where()).hash === "#/grammatik");
+  await page.click(".toSyn");
   await page.click("#drillGo");
   ok("the Satzbau drill gets #/satzbau/uebung", (await where()).hash === "#/satzbau/uebung");
   await page.goBack();

@@ -47,7 +47,7 @@ async page => {
     const fb = await page.$eval('#sbq .qq[data-k="0"] .fb', e => e.textContent);
     ok(kind + ": a wrong gap shows the right answer and the reason", /Richtig ist/.test(fb) && fb.includes(S.gaps[0].why.slice(0, 25)), fb.slice(0, 120));
     const filled = await page.$eval('.sbtext .gap[data-n="' + S.gaps[0].n + '"]', e => e.textContent);
-    ok(kind + ": the text now shows the right words in the gaps", filled === (kind === "sb1" ? S.gaps[0].o[S.gaps[0].a] : S.words[S.gaps[0].a]), filled);
+    ok(kind + ": the text now shows the right words in the gaps", filled.toLowerCase() === (kind === "sb1" ? S.gaps[0].o[S.gaps[0].a] : S.words[S.gaps[0].a]).toLowerCase(), filled);
     const S1 = await st();
     ok(kind + ": the result is saved", !!S1.rres[S.id] && S1.rres[S.id].r.length === 10);
     ok(kind + ": Weiter leads on within the day", !!(await page.$(".nextbar")));

@@ -57,11 +57,11 @@
      "q": "Was passierte an der Rezeption der Pension?",
      "right": "Die Gäste bekamen ein besseres Zimmer, ohne mehr zu bezahlen.",
      "wrong": [
-      "Frau Petersen konnte die Reservierung nicht finden.",
+      "Frau Petersen entschuldigte sich per E-Mail bei den beiden.",
       "Die beiden bekamen ihr gebuchtes Zimmer zu einem günstigeren Preis."
      ],
      "evidence": "An der Rezeption fand ein junger Mitarbeiter keine Reservierung, obwohl Lena eine Bestätigung per E-Mail erhalten hatte. Die Chefin, Frau Petersen, kam persönlich und entschuldigte sich. Weil das gebuchte Zimmer schon vergeben war, bekamen die Freundinnen eins mit Meerblick ohne Aufpreis.",
-     "why": "They got a sea-view room „ohne Aufpreis“ (at no extra cost), because the booked room was already taken. A young employee, not Frau Petersen, could not find the booking.",
+     "why": "They got a sea-view room „ohne Aufpreis“ (at no extra cost), because the booked room was already taken. Frau Petersen came in person (persönlich) to apologize, not by email.",
      "trap": "who",
      "words": [
       "W1946",

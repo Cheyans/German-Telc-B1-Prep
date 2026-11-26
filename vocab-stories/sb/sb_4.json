@@ -374,7 +374,7 @@
   "kind": "sb2",
   "theme": "Reparatur",
   "title": "E-Mail an einen Kundenservice",
-  "text": "Sehr geehrte Damen und Herren,\n\nvor einem Monat habe ich in Ihrem Onlineshop eine Kaffeemaschine bestellt. Ich habe sie also erst {31} drei Wochen, aber sie funktioniert schon nicht mehr richtig. Das Wasser läuft {32} durch, aber der Kaffee bleibt kalt. Dabei habe ich die Maschine immer genau {33} der Anleitung benutzt.\n\nDa das Gerät noch Garantie hat, bitte ich Sie, es kostenlos zu reparieren. Die Rechnung finden Sie {34} Anhang. Ich habe gestern versucht, Ihre Hotline anzurufen, {35} leider hat niemand geantwortet.\n\nBitte teilen Sie mir mit, {36} ich die Maschine an Sie schicken soll oder ob ein Techniker zu mir kommt. Wenn ich sie schicken muss, brauche ich einen Paketaufkleber von Ihnen, {37} der Versand für mich kostenlos ist. {38} der Reparatur habe ich leider keine Kaffeemaschine. Bitte geben Sie mir deshalb möglichst bald {39}.\n\nIch hoffe, Sie können das Problem schnell in {40} bringen.\n\nMit freundlichen Grüßen\nAylin Demir",
+  "text": "Sehr geehrte Damen und Herren,\n\nvor einem Monat habe ich in Ihrem Onlineshop eine Kaffeemaschine bestellt. Ich habe sie also erst {31} drei Wochen, aber sie funktioniert schon nicht mehr richtig. Das Wasser läuft {32} durch, aber der Kaffee bleibt kalt. Dabei habe ich die Maschine immer genau {33} der Anleitung benutzt.\n\nDa das Gerät noch Garantie hat, bitte ich Sie, es kostenlos zu reparieren. Die Rechnung finden Sie {34} Anhang. Ich habe gestern versucht, Ihre Hotline anzurufen, {35} leider hat niemand geantwortet.\n\nBitte teilen Sie mir mit, {36} ich die Maschine an Sie schicken soll oder ob ein Techniker zu mir kommt. Wenn ich sie schicken muss, brauche ich einen Paketaufkleber von Ihnen, {37} der Versand für mich kostenlos ist. {38} der Reparatur habe ich leider keine Kaffeemaschine. Bitte geben Sie mir deshalb möglichst bald {39}.\n\nIch hoffe, Sie können das Problem schnell in {40} bringen.\n\nMit freundlichen Grüßen\nElif Kaya",
   "words": [
    "aber",
    "Bescheid",
@@ -401,7 +401,7 @@
    {
     "n": 32,
     "a": 14,
-    "why": "zwar ... aber is a fixed pair: it does one thing, but ... . The aber comes later in the same sentence. No other word in the box fits between läuft and durch."
+    "why": "zwar ... aber is a fixed pair: the water does run through, but the coffee stays cold. The aber comes later in the same sentence. No other word in the box fits between läuft and durch."
    },
    {
     "n": 33,
@@ -550,7 +550,7 @@
      "darauf"
     ],
     "a": 2,
-    "why": "sich freuen auf = to look forward to something in the future (bald), so darauf. darüber is for something that is happening or has happened, and sich freuen never goes with für."
+    "why": "sich freuen auf = to look forward to something in the future (bald), so darauf. darüber is for something that is happening or has happened, and sich freuen für is only for a person (Ich freue mich für dich)."
    }
   ]
  },
@@ -591,7 +591,7 @@
    {
     "n": 33,
     "a": 9,
-    "why": "nur (only) makes the number sound small: the short route was only eight kilometres long. nie means never and does not fit a length."
+    "why": "nur (only) makes the number sound small: the short route was only eight kilometers long. nie means never and does not fit a length."
    },
    {
     "n": 34,

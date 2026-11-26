@@ -59,7 +59,7 @@
      "a": true,
      "at": "03:09",
      "ev": "Klar gibt es hier auch Busse … einen Bahnhof.",
-     "why": "The speaker says there are buses and a train station. The complaint after aber is that public transport doesn't reach every place and is slow, not that there is none.",
+     "why": "The speaker says there are buses and a train station. The complaint after aber is that public transit doesn't reach every place and is slow, not that there is none.",
      "trap": "flip",
      "w": [
       [
@@ -68,7 +68,7 @@
       ],
       [
        "die öffentlichen Verkehrsmittel",
-       "public transport"
+       "public transportation"
       ]
      ]
     },

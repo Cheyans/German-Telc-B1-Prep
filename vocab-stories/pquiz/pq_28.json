@@ -9,16 +9,16 @@
      "q": "Wann ist der Mann in die Wohnung eingebrochen?",
      "right": "Als die Frau ein Wochenende verreist war.",
      "wrong": [
-      "Am Dienstag, als auch das Urteil gesprochen wurde.",
+      "In der Nacht nach seinem Besuch als Handwerker.",
       "Während die Rentnerin in ihrer Wohnung schlief."
      ],
      "evidence": "Für die Richterin stand fest, dass er im letzten Herbst in die Wohnung einer 78-jährigen Frau eingebrochen war. Während die Rentnerin ein Wochenende bei ihrer Schwester in Dresden verbrachte, wurden ein alter Goldring und 300 Euro gestohlen.",
-     "why": "The break-in was last fall, while the woman spent a weekend with her sister in Dresden. Tuesday is the day of the verdict (Urteil), not of the crime.",
+     "why": "The break-in was last fall, while the woman spent a weekend with her sister in Dresden. He came as a fake repairman two weeks before the crime (zwei Wochen vor der Tat), so the break-in was not the night after his visit.",
      "trap": "when",
      "words": [
       "W0591",
       "W2233",
-      "W2521"
+      "W2323"
      ]
     },
     {

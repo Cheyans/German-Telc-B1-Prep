@@ -1,0 +1,1721 @@
+[
+ {
+  "id": "perfekt",
+  "group": "Verben",
+  "title": "Perfekt",
+  "level": "A1",
+  "summary": "The Perfekt is the normal past tense in speaking and in personal emails. You form it with haben or sein in position 2 and the Partizip II at the end of the clause.",
+  "sections": [
+   {
+    "h": "So bildet man das Perfekt",
+    "p": [
+     "The Perfekt has two parts. The conjugated form of haben or sein stands in position 2. In a yes/no question it stands in position 1: Bist du gut angekommen? The Partizip II goes to the end of the clause.",
+     "In a side clause (after weil, dass, obwohl …), haben or sein goes to the very end, right after the Partizip.",
+     "Use the Perfekt to talk or write about the past in everyday situations. For sein, haben and the modal verbs, Germans usually prefer the Präteritum (war, hatte, musste). See the topic Präteritum."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "haben",
+      "sein",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "ich",
+       "habe",
+       "bin",
+       "Ich habe lange gewartet."
+      ],
+      [
+       "du",
+       "hast",
+       "bist",
+       "Bist du gut angekommen?"
+      ],
+      [
+       "er, sie, es",
+       "hat",
+       "ist",
+       "Der Zug ist pünktlich abgefahren."
+      ],
+      [
+       "wir",
+       "haben",
+       "sind",
+       "Wir haben eine Wohnung gefunden."
+      ],
+      [
+       "ihr",
+       "habt",
+       "seid",
+       "Seid ihr mit dem Bus gekommen?"
+      ],
+      [
+       "sie, Sie",
+       "haben",
+       "sind",
+       "Haben Sie meine E-Mail bekommen?"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Gestern habe ich zwei Stunden auf den Techniker gewartet.",
+      "Yesterday I waited two hours for the technician."
+     ],
+     [
+      "Am Wochenende sind wir an die Ostsee gefahren.",
+      "On the weekend we went to the Baltic Sea."
+     ],
+     [
+      "Ich kann nicht kommen, weil ich mir den Fuß verletzt habe.",
+      "I can't come because I hurt my foot."
+     ]
+    ]
+   },
+   {
+    "h": "haben oder sein?",
+    "p": [
+     "Most verbs take haben. Learn the smaller group that takes sein.",
+     "sein: movement from one place to another, a change of state (aufstehen, werden), and the verbs sein, bleiben and passieren.",
+     "haben: all verbs with an accusative object (someone or something the action is done to), all reflexive verbs, and most other verbs. This includes sitzen, stehen, liegen, schlafen and warten, because nothing moves or changes.",
+     "Movement verbs take sein even without a goal: Ich bin eine Stunde im Park gelaufen. But fahren with an accusative object takes haben: Ich habe meine Tochter zum Arzt gefahren.",
+     "Compare: Wir sind umgezogen (we moved to a new home). Ich habe mich umgezogen (I changed my clothes, a reflexive verb)."
+    ],
+    "table": {
+     "head": [
+      "Hilfsverb",
+      "Wann?",
+      "Verben",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "sein",
+       "movement from A to B",
+       "gehen, fahren, fliegen, kommen, laufen, reisen, umziehen, einsteigen",
+       "Wir sind nach Leipzig umgezogen."
+      ],
+      [
+       "sein",
+       "change of state",
+       "aufstehen, aufwachen, einschlafen, werden, sterben",
+       "Ich bin um sechs Uhr aufgestanden."
+      ],
+      [
+       "sein",
+       "special verbs",
+       "sein, bleiben, passieren",
+       "Was ist passiert?"
+      ],
+      [
+       "haben",
+       "accusative object",
+       "machen, kaufen, essen, besuchen, bekommen",
+       "Ich habe einen Termin gemacht."
+      ],
+      [
+       "haben",
+       "reflexive verbs",
+       "sich freuen, sich anmelden, sich erholen",
+       "Ich habe mich gut erholt."
+      ],
+      [
+       "haben",
+       "most other verbs",
+       "arbeiten, schlafen, sitzen, stehen, warten, helfen",
+       "Ich habe den ganzen Tag gearbeitet."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Das Partizip II",
+    "p": [
+     "Regular verbs: ge- + stem + -t (gemacht). If the stem ends in -t or -d, add -et: gearbeitet, geredet. The same happens in geöffnet, geregnet and gerechnet.",
+     "Irregular verbs: ge- + stem + -en (gefahren). The stem often changes (geschrieben, getrunken, gegangen), so learn each form with the verb.",
+     "Mixed verbs change the stem and end in -t: gebracht, gedacht, gekannt, gewusst.",
+     "No ge- with verbs on -ieren (but frieren is a normal irregular verb: gefroren) and with the inseparable prefixes be-, emp-, ent-, er-, ge-, miss-, ver- and zer-. Separable verbs put ge- between the prefix and the verb. Some verbs with über-, unter- and wieder- are inseparable too and take no ge-: unterschrieben, überwiesen, wiederholt. See the topic Trennbare und untrennbare Verben."
+    ],
+    "table": {
+     "head": [
+      "Typ",
+      "Bildung",
+      "Beispiele"
+     ],
+     "rows": [
+      [
+       "regelmäßig",
+       "ge- … -t",
+       "machen, gemacht; kaufen, gekauft; arbeiten, gearbeitet"
+      ],
+      [
+       "unregelmäßig",
+       "ge- … -en",
+       "fahren, gefahren; schreiben, geschrieben; trinken, getrunken"
+      ],
+      [
+       "gemischt",
+       "ge- … -t, neuer Stamm",
+       "bringen, gebracht; denken, gedacht; wissen, gewusst"
+      ],
+      [
+       "-ieren",
+       "ohne ge-",
+       "studieren, studiert; telefonieren, telefoniert; reparieren, repariert"
+      ],
+      [
+       "untrennbar: be-, ver-, ent-, er- …",
+       "ohne ge-",
+       "besuchen, besucht; bekommen, bekommen; verstehen, verstanden; erklären, erklärt"
+      ],
+      [
+       "trennbar: an-, auf-, ein-, mit- …",
+       "Präfix + ge- + Verb",
+       "einkaufen, eingekauft; anrufen, angerufen; aufstehen, aufgestanden"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich habe das Formular schon ausgefüllt.",
+      "I've already filled out the form."
+     ],
+     [
+      "Haben Sie die Rechnung schon bekommen?",
+      "Have you received the bill yet?"
+     ],
+     [
+      "Der Arzt hat mir alles genau erklärt.",
+      "The doctor explained everything to me in detail."
+     ]
+    ]
+   },
+   {
+    "h": "Die 40 wichtigsten unregelmäßigen Verben",
+    "p": [
+     "Learn these 40 verbs with their Partizip and with haben or sein. Three more you need often: liegen, hat gelegen (to lie, to be lying); tun, hat getan (to do); ausfallen, ist ausgefallen (to be canceled).",
+     "Verbs with a prefix build the Partizip like the base verb: kommen, gekommen; ankommen, angekommen; bekommen, bekommen.",
+     "The auxiliary can change with the prefix: kommen takes sein, but bekommen takes haben. stehen takes haben, but aufstehen takes sein."
+    ],
+    "table": {
+     "head": [
+      "Infinitiv",
+      "Perfekt",
+      "Bedeutung"
+     ],
+     "rows": [
+      [
+       "anfangen",
+       "hat angefangen",
+       "to start"
+      ],
+      [
+       "anrufen",
+       "hat angerufen",
+       "to call (on the phone)"
+      ],
+      [
+       "aufstehen",
+       "ist aufgestanden",
+       "to get up"
+      ],
+      [
+       "beginnen",
+       "hat begonnen",
+       "to begin"
+      ],
+      [
+       "bekommen",
+       "hat bekommen",
+       "to get, to receive"
+      ],
+      [
+       "bleiben",
+       "ist geblieben",
+       "to stay"
+      ],
+      [
+       "bringen",
+       "hat gebracht",
+       "to bring"
+      ],
+      [
+       "denken",
+       "hat gedacht",
+       "to think"
+      ],
+      [
+       "einladen",
+       "hat eingeladen",
+       "to invite"
+      ],
+      [
+       "empfehlen",
+       "hat empfohlen",
+       "to recommend"
+      ],
+      [
+       "entscheiden",
+       "hat entschieden",
+       "to decide"
+      ],
+      [
+       "essen",
+       "hat gegessen",
+       "to eat"
+      ],
+      [
+       "fahren",
+       "ist gefahren",
+       "to go (by car, bus, train), to drive"
+      ],
+      [
+       "finden",
+       "hat gefunden",
+       "to find"
+      ],
+      [
+       "fliegen",
+       "ist geflogen",
+       "to fly"
+      ],
+      [
+       "geben",
+       "hat gegeben",
+       "to give"
+      ],
+      [
+       "gefallen",
+       "hat gefallen",
+       "to please (Es hat mir gefallen: I liked it)"
+      ],
+      [
+       "gehen",
+       "ist gegangen",
+       "to go, to walk"
+      ],
+      [
+       "helfen",
+       "hat geholfen",
+       "to help"
+      ],
+      [
+       "kennen",
+       "hat gekannt",
+       "to know (a person, a place)"
+      ],
+      [
+       "kommen",
+       "ist gekommen",
+       "to come"
+      ],
+      [
+       "laufen",
+       "ist gelaufen",
+       "to run, to walk"
+      ],
+      [
+       "lesen",
+       "hat gelesen",
+       "to read"
+      ],
+      [
+       "nehmen",
+       "hat genommen",
+       "to take"
+      ],
+      [
+       "schlafen",
+       "hat geschlafen",
+       "to sleep"
+      ],
+      [
+       "schreiben",
+       "hat geschrieben",
+       "to write"
+      ],
+      [
+       "sehen",
+       "hat gesehen",
+       "to see"
+      ],
+      [
+       "sein",
+       "ist gewesen",
+       "to be"
+      ],
+      [
+       "sitzen",
+       "hat gesessen",
+       "to sit"
+      ],
+      [
+       "sprechen",
+       "hat gesprochen",
+       "to speak"
+      ],
+      [
+       "stehen",
+       "hat gestanden",
+       "to stand"
+      ],
+      [
+       "steigen",
+       "ist gestiegen",
+       "to climb, to rise (einsteigen: to get on)"
+      ],
+      [
+       "treffen",
+       "hat getroffen",
+       "to meet"
+      ],
+      [
+       "trinken",
+       "hat getrunken",
+       "to drink"
+      ],
+      [
+       "umziehen",
+       "ist umgezogen",
+       "to move (to a new home)"
+      ],
+      [
+       "vergessen",
+       "hat vergessen",
+       "to forget"
+      ],
+      [
+       "verlieren",
+       "hat verloren",
+       "to lose"
+      ],
+      [
+       "verstehen",
+       "hat verstanden",
+       "to understand"
+      ],
+      [
+       "werden",
+       "ist geworden",
+       "to become"
+      ],
+      [
+       "wissen",
+       "hat gewusst",
+       "to know (a fact)"
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Wir haben im Mai nach Köln umgezogen.",
+    "Wir sind im Mai nach Köln umgezogen.",
+    "umziehen (to move to a new home) is movement from A to B, so it takes sein."
+   ],
+   [
+    "Ich habe Ihre E-Mail gebekommen.",
+    "Ich habe Ihre E-Mail bekommen.",
+    "No ge- with inseparable prefixes like be-, ver-, ent- and er-: bekommen, not gebekommen. bekommen takes haben, not sein like kommen."
+   ],
+   [
+    "Ich habe gestern mit dem Vermieter getelefoniert.",
+    "Ich habe gestern mit dem Vermieter telefoniert.",
+    "Verbs on -ieren have no ge-."
+   ],
+   [
+    "Er hat mich heute Morgen geanruft.",
+    "Er hat mich heute Morgen angerufen.",
+    "With separable verbs, ge- goes after the prefix. rufen is irregular, so the Partizip is angerufen."
+   ],
+   [
+    "Ich habe am Wochenende geschrieben eine Bewerbung.",
+    "Ich habe am Wochenende eine Bewerbung geschrieben.",
+    "The Partizip goes to the very end of the clause."
+   ],
+   [
+    "Ich bin mich sehr über die Einladung gefreut.",
+    "Ich habe mich sehr über die Einladung gefreut.",
+    "Reflexive verbs always take haben."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 can have a gap for haben or sein, or for the Partizip at the end. In Schreiben you often report a past event (a trip, a course, a problem with an order). Check each sentence: haben or sein in position 2, the Partizip at the end, and no ge- with be-, ver-, ent- or -ieren.",
+  "items": [
+   {
+    "q": "Letzten Sommer ___ wir nach Leipzig umgezogen.",
+    "o": [
+     "haben",
+     "sind",
+     "hat"
+    ],
+    "a": 1,
+    "why": "umziehen (to move to a new home) is movement from A to B, so it takes sein: wir sind umgezogen. haben is the wrong auxiliary, and hat does not fit wir."
+   },
+   {
+    "q": "Ich ___ mich schon für den Kurs angemeldet.",
+    "o": [
+     "habe",
+     "bin",
+     "hat"
+    ],
+    "a": 0,
+    "why": "sich anmelden is reflexive, and reflexive verbs always take haben: ich habe mich angemeldet. bin is for movement and change of state."
+   },
+   {
+    "q": "Der Ausflug ___ den Kindern sehr gut gefallen.",
+    "o": [
+     "ist",
+     "sind",
+     "hat"
+    ],
+    "a": 2,
+    "why": "gefallen (to please) takes haben: Es hat mir gefallen. It only looks like fallen (to fall), which takes sein."
+   },
+   {
+    "q": "Leider ___ ich am Wochenende krank geworden.",
+    "o": [
+     "habe",
+     "bin",
+     "wurde"
+    ],
+    "a": 1,
+    "why": "werden is a change of state, so it takes sein: ich bin krank geworden. wurde is the Präteritum and cannot go with geworden."
+   },
+   {
+    "q": "Der Techniker hat die Heizung schnell ___.",
+    "o": [
+     "reparierte",
+     "reparieren",
+     "repariert"
+    ],
+    "a": 2,
+    "why": "After hat you need the Partizip II at the end. Verbs on -ieren form it without ge-: repariert. reparierte is the Präteritum."
+   },
+   {
+    "q": "Ich schreibe Ihnen, weil ich die Ware noch nicht ___ habe.",
+    "o": [
+     "bekommen",
+     "bekomme",
+     "bekam"
+    ],
+    "a": 0,
+    "why": "In a side clause, habe goes to the end and the Partizip stands just before it. bekommen has no ge- because of be-, so the Partizip looks like the infinitive. bekam is the Präteritum and bekomme the Präsens, and neither can go with habe."
+   }
+  ]
+ },
+ {
+  "id": "praeteritum",
+  "group": "Verben",
+  "title": "Präteritum",
+  "level": "A1",
+  "summary": "The Präteritum is the past tense of written reports, news and stories. In speaking and in emails you use it mainly for sein, haben and the modal verbs (war, hatte, musste), and the Perfekt for most other verbs.",
+  "sections": [
+   {
+    "h": "Wann benutzt man das Präteritum?",
+    "p": [
+     "In speaking and in personal emails, Germans use the Präteritum mainly for sein, haben and the modal verbs: war, hatte, konnte, musste, wollte. For most other verbs they use the Perfekt.",
+     "In written texts like reports, news and stories, the Präteritum is the normal past tense for all verbs. You meet it in Lesen and Hören.",
+     "A few other forms are common in speech too: es gab (there was), ich wusste (I knew), ich dachte (I thought), ich fand (I thought, in my opinion).",
+     "Mixing both tenses in one email is normal and correct."
+    ],
+    "ex": [
+     [
+      "Letztes Jahr war ich drei Wochen in Spanien. Wir haben viel gesehen.",
+      "Last year I was in Spain for three weeks. We saw a lot."
+     ],
+     [
+      "Ich konnte leider nicht kommen, weil ich arbeiten musste.",
+      "Unfortunately I couldn't come because I had to work."
+     ],
+     [
+      "Am Montag kam der Techniker und reparierte die Heizung.",
+      "On Monday the technician came and repaired the heating."
+     ]
+    ]
+   },
+   {
+    "h": "sein, haben, werden und wissen",
+    "p": [
+     "These are the Präteritum forms you need most. ich and er, sie, es always have the same form: ich war, er war.",
+     "es gab (there was, there were) is the Präteritum of es gibt: Es gab ein Problem mit meiner Bestellung."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "sein",
+      "haben",
+      "werden",
+      "wissen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "war",
+       "hatte",
+       "wurde",
+       "wusste"
+      ],
+      [
+       "du",
+       "warst",
+       "hattest",
+       "wurdest",
+       "wusstest"
+      ],
+      [
+       "er, sie, es",
+       "war",
+       "hatte",
+       "wurde",
+       "wusste"
+      ],
+      [
+       "wir",
+       "waren",
+       "hatten",
+       "wurden",
+       "wussten"
+      ],
+      [
+       "ihr",
+       "wart",
+       "hattet",
+       "wurdet",
+       "wusstet"
+      ],
+      [
+       "sie, Sie",
+       "waren",
+       "hatten",
+       "wurden",
+       "wussten"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Die Modalverben",
+    "p": [
+     "Modal verbs in the Präteritum lose their umlaut and take -te: können, konnte; müssen, musste; dürfen, durfte; mögen, mochte.",
+     "möchte has no Präteritum of its own. For a wish or plan in the past, use wollte: Ich wollte dich anrufen.",
+     "Careful: konnte, musste and durfte (no umlaut) are the past. könnte, müsste and dürfte (with umlaut) are the Konjunktiv II, see the topic Konjunktiv II. sollte has no umlaut, so one form does both jobs: Ich sollte gestern anrufen (past). Sie sollten mehr schlafen (advice)."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "können",
+      "müssen",
+      "wollen",
+      "dürfen",
+      "sollen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "konnte",
+       "musste",
+       "wollte",
+       "durfte",
+       "sollte"
+      ],
+      [
+       "du",
+       "konntest",
+       "musstest",
+       "wolltest",
+       "durftest",
+       "solltest"
+      ],
+      [
+       "er, sie, es",
+       "konnte",
+       "musste",
+       "wollte",
+       "durfte",
+       "sollte"
+      ],
+      [
+       "wir",
+       "konnten",
+       "mussten",
+       "wollten",
+       "durften",
+       "sollten"
+      ],
+      [
+       "ihr",
+       "konntet",
+       "musstet",
+       "wolltet",
+       "durftet",
+       "solltet"
+      ],
+      [
+       "sie, Sie",
+       "konnten",
+       "mussten",
+       "wollten",
+       "durften",
+       "sollten"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Wir mussten eine Stunde auf den Bus warten.",
+      "We had to wait an hour for the bus."
+     ],
+     [
+      "Im Krankenhaus durfte ich am ersten Tag nichts essen.",
+      "In the hospital I wasn't allowed to eat anything on the first day."
+     ]
+    ]
+   },
+   {
+    "h": "Regelmäßige Verben: -te",
+    "p": [
+     "Regular verbs add -te to the stem, then the person ending. ich and er, sie, es have the same form.",
+     "Stems on -t or -d add -ete: arbeitete, redete. The same happens in öffnete, regnete and rechnete.",
+     "Separable verbs: the prefix goes to the end of the main clause: Ich kaufte im Supermarkt ein.",
+     "Mixed verbs change the stem and add -te: bringen, brachte; denken, dachte; kennen, kannte; verbringen, verbrachte."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "Endung",
+      "machen",
+      "arbeiten"
+     ],
+     "rows": [
+      [
+       "ich",
+       "-te",
+       "machte",
+       "arbeitete"
+      ],
+      [
+       "du",
+       "-test",
+       "machtest",
+       "arbeitetest"
+      ],
+      [
+       "er, sie, es",
+       "-te",
+       "machte",
+       "arbeitete"
+      ],
+      [
+       "wir",
+       "-ten",
+       "machten",
+       "arbeiteten"
+      ],
+      [
+       "ihr",
+       "-tet",
+       "machtet",
+       "arbeitetet"
+      ],
+      [
+       "sie, Sie",
+       "-ten",
+       "machten",
+       "arbeiteten"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Unregelmäßige Verben",
+    "p": [
+     "Irregular verbs change the stem and take no -te. ich and er, sie, es have no ending: ich ging, er ging. The other forms are du gingst, wir gingen, ihr gingt, sie gingen.",
+     "You must recognize these forms in Lesen. You can use them in a written report or story. In an email, the Perfekt is always fine for them."
+    ],
+    "table": {
+     "head": [
+      "Infinitiv",
+      "Präteritum (ich, er, sie, es)",
+      "Perfekt"
+     ],
+     "rows": [
+      [
+       "anfangen",
+       "fing an",
+       "hat angefangen"
+      ],
+      [
+       "anrufen",
+       "rief an",
+       "hat angerufen"
+      ],
+      [
+       "beginnen",
+       "begann",
+       "hat begonnen"
+      ],
+      [
+       "bekommen",
+       "bekam",
+       "hat bekommen"
+      ],
+      [
+       "bleiben",
+       "blieb",
+       "ist geblieben"
+      ],
+      [
+       "essen",
+       "aß",
+       "hat gegessen"
+      ],
+      [
+       "fahren",
+       "fuhr",
+       "ist gefahren"
+      ],
+      [
+       "finden",
+       "fand",
+       "hat gefunden"
+      ],
+      [
+       "fliegen",
+       "flog",
+       "ist geflogen"
+      ],
+      [
+       "geben",
+       "gab",
+       "hat gegeben"
+      ],
+      [
+       "gefallen",
+       "gefiel",
+       "hat gefallen"
+      ],
+      [
+       "gehen",
+       "ging",
+       "ist gegangen"
+      ],
+      [
+       "helfen",
+       "half",
+       "hat geholfen"
+      ],
+      [
+       "kommen",
+       "kam",
+       "ist gekommen"
+      ],
+      [
+       "laufen",
+       "lief",
+       "ist gelaufen"
+      ],
+      [
+       "lesen",
+       "las",
+       "hat gelesen"
+      ],
+      [
+       "liegen",
+       "lag",
+       "hat gelegen"
+      ],
+      [
+       "nehmen",
+       "nahm",
+       "hat genommen"
+      ],
+      [
+       "schlafen",
+       "schlief",
+       "hat geschlafen"
+      ],
+      [
+       "schreiben",
+       "schrieb",
+       "hat geschrieben"
+      ],
+      [
+       "sehen",
+       "sah",
+       "hat gesehen"
+      ],
+      [
+       "sitzen",
+       "saß",
+       "hat gesessen"
+      ],
+      [
+       "sprechen",
+       "sprach",
+       "hat gesprochen"
+      ],
+      [
+       "stehen",
+       "stand",
+       "hat gestanden"
+      ],
+      [
+       "treffen",
+       "traf",
+       "hat getroffen"
+      ],
+      [
+       "trinken",
+       "trank",
+       "hat getrunken"
+      ],
+      [
+       "umziehen",
+       "zog um",
+       "ist umgezogen"
+      ],
+      [
+       "vergessen",
+       "vergaß",
+       "hat vergessen"
+      ],
+      [
+       "verlieren",
+       "verlor",
+       "hat verloren"
+      ],
+      [
+       "verstehen",
+       "verstand",
+       "hat verstanden"
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich könnte gestern leider nicht kommen.",
+    "Ich konnte gestern leider nicht kommen.",
+    "The Präteritum of können has no umlaut: konnte. könnte is the Konjunktiv II (could, would be able to)."
+   ],
+   [
+    "Ich möchte letzte Woche ins Kino gehen.",
+    "Ich wollte letzte Woche ins Kino gehen.",
+    "möchte has no past form. For a past wish or plan, use wollte."
+   ],
+   [
+    "Der Zug abfuhr pünktlich.",
+    "Der Zug fuhr pünktlich ab.",
+    "In a main clause, the prefix of a separable verb goes to the end, also in the Präteritum."
+   ],
+   [
+    "Er gingte früh nach Hause.",
+    "Er ging früh nach Hause.",
+    "Irregular verbs take no -te. With ich and er, sie, es there is no ending: ich ging, er ging."
+   ],
+   [
+    "Warum hatte du keine Zeit?",
+    "Warum hattest du keine Zeit?",
+    "With du, the Präteritum ends in -st: du hattest, du warst, du konntest."
+   ]
+  ],
+  "exam": "In Lesen, reports and stories use the Präteritum, so you must recognize forms like ging, kam, fand and blieb. In Sprachbausteine Teil 1, a gap may ask for war, hatte or a modal verb like konnte or musste. In your email, war, hatte and the modal verbs in the Präteritum sound natural, and the Perfekt is fine for the rest.",
+  "items": [
+   {
+    "q": "Ich ___ gestern nicht zum Kurs kommen, weil ich arbeiten musste.",
+    "o": [
+     "könnte",
+     "konnte",
+     "kann"
+    ],
+    "a": 1,
+    "why": "For a past fact, use the Präteritum without umlaut: ich konnte. könnte is the Konjunktiv II (could, would be able to), and kann does not fit gestern."
+   },
+   {
+    "q": "Letzten Samstag ___ wir zum Flohmarkt gehen, aber es hat den ganzen Tag geregnet.",
+    "o": [
+     "möchten",
+     "wollen",
+     "wollten"
+    ],
+    "a": 2,
+    "why": "A past plan needs the Präteritum of wollen: wir wollten. möchten has no past form, so it cannot go with letzten Samstag."
+   },
+   {
+    "q": "Letzten Monat ___ ich viel Stress, deshalb habe ich nicht geantwortet.",
+    "o": [
+     "hatte",
+     "habe",
+     "hätte"
+    ],
+    "a": 0,
+    "why": "haben in the past is usually ich hatte. hätte with umlaut is the Konjunktiv II (would have), and habe alone is the Präsens."
+   },
+   {
+    "q": "Gestern ___ der Bus erst um halb neun ab.",
+    "o": [
+     "abfuhr",
+     "fuhr",
+     "fuhren"
+    ],
+    "a": 1,
+    "why": "In a main clause, fuhr is in position 2 and ab goes to the end. abfuhr in one word is only right at the end of a side clause (als der Bus abfuhr), and fuhren is plural."
+   },
+   {
+    "q": "Früher ___ meine Eltern in einer kleinen Wohnung in Köln.",
+    "o": [
+     "wohnen",
+     "wohnte",
+     "wohnten"
+    ],
+    "a": 2,
+    "why": "früher points to the past, so you need the Präteritum. meine Eltern is plural: sie wohnten. wohnte is the form for ich and er, sie, es."
+   },
+   {
+    "q": "Letzten Sommer ___ wir jeden Abend in einem kleinen Restaurant am Hafen.",
+    "o": [
+     "aßen",
+     "aß",
+     "gegessen"
+    ],
+    "a": 0,
+    "why": "essen is irregular: the stem is aß, and wir takes -en: wir aßen. aß alone is for ich and er, sie, es, and gegessen needs haben."
+   }
+  ]
+ },
+ {
+  "id": "plusquamperfekt",
+  "group": "Verben",
+  "title": "Plusquamperfekt",
+  "level": "B1",
+  "summary": "The Plusquamperfekt shows that one past event happened before another past event. You form it with hatte or war plus the Partizip II, and you need it after nachdem when the main clause is in the past.",
+  "sections": [
+   {
+    "h": "So bildet man das Plusquamperfekt",
+    "p": [
+     "The Plusquamperfekt is the Perfekt one step further back: hatte or war (the Präteritum of haben and sein) plus the Partizip II at the end.",
+     "The choice of haben or sein is the same as in the Perfekt: ich habe vergessen, ich hatte vergessen; ich bin gefahren, ich war gefahren.",
+     "In a side clause, hatte or war goes to the very end: weil ich den Termin vergessen hatte."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "mit haben",
+      "mit sein"
+     ],
+     "rows": [
+      [
+       "ich",
+       "hatte gewartet",
+       "war gefahren"
+      ],
+      [
+       "du",
+       "hattest gewartet",
+       "warst gefahren"
+      ],
+      [
+       "er, sie, es",
+       "hatte gewartet",
+       "war gefahren"
+      ],
+      [
+       "wir",
+       "hatten gewartet",
+       "waren gefahren"
+      ],
+      [
+       "ihr",
+       "hattet gewartet",
+       "wart gefahren"
+      ],
+      [
+       "sie, Sie",
+       "hatten gewartet",
+       "waren gefahren"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Wann braucht man das Plusquamperfekt?",
+    "p": [
+     "Use it for the earlier of two past events. The later event is in the Präteritum or the Perfekt.",
+     "Words like schon, vorher and bereits often go with it.",
+     "If you tell the events in the order they happened, you don't need it: Ich bin aufgestanden und habe gefrühstückt."
+    ],
+    "ex": [
+     [
+      "Als ich im Kino ankam, hatte der Film schon angefangen.",
+      "When I got to the movie theater, the movie had already started."
+     ],
+     [
+      "Ich konnte nicht bezahlen, weil ich meine Karte zu Hause vergessen hatte.",
+      "I couldn't pay because I had left my card at home."
+     ],
+     [
+      "Der Vermieter hatte uns die Reparatur versprochen, aber niemand kam.",
+      "The landlord had promised us the repair, but nobody came."
+     ]
+    ]
+   },
+   {
+    "h": "Plusquamperfekt mit nachdem",
+    "p": [
+     "nachdem means after. It starts a side clause, so its verb goes to the end.",
+     "The nachdem clause is one tense further back than the main clause. Main clause in the past: Plusquamperfekt after nachdem. Main clause in the present: Perfekt after nachdem.",
+     "If the nachdem clause comes first, the main clause starts with its verb: Verb, Verb.",
+     "For bevor, als and the other time words, see the topic Zeit-Nebensätze."
+    ],
+    "table": {
+     "head": [
+      "nachdem-Satz",
+      "Hauptsatz",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Plusquamperfekt",
+       "Präteritum oder Perfekt",
+       "Nachdem ich gegessen hatte, ging ich spazieren."
+      ],
+      [
+       "Perfekt",
+       "Präsens",
+       "Nachdem ich gegessen habe, gehe ich spazieren."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Nachdem wir den Vertrag unterschrieben hatten, bekamen wir die Schlüssel.",
+      "After we had signed the contract, we got the keys."
+     ],
+     [
+      "Nachdem der Arzt mich untersucht hatte, hat er mir ein Rezept gegeben.",
+      "After the doctor had examined me, he gave me a prescription."
+     ],
+     [
+      "Nachdem ich den Kurs beendet habe, suche ich mir eine neue Stelle.",
+      "After I finish the course, I'll look for a new job."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Nachdem ich gegessen habe, ging ich spazieren.",
+    "Nachdem ich gegessen hatte, ging ich spazieren.",
+    "When the main clause is in the past, the nachdem clause needs the Plusquamperfekt."
+   ],
+   [
+    "Nachdem wir den Vertrag unterschrieben hatten, wir haben die Schlüssel bekommen.",
+    "Nachdem wir den Vertrag unterschrieben hatten, haben wir die Schlüssel bekommen.",
+    "When the side clause comes first, the main clause starts with its verb: Verb, Verb."
+   ],
+   [
+    "Als ich im Kino ankam, hat der Film schon angefangen.",
+    "Als ich im Kino ankam, hatte der Film schon angefangen.",
+    "The film started before you arrived. In writing, the earlier event needs the Plusquamperfekt."
+   ],
+   [
+    "Ich hatte schon nach Hause gegangen.",
+    "Ich war schon nach Hause gegangen.",
+    "Verbs that take sein in the Perfekt take war in the Plusquamperfekt."
+   ],
+   [
+    "Ich war müde, weil ich hatte schlecht geschlafen.",
+    "Ich war müde, weil ich schlecht geschlafen hatte.",
+    "In a side clause, hatte or war goes to the very end."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 can have a gap for hatte or war, often in a sentence with nachdem or schon. In Lesen, the Plusquamperfekt tells you which event came first. In your email you rarely need it, but after nachdem with a past main clause, use it.",
+  "items": [
+   {
+    "q": "Als ich am Bahnhof ankam, ___ der Zug schon abgefahren.",
+    "o": [
+     "hatte",
+     "hat",
+     "war"
+    ],
+    "a": 2,
+    "why": "abfahren takes sein, so the Plusquamperfekt is war abgefahren. hatte is the right tense but the wrong auxiliary."
+   },
+   {
+    "q": "Nachdem wir die Wohnung besichtigt ___, unterschrieben wir den Vertrag.",
+    "o": [
+     "haben",
+     "hatten",
+     "waren"
+    ],
+    "a": 1,
+    "why": "The main clause is in the Präteritum, so the earlier action after nachdem needs the Plusquamperfekt. besichtigen takes haben: wir hatten besichtigt."
+   },
+   {
+    "q": "Ich konnte nicht in die Wohnung, weil ich meinen Schlüssel im Büro ___ hatte.",
+    "o": [
+     "vergessen",
+     "vergaß",
+     "vergesse"
+    ],
+    "a": 0,
+    "why": "The Plusquamperfekt is hatte plus the Partizip II. vergessen has no ge-, so the Partizip looks like the infinitive. vergaß is the Präteritum."
+   },
+   {
+    "q": "Wir ___ schon eingeschlafen, als das Telefon klingelte.",
+    "o": [
+     "waren",
+     "hatten",
+     "haben"
+    ],
+    "a": 0,
+    "why": "einschlafen is a change of state, so it takes sein: wir waren eingeschlafen. hatten is the right tense with the wrong auxiliary."
+   },
+   {
+    "q": "Nachdem ich die Prüfung bestanden ___, mache ich eine Woche Urlaub.",
+    "o": [
+     "hatte",
+     "hätte",
+     "habe"
+    ],
+    "a": 2,
+    "why": "The main clause is in the Präsens, so nachdem takes the Perfekt: bestanden habe. hatte would need a main clause in the past."
+   },
+   {
+    "q": "Nachdem sie den ganzen Tag gearbeitet ___, war sie sehr müde.",
+    "o": [
+     "war",
+     "hatte",
+     "hat"
+    ],
+    "a": 1,
+    "why": "arbeiten takes haben, and the main clause is in the past, so nachdem needs the Plusquamperfekt: gearbeitet hatte. hat would be the Perfekt."
+   }
+  ]
+ },
+ {
+  "id": "futur",
+  "group": "Verben",
+  "title": "Zukunft: Präsens und Futur I",
+  "level": "A2",
+  "summary": "German usually talks about the future with the Präsens and a time word (Morgen fahre ich nach Köln). The Futur I, werden plus the infinitive, is for plans, predictions and promises.",
+  "sections": [
+   {
+    "h": "Zukunft mit dem Präsens",
+    "p": [
+     "The most common way to talk about the future is the Präsens with a time word. The time word shows that you mean the future.",
+     "Typical time words: morgen, übermorgen, bald, später, am Montag, nächste Woche, nächstes Jahr, in zwei Tagen, im Sommer.",
+     "If the time word is in position 1, the verb comes right after it: Morgen fahre ich nach Köln."
+    ],
+    "ex": [
+     [
+      "Nächste Woche beginnt mein Deutschkurs.",
+      "My German course starts next week."
+     ],
+     [
+      "Ich rufe Sie morgen Vormittag zurück.",
+      "I'll call you back tomorrow morning."
+     ],
+     [
+      "Am Samstag ziehen wir in die neue Wohnung.",
+      "On Saturday we're moving into the new apartment."
+     ]
+    ]
+   },
+   {
+    "h": "Futur I: werden + Infinitiv",
+    "p": [
+     "The conjugated form of werden is in position 2. The infinitive goes to the end of the clause.",
+     "In a side clause, werden goes to the very end, after the infinitive: dass ich pünktlich kommen werde.",
+     "A separable verb stays in one piece at the end: Ich werde dich anrufen."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "werden",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "ich",
+       "werde",
+       "Ich werde Sie informieren."
+      ],
+      [
+       "du",
+       "wirst",
+       "Du wirst die Prüfung bestehen."
+      ],
+      [
+       "er, sie, es",
+       "wird",
+       "Es wird morgen regnen."
+      ],
+      [
+       "wir",
+       "werden",
+       "Wir werden uns bald melden."
+      ],
+      [
+       "ihr",
+       "werdet",
+       "Ihr werdet sehen."
+      ],
+      [
+       "sie, Sie",
+       "werden",
+       "Werden Sie auch kommen?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Wann benutzt man das Futur I?",
+    "p": [
+     "Use werden for plans and decisions, for predictions and for promises. In a promise it sounds firmer and a bit more formal than the Präsens.",
+     "Without a time word, werden makes the future clear: Ich werde mehr Sport machen.",
+     "Be careful: German will is a form of wollen and means wants. Ich will kommen means I want to come.",
+     "werden with an adjective or a noun is not the Futur: Es wird kalt means it is getting cold. See the topic lassen und werden."
+    ],
+    "table": {
+     "head": [
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Plan, Entscheidung",
+       "Nächstes Jahr werde ich eine Ausbildung machen."
+      ],
+      [
+       "Vorhersage",
+       "Morgen wird es im Norden regnen."
+      ],
+      [
+       "Versprechen",
+       "Ich werde mich sofort darum kümmern."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Vermutungen mit wohl (B1: verstehen)",
+    "p": [
+     "werden with wohl, sicher, bestimmt or wahrscheinlich can also express a guess about now, not about the future. B1: verstehen.",
+     "You will hear it in Hören and read it in Lesen. In your own sentences, wahrscheinlich with the Präsens is enough: Er ist wahrscheinlich krank."
+    ],
+    "ex": [
+     [
+      "Frau Klein ist nicht im Büro. Sie wird wohl krank sein.",
+      "Ms. Klein isn't in the office. She's probably sick."
+     ],
+     [
+      "Es klingelt. Das wird der Paketbote sein.",
+      "The doorbell is ringing. That'll be the delivery man."
+     ],
+     [
+      "Max antwortet nicht. Er wird wohl noch schlafen.",
+      "Max isn't answering. He's probably still asleep."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Morgen will es regnen.",
+    "Morgen wird es regnen.",
+    "will comes from wollen and means wants. For a prediction, use werden."
+   ],
+   [
+    "Ich werde anrufen Sie morgen.",
+    "Ich werde Sie morgen anrufen.",
+    "werden is in position 2, and the infinitive goes to the end of the clause."
+   ],
+   [
+    "Du werdest bestimmt eine Stelle finden.",
+    "Du wirst bestimmt eine Stelle finden.",
+    "werden is irregular: du wirst, er wird."
+   ],
+   [
+    "Ich verspreche, dass ich werde pünktlich sein.",
+    "Ich verspreche, dass ich pünktlich sein werde.",
+    "In a side clause, werden goes to the very end, after the infinitive."
+   ],
+   [
+    "Wir werden die Wohnung nächste Woche gestrichen.",
+    "Wir werden die Wohnung nächste Woche streichen.",
+    "The Futur needs the infinitive. werden with a Partizip II is the Passiv."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 can ask for the right form of werden (wirst, wird) or for the infinitive at the end. In Schreiben, werden sounds good in promises and plans: Ich werde Ihnen die Unterlagen bis Freitag schicken. For appointments, the Präsens with a time word is natural and safe.",
+  "items": [
+   {
+    "q": "Nächsten Montag ___ mein neuer Job.",
+    "o": [
+     "beginnt",
+     "begann",
+     "beginnen"
+    ],
+    "a": 0,
+    "why": "A time word like nächsten Montag turns the Präsens into a future: mein Job beginnt. begann is the past, and beginnen does not fit the singular subject."
+   },
+   {
+    "q": "Keine Sorge, ich ___ Ihnen die Unterlagen bis Freitag schicken.",
+    "o": [
+     "wird",
+     "werde",
+     "werden"
+    ],
+    "a": 1,
+    "why": "This is a promise, so werden plus the infinitive fits. With ich the form is werde. wird is for er, sie, es."
+   },
+   {
+    "q": "Wir werden das Problem so schnell wie möglich ___.",
+    "o": [
+     "gelöst",
+     "lösten",
+     "lösen"
+    ],
+    "a": 2,
+    "why": "The Futur is werden plus the infinitive at the end: wir werden lösen. gelöst is the Partizip, which goes with werden only in the Passiv."
+   },
+   {
+    "q": "Laut Wetterbericht ___ es am Wochenende viel regnen.",
+    "o": [
+     "wird",
+     "will",
+     "werdet"
+    ],
+    "a": 0,
+    "why": "A prediction takes werden: es wird regnen. will is a form of wollen (to want), even though it looks like English will."
+   },
+   {
+    "q": "Ich bin sicher, dass du die Prüfung ___ wirst.",
+    "o": [
+     "bestehst",
+     "bestanden",
+     "bestehen"
+    ],
+    "a": 2,
+    "why": "In the side clause, wirst goes to the end and the infinitive stands just before it: bestehen wirst. bestanden is the Partizip."
+   },
+   {
+    "q": "Du ___ sehen, morgen geht es dir schon besser.",
+    "o": [
+     "wird",
+     "wirst",
+     "werdest"
+    ],
+    "a": 1,
+    "why": "werden is irregular in the Präsens: du wirst, er wird. Du wirst sehen means you'll see."
+   }
+  ]
+ },
+ {
+  "id": "lassen-werden",
+  "group": "Verben",
+  "title": "lassen und werden",
+  "level": "A2",
+  "summary": "lassen means to have something done, to let someone do something, or to leave something somewhere. werden means to become, and it is also the helper verb for the Futur and the Passiv.",
+  "sections": [
+   {
+    "h": "lassen: drei Bedeutungen",
+    "p": [
+     "lassen has three main meanings. When a second verb follows, it is a plain infinitive at the end, without zu.",
+     "When something is done to you or for you, add a pronoun. If the second verb already has an object (die Haare), use mir, dir, sich …: Ich lasse mir die Haare schneiden. If it has none, use mich, dich, sich …: Ich lasse mich vom Arzt untersuchen.",
+     "Lass uns … is an informal way to suggest something: Lass uns morgen ins Kino gehen!"
+    ],
+    "table": {
+     "head": [
+      "Bedeutung",
+      "Beispiel",
+      "auf Englisch"
+     ],
+     "rows": [
+      [
+       "have something done",
+       "Ich lasse mein Fahrrad reparieren.",
+       "I'm having my bike repaired."
+      ],
+      [
+       "have something done",
+       "Ich lasse mir die Haare schneiden.",
+       "I'm getting my hair cut."
+      ],
+      [
+       "allow, let",
+       "Lass mich das machen!",
+       "Let me do that!"
+      ],
+      [
+       "allow, let",
+       "Der Chef lässt uns heute früher gehen.",
+       "The boss is letting us leave early today."
+      ],
+      [
+       "leave",
+       "Lass den Schlüssel hier.",
+       "Leave the key here."
+      ],
+      [
+       "leave",
+       "Ich habe meine Jacke im Büro gelassen.",
+       "I left my jacket at the office."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "lassen: die Formen",
+    "p": [
+     "lassen is irregular: du lässt, er lässt. The Präteritum is ließ: Sie ließ die Tür offen.",
+     "Perfekt when lassen stands alone: Ich habe den Schirm im Bus gelassen.",
+     "Perfekt with a second verb: use the infinitive lassen instead of gelassen: Ich habe das Auto reparieren lassen. In a side clause, habe comes before the two infinitives: weil ich das Auto habe reparieren lassen.",
+     "Imperativ: Lass …! (du), Lasst …! (ihr), Lassen Sie …! (Sie)."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "Präsens",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "ich",
+       "lasse",
+       "Ich lasse das Auto waschen."
+      ],
+      [
+       "du",
+       "lässt",
+       "Lässt du mich bitte durch?"
+      ],
+      [
+       "er, sie, es",
+       "lässt",
+       "Sie lässt ihre Tasche im Auto."
+      ],
+      [
+       "wir",
+       "lassen",
+       "Wir lassen die Fenster offen."
+      ],
+      [
+       "ihr",
+       "lasst",
+       "Lasst ihr den Hund allein?"
+      ],
+      [
+       "sie, Sie",
+       "lassen",
+       "Die Nachbarn lassen ihre Kinder allein zur Schule gehen."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "werden als Vollverb: werden = become",
+    "p": [
+     "As a full verb, werden means become or get. It goes with an adjective, a noun or an age.",
+     "Jobs come without an article: Sie wird Ärztin. With an adjective you need one: Er wird ein guter Arzt.",
+     "The Präteritum is wurde. The Perfekt is ist geworden."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "Präsens",
+      "Präteritum"
+     ],
+     "rows": [
+      [
+       "ich",
+       "werde",
+       "wurde"
+      ],
+      [
+       "du",
+       "wirst",
+       "wurdest"
+      ],
+      [
+       "er, sie, es",
+       "wird",
+       "wurde"
+      ],
+      [
+       "wir",
+       "werden",
+       "wurden"
+      ],
+      [
+       "ihr",
+       "werdet",
+       "wurdet"
+      ],
+      [
+       "sie, Sie",
+       "werden",
+       "wurden"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Es wird kalt. Nimm eine Jacke mit!",
+      "It's getting cold. Take a jacket!"
+     ],
+     [
+      "Mein Sohn wird im Mai zehn.",
+      "My son turns ten in May."
+     ],
+     [
+      "Nach dem Essen bin ich sehr müde geworden.",
+      "After the meal I got very tired."
+     ]
+    ]
+   },
+   {
+    "h": "werden: Vollverb, Futur oder Passiv?",
+    "p": [
+     "Look at the end of the clause. An adjective or a noun: werden means become. An infinitive: Futur. A Partizip II: Passiv.",
+     "In the Perfekt, the full verb uses geworden: Er ist Vater geworden. The Passiv uses worden without ge-: Das Haus ist verkauft worden.",
+     "würde is also a form of werden. würde plus the infinitive is the Konjunktiv II (would).",
+     "For details, see the topics Zukunft: Präsens und Futur I, Passiv and Konjunktiv II."
+    ],
+    "table": {
+     "head": [
+      "Funktion",
+      "Bildung",
+      "Beispiel",
+      "Bedeutung"
+     ],
+     "rows": [
+      [
+       "Vollverb",
+       "werden + Adjektiv oder Nomen",
+       "Es wird dunkel. Sie wird Lehrerin.",
+       "become, get"
+      ],
+      [
+       "Futur I",
+       "werden + Infinitiv",
+       "Ich werde dich morgen anrufen.",
+       "will"
+      ],
+      [
+       "Passiv",
+       "werden + Partizip II",
+       "Das Paket wird heute geliefert.",
+       "is being done"
+      ],
+      [
+       "Konjunktiv II",
+       "würde + Infinitiv",
+       "Ich würde gern mitkommen.",
+       "would"
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich habe mein Fahrrad reparieren gelassen.",
+    "Ich habe mein Fahrrad reparieren lassen.",
+    "With a second infinitive, standard German uses lassen, not gelassen, in the Perfekt."
+   ],
+   [
+    "Ich lasse die Waschmaschine zu reparieren.",
+    "Ich lasse die Waschmaschine reparieren.",
+    "No zu after lassen."
+   ],
+   [
+    "Lass mir dir helfen.",
+    "Lass mich dir helfen.",
+    "The person you let do something is in the Akkusativ: mich, dich, uns."
+   ],
+   [
+    "Du last mich nie ausreden.",
+    "Du lässt mich nie ausreden.",
+    "lassen has an umlaut with du and er, sie, es: du lässt, er lässt."
+   ],
+   [
+    "Mein Bruder wird ein Arzt.",
+    "Mein Bruder wird Arzt.",
+    "Jobs after werden and sein have no article. With an adjective you need one: ein guter Arzt."
+   ],
+   [
+    "Ich wurde krank geworden.",
+    "Ich bin krank geworden.",
+    "The Perfekt of werden takes sein: ich bin geworden. wurde alone is the Präteritum: Ich wurde krank."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 can ask for lassen or for a form of werden. In Schreiben, lassen helps in complaints and requests: Ich habe die Waschmaschine reparieren lassen. Bitte lassen Sie mich wissen, ob der Termin passt. Tip: look at the end of the clause to see what werden is doing.",
+  "items": [
+   {
+    "q": "Ich habe meinen Regenschirm im Bus ___.",
+    "o": [
+     "lassen",
+     "gelassen",
+     "geworden"
+    ],
+    "a": 1,
+    "why": "Here lassen means leave and stands alone, so the Perfekt uses the Partizip gelassen. The infinitive lassen is only used with a second verb: Ich habe das Auto reparieren lassen."
+   },
+   {
+    "q": "Wir ___ die Heizung morgen von einem Techniker reparieren.",
+    "o": [
+     "werden",
+     "wird",
+     "lassen"
+    ],
+    "a": 2,
+    "why": "Someone else does the work (von einem Techniker), so you need lassen: wir lassen reparieren. With werden we would do the repair ourselves, and von einem Techniker would not fit."
+   },
+   {
+    "q": "Meine Eltern lassen ___ nicht allein in den Urlaub fahren.",
+    "o": [
+     "mich",
+     "mir",
+     "ich"
+    ],
+    "a": 0,
+    "why": "In the meaning allow, the person you let do something is in the Akkusativ: lassen mich fahren. mir is the Dativ."
+   },
+   {
+    "q": "Ich lasse mein Auto heute in der Werkstatt ___.",
+    "o": [
+     "zu reparieren",
+     "reparieren",
+     "repariert"
+    ],
+    "a": 1,
+    "why": "After lassen, the second verb is a plain infinitive without zu: lasse reparieren. repariert is the Partizip and does not fit."
+   },
+   {
+    "q": "Herzlichen Glückwunsch, du bist Vater ___!",
+    "o": [
+     "worden",
+     "werden",
+     "geworden"
+    ],
+    "a": 2,
+    "why": "werden here is a full verb (become), so the Partizip is geworden. worden without ge- is only for the Passiv: Das Haus ist verkauft worden."
+   },
+   {
+    "q": "Es ___ schon dunkel. Wir sollten nach Hause gehen.",
+    "o": [
+     "wird",
+     "lässt",
+     "hat"
+    ],
+    "a": 0,
+    "why": "werden plus an adjective means become: Es wird dunkel (it is getting dark). lassen and haben do not work with an adjective alone here."
+   }
+  ]
+ }
+]

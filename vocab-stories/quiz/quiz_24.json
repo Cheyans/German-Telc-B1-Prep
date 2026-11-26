@@ -21,10 +21,10 @@
    "right": "Er hält sich die Hände vor die Augen.",
    "wrong": [
     "Er klatscht laut und ruft: „Bravo!“",
-    "Er steht auf und will nach Hause gehen."
+    "Er hält sich die Ohren zu."
    ],
    "evidence": "Diese Szene ist dunkel und ein bisschen unheimlich. Ein kleiner Junge hinter Lena hält sich die Augen zu.",
-   "why": "The scene is dark and a bit unheimlich (creepy), and the boy covers his eyes (hält sich die Augen zu). He does not clap or leave.",
+   "why": "The scene is dark and a bit unheimlich (creepy), and the boy covers his eyes (hält sich die Augen zu), not his ears. He does not clap.",
    "words": [
     "W2488",
     "W2305"
@@ -45,7 +45,7 @@
    ]
   },
   {
-   "q": "Was erklärt Lena Jonas über Pfingsten?",
+   "q": "Was erklärt Lena über Pfingsten?",
    "right": "Für viele Menschen ist es heute kaum noch ein religiöses Fest.",
    "wrong": [
     "An diesem Tag feiert man in ganz Deutschland die Einheit.",

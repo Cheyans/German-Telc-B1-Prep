@@ -61,14 +61,14 @@
     "why": "Ad a: the senior cinema on Tuesday afternoon, with coffee and cake in the price. Ad b also has a film with food, but on Sunday morning."
    },
    {
-    "s": "Sie möchten mit Ihrer Tochter, sie ist 4 Jahre alt, am Sonntagvormittag ein Konzert für Kinder besuchen.",
+    "s": "Sie möchten mit Ihrer vierjährigen Tochter am Sonntagvormittag ein Konzert für Kinder besuchen.",
     "a": -1,
     "why": "Ad c is a family concert on Sunday morning, but only for children from 6. Your daughter is 4, so no ad fits: the answer is x."
    },
    {
     "s": "Sie möchten an einem Samstag gut zu Abend essen und dabei ein Theaterstück erleben.",
     "a": 3,
-    "why": "Ad d: a crime play with a four-course dinner on Fridays and Saturdays. Ad e is also a crime play, but it only has drinks and small snacks in the break."
+    "why": "Ad d: a crime play with a four-course dinner on Fridays and Saturdays. Ad e is also a crime play, but it only has drinks and small snacks during the intermission."
    },
    {
     "s": "Sie sind neu in der Stadt und möchten an einem Mittwochabend bei einer Führung die Altstadt kennenlernen.",
@@ -98,7 +98,7 @@
    {
     "s": "Ihre Nichte geht noch zur Schule. Sie möchte zum ersten Mal ein Ballett sehen, hat aber nur wenig Geld.",
     "a": 11,
-    "why": "Ad l: school pupils and students get any free ticket for opera and ballet for 9 euros. No other ad offers ballet."
+    "why": "Ad l: school and university students get any free ticket for opera and ballet for 9 euros. No other ad offers ballet."
    },
    {
     "s": "Sie sitzen im Rollstuhl und möchten mit einer Freundin einen Abend im Kabarett verbringen.",
@@ -128,7 +128,7 @@
    {
     "text": "In Kassel ist im letzten Monat ein besonderes Wohnhaus eröffnet worden. In den 24 Wohnungen leben junge Familien und ältere Menschen zusammen. Die Idee: Man hilft sich gegenseitig. Die Seniorinnen und Senioren holen zum Beispiel die Kinder vom Kindergarten ab oder lesen ihnen vor. Die jüngeren Bewohner gehen dafür für die Älteren einkaufen oder helfen am Computer. Im Erdgeschoss gibt es einen Gemeinschaftsraum, in dem alle zusammen kochen und feiern können.",
     "a": 6,
-    "why": "The text is about a new house where young families and older people help each other: headline g. Headline a also mentions new flats and seniors, but this house is for old and young, and it is already open."
+    "why": "The text is about a new house where young families and older people help each other: headline g. Headline a also mentions new apartments and seniors, but this house is for old and young, and it is already open."
    },
    {
     "text": "Immer mehr Väter in Bayern nehmen nach der Geburt ihres Kindes Elternzeit. Vor zehn Jahren war es nur jeder vierte Vater, heute ist es fast jeder zweite. Das zeigt eine neue Umfrage unter 2000 Familien. Allerdings bleiben die meisten Männer nur zwei Monate zu Hause, die Mütter dagegen oft ein ganzes Jahr. Viele Väter sagen, dass sie im Beruf Nachteile fürchten. Andere erklären, dass die Familie sonst zu wenig Geld hätte, denn das Elterngeld ist niedriger als ihr Gehalt.",
@@ -138,12 +138,12 @@
    {
     "text": "Ein Nachbar einer Kita in Hamburg hatte sich über den Lärm im Garten der Kita beschwert. Er wollte, dass die Kinder am Nachmittag nur noch eine Stunde draußen spielen dürfen. Das Gericht hat seine Klage jetzt abgelehnt. Die Richter erklärten, dass Kinder beim Spielen laut sind und dass Nachbarn das hinnehmen müssen. Für die Kita ändert sich also nichts: Die Kinder dürfen weiter jeden Tag im Garten spielen, und die Öffnungszeiten bleiben gleich.",
     "a": 2,
-    "why": "The court said that neighbours must accept noisy children: headline c. Headline f repeats what the neighbour wanted, but the court said no, so the children can still play outside every day."
+    "why": "The court said that neighbors must accept noisy children: headline c. Headline f repeats what the neighbor wanted, but the court said no, so the children can still play outside every day."
    },
    {
     "text": "Das große Familienfest im Linzer Stadtpark sollte am Samstag stattfinden. Weil der Wetterdienst für Samstag starke Gewitter angekündigt hat, verschiebt die Stadt das Fest auf Sonntag. Das Programm bleibt gleich: Von 10 bis 18 Uhr gibt es Spiele, Musik, Kinderschminken und einen Flohmarkt für Kinderkleidung. Wer schon einen Stand für den Flohmarkt angemeldet hat, muss sich nicht noch einmal anmelden. Der Eintritt ist wie immer frei.",
     "a": 1,
-    "why": "The festival moves from Saturday to Sunday because of storms: headline b. Headline j says the festival is cancelled, but the text says it only takes place one day later."
+    "why": "The festival moves from Saturday to Sunday because of storms: headline b. Headline j says the festival is canceled, but the text says it only takes place one day later."
    },
    {
     "text": "Männer in Österreich arbeiten heute mehr im Haushalt als vor zwanzig Jahren. Das ist das Ergebnis einer neuen Studie. Viele Männer kochen jetzt öfter, waschen die Wäsche oder putzen das Bad. Trotzdem machen Frauen immer noch den größeren Teil: Pro Tag verbringen sie im Durchschnitt drei Stunden mit Hausarbeit, Männer nur etwas mehr als eineinhalb Stunden. Am größten ist der Unterschied in Familien mit kleinen Kindern. Die Forscherinnen meinen, dass sich hier noch viel ändern muss.",
@@ -207,11 +207,11 @@
     "q": "Was möchte der Text vor allem zeigen?",
     "o": [
      "Ältere Menschen sollten Formulare bald nur noch online ausfüllen.",
-     "Junge Leute haben zu wenig Geduld mit älteren Menschen.",
+     "Junge Leute haben meistens zu wenig Geduld, wenn sie älteren Menschen etwas erklären.",
      "Mit Geduld und Unterstützung können auch ältere Menschen das Internet nutzen lernen."
     ],
     "a": 2,
-    "why": "The main point is in the last sentence: with patience and help, you can learn new things even at 80. The text wants paper forms to stay, and Emre shows that young people can be patient.",
+    "why": "The main point is in the last sentence: with patience and help, you can learn new things even at 80. Ms. Petrović wants paper forms to stay, and Emre shows that young people can be patient.",
     "ev": "Wer Geduld hat und Hilfe bekommt, kann auch mit 80 noch viel Neues lernen."
    }
   ]
@@ -295,7 +295,7 @@
    {
     "s": "Sie arbeiten in der Innenstadt und möchten in Ihrer Mittagspause zwischen 12 und 13 Uhr etwas gegen Stress tun.",
     "a": 10,
-    "why": "Ad k: meditation against stress from 12.30 to 1 pm, Monday to Friday, in the city centre. Ad b is yoga for everyone, but only on Saturday at 8 am."
+    "why": "Ad k: meditation against stress from 12:30 to 1 p.m., Monday to Friday, in the city center. Ad b is yoga for everyone, but only on Saturday at 8 a.m."
    },
    {
     "s": "Sie möchten mit dem Joggen anfangen, aber nicht allein. Für das Training möchten Sie kein Geld ausgeben.",
@@ -365,7 +365,7 @@
    {
     "text": "Seit zwei Wochen hat Regensburg eine neue Kletterhalle, und sehr viele Menschen wollen sie ausprobieren. An den ersten Wochenenden mussten viele Besucher über eine Stunde warten. Deshalb gilt ab sofort: Wer am Samstag oder Sonntag klettern möchte, muss vorher im Internet eine Zeit reservieren. Von Montag bis Freitag kann man weiter ohne Anmeldung kommen. Für Anfänger gibt es jeden Tag um 17 Uhr eine kurze Einführung.",
     "a": 7,
-    "why": "At weekends you must book a time online before you climb: headline h. Headline c says the hall is closed at weekends, but it is open, you only need a reservation."
+    "why": "On weekends you must book a time online before you climb: headline h. Headline c says the hall is closed on weekends, but it is open, you only need a reservation."
    }
   ]
  },
@@ -402,7 +402,7 @@
     "q": "Über die Menschen, die in Hannover mit dem Rad zur Arbeit fahren, erfährt man, dass …",
     "o": [
      "jeder fünfte von ihnen ein Elektrofahrrad hat.",
-     "fast alle auch im Winter mit dem Rad fahren.",
+     "fast alle von ihnen auch bei Eis und Schnee mit dem Rad fahren.",
      "ungefähr die Hälfte von ihnen im Winter das Rad stehen lässt."
     ],
     "a": 2,
@@ -417,18 +417,18 @@
      "Radfahrer im Winter lieber den Bus nehmen sollten."
     ],
     "a": 1,
-    "why": "Berger says many bike paths are too narrow and big crossings are often dangerous. The 30 kilometres of new paths are only a plan until 2030, not finished.",
+    "why": "Berger says many bike paths are too narrow and big crossings are often dangerous. The 30 kilometers of new paths are only a plan until 2030, not finished.",
     "ev": "Viele Radwege sind zu schmal, und an großen Kreuzungen wird es oft gefährlich"
    },
    {
     "q": "Was ist die wichtigste Aussage des Textes?",
     "o": [
      "Radfahren zur Arbeit funktioniert am besten, wenn Firmen und Stadt dabei helfen.",
-     "Das Fahrrad ist für jeden Arbeitsweg die beste Lösung.",
+     "Das Fahrrad ist für jeden Arbeitsweg die beste Lösung, selbst wenn er 30 Kilometer lang ist.",
      "Radfahren zur Arbeit lohnt sich nur mit einem Elektrofahrrad."
     ],
     "a": 0,
-    "why": "The text ends by saying that it works best when employers and the city help together. It also says the bike is not right for everyone, for example for a trip of 30 kilometres.",
+    "why": "The text ends by saying that it works best when employers and the city help together. It also says the bike is not right for everyone, for example for a commute of 30 kilometers.",
     "ev": "Am besten funktioniert es, wenn Arbeitgeber und Stadt gemeinsam helfen."
    }
   ]
@@ -492,12 +492,12 @@
    {
     "s": "Sie möchten mit Ihrem Partner und Ihrem Hund eine Woche in einer Ferienwohnung an der Ostsee verbringen.",
     "a": 0,
-    "why": "Ad a: a holiday flat at the Baltic Sea for up to 4 people, and dogs are welcome. Ad b is also near the beach, but pets are not allowed."
+    "why": "Ad a: a vacation apartment on the Baltic Sea for up to 4 people, and dogs are welcome. Ad b is also near the beach, but pets are not allowed."
    },
    {
     "s": "Ihre Kinder lieben Tiere. Sie suchen eine Ferienwohnung, wo die Kinder bei der Arbeit mit den Tieren helfen dürfen.",
     "a": 3,
-    "why": "Ad d: a farm with flats for families, where the children help to feed the cows and goats. Ad a only says that guests may bring a dog."
+    "why": "Ad d: a farm with apartments for families, where the children help to feed the cows and goats. Ad a only says that guests may bring a dog."
    },
    {
     "s": "Sie fahren mit sechs Freunden in die Berge und möchten zusammen in einer einfachen Hütte ohne Komfort übernachten.",
@@ -507,12 +507,12 @@
    {
     "s": "Ihre Mutter sitzt im Rollstuhl. Sie suchen für sich und Ihre Mutter ein Hotel an einem See mit barrierefreien Zimmern.",
     "a": 5,
-    "why": "Ad f: a hotel at Lake Constance where all rooms are barrier-free and there is a lift. Ad h has no lift, its rooms are on the third floor, and it is not at a lake."
+    "why": "Ad f: a hotel at Lake Constance where all rooms are barrier-free and there is an elevator. Ad h has no elevator, its rooms are on the third floor, and it is not at a lake."
    },
    {
     "s": "Sie möchten eine Woche auf einem Boot wohnen und damit über Seen fahren. Einen Bootsführerschein haben Sie nicht.",
     "a": 11,
-    "why": "Ad l: you live on a houseboat for a week, and you do not need a licence. Ad g also rents out boats, but you need a licence for them, and you sleep at a campsite."
+    "why": "Ad l: you live on a houseboat for a week, and you do not need a license. Ad g also rents out boats, but you need a license for them, and you sleep at a campsite."
    },
    {
     "s": "Sie studieren und möchten ein Wochenende in Hamburg verbringen. Pro Nacht möchten Sie höchstens 35 Euro bezahlen.",
@@ -522,10 +522,10 @@
    {
     "s": "Sie möchten ein paar ruhige Tage allein verbringen, ohne Fernseher, und wollen sich nicht selbst um das Essen kümmern.",
     "a": 9,
-    "why": "Ad j: quiet single rooms without TV, and three meals a day are included. Ad e has no electricity either, but it is only for groups, and you cook yourself."
+    "why": "Ad j: quiet single rooms without TV, and three meals a day are included. Ad e has no TV either, because it has no electricity, but it is only for groups, and you cook yourself."
    },
    {
-    "s": "Sie möchten mit Ihrem Mann und Ihrer Tochter, sie ist 10 Jahre alt, eine Nacht in einem Baumhaus schlafen.",
+    "s": "Sie möchten mit Ihrem Mann und Ihrer zehnjährigen Tochter eine Nacht in einem Baumhaus schlafen.",
     "a": -1,
     "why": "Ad i offers treehouses, but each one is for two people and only for adults. You want to bring your daughter, so the answer is x."
    },

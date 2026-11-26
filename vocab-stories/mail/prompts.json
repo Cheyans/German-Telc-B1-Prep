@@ -138,7 +138,7 @@
   "from": "Nachricht von Ihrem Freund Emre",
   "mail": "Hi! Mein Fahrrad ist kaputt, und am Wochenende möchte ich mit meiner Freundin eine Radtour an der Elbe machen. Kannst du mir vielleicht dein Fahrrad leihen? Ich passe auch gut darauf auf, versprochen! Liebe Grüße, Emre",
   "points": [
-   "Sagen Sie, ob Sie Emre Ihr Fahrrad leihen.",
+   "Sagen Sie, dass Sie Emre Ihr Fahrrad gern leihen.",
    "Erklären Sie, worauf er achten muss.",
    "Fragen Sie, wann er es zurückbringt."
   ],
@@ -154,7 +154,7 @@
   "reg": "Sie",
   "theme": "Feier",
   "from": "E-Mail von Ihrer Kollegin Frau Albers",
-  "mail": "Liebe Kolleginnen und Kollegen, Frau Petersen geht Ende November in Rente. Sie hat 25 Jahre bei uns gearbeitet, und wir möchten uns bei ihr bedanken. Deshalb machen wir am Freitag, dem 20. November, ab 18 Uhr eine kleine Abschiedsfeier im Besprechungsraum. Bitte sagen Sie mir bis Mittwoch, ob Sie kommen. Viele Grüße, Karin Albers",
+  "mail": "Liebe Kolleginnen und Kollegen, Frau Petersen geht Ende November in Rente. Sie hat 25 Jahre bei uns gearbeitet, und wir möchten uns bei ihr bedanken. Deshalb machen wir am Freitag, dem 19. November, ab 18 Uhr eine kleine Abschiedsfeier im Besprechungsraum. Bitte sagen Sie mir bis Mittwoch, ob Sie kommen. Viele Grüße, Karin Albers",
   "points": [
    "Bedanken Sie sich bei Frau Albers für die Einladung.",
    "Sagen Sie, dass Sie später kommen, und warum.",
@@ -311,9 +311,9 @@
   ],
   "focus": [
    "Sie to the boss to the last line, no du slip in the closing.",
-   "Ich würde vorschlagen, dass wir am Freitag, dem 18. Dezember, ins Restaurant … gehen (verb last).",
+   "Ich würde vorschlagen, dass wir am Freitag, dem 17. Dezember, ins Restaurant … gehen (verb last).",
    "Plural verb: Viele Kollegen essen kein Fleisch. The colleagues are sie, lowercase.",
-   "mit allen Kollegen (Dativ plural -n). im Dezember."
+   "mit allen Kollegen (Dativ plural: allen; Kollegen ends in -n in every plural case, so the Dativ adds nothing). im Dezember."
   ]
  },
  {
@@ -350,7 +350,7 @@
   ],
   "focus": [
    "Good news: Herzlichen Glückwunsch zu deiner neuen Stelle! (zu + Dat) Not zufrieden.",
-   "Dativ plural: mit deinen neuen Kollegen, mit meinen Kollegen (adjective -en, noun -n).",
+   "Dativ plural: mit deinen neuen Kollegen, mit meinen Kollegen (deinen, meinen and neuen end in -en; Kollegen ends in -n in every plural case, so the Dativ adds nothing).",
    "du -st in clauses: wenn du sie kennenlernst. Advice: An deiner Stelle würde ich … (infinitive last)."
   ]
  },
@@ -369,7 +369,7 @@
    "Complaint: Leider bin ich mit meiner Bestellung nicht zufrieden. Die Jacke ist gestern angekommen (sein).",
    "The subject is Nominativ: Ein Knopf fehlt (not einen Knopf ist fehlend).",
    "Wäre es möglich, die Jacke umzutauschen? (zu inside the separable verb)",
-   "Formal frame, full name. Ich freue mich auf Ihre Antwort. Vielen Dank! as two sentences."
+   "Formal frame and full name. End with two short sentences: Ich freue mich auf Ihre Antwort. Vielen Dank!"
   ]
  },
  {
@@ -497,7 +497,7 @@
    "Schreiben Sie, was Sie zum Umzug mitbringen."
   ],
   "focus": [
-   "Help with the boxes: Ich helfe dir gern bei den Kisten (helfen + Dat, Dativ plural -n).",
+   "Help with the boxes: Ich helfe dir gern bei den Kisten (helfen + Dat; den Kisten = Dativ plural, and Kisten already ends in -n, so the Dativ adds nothing).",
    "erst am Nachmittag, weil ich vormittags arbeiten muss (modal, infinitive, verb last).",
    "Separable verbs: Ich bringe Getränke mit. Ich komme um 14 Uhr vorbei."
   ]
@@ -770,12 +770,12 @@
   "from": "E-Mail von Ihrem Chef Herrn Nguyen",
   "mail": "Guten Morgen, am Montag fängt unsere neue Kollegin Frau Weber im Team an. Ich bin leider die ganze Woche auf einer Messe in Frankfurt. Könnten Sie ihr am ersten Tag alles zeigen und sie den Kollegen vorstellen? Vielen Dank im Voraus! Viele Grüße, Minh Nguyen",
   "points": [
-   "Sagen Sie, ob Sie Frau Weber am Montag helfen können.",
+   "Sagen Sie, dass Sie Frau Weber am Montag gern helfen.",
    "Schreiben Sie, was Sie ihr am ersten Tag zeigen."
   ],
   "focus": [
    "Frau Weber is ihr (Dativ) and sie (Akk), lowercase. Capital Sie / Ihnen only for Herrn Nguyen.",
-   "Ich zeige ihr das Büro und die Kantine. Ich stelle sie den Kollegen vor (Dativ plural -n, separable).",
+   "Ich zeige ihr das Büro und die Kantine. Ich stelle sie den Kollegen vor (separable; den Kollegen = Dativ plural, and Kollegen already ends in -n, so the Dativ adds nothing).",
    "Lieber Herr Nguyen … Viele Grüße. Ich wünsche Ihnen viel Erfolg auf der Messe!"
   ]
  },
@@ -862,7 +862,7 @@
   "from": "E-Mail von Ihrem Kursleiter Herrn Costa",
   "mail": "Liebe Teilnehmerinnen und Teilnehmer, nächsten Donnerstag ist schon unser letzter Kursabend! Ich möchte mit Ihnen ein kleines Abschlussessen machen. Jeder bringt etwas mit, zum Beispiel einen Salat, ein Dessert oder Getränke. Bitte sagen Sie mir bis Montag Bescheid. Herzliche Grüße, Paolo Costa",
   "points": [
-   "Sagen Sie, ob Sie zum Abschlussessen kommen.",
+   "Sagen Sie, dass Sie gern zum Abschlussessen kommen.",
    "Schreiben Sie, was Sie für das Essen mitbringen.",
    "Sagen Sie, was Ihnen im Kurs gefallen hat."
   ],
@@ -882,7 +882,7 @@
   "mail": "Hallo! Rate mal, was passiert ist: Elena und ich heiraten! Die Hochzeit ist am Samstag, dem 21. August, in Innsbruck. Dort wohnen Elenas Eltern. Wir feiern in einem kleinen Hotel in den Bergen, und wir würden uns sehr freuen, wenn du dabei bist! Kannst du mir bis Ende Mai Bescheid sagen? Viele Grüße, Dimitri",
   "points": [
    "Gratulieren Sie Dimitri und Elena.",
-   "Sagen Sie, ob Sie zur Hochzeit kommen.",
+   "Sagen Sie, dass Sie gern zur Hochzeit kommen.",
    "Fragen Sie nach einem Hotel in der Nähe.",
    "Fragen Sie, was sich die beiden wünschen."
   ],

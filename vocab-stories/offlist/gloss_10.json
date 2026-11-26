@@ -1,0 +1,159 @@
+{
+ "Beschäftigten": {
+  "d": "der/die Beschäftigte, -n",
+  "g": "employee",
+  "k": "word",
+  "base": ""
+ },
+ "Bekannter": {
+  "d": "der/die Bekannte, -n",
+  "g": "acquaintance",
+  "k": "word",
+  "base": ""
+ },
+ "abfährt": {
+  "d": "abfahren",
+  "g": "to leave, to depart",
+  "k": "word",
+  "base": "abfahren"
+ },
+ "abzusagen": {
+  "d": "absagen",
+  "g": "to cancel",
+  "k": "word",
+  "base": "absagen"
+ },
+ "eingeschlafen": {
+  "d": "einschlafen",
+  "g": "to fall asleep",
+  "k": "word"
+ },
+ "Arzttermins": {
+  "d": "der Arzttermin, -e",
+  "g": "doctor's appointment",
+  "k": "word"
+ },
+ "fliege": {
+  "d": "fliegen",
+  "g": "to fly",
+  "k": "word",
+  "base": "fliegen"
+ },
+ "gewusst": {
+  "d": "wissen",
+  "g": "to know",
+  "k": "word",
+  "base": "wissen"
+ },
+ "Gutscheins": {
+  "d": "der Gutschein, -e",
+  "g": "voucher, gift certificate",
+  "k": "word"
+ },
+ "Kaffees": {
+  "d": "der Kaffee",
+  "g": "coffee",
+  "k": "word",
+  "base": "Kaffee"
+ },
+ "Kohlevorkommen": {
+  "d": "das Kohlevorkommen, -",
+  "g": "coal deposit",
+  "k": "word"
+ },
+ "Miteigentümerin": {
+  "d": "die Miteigentümerin, -nen",
+  "g": "co-owner (woman)",
+  "k": "word"
+ },
+ "Paketbote": {
+  "d": "der Paketbote, -n",
+  "g": "package delivery man",
+  "k": "word"
+ },
+ "Schreibweise": {
+  "d": "die Schreibweise, -n",
+  "g": "spelling",
+  "k": "word"
+ },
+ "Setz": {
+  "d": "(sich) setzen",
+  "g": "to sit down; to put",
+  "k": "word",
+  "base": "setzen"
+ },
+ "abgeschickt": {
+  "d": "abschicken",
+  "g": "to send (off)",
+  "k": "word"
+ },
+ "abzuholen": {
+  "d": "abholen",
+  "g": "to pick up",
+  "k": "word",
+  "base": "abholen"
+ },
+ "ausgefüllte": {
+  "d": "ausfüllen",
+  "g": "to fill out",
+  "k": "word",
+  "base": "ausfüllen"
+ },
+ "ausreden": {
+  "d": "ausreden",
+  "g": "to finish speaking",
+  "k": "word"
+ },
+ "ausschlafen": {
+  "d": "ausschlafen",
+  "g": "to sleep in",
+  "k": "word"
+ },
+ "aßen": {
+  "d": "essen",
+  "g": "to eat",
+  "k": "word",
+  "base": "essen"
+ },
+ "beigefügte": {
+  "d": "beifügen",
+  "g": "to enclose, to attach",
+  "k": "word"
+ },
+ "dazumieten": {
+  "d": "dazumieten",
+  "g": "to rent in addition",
+  "k": "word"
+ },
+ "geführten": {
+  "d": "führen",
+  "g": "to lead, to guide",
+  "k": "word",
+  "base": "führen"
+ },
+ "kreisen": {
+  "d": "kreisen",
+  "g": "to circle, to rotate",
+  "k": "word"
+ },
+ "registrieren": {
+  "d": "registrieren",
+  "g": "to register",
+  "k": "word"
+ },
+ "unfreundlich": {
+  "d": "unfreundlich",
+  "g": "unfriendly, rude",
+  "k": "word"
+ },
+ "zurückgegeben": {
+  "d": "zurückgeben",
+  "g": "to give back, to return",
+  "k": "word"
+ },
+ "zurückgekommen": {
+  "d": "zurückkommen",
+  "g": "to come back",
+  "k": "word"
+ }
+}

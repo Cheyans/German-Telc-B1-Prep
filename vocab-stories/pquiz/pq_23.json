@@ -41,11 +41,11 @@
      "q": "Was hilft laut dem Artikel vielen Menschen gegen Heimweh?",
      "right": "Sie rufen regelmäßig ihre Familie an.",
      "wrong": [
-      "Sie vermeiden Gerichte, die sie an ihre Kindheit erinnern.",
+      "Sie geben ihre alten Gewohnheiten auf und fangen ganz neu an.",
       "Sie behalten ihre Sorgen lieber für sich."
      ],
      "evidence": "Helfen können dagegen feste Gewohnheiten: Viele Menschen beruhigen sich, indem sie ein Gericht aus ihrer Kindheit kochen oder regelmäßig mit der Familie telefonieren.",
-     "why": "Many people calm down by calling their family regularly, or by cooking a dish from their childhood. So avoiding those dishes is wrong, and keeping your worries to yourself makes you feel worse.",
+     "why": "Many people calm down by calling their family regularly, or by cooking a dish from their childhood. Fixed habits (feste Gewohnheiten) help, so giving up old habits is wrong, and keeping your worries to yourself makes you feel worse.",
      "trap": "same-word",
      "words": [
       "W0332",

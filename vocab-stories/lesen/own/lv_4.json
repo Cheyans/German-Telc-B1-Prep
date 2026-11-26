@@ -25,10 +25,10 @@
    {
     "text": "Eine Umfrage unter 1.500 Familien in Österreich zeigt: In fast jeder zweiten Familie liegt beim Abendessen ein Handy auf dem Tisch. Vor allem die Eltern schauen oft auf ihr Gerät, sobald eine Nachricht kommt. Viele Kinder finden das störend und wünschen sich, dass beim Essen mehr miteinander gesprochen wird. Fachleute empfehlen deshalb feste Regeln für die ganze Familie, zum Beispiel eine Kiste im Flur, in die alle vor dem Essen ihr Handy legen.",
     "a": 6,
-    "why": "The survey says parents often look at their phones at dinner, and many children find that annoying: headline g. Headline c is about a rule in a school canteen, but the text is about families at home."
+    "why": "The survey says parents often look at their phones at dinner, and many children find that annoying: headline g. Headline c is about a rule in a school cafeteria, but the text is about families at home."
    },
    {
-    "text": "Der Toaster ist kaputt, das Radio macht keinen Ton mehr? In Graz muss man solche Geräte nicht mehr sofort wegwerfen. Jeden ersten Samstag im Monat treffen sich im Nachbarschaftszentrum in der Annenstraße Freiwillige, die sich mit Elektrik auskennen. Sie reparieren die Geräte gemeinsam mit ihren Besitzern und erklären dabei, was kaputt ist. Die Hilfe ist kostenlos, nur Ersatzteile muss man selbst bezahlen. Beim ersten Treffen kamen über 40 Besucher, und mehr als die Hälfte der Geräte funktionierte danach wieder.",
+    "text": "Der Toaster ist kaputt, das Radio macht keinen Ton mehr? In Salzburg muss man solche Geräte nicht mehr sofort wegwerfen. Jeden Mittwochabend treffen sich im Nachbarschaftszentrum am Bahnhof Freiwillige, die sich mit Elektrik auskennen. Sie reparieren die Geräte gemeinsam mit ihren Besitzern und erklären dabei, was kaputt ist. Die Hilfe ist kostenlos, nur Ersatzteile muss man selbst bezahlen. Beim ersten Treffen kamen über 40 Besucher, und mehr als die Hälfte der Geräte funktionierte danach wieder.",
     "a": 1,
     "why": "Volunteers repair broken devices together with their owners: headline b. Headline h also talks about old devices, but in the text no shop takes anything back."
    },
@@ -40,7 +40,7 @@
    {
     "text": "Zwei Tage lang hatten rund 5.000 Haushalte im Regensburger Stadtteil Kumpfmühl weder Internet noch Festnetztelefon. Bei Bauarbeiten an einer Wasserleitung hatte ein Bagger am Montagmorgen ein wichtiges Kabel beschädigt. Besonders schwierig war die Lage für Menschen, die im Homeoffice arbeiten. Einige Cafés im Viertel boten deshalb kostenloses WLAN an. Seit Mittwochabend funktioniert wieder alles. Die Kosten für die Reparatur muss die Baufirma bezahlen.",
     "a": 3,
-    "why": "A digger damaged a cable, so there was no internet for two days: headline d. Headline j is wrong because the building company broke a cable, it did not bring faster internet."
+    "why": "An excavator damaged a cable, so there was no internet for two days: headline d. Headline j is wrong because the construction company broke a cable, it did not bring faster internet."
    }
   ]
  },
@@ -49,7 +49,7 @@
   "kind": "lv2",
   "theme": "Ausbildung, Studium",
   "title": "Mit Abitur in die Ausbildung",
-  "text": "Lange Zeit war für viele Familien klar: Wer Abitur hat, geht an die Universität. Doch das ändert sich langsam. In Würzburg hat inzwischen fast jeder dritte neue Auszubildende Abitur, vor zehn Jahren war es nur jeder fünfte. Das zeigt eine Umfrage unter 400 Betrieben in der Region.\n\nEine dieser Auszubildenden ist Lena Hoffmann. Die 19-Jährige lernt bei einem Hersteller von Landmaschinen den Beruf der Mechatronikerin. „Meine Eltern wollten, dass ich Medizin studiere“, erzählt sie. „Aber ich wollte nicht noch sechs Jahre nur am Schreibtisch sitzen.“ Im Betrieb gefällt ihr, dass sie jeden Tag sieht, was sie mit ihren Händen geschafft hat. Außerdem verdient sie schon im ersten Jahr eigenes Geld.\n\nDaniel Kowalski hat dagegen einen Umweg gemacht. Nach drei Semestern Informatik hat der 23-Jährige sein Studium abgebrochen. „Die Vorlesungen waren mir zu theoretisch, und in Mathematik bin ich nicht mitgekommen“, sagt er. Heute lernt er in einem Softwareunternehmen den Beruf des Fachinformatikers. Weil er aus dem Studium schon viel weiß, darf er seine Ausbildung um ein Jahr verkürzen.\n\nFür die Betriebe sind solche Bewerber sehr interessant, denn viele Firmen in der Region finden kaum noch Nachwuchs. Einige Unternehmen bieten deshalb ein duales Studium an: Die jungen Leute arbeiten im Betrieb und studieren gleichzeitig an einer Hochschule. Die Firma zahlt ihnen in dieser Zeit ein Gehalt.\n\nPetra Yıldız berät an einem Würzburger Gymnasium Jugendliche bei der Berufswahl. Sie warnt davor, die Entscheidung nur vom Geld abhängig zu machen. „Wer ein Fach mit großer Leidenschaft studieren möchte, sollte das auch tun“, sagt sie. Wichtig sei vor allem, sich früh zu informieren, zum Beispiel durch Praktika in den Ferien. „Nach einer Woche im Betrieb wissen viele Schüler, ob ein Beruf zu ihnen passt.“\n\nEine falsche Entscheidung ist übrigens kein Drama. Wer eine Ausbildung abgeschlossen hat, kann später immer noch studieren. Lena Hoffmann denkt sogar schon darüber nach: „Vielleicht studiere ich in ein paar Jahren Maschinenbau. Dann weiß ich wenigstens, wofür.“ Ob Ausbildung oder Studium: Entscheidend ist am Ende, was zu den eigenen Interessen passt.",
+  "text": "Lange Zeit war für viele Familien klar: Wer Abitur hat, geht an die Universität. Doch das ändert sich langsam. In Würzburg hat inzwischen fast jeder dritte neue Auszubildende Abitur, vor zehn Jahren war es nur jeder fünfte. Das zeigt eine Umfrage unter 400 Betrieben in der Region.\n\nEine dieser Auszubildenden ist Hanna Becker. Die 19-Jährige lernt bei einem Hersteller von Landmaschinen den Beruf der Mechatronikerin. „Meine Eltern wollten, dass ich Medizin studiere“, erzählt sie. „Aber ich wollte nicht noch sechs Jahre nur am Schreibtisch sitzen.“ Im Betrieb gefällt ihr, dass sie jeden Tag sieht, was sie mit ihren Händen geschafft hat. Außerdem verdient sie schon im ersten Jahr eigenes Geld.\n\nDaniel Kowalski hat dagegen einen Umweg gemacht. Nach drei Semestern Informatik hat der 23-Jährige sein Studium abgebrochen. „Die Vorlesungen waren mir zu theoretisch, und in Mathematik bin ich nicht mitgekommen“, sagt er. Heute lernt er in einem Softwareunternehmen den Beruf des Fachinformatikers. Weil er aus dem Studium schon viel weiß, darf er seine Ausbildung um ein Jahr verkürzen.\n\nFür die Betriebe sind solche Bewerber sehr interessant, denn viele Firmen in der Region finden kaum noch Nachwuchs. Einige Unternehmen bieten deshalb ein duales Studium an: Die jungen Leute arbeiten im Betrieb und studieren gleichzeitig an einer Hochschule. Die Firma zahlt ihnen in dieser Zeit ein Gehalt.\n\nPetra Yıldız berät an einem Würzburger Gymnasium Jugendliche bei der Berufswahl. Sie warnt davor, die Entscheidung nur vom Geld abhängig zu machen. „Wer ein Fach mit großer Leidenschaft studieren möchte, sollte das auch tun“, sagt sie. Wichtig sei vor allem, sich früh zu informieren, zum Beispiel durch Praktika in den Ferien. „Nach einer Woche im Betrieb wissen viele Schüler, ob ein Beruf zu ihnen passt.“\n\nEine falsche Entscheidung ist übrigens kein Drama. Wer eine Ausbildung abgeschlossen hat, kann später immer noch studieren. Hanna Becker denkt sogar schon darüber nach: „Vielleicht studiere ich in ein paar Jahren Maschinenbau. Dann weiß ich wenigstens, wofür.“ Ob Ausbildung oder Studium: Entscheidend ist am Ende, was zu den eigenen Interessen passt.",
   "items": [
    {
     "q": "Die Umfrage unter Betrieben zeigt, dass …",
@@ -59,18 +59,18 @@
      "nur noch jeder fünfte Abiturient an die Universität geht."
     ],
     "a": 1,
-    "why": "Today almost one in three new trainees has the Abitur, but ten years ago only one in five did, so the number has grown. The figure one in five is about trainees in the past, not about students.",
+    "why": "Today almost one in three new trainees has the Abitur, but ten years ago only one in five did, so the number has grown. Option c is wrong: one in five describes trainees ten years ago, not school graduates who go to university.",
     "ev": "In Würzburg hat inzwischen fast jeder dritte neue Auszubildende Abitur, vor zehn Jahren war es nur jeder fünfte."
    },
    {
-    "q": "Lena Hoffmann …",
+    "q": "Hanna Becker …",
     "o": [
      "macht die Ausbildung, weil ihre Eltern das so wollten.",
      "studiert neben der Ausbildung schon Maschinenbau.",
      "wollte nach der Schule lieber praktisch arbeiten."
     ],
     "a": 2,
-    "why": "Lena did not want to sit at a desk for six more years and likes to see what she has made with her hands. She is only thinking about studying engineering later, and her parents wanted medicine.",
+    "why": "Hanna did not want to sit at a desk for six more years and likes to see what she has made with her hands. She is only thinking about studying engineering later, and her parents wanted medicine.",
     "ev": "Aber ich wollte nicht noch sechs Jahre nur am Schreibtisch sitzen."
    },
    {
@@ -92,7 +92,7 @@
      "nur dann zu studieren, wenn sie gut in Mathematik sind."
     ],
     "a": 1,
-    "why": "She says the most important thing is to get information early, for example with internships in the school holidays. She warns against choosing only because of the money.",
+    "why": "She says the most important thing is to get information early, for example with internships during school vacations. She warns against choosing only because of the money.",
     "ev": "Wichtig sei vor allem, sich früh zu informieren, zum Beispiel durch Praktika in den Ferien."
    },
    {
@@ -148,7 +148,7 @@
    },
    {
     "t": "Partyservice Kaya",
-    "text": "Kalte und warme Buffets, orientalisch und mediterran. Wir liefern alles fertig in Ihre Wohnung oder Ihr Büro, schon ab 15 Personen. Bitte zwei Tage vorher bestellen. Geschirr können Sie für 2 Euro pro Person dazu mieten."
+    "text": "Kalte und warme Buffets, orientalisch und mediterran. Wir liefern alles fertig in Ihre Wohnung oder Ihr Büro, schon ab 15 Personen. Bitte zwei Tage vorher bestellen. Geschirr können Sie für 2 Euro pro Person dazumieten."
    },
    {
     "t": "Tortenwerkstatt Sahnehaube",
@@ -177,7 +177,7 @@
    {
     "s": "Ihr Sohn wird acht Jahre alt. Er möchte am Wochenende mit sieben Freunden feiern und dabei selbst etwas kochen oder backen.",
     "a": 10,
-    "why": "Ad k is for children from 6 to 12 at weekends, for up to 12 children. Ad b is also cooking for birthday groups, but only for teenagers from 13 to 17 on Fridays."
+    "why": "Ad k is for children from 6 to 12 on weekends, for up to 12 children. Ad b is also cooking for birthday groups, but only for teenagers from 13 to 17 on Fridays."
    },
    {
     "s": "Sie möchten am Sonntagabend mit Ihrer Familie gemütlich in einem griechischen Restaurant essen gehen.",
@@ -187,7 +187,7 @@
    {
     "s": "Sie arbeiten im Krankenhaus und haben oft erst um 23 Uhr Feierabend. Danach möchten Sie noch warm essen gehen.",
     "a": 11,
-    "why": "Ad l serves warm food until 2 at night. Ad f is open until 1, but its kitchen closes at 22, and ad g closes at 23."
+    "why": "Ad l serves hot food until 2 a.m. Ad f is open until 1 a.m., but its kitchen closes at 10 p.m., and ad g closes at 11 p.m."
    },
    {
     "s": "Ihre Firma feiert im Juli ein Sommerfest im Hof. Für die 90 Mitarbeiter soll dort frisch gegrillt werden.",
@@ -197,12 +197,12 @@
    {
     "s": "Sie möchten am Sonntagvormittag mit Freunden in der Innenstadt lange und gemütlich frühstücken.",
     "a": 2,
-    "why": "Ad c has a Sunday breakfast buffet in the city centre. Ad h is also open on Sundays, but it is 15 kilometres outside the city."
+    "why": "Ad c has a Sunday breakfast buffet in the city center. Ad h is also open on Sundays, but it is 15 kilometers outside the city."
    },
    {
     "s": "Ihre Tochter wird 15. Sie möchte mit acht Freundinnen an einem Freitag nach der Schule kochen lernen.",
     "a": 1,
-    "why": "Ad b is for teenagers from 13 to 17 on Fridays, for groups of up to ten, so nine girls fit. Ad k is only for children from 6 to 12 and only at weekends."
+    "why": "Ad b is for teenagers from 13 to 17 on Fridays, for groups of up to ten, so nine girls fit. Ad k is only for children from 6 to 12 and only on weekends."
    },
    {
     "s": "Sie möchten mit Ihren Eltern auf einem Bauernhof frühstücken. Ihre Eltern haben aber nur von Montag bis Freitag Zeit.",
@@ -212,7 +212,7 @@
    {
     "s": "Sie feiern Ihren Einzug in die neue Wohnung mit 20 Gästen. Das Essen soll fertig zu Ihnen nach Hause gebracht werden.",
     "a": 8,
-    "why": "Ad i delivers ready food to your flat for 15 people or more. Ad d also comes to you, but only for 30 guests or more, and it grills at your place."
+    "why": "Ad i delivers ready food to your apartment for 15 people or more. Ad d also comes to you, but only for 30 guests or more, and it grills at your place."
    }
   ]
  },
@@ -257,7 +257,7 @@
    {
     "text": "Wer im Frühling mit seinem Hund im Welser Stadtwald spazieren geht, muss ihn ab diesem Jahr an der Leine führen. Das hat der Gemeinderat beschlossen. Die Regel gilt vom 1. April bis zum 15. Juli, weil in dieser Zeit viele junge Rehe und Vögel zur Welt kommen. Frei laufende Hunde können die Tiere erschrecken oder sogar verletzen. Wer sich nicht an die Regel hält, muss bis zu 200 Euro zahlen. Im restlichen Jahr dürfen Hunde weiter frei laufen.",
     "a": 2,
-    "why": "Dogs must stay on a lead in the city forest from April to July to protect young animals: headline c. Headline h is wrong because the text is about a lead and a fine, not about taxes."
+    "why": "Dogs must stay on a leash in the city forest from April to July to protect young animals: headline c. Headline h is wrong because the text is about a leash and a fine, not about taxes."
    }
   ]
  },
@@ -287,7 +287,7 @@
      "sie nach dem Tod ihres Mannes Hilfe im Haushalt brauchte."
     ],
     "a": 0,
-    "why": "After her husband died, she noticed how little she knew her neighbours. The text mentions his death, but not that she needed help at home.",
+    "why": "After her husband died, she noticed how little she knew her neighbors. The text mentions his death, but not that she needed help at home.",
     "ev": "Nach dem Tod meines Mannes habe ich gemerkt, wie wenig ich meine Nachbarn kenne"
    },
    {
@@ -394,7 +394,7 @@
    {
     "s": "Sie möchten mit dem Laufen anfangen. Sie wollen aber nicht allein laufen, und es soll kein Geld kosten.",
     "a": 0,
-    "why": "Ad a is a free running group, also for beginners. Ad f is running too, but it costs 12 euros a month and you must already run ten kilometres."
+    "why": "Ad a is a free running group, also for beginners. Ad f is running too, but it costs 12 euros a month and you must already run ten kilometers."
    },
    {
     "s": "Ihre Tochter ist vier Jahre alt und soll sich mehr bewegen. Sie haben nur samstags Zeit, sie hinzubringen.",
@@ -414,7 +414,7 @@
    {
     "s": "Sie arbeiten im Schichtdienst und möchten manchmal auch mitten in der Nacht an Geräten trainieren.",
     "a": 2,
-    "why": "Ad c is open 24 hours a day, so you can train at night too. Ad k is also a gym, but it closes at 23 on weekdays and at 20 at weekends."
+    "why": "Ad c is open 24 hours a day, so you can train at night too. Ad k is also a gym, but it closes at 11 p.m. on weekdays and at 8 p.m. on weekends."
    },
    {
     "s": "Sie möchten mit Yoga anfangen. Wegen Ihrer zwei kleinen Kinder geht das aber nur abends und nur zu Hause.",
@@ -427,9 +427,9 @@
     "why": "Ad a is a free evening running group, but dogs must stay at home, and ad f costs money. So the answer is x."
    },
    {
-    "s": "Sie haben noch nie in einem Verein Fußball gespielt und suchen eine Frauenmannschaft, die auch Anfängerinnen nimmt.",
+    "s": "Sie möchten einen Mannschaftssport ausprobieren, aber nur mit anderen Frauen und am Donnerstagabend. Am Anfang soll es nichts kosten.",
     "a": 11,
-    "why": "Ad l is a women's football team that welcomes beginners. Ad i is also a free team sport without a club, but it is beach volleyball."
+    "why": "Ad l is a women's soccer team that trains on Thursday evenings, and the first four weeks are free. Ad i is also a free team sport, but it is on Sundays and not only for women."
    }
   ]
  },
@@ -452,9 +452,9 @@
   ],
   "texts": [
    {
-    "text": "Vor zwei Jahren hat in Kirchberg am Wagram der letzte Supermarkt geschlossen. Seitdem mussten die Menschen für jeden Liter Milch mit dem Auto in den Nachbarort fahren. Jetzt haben 180 Bewohner gemeinsam einen eigenen Laden gegründet. Jeder hat mindestens 100 Euro bezahlt und ist damit Miteigentümer. Viele Lebensmittel kommen von Bauern aus der Umgebung. Zwei Verkäuferinnen sind fest angestellt, am Samstag helfen Freiwillige mit. Der Laden ist von Montag bis Samstag geöffnet.",
+    "text": "Im vergangenen Frühjahr hat in Kirchberg am Wagram der letzte Supermarkt geschlossen. Seitdem mussten die Menschen für jeden Liter Milch mit dem Auto in den Nachbarort fahren. Jetzt haben 95 Familien gemeinsam einen eigenen Laden gegründet. Jede Familie hat 250 Euro bezahlt und ist damit Miteigentümerin. Viele Lebensmittel kommen von Bauern aus der Umgebung. Zwei Verkäuferinnen sind fest angestellt, am Samstag helfen Freiwillige mit. Der Laden ist von Montag bis Samstag geöffnet.",
     "a": 7,
-    "why": "The residents opened their own shop together: headline h. Headline d is wrong: the neighbouring village is only where people drove to shop, and nobody opens a new supermarket there."
+    "why": "The residents opened their own shop together: headline h. Headline d is wrong: the neighboring village is only where people drove to shop, and nobody opens a new supermarket there."
    },
    {
     "text": "Ein Hersteller von Elektrofahrrädern vergrößert seine Fabrik in Chemnitz. Weil immer mehr Menschen mit dem E-Bike zur Arbeit fahren, schafft die Firma die vielen Bestellungen kaum noch. Bis zum Sommer sollen deshalb 150 neue Arbeitsplätze entstehen, vor allem in der Montage. Eine Ausbildung als Mechaniker ist nicht nötig: Neue Mitarbeiter lernen alles in einem sechswöchigen Kurs im Betrieb. Bewerben kann man sich ab sofort online oder am Tag der offenen Tür im März.",

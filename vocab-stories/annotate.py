@@ -23,7 +23,12 @@ COMPOUND_SKIP = {"Fehlalarm", "Buchmesse", "Grundgesetz", "Abonnenten", "Argumen
                  "Asiatische", "Begleiter", "Büroauflösung", "Einsatz", "Garmisch-Partenkirchen", "Kompost", "Kroatisch", "Leipzig-Connewitz",
                  "Leipzig-Plagwitz", "Leipzig-Schönefeld", "Mitteldeutschland", "Neu-Delhi", "Organisator", "Paketzusteller", "Zusteller",
                  "Sprachbausteine", "Sprachbausteinen", "Versand", "Waldbrand", "Zugbegleiterin", "www.gruener-osten-leipzig.de", "Graz-Geidorf",
-                 "Bezirkshauptmannschaft"}
+                 "Bezirkshauptmannschaft", "Grünfeld"}
+SENSE_DEFAULT = {"Bank": "W0250", "Rad": "W1869", "Wort": "W2790", "Praxis": "W1830", "probieren": "W1837"}
+FIRST_SKIP = {"Ober"}
+FIRST_MAP = {"Fernseh": "W0800", "Heim": "W1102"}
+TAIL_DEFAULT = {"Rad": "W1868"}
+SEP_PARTICLES = {"ab", "an", "auf", "aus", "bei", "ein", "mit", "nach", "vor", "zu", "zurück", "zusammen", "weg", "weiter", "los", "fest", "her", "hin", "heraus", "herein", "herunter", "hinauf", "herauf", "hinaus", "um", "durch", "entgegen", "vorbei", "dazu", "teil", "statt"}
 TITLES = {"Herr", "Herrn", "Frau", "Familie", "Dr.", "Prof."}
 SURNAME_WORDS = {"Braun", "Vogel", "Winter", "Koch", "Richter", "Weber", "Wolf", "Fischer", "Bauer", "Lang", "Klein", "Schwarz", "Sommer", "Fuchs", "Hahn", "Jung", "Kaiser", "König", "Krause", "Meier", "Schmidt", "Schulz", "Becker", "Hoffmann", "Krüger", "Neumann", "Lorenz", "Pohl", "Haase", "Engel", "Berger", "Frank", "Graf", "Busch", "Stein", "Licht", "Kurz"}
 FUNC_POS = {"PRON", "DET", "ADP", "CCONJ", "SCONJ", "PART", "AUX", "NUM", "INTJ"}
@@ -217,16 +222,34 @@ class Index:
     def get(self, key, want):
         es = self.keys.get(key.lower(), [])
         if want == "noun":
-            return [e for e in es if category(e) == "noun" or key[:1].isupper() and category(e) != "verb"]
+            nouns = [e for e in es if category(e) == "noun"]
+            return nouns or [e for e in es if key[:1].isupper() and category(e) != "verb"]
         if want == "verb":
             return [e for e in es if category(e) == "verb"] or [e for e in es if category(e) == "other" and key.islower()]
         return [e for e in es if category(e) == "other" and not e["lemma"][:1].isupper()]
 
 
+def sense_default(ix, cands, *keys):
+    if len(cands) > 1:
+        for k in keys:
+            d = SENSE_DEFAULT.get(k)
+            if d and any(e["id"] == d for e in cands):
+                return [ix.by_id[d]]
+    return cands
+
+
+def load_glosses():
+    out = {}
+    for path in sorted(glob.glob(f"{BASE}/glosses/agent_*.json")) + sorted(glob.glob(f"{BASE}/glosses/basics_P*.json")):
+        out.update(json.load(open(path, encoding="utf-8")))
+    return out
+
+
 class Matcher:
-    def __init__(self, index, author_forms):
+    def __init__(self, index, author_forms, glosses=None):
         self.ix = index
         self.author_forms = author_forms
+        self.glosses = load_glosses() if glosses is None else glosses
         self.names = set()
 
     def nouns(self, tok):
@@ -254,7 +277,9 @@ class Matcher:
         if len(cands) > 1 and g:
             narrowed = [e for e in cands if not e["_genders"] or g[0] in e["_genders"]]
             cands = narrowed or cands
-        return cands
+        if len(cands) > 1 and text in ix.forms:
+            cands = [e for e in cands if e["id"] in ix.forms[text]] or cands
+        return sense_default(ix, cands, lemma, text)
 
     def others(self, tok):
         ix = self.ix
@@ -301,7 +326,7 @@ class Matcher:
                     return c
         return []
 
-    def compound(self, text):
+    def compound(self, text, gender=None):
         ix = self.ix
         if text in COMPOUND_SKIP:
             return []
@@ -322,20 +347,40 @@ class Matcher:
             tail = [e for e in ix.get(head[:1].upper() + head[1:], "noun") if category(e) == "noun"] or [ix.by_id[i] for i in ix.forms.get(head[:1].upper() + head[1:], ()) if category(ix.by_id[i]) == "noun"]
             if not tail or len(head) < 3:
                 continue
+            if len(tail) > 1 and gender:
+                tail = [e for e in tail if not e["_genders"] or gender[0] in e["_genders"]] or tail
+            H = head[:1].upper() + head[1:]
+            if len(tail) > 1 and TAIL_DEFAULT.get(H) in [e["id"] for e in tail]:
+                tail = [ix.by_id[TAIL_DEFAULT[H]]]
+            tail = sense_default(ix, tail, H, head)
             first = text[:cut]
-            for link in LINKS:
-                if link and not first.endswith(link):
-                    continue
-                stem = first[: len(first) - len(link)] if link else first
-                if len(stem) < 3:
-                    continue
-                f = ix.get(stem, "noun") or ix.get(stem.lower() + "n", "verb") or ix.get(stem.lower() + "en", "verb") or ix.get(stem.lower(), "other")
-                if f:
-                    return [f[0]["id"], tail[0]["id"]]
+            if first in FIRST_MAP and FIRST_MAP[first] in ix.by_id:
+                return [FIRST_MAP[first], tail[0]["id"]]
+            for strict in (True, False):
+                for link in LINKS:
+                    if link and not first.endswith(link):
+                        continue
+                    stem = first[: len(first) - len(link)] if link else first
+                    if len(stem) < 3 or stem in FIRST_SKIP:
+                        continue
+                    if strict:
+                        f = [e for e in ix.get(stem, "noun") if category(e) == "noun"]
+                    else:
+                        f = ix.get(stem, "noun") or ix.get(stem.lower() + "n", "verb") or ix.get(stem.lower() + "en", "verb") or ix.get(stem.lower(), "other")
+                    if f:
+                        f = sense_default(ix, f, stem, stem)
+                        return [f[0]["id"], tail[0]["id"]]
             return [tail[0]["id"]]
         return []
 
     def verbs(self, tok):
+        cands = self.verbs_any(tok)
+        if len(cands) > 1 and any(e["text"].startswith("sich ") for e in cands) and not all(e["text"].startswith("sich ") for e in cands):
+            refl = any(t.tag_ == "PRF" for t in tok.children) or any(t.tag_ == "PRF" and t.head.i == tok.i for t in tok.sent)
+            cands = [e for e in cands if e["text"].startswith("sich ") == refl] or cands
+        return sense_default(self.ix, cands, tok.lemma_, tok.text)
+
+    def verbs_any(self, tok):
         ix = self.ix
         cands = ix.get(tok.lemma_, "verb")
         if not cands and tok.text in ix.forms:
@@ -356,15 +401,32 @@ class Matcher:
             cands = self.adj_stem(tok.text.lower())
         return cands
 
+    def verb_lemmas(self, verb):
+        t = verb.text.lower()
+        out = [verb.lemma_.lower()]
+        for x in (VERB_FORMS.get(t), DU_FORMS.get(t)):
+            if x:
+                out.append(x)
+        if t.endswith("st"):
+            out += [t[:-2] + "en", t[:-3] + "en"]
+        if t.endswith("t"):
+            out += [t[:-1] + "en", t[:-2] + "en"]
+        out += [t + "en", t + "n"]
+        return [x for i, x in enumerate(out) if x and x not in out[:i]]
+
     def separable(self, doc):
         sep = {}
         self.sep_notes = {}
+        self.sep_heads = {}
         for tok in doc:
             if tok.dep_ == "svp" and tok.head.pos_ in ("VERB", "AUX"):
                 verb = tok.head
-                cands = [e for e in self.ix.keys.get(tok.text.lower() + verb.lemma_.lower(), []) if category(e) == "verb"]
-                if not cands:
-                    cands = self.ix.verb_phrases.get(tok.text.lower() + " " + verb.lemma_.lower(), [])
+                guesses = self.verb_lemmas(verb)
+                cands, lemma = [], next((lm for lm in guesses if self.ix.get(lm, "verb")), verb.lemma_.lower())
+                for lm in guesses:
+                    cands = [e for e in self.ix.keys.get(tok.text.lower() + lm, []) if category(e) == "verb"] or self.ix.verb_phrases.get(tok.text.lower() + " " + lm, [])
+                    if cands:
+                        break
                 if cands:
                     ids = [e["id"] for e in cands]
                     sep[tok.i] = ids
@@ -372,8 +434,15 @@ class Matcher:
                 elif tok.text.lower() not in PREPOSITIONS and self.ix.get(tok.text.lower(), "other"):
                     sep[tok.i] = [e["id"] for e in self.ix.get(tok.text.lower(), "other")]
                 else:
-                    if re.fullmatch(r"[A-Za-zÄÖÜäöüß]+", tok.text):
-                        self.sep_notes[tok.i] = f"separable verb part: {tok.text.lower()}{verb.lemma_.lower()} (not on the list as one word)"
+                    whole = tok.text.lower() + lemma
+                    covered = [e["id"] for e in self.ix.get(verb.lemma_, "verb") if whole in self.glosses.get(e["id"], "")]
+                    if covered:
+                        sep[tok.i] = covered
+                        sep[verb.i] = covered
+                    elif re.fullmatch(r"[A-Za-zÄÖÜäöüß]+", tok.text):
+                        self.sep_notes[tok.i] = f"separable verb part: {whole} (not on the list as one word)"
+                        if tok.text.lower() in SEP_PARTICLES and lemma not in ("sein", "haben", "werden"):
+                            self.sep_heads[verb.i] = whole
         return sep
 
     def grammar(self, tok):
@@ -436,12 +505,26 @@ class Matcher:
             return ["W2091"], ""
         if tok.text == "Steuer" and prev is not None and prev.text.lower() in ("am", "ans", "hinterm"):
             return None, None
+        if low0 == "je" and "W1225" in self.ix.by_id and any(t.text.lower() in ("desto", "umso") for t in tok.sent):
+            return ["W1225"], ""
+        if "W2713" in self.ix.by_id and ((low0 == "weh" and any(t.lemma_ == "tun" for t in tok.sent)) or (tok.lemma_ == "tun" and any(t.text.lower() == "weh" for t in tok.sent))):
+            return ["W2713"], ""
+        if low0 == "wegen" and "W2712" in self.ix.by_id and nxt is not None and nxt.pos_ in ("DET", "NOUN", "PROPN", "ADJ", "PRON", "NUM"):
+            return ["W2712"], ""
+        if low0 == "danke" and "W0487" in self.ix.by_id and not (prev is not None and prev.text.lower() == "ich"):
+            return ["W0487"], ""
+        if low0 == "verboten" and "W2538" in self.ix.by_id and not any(t.lemma_ == "haben" for t in tok.sent):
+            return ["W2538", "W2536"], ""
+        if tok.pos_ in ("NOUN", "PROPN") and tok.text[:1].isupper() and nxt is not None and nxt.text in ("Sie", "wir") and (tok.is_sent_start or (prev is not None and prev.text in ("„", "(", ":"))):
+            v = self.verbs(tok)
+            if v:
+                return [e["id"] for e in v], ""
         if low0 == "lieber" and tok.pos_ == "ADV":
             return "rather, preferably (gern, lieber, am liebsten)", "g"
         if low0 == "liebsten" and tok.i > 0 and tok.doc[tok.i - 1].text.lower() == "am":
             return "most of all, best (gern, lieber, am liebsten)", "g"
         if tok.pos_ in ("NOUN", "PROPN"):
-            cands = self.nouns(tok)
+            cands = (self.others(tok) or self.nouns(tok)) if tok.text[:1].islower() else self.nouns(tok)
         elif tok.pos_ in ("VERB", "AUX"):
             cands = self.verbs(tok)
         else:
@@ -469,10 +552,12 @@ class Matcher:
         if not cands:
             if tok.pos_ == "PROPN" and "-" not in tok.text:
                 return None, "p"
-            parts = self.compound(tok.text)
+            parts = self.compound(tok.text, tok.morph.get("Gender"))
             if parts:
                 return parts, "c"
             return None, None
+        if tok.i in getattr(self, "sep_heads", {}):
+            return [e["id"] for e in cands], "v"
         return [e["id"] for e in cands], ""
 
 
@@ -512,6 +597,7 @@ def annotate_text(nlp, matcher, phrases, text, spans, stats, ctx=None):
                 taken.append((s, e))
     doc = nlp(text)
     sep = matcher.separable(doc)
+    vnotes = {}
     role_spans = {}
     if ctx is not None:
         for i, r in syntax_roles.roles(doc).items():
@@ -551,6 +637,8 @@ def annotate_text(nlp, matcher, phrases, text, spans, stats, ctx=None):
             continue
         marks.append((s, e, ids, kind or False))
         taken.append((s, e))
+        if kind == "v":
+            vnotes[(s, e)] = matcher.sep_heads[tok.i]
         if kind == "c":
             stats["compound"] += 1
             stats["covered_c"].update(ids)
@@ -581,6 +669,8 @@ def annotate_text(nlp, matcher, phrases, text, spans, stats, ctx=None):
             continue
         flag = "a" if author is True else (author if author else "")
         seg = [text[s:e], ",".join(ids)] + ([flag] if flag else [])
+        if flag == "v":
+            seg.append(vnotes.get((s, e), ""))
         if role:
             seg = seg + [""] * (4 - len(seg)) + [role]
         segs.append(seg)

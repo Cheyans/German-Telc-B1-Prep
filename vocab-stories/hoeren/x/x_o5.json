@@ -1,173 +1,815 @@
 [
- {"id": "G2E1", "title": "Nachrichten und Durchsagen",
+ {
+  "id": "G2E1",
+  "title": "Nachrichten und Durchsagen",
   "intro": "Fünf kurze Texte: drei Nachrichten auf Mobilbox und Anrufbeantworter, eine Ankündigung im Radio und eine Durchsage am Münchner Hauptbahnhof.",
-  "from": "03:06", "to": "11:14",
+  "from": "03:06",
+  "to": "11:14",
   "texts": [
-   {"t": 1, "from": "03:06", "to": "04:06"},
-   {"t": 2, "from": "04:31", "to": "05:50"},
-   {"t": 3, "from": "06:13", "to": "07:38"},
-   {"t": 4, "from": "08:02", "to": "09:14"},
-   {"t": 5, "from": "09:37", "to": "11:14"}
+   {
+    "t": 1,
+    "from": "03:06",
+    "to": "04:06"
+   },
+   {
+    "t": 2,
+    "from": "04:31",
+    "to": "05:50"
+   },
+   {
+    "t": 3,
+    "from": "06:13",
+    "to": "07:38"
+   },
+   {
+    "t": 4,
+    "from": "08:02",
+    "to": "09:14"
+   },
+   {
+    "t": 5,
+    "from": "09:37",
+    "to": "11:14"
+   }
   ],
   "items": [
-   {"t": 1, "s": "Die Reparatur würde weniger als 150 Euro kosten.", "a": false, "at": "03:16",
+   {
+    "t": 1,
+    "s": "Die Reparatur würde weniger als 150 Euro kosten.",
+    "a": false,
+    "at": "03:16",
     "ev": "dass die Reparatur über 150 Euro kosten würde",
-    "why": "The man says the repair would cost über 150 Euro, and über means more than. The trap is catching the number but missing the small word in front of it.",
-    "trap": "number", "w": [["die Reparatur", "repair"], ["über 150 Euro", "more than 150 euros"]]},
-   {"t": 1, "s": "Das Elektrogeschäft empfiehlt Frau Hüttner, einen neuen Fernseher zu kaufen.", "a": true, "at": "03:22",
+    "why": "The caller from the shop says the repair would cost über 150 Euro, and über means more than. The trap is catching the number but missing the small word in front of it.",
+    "trap": "number",
+    "w": [
+     [
+      "die Reparatur",
+      "repair"
+     ],
+     [
+      "über 150 Euro",
+      "more than 150 euros"
+     ]
+    ]
+   },
+   {
+    "t": 1,
+    "s": "Das Elektrogeschäft empfiehlt Frau Hüttner, einen neuen Fernseher zu kaufen.",
+    "a": true,
+    "at": "03:22",
     "ev": "wir würden Ihnen empfehlen, lieber einen neuen zu kaufen",
     "why": "The shop says a repair is not really worth it and recommends buying a new TV instead. You hear Reparatur, but the advice is to buy, not to repair.",
-    "trap": "paraphrase", "w": [["sich lohnen", "to be worth it"], ["lieber", "rather, instead"], ["das Spezialangebot", "special offer"]]},
-   {"t": 2, "s": "Nina schlägt vor, morgen früher loszufahren, weil es erst abends regnen soll.", "a": true, "at": "04:40",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich lohnen",
+      "to be worth it"
+     ],
+     [
+      "lieber",
+      "rather, instead"
+     ],
+     [
+      "das Spezialangebot",
+      "special offer"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Nina schlägt vor, morgen früher loszufahren, weil es erst abends regnen soll.",
+    "a": true,
+    "at": "04:40",
     "ev": "Es soll erst abends regnen. Wir könnten ja schon früher los",
     "why": "The forecast says rain only in the evening, so Nina suggests leaving earlier and doing a short tour. Erst abends means not until the evening, so hearing regnen does not mean the tour is off.",
-    "trap": "when", "w": [["erst abends", "not until the evening"], ["früher los", "set off earlier"], ["die Strecke", "route"]]},
-   {"t": 2, "s": "Nina möchte sich mit Eva in der Nähe von Ninas Wohnung treffen.", "a": false, "at": "05:00",
+    "trap": "when",
+    "w": [
+     [
+      "erst abends",
+      "not until the evening"
+     ],
+     [
+      "früher los",
+      "set off earlier"
+     ],
+     [
+      "die Strecke",
+      "route"
+     ]
+    ]
+   },
+   {
+    "t": 2,
+    "s": "Nina möchte sich mit Eva in der Nähe von Ninas Wohnung treffen.",
+    "a": false,
+    "at": "05:00",
     "ev": "Treffen wir uns am Sportplatz? … der in der Nähe von deiner Wohnung",
     "why": "Nina suggests the sports field near deiner Wohnung, and she is talking to Eva, so it is Eva's apartment. The place is right, but it belongs to the other person.",
-    "trap": "who", "w": [["der Sportplatz", "sports field"], ["in der Nähe von", "near"]]},
-   {"t": 3, "s": "Der Sender bezahlt die Rechnung eines Hörers, auch wenn sie sehr hoch ist.", "a": true, "at": "06:27",
+    "trap": "who",
+    "w": [
+     [
+      "der Sportplatz",
+      "sports field"
+     ],
+     [
+      "in der Nähe von",
+      "near"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Der Sender bezahlt die Rechnung eines Hörers, auch wenn sie sehr hoch ist.",
+    "a": true,
+    "at": "06:27",
     "ev": "Wir bezahlen Ihre Rechnung, egal wie hoch!",
     "why": "The station says it pays your bill egal wie hoch, which means no matter how high. It sounds too good to be true, but even a very high bill counts.",
-    "trap": "paraphrase", "w": [["die Rechnung", "bill"], ["egal wie hoch", "no matter how high"], ["freiwillig", "voluntarily"]]},
-   {"t": 3, "s": "Wer mitmachen will, muss zuerst im Studio anrufen.", "a": false, "at": "06:30",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Rechnung",
+      "bill"
+     ],
+     [
+      "egal wie hoch",
+      "no matter how high"
+     ],
+     [
+      "freiwillig",
+      "voluntarily"
+     ]
+    ]
+   },
+   {
+    "t": 3,
+    "s": "Wer mitmachen will, muss zuerst im Studio anrufen.",
+    "a": false,
+    "at": "06:30",
     "ev": "Bewerben Sie sich mit dem Formular auf unserer Homepage",
     "why": "You apply first with the form on the station's website. You call the studio only later, if you hear your bill number on the radio.",
-    "trap": "same-word", "w": [["sich bewerben", "to apply"], ["das Formular", "form"], ["der Zufall entscheidet", "chance decides"]]},
-   {"t": 4, "s": "Die neuen Heizungen werden am Dienstag eingebaut.", "a": false, "at": "08:11",
+    "trap": "same-word",
+    "w": [
+     [
+      "sich bewerben",
+      "to apply"
+     ],
+     [
+      "das Formular",
+      "form"
+     ],
+     [
+      "der Zufall entscheidet",
+      "chance decides"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Die neuen Heizungen werden am Dienstag eingebaut.",
+    "a": false,
+    "at": "08:11",
     "ev": "Wir müssen den Termin am Dienstag leider absagen.",
     "why": "The Tuesday appointment is canceled because the workman, Herr Pöllauer, is sick. He will get in touch when he is back, so the day you hear is the canceled one.",
-    "trap": "change", "w": [["die Heizung", "heating, radiator"], ["den Termin absagen", "to cancel the appointment"], ["der Handwerker", "tradesman, workman"]]},
-   {"t": 4, "s": "Herr Reitmann bekommt Geld von der Wohnungsverwaltung zurück.", "a": true, "at": "08:29",
+    "trap": "change",
+    "w": [
+     [
+      "die Heizung",
+      "heating, radiator"
+     ],
+     [
+      "den Termin absagen",
+      "to cancel the appointment"
+     ],
+     [
+      "der Handwerker",
+      "tradesman, workman"
+     ]
+    ]
+   },
+   {
+    "t": 4,
+    "s": "Herr Reitmann bekommt Geld von der Wohnungsverwaltung zurück.",
+    "a": true,
+    "at": "08:29",
     "ev": "Wir überweisen Ihnen den Betrag auf Ihr Konto.",
     "why": "He paid too much last month, because the rent increase only starts next year. The office will send that amount back to his bank account.",
-    "trap": "paraphrase", "w": [["zu viel eingezahlt", "paid in too much"], ["die Mieterhöhung", "rent increase"], ["überweisen", "to transfer (money)"]]},
-   {"t": 5, "s": "Das Ticket im Citypass gilt auch in der Umgebung von München.", "a": true, "at": "09:49",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "zu viel eingezahlt",
+      "paid in too much"
+     ],
+     [
+      "die Mieterhöhung",
+      "rent increase"
+     ],
+     [
+      "überweisen",
+      "to transfer (money)"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Das Ticket im Citypass gilt auch in der Umgebung von München.",
+    "a": true,
+    "at": "09:49",
     "ev": "ein Ticket, gültig für alle öffentlichen Verkehrsmittel in München und Umgebung",
     "why": "The ticket is valid on all public transportation in Munich and the surrounding area. The pass is called a Citypass for the city center, but the ticket covers more than that.",
-    "trap": "paraphrase", "w": [["der Fahrkartenschalter", "ticket counter"], ["die öffentlichen Verkehrsmittel", "public transportation"], ["die Umgebung", "surrounding area"]]},
-   {"t": 5, "s": "Der günstigste Citypass kostet 19,50 Euro pro Person.", "a": false, "at": "10:13",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Fahrkartenschalter",
+      "ticket counter"
+     ],
+     [
+      "die öffentlichen Verkehrsmittel",
+      "public transportation"
+     ],
+     [
+      "die Umgebung",
+      "surrounding area"
+     ]
+    ]
+   },
+   {
+    "t": 5,
+    "s": "Der günstigste Citypass kostet 19,50 Euro pro Person.",
+    "a": false,
+    "at": "10:13",
     "ev": "Die Preise liegen zwischen 9,50 Euro und 27,50 Euro",
     "why": "The prices go from 9,50 to 27,50 Euro per person, so the cheapest pass costs 9,50 Euro. The trap is mixing up neun and neunzehn.",
-    "trap": "number", "w": [["die Vorteilskarte", "discount card"], ["der Begleiter", "companion"], ["erkunden", "to explore"]]}
-  ]},
- {"id": "G2E2", "title": "Begrüßung im Trainingszentrum",
+    "trap": "number",
+    "w": [
+     [
+      "die Vorteilskarte",
+      "discount card"
+     ],
+     [
+      "der Begleiter",
+      "companion"
+     ],
+     [
+      "erkunden",
+      "to explore"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "G2E2",
+  "title": "Begrüßung im Trainingszentrum",
   "intro": "Jonas begrüßt die Teilnehmer eines einwöchigen Sportprogramms in einem Trainingszentrum in Zürich. Er erklärt, wie die Woche abläuft.",
-  "from": "13:02", "to": "16:20",
+  "from": "13:02",
+  "to": "16:20",
   "items": [
-   {"s": "Die Teilnehmer sollen im Zentrum ab und zu mithelfen.", "a": true, "at": "13:28",
+   {
+    "s": "Die Teilnehmer sollen im Zentrum ab und zu mithelfen.",
+    "a": true,
+    "at": "13:28",
     "ev": "das heißt hin und wieder ist eure Mitarbeit gefragt",
     "why": "Jonas says the center is not just a hotel, so now and then the guests have to help, for example with the meals. Hin und wieder means the same as ab und zu.",
-    "trap": "paraphrase", "w": [["kein reiner Hotelbetrieb", "not just a hotel"], ["hin und wieder", "now and then"], ["die Verpflegung", "meals, catering"]]},
-   {"s": "Die Teilnehmer kochen jeden Tag in Gruppen das Abendessen.", "a": false, "at": "13:43",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "kein reiner Hotelbetrieb",
+      "not just a hotel"
+     ],
+     [
+      "hin und wieder",
+      "now and then"
+     ],
+     [
+      "die Verpflegung",
+      "meals, catering"
+     ]
+    ]
+   },
+   {
+    "s": "Die Teilnehmer kochen jeden Tag in Gruppen das Abendessen.",
+    "a": false,
+    "at": "13:43",
     "ev": "und entscheidet, was die Küche … zum Mittag- und Abendessen für euch kocht",
     "why": "The guests plan the menus, but the kitchen cooks lunch and dinner. What they make themselves in groups is breakfast, so the meal is wrong.",
-    "trap": "who", "w": [["der Speiseplan", "meal plan, menu"], ["gruppenweise", "in groups"], ["zubereiten", "to prepare (food)"]]},
-   {"s": "Der Frühsport beginnt eine Stunde vor dem Frühstück.", "a": true, "at": "14:01",
+    "trap": "who",
+    "w": [
+     [
+      "der Speiseplan",
+      "meal plan, menu"
+     ],
+     [
+      "gruppenweise",
+      "in groups"
+     ],
+     [
+      "zubereiten",
+      "to prepare (food)"
+     ]
+    ]
+   },
+   {
+    "s": "Der Frühsport beginnt eine Stunde vor dem Frühstück.",
+    "a": true,
+    "at": "14:01",
     "ev": "Das Frühstück ist um 7:30 Uhr … halb sieben beginnt das Frühsportangebot",
     "why": "Breakfast is at 7:30 and the morning exercise starts at halb sieben, which is 6:30. That is one hour earlier, but only if you know that halb sieben is not 7:30.",
-    "trap": "number", "w": [["halb sieben", "6:30"], ["das Frühsportangebot", "early morning exercise"]]},
-   {"s": "Der Frühsport zählt für das Fitnesszertifikat.", "a": false, "at": "14:10",
+    "trap": "number",
+    "w": [
+     [
+      "halb sieben",
+      "6:30"
+     ],
+     [
+      "das Frühsportangebot",
+      "early morning exercise"
+     ]
+    ]
+   },
+   {
+    "s": "Der Frühsport zählt für das Fitnesszertifikat.",
+    "a": false,
+    "at": "14:10",
     "ev": "keine Pflicht ist und auch nicht zum Zertifikatsprogramm gehört",
     "why": "Jonas strongly recommends the morning exercise, but it is optional and not part of the certificate program. The nicht comes near the end of a long sentence.",
-    "trap": "negation", "w": [["die Pflicht", "requirement, duty"], ["dringend empfehlen", "to strongly recommend"]]},
-   {"s": "Für das Training am Vormittag muss man sich vorher anmelden.", "a": false, "at": "14:40",
+    "trap": "negation",
+    "w": [
+     [
+      "die Pflicht",
+      "requirement, duty"
+     ],
+     [
+      "dringend empfehlen",
+      "to strongly recommend"
+     ]
+    ]
+   },
+   {
+    "s": "Für das Training am Vormittag muss man sich vorher anmelden.",
+    "a": false,
+    "at": "14:40",
     "ev": "Ihr könnt jeweils ohne Voranmeldung ganze Vormittage oder Nachmittage",
     "why": "The morning and afternoon training needs no sign-up at all. Signing up comes up a little later, but only for the bike tour and the tennis lessons.",
-    "trap": "same-word", "w": [["ohne Voranmeldung", "without signing up first"], ["das Velo", "bicycle (Swiss German)"]]},
-   {"s": "Für die Radtour am Mittwoch meldet man sich beim Abendessen am Tag davor an.", "a": true, "at": "14:56",
+    "trap": "same-word",
+    "w": [
+     [
+      "ohne Voranmeldung",
+      "without signing up first"
+     ],
+     [
+      "das Velo",
+      "bicycle (Swiss German)"
+     ]
+    ]
+   },
+   {
+    "s": "Für die Radtour am Mittwoch meldet man sich beim Abendessen am Tag davor an.",
+    "a": true,
+    "at": "14:56",
     "ev": "bitten wir um vorherige Anmeldung, und zwar beim Abendessen am Dienstag",
     "why": "The all-day bike tour is on Wednesday, and you sign up at dinner on Tuesday, the day before. Two days are named, so check which one is for signing up.",
-    "trap": "when", "w": [["ganztägig", "all-day"], ["die Anmeldung", "registration, sign-up"]]},
-   {"s": "Am Donnerstagabend spricht eine Wissenschaftlerin über Training mit Jugendlichen.", "a": true, "at": "15:30",
+    "trap": "when",
+    "w": [
+     [
+      "ganztägig",
+      "all-day"
+     ],
+     [
+      "die Anmeldung",
+      "registration, sign-up"
+     ]
+    ]
+   },
+   {
+    "s": "Am Donnerstagabend spricht eine Wissenschaftlerin über Training mit Jugendlichen.",
+    "a": true,
+    "at": "15:30",
     "ev": "Am Donnerstagabend … Vortrag der Sportwissenschaftlerin … Training mit Jugendlichen",
     "why": "On Thursday evening the sports scientist Ingrid Ziegler gives a talk about training with young people. Do not mix her up with Herr Huber, who comes on Wednesday to talk about sports clothes.",
-    "trap": "when", "w": [["der Vortrag", "talk, lecture"], ["die Sportwissenschaftlerin", "sports scientist (woman)"], ["erwerben", "to buy, to get"]]},
-   {"s": "Bei der Abschlussfeier tritt eine Tanzgruppe aus Zürich auf.", "a": false, "at": "16:06",
+    "trap": "when",
+    "w": [
+     [
+      "der Vortrag",
+      "talk, lecture"
+     ],
+     [
+      "die Sportwissenschaftlerin",
+      "sports scientist (woman)"
+     ],
+     [
+      "erwerben",
+      "to buy, to get"
+     ]
+    ]
+   },
+   {
+    "s": "Bei der Abschlussfeier tritt eine Tanzgruppe aus Zürich auf.",
+    "a": false,
+    "at": "16:06",
     "ev": "Außerdem darf ich euch einen Auftritt der Tanzsportgruppe Basel ankündigen.",
     "why": "The dance group that performs comes from Basel. Zürich is the city of the training center and comes up again and again, so it is easy to pick it by mistake.",
-    "trap": "same-word", "w": [["die Abschlussfeier", "closing party"], ["der Auftritt", "performance"], ["ankündigen", "to announce"]]}
-  ]},
- {"id": "G2E3", "title": "Gespräch in der Straßenbahn",
+    "trap": "same-word",
+    "w": [
+     [
+      "die Abschlussfeier",
+      "closing party"
+     ],
+     [
+      "der Auftritt",
+      "performance"
+     ],
+     [
+      "ankündigen",
+      "to announce"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "G2E3",
+  "title": "Gespräch in der Straßenbahn",
   "intro": "In der Straßenbahn unterhalten sich Elena und Fabian darüber, wie ihr Wochenende war.",
-  "from": "18:12", "to": "21:06",
+  "from": "18:12",
+  "to": "21:06",
   "items": [
-   {"s": "Fabian musste am Wochenende eine Präsentation vorbereiten.", "a": false, "at": "18:22",
+   {
+    "s": "Fabian musste am Wochenende eine Präsentation vorbereiten.",
+    "a": false,
+    "at": "18:22",
     "ev": "meine Freundin war fast nur im Büro, sie musste noch eine Präsentation",
     "why": "It is Fabian's girlfriend who spent the weekend at the office preparing a presentation for Monday. Fabian only mentions going to the movies with her on Saturday evening.",
-    "trap": "who", "w": [["unternehmen", "to do (fun things)"], ["die Präsentation", "presentation"]]},
-   {"s": "Elena war schon ab Freitag in den Bergen.", "a": true, "at": "18:33",
+    "trap": "who",
+    "w": [
+     [
+      "unternehmen",
+      "to do (fun things)"
+     ],
+     [
+      "die Präsentation",
+      "presentation"
+     ]
+    ]
+   },
+   {
+    "s": "Elena war schon ab Freitag in den Bergen.",
+    "a": true,
+    "at": "18:33",
     "ev": "Ich war mit meiner Schwester von Freitag bis Sonntag in den Bergen.",
     "why": "Elena says she was in the mountains with her sister von Freitag bis Sonntag, so she was already there on Friday. Samstag comes up only for Fabian's cinema evening and the rain forecast.",
-    "trap": "when", "w": [["erschöpft", "exhausted"], ["abschalten", "to switch off, unwind"], ["der Alltag", "everyday life"]]},
-   {"s": "Elena hat mit ihrer Schwester in einer Pension übernachtet.", "a": false, "at": "18:53",
+    "trap": "when",
+    "w": [
+     [
+      "erschöpft",
+      "exhausted"
+     ],
+     [
+      "abschalten",
+      "to switch off, unwind"
+     ],
+     [
+      "der Alltag",
+      "everyday life"
+     ]
+    ]
+   },
+   {
+    "s": "Elena hat mit ihrer Schwester in einer Pension übernachtet.",
+    "a": false,
+    "at": "18:53",
     "ev": "Freunde von meiner Schwester haben ein kleines Haus … dort konnten wir wohnen",
     "why": "They stayed in a small house that belongs to friends of her sister. The guesthouse is only next door, and Elena just recommends it to Fabian.",
-    "trap": "same-word", "w": [["die Pension", "guesthouse, B&B"], ["gleich nebenan", "right next door"]]},
-   {"s": "Fabian hat sich im Internet neue Wanderschuhe bestellt.", "a": false, "at": "19:15",
+    "trap": "same-word",
+    "w": [
+     [
+      "die Pension",
+      "guesthouse, B&B"
+     ],
+     [
+      "gleich nebenan",
+      "right next door"
+     ]
+    ]
+   },
+   {
+    "s": "Fabian hat sich im Internet neue Wanderschuhe bestellt.",
+    "a": false,
+    "at": "19:15",
     "ev": "Vielleicht bestelle ich mir welche im Internet",
     "why": "Fabian needs new hiking boots and is only thinking about ordering them online. Vielleicht shows it is a plan, not something he has already done.",
-    "trap": "when", "w": [["die Wanderschuhe", "hiking boots"], ["kaputt", "worn out"], ["vergesslich", "forgetful"]]},
-   {"s": "Das Wetter war besser als angesagt.", "a": true, "at": "19:46",
+    "trap": "when",
+    "w": [
+     [
+      "die Wanderschuhe",
+      "hiking boots"
+     ],
+     [
+      "kaputt",
+      "worn out"
+     ],
+     [
+      "vergesslich",
+      "forgetful"
+     ]
+    ]
+   },
+   {
+    "s": "Das Wetter war besser als angesagt.",
+    "a": true,
+    "at": "19:46",
     "ev": "Aber dann war alles ganz anders … kein einziges Mal auspacken",
     "why": "Rain and cool weather were forecast for Saturday, but it turned out differently and they never needed their rain jackets. You hear Regen and kühl first, and the aber turns it.",
-    "trap": "flip", "w": [["die Wettervorhersage", "weather forecast"], ["angesagt", "forecast (as in: rain was forecast)"], ["die Regenjacke", "rain jacket"]]},
-   {"s": "Am Sonntag haben sich Elena und ihre Schwester verlaufen.", "a": true, "at": "20:06",
+    "trap": "flip",
+    "w": [
+     [
+      "die Wettervorhersage",
+      "weather forecast"
+     ],
+     [
+      "angesagt",
+      "forecast (as in: rain was forecast)"
+     ],
+     [
+      "die Regenjacke",
+      "rain jacket"
+     ]
+    ]
+   },
+   {
+    "s": "Am Sonntag haben sich Elena und ihre Schwester verlaufen.",
+    "a": true,
+    "at": "20:06",
     "ev": "wir haben am Sonntagvormittag irgendwo den falschen Weg genommen",
     "why": "On Sunday morning they took the wrong path and only noticed after a while, until other hikers showed them the way. Taking the wrong path is what sich verlaufen means.",
-    "trap": "paraphrase", "w": [["den falschen Weg nehmen", "to take the wrong path"], ["der Empfang", "(phone) signal"], ["entgegenkommen", "to come toward someone"]]},
-   {"s": "Elena möchte nächstes Wochenende wieder in die Berge fahren.", "a": false, "at": "20:32",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "den falschen Weg nehmen",
+      "to take the wrong path"
+     ],
+     [
+      "der Empfang",
+      "(phone) signal"
+     ],
+     [
+      "entgegenkommen",
+      "to come toward someone"
+     ]
+    ]
+   },
+   {
+    "s": "Elena möchte nächstes Wochenende wieder in die Berge fahren.",
+    "a": false,
+    "at": "20:32",
     "ev": "Na ja, erst in drei Wochen wieder.",
     "why": "Fabian guesses she will go again next weekend, but Elena says only in three weeks. Next weekend she wants to relax on the sofa.",
-    "trap": "when", "w": [["erst in drei Wochen", "not for another three weeks"], ["anstrengend", "tiring"]]},
-   {"s": "Elenas Cousine hat die nächste Tour schon geplant.", "a": true, "at": "20:35",
+    "trap": "when",
+    "w": [
+     [
+      "erst in drei Wochen",
+      "not for another three weeks"
+     ],
+     [
+      "anstrengend",
+      "tiring"
+     ]
+    ]
+   },
+   {
+    "s": "Elenas Cousine hat die nächste Tour schon geplant.",
+    "a": true,
+    "at": "20:35",
     "ev": "Da kommt dann auch meine Cousine mit … sie hat schon alles geplant",
     "why": "Elena says her cousin, a real mountain pro like her husband, has already planned everything. Her neighbor may come along too, but the planning is the cousin's.",
-    "trap": "who", "w": [["der Bergprofi", "mountain expert"], ["schiefgehen", "to go wrong"], ["die Nachbarin", "neighbor (woman)"]]}
-  ]},
- {"id": "G2E4", "title": "Fremdsprachen in Kindergarten und Schule",
+    "trap": "who",
+    "w": [
+     [
+      "der Bergprofi",
+      "mountain expert"
+     ],
+     [
+      "schiefgehen",
+      "to go wrong"
+     ],
+     [
+      "die Nachbarin",
+      "neighbor (woman)"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "G2E4",
+  "title": "Fremdsprachen in Kindergarten und Schule",
   "intro": "In einer Radiosendung spricht ein Moderator mit dem Sprachforscher Wolfgang Meyer und mit Angelika Steffens, Elternsprecherin in der Grundschulklasse ihres Sohnes, über Fremdsprachen für Kinder.",
-  "from": "23:02", "to": "33:52",
+  "from": "23:02",
+  "to": "33:52",
   "items": [
-   {"s": "Herr Meyer vergleicht das Sprachenlernen bei Kindern mit dem Fahrradfahren.", "a": true, "at": "23:56",
+   {
+    "s": "Herr Meyer vergleicht das Sprachenlernen bei Kindern mit dem Fahrradfahren.",
+    "a": true,
+    "at": "23:56",
     "ev": "Das ist … vergleichbar mit Fahrradfahren oder Schwimmen.",
     "why": "Herr Meyer says children pick up languages easily and naturally, and he compares this to riding a bike or swimming. He pauses before vergleichbar, so keep listening.",
-    "trap": "paraphrase", "w": [["vergleichbar mit", "comparable to"], ["empfinden als", "to experience as"], ["fördern", "to support, promote"]]},
-   {"s": "Frau Steffens ist grundsätzlich gegen Fremdsprachen für Kinder.", "a": false, "at": "24:22",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "vergleichbar mit",
+      "comparable to"
+     ],
+     [
+      "empfinden als",
+      "to experience as"
+     ],
+     [
+      "fördern",
+      "to support, promote"
+     ]
+    ]
+   },
+   {
+    "s": "Frau Steffens ist grundsätzlich gegen Fremdsprachen für Kinder.",
+    "a": false,
+    "at": "24:22",
     "ev": "Ich bin ja nicht grundsätzlich gegen das Erlernen von Fremdsprachen.",
     "why": "Frau Steffens says she is not against learning foreign languages in principle. The words grundsätzlich gegen are there, but with nicht in front of them.",
-    "trap": "negation", "w": [["grundsätzlich", "in principle"], ["das Erlernen", "learning"], ["gefragt sein", "to be in demand"]]},
-   {"s": "Frau Steffens findet, Kinder sollten sich zuerst auf die Muttersprache konzentrieren.", "a": true, "at": "24:30",
+    "trap": "negation",
+    "w": [
+     [
+      "grundsätzlich",
+      "in principle"
+     ],
+     [
+      "das Erlernen",
+      "learning"
+     ],
+     [
+      "gefragt sein",
+      "to be in demand"
+     ]
+    ]
+   },
+   {
+    "s": "Frau Steffens findet, Kinder sollten sich zuerst auf die Muttersprache konzentrieren.",
+    "a": true,
+    "at": "24:30",
     "ev": "Aber ich bin der Meinung, dass man sich erst auf die Muttersprache",
     "why": "After saying languages matter for work, she adds with aber that children should focus on their mother tongue first. Erst here means first, not only.",
-    "trap": "flip", "w": [["die Muttersprache", "mother tongue"], ["sich konzentrieren auf", "to focus on"]]},
-   {"s": "Herr Meyer meint, dass eine Fremdsprache genauso wichtig ist wie die Muttersprache.", "a": false, "at": "24:51",
+    "trap": "flip",
+    "w": [
+     [
+      "die Muttersprache",
+      "mother tongue"
+     ],
+     [
+      "sich konzentrieren auf",
+      "to focus on"
+     ]
+    ]
+   },
+   {
+    "s": "Herr Meyer meint, dass eine Fremdsprache genauso wichtig ist wie die Muttersprache.",
+    "a": false,
+    "at": "24:51",
     "ev": "die Muttersprache ist und bleibt die erste und somit wichtigste Sprache",
     "why": "Herr Meyer says the mother tongue is and stays the first and so the most important language. So a foreign language is not just as important for him, even though he wants children to learn one.",
-    "trap": "same-word", "w": [["keinen Grund zur Sorge", "no reason to worry"], ["ist und bleibt", "is and stays"], ["somit", "therefore, so"]]},
-   {"s": "Frau Steffens ist dafür, dass Kinder ab der ersten Klasse eine Fremdsprache lernen.", "a": false, "at": "25:20",
+    "trap": "same-word",
+    "w": [
+     [
+      "keinen Grund zur Sorge",
+      "no reason to worry"
+     ],
+     [
+      "ist und bleibt",
+      "is and stays"
+     ],
+     [
+      "somit",
+      "therefore, so"
+     ]
+    ]
+   },
+   {
+    "s": "Frau Steffens ist dafür, dass Kinder ab der ersten Klasse eine Fremdsprache lernen.",
+    "a": false,
+    "at": "25:20",
     "ev": "Ich bin dafür, dass man erst ab den Klassen 6 oder 7",
     "why": "She wants children to start a foreign language only in grade 6 or 7, because her son already has a lot of homework. Ist dafür is right, but the grade is wrong.",
-    "trap": "number", "w": [["ohnehin", "anyway, already"], ["die Hausaufgaben", "homework"]]},
-   {"s": "Herr Meyer hält zweisprachige Familien für ideal zum Sprachenlernen.", "a": true, "at": "25:40",
+    "trap": "number",
+    "w": [
+     [
+      "ohnehin",
+      "anyway, already"
+     ],
+     [
+      "die Hausaufgaben",
+      "homework"
+     ]
+    ]
+   },
+   {
+    "s": "Herr Meyer hält zweisprachige Familien für ideal zum Sprachenlernen.",
+    "a": true,
+    "at": "25:40",
     "ev": "Ideal ist es natürlich für Kinder, deren Eltern aus unterschiedlichen Ländern kommen",
     "why": "He says it is ideal for children whose parents come from different countries and speak two languages. That is a bilingual family, said in other words.",
-    "trap": "paraphrase", "w": [["zweisprachig", "bilingual"], ["wie einen Schwamm aufsaugen", "to soak up like a sponge"]]},
-   {"s": "Der Moderator meint, dass man durch Sprachen andere Kulturen besser kennenlernt.", "a": true, "at": "26:59",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "zweisprachig",
+      "bilingual"
+     ],
+     [
+      "wie einen Schwamm aufsaugen",
+      "to soak up like a sponge"
+     ]
+    ]
+   },
+   {
+    "s": "Der Moderator meint, dass man durch Sprachen andere Kulturen besser kennenlernt.",
+    "a": true,
+    "at": "26:59",
     "ev": "Durch Sprachen lernen wir doch auch andere Kulturen … besser kennen",
     "why": "The moderator raises this point himself and asks Herr Meyer to confirm it. Herr Meyer agrees, but the idea comes from the moderator.",
-    "trap": "who", "w": [["einen Punkt ansprechen", "to bring up a point"], ["heutzutage", "nowadays"]]},
-   {"s": "Frau Steffens findet, dass Kinder im Urlaub eine Fremdsprache brauchen.", "a": false, "at": "27:25",
+    "trap": "who",
+    "w": [
+     [
+      "einen Punkt ansprechen",
+      "to bring up a point"
+     ],
+     [
+      "heutzutage",
+      "nowadays"
+     ]
+    ]
+   },
+   {
+    "s": "Frau Steffens findet, dass Kinder im Urlaub eine Fremdsprache brauchen.",
+    "a": false,
+    "at": "27:25",
     "ev": "Wenn wir in die Ferien fahren, brauchen Kinder eigentlich gar keine Sprache.",
     "why": "She says that on vacation children do not need a language at all, because they understand each other without words and play together. The gar keine comes at the very end of the sentence.",
-    "trap": "negation", "w": [["die Ferien", "vacation, school holidays"], ["sich verstehen", "to get along"], ["keine Rolle spielen", "to not matter"]]},
-   {"s": "Herr Meyer schlägt vor, im Unterricht mit Liedern und kurzen Filmen zu arbeiten.", "a": true, "at": "27:43",
+    "trap": "negation",
+    "w": [
+     [
+      "die Ferien",
+      "vacation, school holidays"
+     ],
+     [
+      "sich verstehen",
+      "to get along"
+     ],
+     [
+      "keine Rolle spielen",
+      "to not matter"
+     ]
+    ]
+   },
+   {
+    "s": "Herr Meyer schlägt vor, im Unterricht mit Liedern und kurzen Filmen zu arbeiten.",
+    "a": true,
+    "at": "27:43",
     "ev": "Lieder auf Englisch lernen und kurze Filme sehen",
     "why": "Herr Meyer says lessons can be playful and fun, for example with English songs and short films. Frau Steffens complains about vocabulary right after, but the songs and films are his idea.",
-    "trap": "paraphrase", "w": [["spielerisch", "playful"], ["der Unterricht", "lessons, class"], ["die Möglichkeit", "option, possibility"]]},
-   {"s": "Frau Steffens findet es gut, dass ihr Sohn in der Schule viele Vokabeln lernt.", "a": false, "at": "27:54",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "spielerisch",
+      "playful"
+     ],
+     [
+      "der Unterricht",
+      "lessons, class"
+     ],
+     [
+      "die Möglichkeit",
+      "option, possibility"
+     ]
+    ]
+   },
+   {
+    "s": "Frau Steffens findet es gut, dass ihr Sohn in der Schule viele Vokabeln lernt.",
+    "a": false,
+    "at": "27:54",
     "ev": "eigentlich nur Vokabeln. Das halte ich für wenig sinnvoll.",
     "why": "At her son's school the children mostly just learn vocabulary, and she thinks that makes little sense. Vokabeln is the same word, but her opinion is the opposite.",
-    "trap": "same-word", "w": [["wenig sinnvoll", "not very useful"], ["entsprechen", "to suit, match"], ["die Vokabeln", "vocabulary words"]]}
-  ]}
+    "trap": "same-word",
+    "w": [
+     [
+      "wenig sinnvoll",
+      "not very useful"
+     ],
+     [
+      "entsprechen",
+      "to suit, match"
+     ],
+     [
+      "die Vokabeln",
+      "vocabulary words"
+     ]
+    ]
+   }
+  ]
+ }
 ]

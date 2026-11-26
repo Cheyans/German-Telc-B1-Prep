@@ -109,7 +109,7 @@
      "text": "Sie suchen einen Job am Vormittag und möchten nicht im Büro sitzen.",
      "answer": "f",
      "evidence": "Für Leipzig-Gohlis suchen wir ab sofort eine Briefträgerin oder einen Briefträger in Teilzeit, Montag bis Freitag von 8 bis 12 Uhr. Sie verteilen Briefe und kleine Pakete mit unserem E-Bike und sind bei jedem Wetter draußen.",
-     "why": "The mail carrier job is 8 to 12 on weekdays, and you are outside (draußen) delivering (verteilen) letters. Ad g mentions an office (Büro), but it is a shop, not a job."
+     "why": "The mail carrier job is 8 to 12 on weekdays, and you are outside (draußen) delivering (verteilen) letters. Ad d also has a morning job, but it is in an office (Büro). Ad g mentions an office too, but it is a shop, not a job."
     },
     {
      "id": "4",

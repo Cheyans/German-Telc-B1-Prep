@@ -22,7 +22,7 @@
   "id": "M42",
   "kind": "mini",
   "reg": "Sie",
-  "theme": "Paket für den Nachbarn",
+  "theme": "Paket für die Nachbarin",
   "from": "Nachricht von Ihrer Nachbarin Frau Hartmann",
   "mail": "Guten Abend, ich habe gerade den Zettel in meinem Briefkasten gefunden: Mein Paket ist bei Ihnen. Vielen Dank, dass Sie es angenommen haben! Leider arbeite ich diese Woche jeden Tag bis 20 Uhr. Könnten Sie das Paket einfach vor meine Wohnungstür stellen? Das wäre sehr nett. Viele Grüße, Ingrid Hartmann",
   "points": [
@@ -358,7 +358,7 @@
   "focus": [
    "Colleague, semi-formal: Lieber Herr Mendes … Viele Grüße. The points say er / ihn, the email says Sie / Ihnen.",
    "zufrieden mit + Dat: Ich bin mit meiner Bank zufrieden, weil das Konto nichts kostet (verb last).",
-   "Separable: Sie müssen nur Ihren Pass mitnehmen (infinitive last).",
+   "Separable: Sie müssen Ihren Pass und Ihre Meldebescheinigung mitnehmen (infinitive last).",
    "Offer: Ich kann gern mit Ihnen zur Bank gehen (zur = zu der)."
   ]
  },

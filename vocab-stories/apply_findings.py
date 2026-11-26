@@ -16,7 +16,21 @@ for fp in files:
         path = f"{BASE}/{f['file']}"
         if f["file"].startswith("review/input_") or not os.path.exists(path):
             print("SKIP", tag, f["file"]); continue
+        if "set" in f and "topic" in f:
+            if path not in cache:
+                cache[path] = json.load(open(path, encoding="utf-8"))
+            T = next((t for t in cache[path] if t.get("id") == f["topic"]), None)
+            if T is None or not (0 <= f.get("item", -1) < len(T.get("items", []))):
+                bad += 1
+                print(f"NOMATCH(set) {tag} {f['file']} | {f.get('topic')} #{f.get('item')}")
+                continue
+            T["items"][f["item"]].update(f["set"])
+            ok += 1
+            continue
         now, fix = f["now"], f["fix"]
+        if fix == "" and not f.get("delete"):
+            print("MANUAL", tag, f["file"], "| empty fix, not applied:", now[:80])
+            continue
         if path.endswith(".json"):
             if path not in cache:
                 cache[path] = json.load(open(path, encoding="utf-8"))

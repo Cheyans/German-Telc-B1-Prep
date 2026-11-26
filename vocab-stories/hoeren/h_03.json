@@ -8,7 +8,7 @@
    "part": 1,
    "title": "Durchsagen und Anrufe",
    "from": "00:48",
-   "to": "08:43",
+   "to": "09:36",
    "intro": "Sie hören fünf kurze Texte: zwei Durchsagen, einen Wetterbericht und zwei Informationen am Telefon. Jeden Text hören Sie zweimal.",
    "items": [
     {
@@ -169,7 +169,7 @@
     },
     {
      "t": 5,
-     "s": "Am Donnerstag schließt das Studio schon um 18 Uhr.",
+     "s": "Am Donnerstag hat das Studio nur bis 18 Uhr geöffnet.",
      "a": true,
      "at": "08:06",
      "ev": "am Donnerstag ist Feiertag … nur von 10 bis 18 Uhr geöffnet",

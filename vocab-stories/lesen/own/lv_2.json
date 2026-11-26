@@ -14,14 +14,14 @@
      "die Hälfte der Großeltern selbst noch Vollzeit arbeitet."
     ],
     "a": 1,
-    "why": "Almost every second family says both parents could not work full time without the grandparents. Option a is wrong: the text says at least once a week, not every day.",
+    "why": "Almost half of the families say both parents could not work full time without the grandparents. Option a is wrong: the text says at least once a week, not every day.",
     "ev": "Fast jede zweite Familie sagt, dass beide Eltern ohne diese Hilfe nicht Vollzeit arbeiten könnten."
    },
    {
     "q": "Renate Albers betreut ihre Enkel heute seltener, weil …",
     "o": [
      "ihre Tochter jetzt weniger arbeitet.",
-     "die Kinder ihr zu viel Arbeit machen.",
+     "die beiden Enkel ihr am Nachmittag zu viel Arbeit machen.",
      "sie mehr Zeit für eigene Hobbys und Reisen haben möchte."
     ],
     "a": 2,
@@ -33,7 +33,7 @@
     "o": [
      "helfen die Großeltern jede Woche.",
      "arbeitet die Mutter in Teilzeit, weil die Großeltern weit weg leben.",
-     "verbringt Mila alle Ferien bei den Großeltern."
+     "fährt Mila in allen Schulferien für mehrere Wochen allein zu den Großeltern."
     ],
     "a": 1,
     "why": "Olga Petrenko works only 25 hours a week because the grandparents live far away. Option c is wrong: Mila only sometimes goes to them, and in summer they come to Kassel.",
@@ -122,17 +122,17 @@
    {
     "s": "Sie studieren ab Oktober in Freiburg und suchen ein Zimmer nahe der Uni. Sie können höchstens 400 Euro zahlen.",
     "a": 3,
-    "why": "Ad d: a room in a student flat share from 1 October, five minutes from the university, for 390 euros. Ad g is cheaper, but it is only for young people in vocational training."
+    "why": "Ad d: a room in a shared student apartment from October 1, five minutes from the university, for 390 euros. Ad g is cheaper, but it is only for young people in vocational training."
    },
    {
     "s": "Sie und Ihr Partner haben einen großen Hund. Sie suchen eine Wohnung mit zwei Zimmern, gern mit Balkon.",
     "a": 5,
-    "why": "Ad f: a two-room flat with a balcony where dogs are allowed. Ad l also has two rooms, but pets are not allowed there."
+    "why": "Ad f: a two-room apartment with a balcony where dogs are allowed. Ad l also has two rooms, but pets are not allowed there."
    },
    {
     "s": "Ihre Mutter ist 78 und kann keine Treppen mehr steigen. Sie sucht eine kleine Wohnung mit Geschäften ganz in der Nähe.",
     "a": 1,
-    "why": "Ad b: a small ground-floor flat with no steps and a supermarket in the building. Ad l has shops at the door, but it is on the fourth floor without a lift."
+    "why": "Ad b: a small ground-floor apartment with no steps and a supermarket in the building. Ad l has shops at the door, but it is on the fourth floor without an elevator."
    },
    {
     "s": "Sie machen von März bis Mai ein Praktikum in Freiburg und brauchen für diese Zeit ein möbliertes Zimmer.",
@@ -142,27 +142,27 @@
    {
     "s": "Sie möchten fast keine Miete zahlen. Dafür helfen Sie gern im Garten oder gehen für jemanden einkaufen.",
     "a": 10,
-    "why": "Ad k: instead of rent, you help an older lady in the garden and with shopping and pay only 80 euros for costs. All the other ads ask for normal rent."
+    "why": "Ad k: instead of rent, you help an older lady in the garden and with shopping and pay only 80 euros for utilities. All the other ads ask for normal rent."
    },
    {
     "s": "Sie haben zwei kleine Kinder und suchen eine Wohnung oder ein Haus mit Garten. Sie können höchstens 1.400 Euro warm zahlen.",
     "a": 9,
-    "why": "Ad j: four rooms with a garden for 1,350 euros including costs. The house in ad e also has a garden, but it costs 1,690 euros plus extra costs."
+    "why": "Ad j: four rooms with a garden for 1,350 euros including utilities. The house in ad e also has a garden, but it costs 1,690 euros plus utilities."
    },
    {
     "s": "Sie möchten im August mit Ihrem Mann, Ihren zwei Kindern und Ihrem Hund eine Woche an einem See verbringen.",
     "a": -1,
-    "why": "No ad fits: the holiday flat in ad h is at a lake, free in August and big enough for four people, but pets are not allowed. So the answer is x."
+    "why": "No ad fits: the vacation apartment in ad h is at a lake, free in August and big enough for four people, but pets are not allowed. So the answer is x."
    },
    {
     "s": "Ihre Kinder sind ausgezogen. Sie möchten Ihre 4-Zimmer-Wohnung am Stadtrand gegen eine kleinere Wohnung im Zentrum tauschen.",
     "a": 0,
-    "why": "Ad a: a couple wants to swap their small flat in the city centre for one with three or four rooms, also on the edge of town. Ad l is in the old town, but it is only for rent."
+    "why": "Ad a: a couple wants to swap their small apartment in the city center for one with three or four rooms, even on the edge of town. Ad l is in the old town, but it is only for rent."
    },
    {
     "s": "Ihr Sohn (17) beginnt im September eine Ausbildung in Freiburg. Er sucht ein Zimmer mit eigenem Bad für höchstens 350 Euro.",
     "a": 6,
-    "why": "Ad g: rooms with their own bathroom for 330 euros for young people in training, and you move in on 1 September. Ad d costs 390 euros and the bathroom is shared."
+    "why": "Ad g: rooms with their own bathroom for 330 euros for young people in training, and you move in on September 1. Ad d costs 390 euros and the bathroom is shared."
    },
    {
     "s": "Sie arbeiten ab März für sechs Monate in Freiburg und suchen eine möblierte Wohnung mit eigener Küche.",
@@ -207,12 +207,12 @@
    {
     "text": "Das Sommerfest im Bremer Stadtteil Gröpelingen findet in diesem Jahr nicht auf dem Marktplatz statt. Dort wird gerade eine neue Straßenbahnlinie gebaut. Die Veranstalter haben deshalb einen neuen Platz gefunden: den Sportplatz der Grundschule in der Bergstraße. Das Programm bleibt gleich: Bands aus dem Viertel spielen, es gibt Essen aus vielen Ländern und einen Flohmarkt für Kinder. Das Fest beginnt am Samstag, 14. Juni, um 12 Uhr.",
     "a": 1,
-    "why": "The festival moves to a new place because of building work: headline b. Headline g is wrong: there is a flea market for children, but not on the market square."
+    "why": "The festival moves to a new place because of construction work: headline b. Headline g is wrong: there is a flea market for children, but not on the market square."
    },
    {
     "text": "Das Theater Münster plant ein Stück über die Geschichte der Stadt und sucht dafür Menschen ohne Bühnenerfahrung. Mitmachen können Frauen und Männer zwischen 18 und 80 Jahren, die gern von ihrem Leben in Münster erzählen. Geprobt wird ab September zweimal pro Woche am Abend. Geld gibt es nicht, aber alle Mitspieler bekommen zwei Freikarten für die Premiere. Anmeldungen nimmt das Theater bis zum 31. Juli an.",
     "a": 5,
-    "why": "The theatre looks for adults without stage experience for a play about the city: headline f. Headline c is wrong: it wants people aged 18 to 80, not children."
+    "why": "The theater looks for adults without stage experience for a play about the city: headline f. Headline c is wrong: it wants people aged 18 to 80, not children."
    }
   ]
  },
@@ -221,7 +221,7 @@
   "kind": "lv2",
   "theme": "Kantinenessen",
   "title": "Drei Tage ohne Fleisch: Eine Kantine stellt um",
-  "text": "Mittags ist es in der Kantine eines Maschinenbauunternehmens in Mannheim voll. Jeden Tag gehen hier etwa 1.200 Essen über die Theke. Seit April gibt es aber nur noch an zwei Tagen pro Woche Fleisch oder Fisch: am Dienstag und am Donnerstag. An den anderen Tagen kocht die Küche nur vegetarisch. „Die Idee kam von den Mitarbeitern selbst, mit den Fleischpreisen hat das nichts zu tun“, erzählt Küchenchef Kemal Aydin. Bei einer Umfrage hatten sich viele gesünderes und leichteres Essen gewünscht.\n\nGanz einfach war der Anfang nicht. Vor allem Kollegen aus der Produktion, die körperlich schwer arbeiten, haben sich beschwert. Im ersten Monat kamen fast zehn Prozent weniger Gäste in die Kantine. Die Küche hat deshalb die Rezepte geändert: Die vegetarischen Gerichte sind jetzt größer und machen länger satt, zum Beispiel Linseneintopf oder Nudeln mit Bohnen und Käse. Inzwischen essen wieder genauso viele Menschen in der Kantine wie vor der Umstellung, auch aus der Produktion.\n\nGleichzeitig wollte die Kantine weniger Essen wegwerfen. Früher landeten jeden Tag rund 80 Kilo im Müll. Heute können die Mitarbeiter ihr Mittagessen bis 10 Uhr über eine App bestellen. Wer das macht, zahlt 50 Cent weniger. Natürlich kann man auch weiter spontan kommen und an der Theke wählen. Weil die Küche jetzt besser planen kann, sind es nur noch 30 Kilo am Tag. Die Reste sollen ab nächstem Jahr an eine Hilfsorganisation gehen.\n\nDie Ernährungswissenschaftlerin Lena Hoffmann von der Hochschule Fulda findet das Beispiel gut. Sie warnt aber: „Für kleine Kantinen mit wenig Personal ist so eine Umstellung schwer.“ Frisches vegetarisches Essen braucht mehr Zeit und Köche, die neue Rezepte lernen. Trotzdem sieht Hoffmann einen klaren Trend: Immer mehr Betriebe bieten jeden Tag mindestens ein Gericht ohne Fleisch an.\n\nFür Küchenchef Aydin ist das Wichtigste, dass die Mitarbeiter von Anfang an mitreden durften. „Wenn man den Leuten etwas wegnimmt, braucht man Geduld und gute Ideen“, sagt er. Das Beispiel aus Mannheim zeigt: Eine Kantine kann die Essgewohnheiten verändern, wenn sie die Wünsche der Gäste ernst nimmt und sich Zeit lässt.",
+  "text": "Mittags ist es in der Kantine eines Maschinenbauunternehmens in Mannheim voll. Jeden Tag gehen hier etwa 1.200 Essen über die Theke. Seit April gibt es aber nur noch an zwei Tagen pro Woche Fleisch oder Fisch: am Dienstag und am Donnerstag. An den anderen Tagen kocht die Küche nur vegetarisch. „Die Idee kam von den Mitarbeitern selbst, mit den Fleischpreisen hat das nichts zu tun“, erzählt Küchenchef Kemal Aydin. Bei einer Umfrage hatten sich viele gesünderes und leichteres Essen gewünscht.\n\nGanz einfach war der Anfang nicht. Vor allem Kollegen aus der Produktion, die körperlich schwer arbeiten, haben sich beschwert. Im ersten Monat kamen fast zehn Prozent weniger Gäste in die Kantine. Die Küche hat deshalb die Rezepte geändert: Die vegetarischen Gerichte sind jetzt größer und machen länger satt, zum Beispiel Linseneintopf oder Nudeln mit Bohnen und Käse. Inzwischen essen wieder genauso viele Menschen in der Kantine wie vor der Umstellung, auch aus der Produktion.\n\nGleichzeitig wollte die Kantine weniger Essen wegwerfen. Früher landeten jeden Tag rund 80 Kilo im Müll. Heute können die Mitarbeiter ihr Mittagessen bis 10 Uhr über eine App bestellen. Wer das macht, zahlt 50 Cent weniger. Natürlich kann man auch weiter spontan kommen und an der Theke wählen. Weil die Küche jetzt besser planen kann, sind es nur noch 30 Kilo am Tag. Die Reste sollen ab nächstem Jahr an eine Hilfsorganisation gehen.\n\nDie Ernährungswissenschaftlerin Katrin Seidel von der Hochschule Fulda findet das Beispiel gut. Sie warnt aber: „Für kleine Kantinen mit wenig Personal ist so eine Umstellung schwer.“ Frisches vegetarisches Essen braucht mehr Zeit und Köche, die neue Rezepte lernen. Trotzdem sieht Seidel einen klaren Trend: Immer mehr Betriebe bieten jeden Tag mindestens ein Gericht ohne Fleisch an.\n\nFür Küchenchef Aydin ist das Wichtigste, dass die Mitarbeiter von Anfang an mitreden durften. „Wenn man den Leuten etwas wegnimmt, braucht man Geduld und gute Ideen“, sagt er. Das Beispiel aus Mannheim zeigt: Eine Kantine kann die Essgewohnheiten verändern, wenn sie die Wünsche der Gäste ernst nimmt und sich Zeit lässt.",
   "items": [
    {
     "q": "Die Kantine bietet seit April weniger Fleisch an, weil …",
@@ -253,18 +253,18 @@
      "gibt die Kantine schon jetzt alle Reste an eine Hilfsorganisation."
     ],
     "a": 0,
-    "why": "Employees who order by app before 10 a.m. pay 50 cents less. Option c is wrong: the leftovers will only go to an aid organisation from next year.",
+    "why": "Employees who order by app before 10 a.m. pay 50 cents less. Option c is wrong: the leftovers will only go to an aid organization from next year.",
     "ev": "Wer das macht, zahlt 50 Cent weniger."
    },
    {
-    "q": "Was sagt Lena Hoffmann?",
+    "q": "Was sagt Katrin Seidel?",
     "o": [
      "Alle Kantinen sollten nur noch vegetarisch kochen.",
      "Kantinen mit wenigen Mitarbeitern schaffen so eine Änderung nicht so leicht.",
      "Immer mehr Betriebe kochen an drei Tagen pro Woche ohne Fleisch."
     ],
     "a": 1,
-    "why": "She warns that such a change is hard for small canteens with few staff. Option c is wrong: the trend she sees is at least one meat-free dish every day, not three days without meat.",
+    "why": "She warns that such a change is hard for small cafeterias with few staff. Option c is wrong: the trend she sees is at least one meat-free dish every day, not three days without meat.",
     "ev": "Für kleine Kantinen mit wenig Personal ist so eine Umstellung schwer."
    },
    {
@@ -272,10 +272,10 @@
     "o": [
      "Eine Kantine kann sich erfolgreich verändern, wenn sie auf ihre Gäste hört und geduldig ist.",
      "Mitarbeiter wollen in der Kantine am liebsten jeden Tag Fleisch essen.",
-     "Mit einer App lassen sich alle Probleme einer Kantine lösen."
+     "Mit einer App zum Bestellen lassen sich die meisten Probleme einer großen Kantine schnell lösen."
     ],
     "a": 0,
-    "why": "The last sentence gives the main point: a canteen can change eating habits if it listens to its guests and takes its time. The app is only one part of the story, so c is wrong.",
+    "why": "The last sentence gives the main point: a cafeteria can change eating habits if it listens to its guests and takes its time. The app is only one part of the story, so c is wrong.",
     "ev": "Eine Kantine kann die Essgewohnheiten verändern, wenn sie die Wünsche der Gäste ernst nimmt und sich Zeit lässt."
    }
   ]
@@ -339,7 +339,7 @@
    {
     "s": "Sie möchten in einem Chor singen, können aber keine Noten lesen. Zeit haben Sie nur am Wochenende.",
     "a": 0,
-    "why": "Ad a: the choir practises on Saturdays and you do not need to read music. Ad g is also a choir, but it practises on Wednesdays and you must read music."
+    "why": "Ad a: the choir rehearses on Saturdays and you do not need to read music. Ad g is also a choir, but it rehearses on Wednesdays and you must read music."
    },
    {
     "s": "Ihre Tochter ist acht und kann noch nicht richtig schwimmen. Sie hat nur nachmittags unter der Woche Zeit.",
@@ -369,7 +369,7 @@
    {
     "s": "Ihr Fahrrad ist kaputt. Sie möchten lernen, wie man es selbst repariert, haben aber kein Werkzeug.",
     "a": 7,
-    "why": "Ad h: in the youth centre you can repair your bike yourself. There are tools, and helpers show you how to do it."
+    "why": "Ad h: in the youth center you can repair your bike yourself. There are tools, and helpers show you how to do it."
    },
    {
     "s": "Sie möchten nach der Arbeit gegen 18 Uhr in einer Gruppe laufen, aber nicht Mitglied in einem Verein werden.",
@@ -379,7 +379,7 @@
    {
     "s": "Sie singen seit Jahren Tenor in einem Chor und können Noten lesen. Jetzt suchen Sie einen Chor, der unter der Woche probt.",
     "a": 6,
-    "why": "Ad g: this choir is looking for tenors who can read music, and it practises on Wednesday evenings. The choir in ad a practises only on Saturdays."
+    "why": "Ad g: this choir is looking for tenors who can read music, and it rehearses on Wednesday evenings. The choir in ad a rehearses only on Saturdays."
    },
    {
     "s": "Ihr Sohn ist sechs und soll schwimmen lernen. Unter der Woche hat er keine Zeit, nur am Wochenende.",
@@ -414,12 +414,12 @@
    {
     "text": "In Wien kommen seit drei Jahren ältere Freiwillige in die Volksschulen und lesen einmal pro Woche mit Kindern, die beim Lesen Hilfe brauchen. Die meisten Lesepaten sind über 60 Jahre alt, viele waren früher selbst Lehrer. Inzwischen machen 140 Frauen und Männer mit, aber an vielen Schulen warten noch Kinder auf einen Paten. Wer mitmachen möchte, braucht keine Ausbildung: Ein kostenloser Kurs an zwei Nachmittagen bereitet auf die Aufgabe vor.",
     "a": 2,
-    "why": "Older volunteers read with children who need help: headline c. Headline h turns it around: here older people help children, it is not pupils reading in a care home."
+    "why": "Older volunteers read with children who need help: headline c. Headline h turns it around: here older people help children, it is not students reading in a nursing home."
    },
    {
     "text": "Seit Montag bekommen die Kinder an zehn Dortmunder Grundschulen vor dem Unterricht ein Frühstück, und zwar kostenlos. Es gibt Brot, Obst, Joghurt und Tee. Das Geld kommt von einer Stiftung, die das Projekt zunächst für zwei Jahre bezahlt. Eltern helfen beim Vorbereiten, jeden Morgen ab 7 Uhr. Die Schulen hoffen, dass die Kinder so besser lernen können. Lehrerinnen berichten, dass viele Kinder bisher ohne Frühstück in die Schule kamen.",
     "a": 6,
-    "why": "Ten primary schools give children a free breakfast: headline g. Headline a is wrong: a foundation pays, and parents only help to prepare it."
+    "why": "Ten elementary schools give children a free breakfast: headline g. Headline a is wrong: a foundation pays, and parents only help to prepare it."
    },
    {
     "text": "So viele Anmeldungen wie noch nie: Am Abendgymnasium in Hamburg lernen in diesem Herbst über 600 Erwachsene für das Abitur, den höchsten Schulabschluss in Deutschland. Die meisten sind zwischen 25 und 40 Jahre alt und arbeiten tagsüber. Der Unterricht findet an vier Abenden pro Woche statt. Einen Teil davon können die Teilnehmer seit diesem Jahr auch online besuchen. Das macht es vor allem für Eltern leichter, sagt die Schulleiterin.",
@@ -429,7 +429,7 @@
    {
     "text": "Vor der Grundschule in der Lindenstraße in Köln ist es morgens jetzt ruhiger. Zwischen 7.30 und 8.15 Uhr dürfen dort keine Autos mehr fahren. Eltern, die ihre Kinder mit dem Auto bringen, müssen an einer neuen „Elternhaltestelle“ 300 Meter vor der Schule halten. Den Rest des Weges gehen die Kinder zu Fuß. Die Stadt will so für mehr Sicherheit sorgen. Wenn der Versuch gut läuft, sollen weitere Schulen folgen.",
     "a": 1,
-    "why": "In the morning, cars may no longer drive in front of the school: headline b. Headline f is wrong: the new stop 300 metres away is for parents' cars, not for a bus."
+    "why": "In the morning, cars may no longer drive in front of the school: headline b. Headline f is wrong: the new stop 300 meters away is for parents' cars, not for a bus."
    }
   ]
  },
@@ -445,7 +445,7 @@
     "o": [
      "die Schule Smartphones im Unterricht verbietet.",
      "die Kinder schon mit neun Jahren lernen, wie ein Smartphone funktioniert.",
-     "alle Kinder ihr Smartphone später, aber zur gleichen Zeit bekommen."
+     "die Kinder ihr erstes Smartphone später und im gleichen Alter bekommen."
     ],
     "a": 2,
     "why": "The families promise each other to buy the first smartphone only at 13, so no child has to wait alone. Option a is wrong: the school is not part of the pact.",
@@ -455,7 +455,7 @@
     "q": "Was erfährt man über den Pakt?",
     "o": [
      "Viele Kinder haben ein einfaches Telefon, damit man sie anrufen kann.",
-     "Alle Familien der drei Klassen haben unterschrieben.",
+     "Die Eltern aller 80 Kinder aus den drei Klassen haben schon unterschrieben.",
      "Die Kinder haben den Pakt selbst unterschrieben."
     ],
     "a": 0,
@@ -481,7 +481,7 @@
      "Eltern sollten mit ihrem eigenen Verhalten ein Beispiel geben."
     ],
     "a": 2,
-    "why": "For her the most important thing is that adults set an example, for example no phone at dinner. Option a is wrong: she says a later smartphone alone solves no problems.",
+    "why": "For her the most important thing is that adults set a good example, such as not looking at the phone at dinner. Option a is wrong: she says a later smartphone alone solves no problems.",
     "ev": "Wer beim Abendessen selbst ständig aufs Handy schaut, kann vom Kind nicht verlangen, dass es das Handy weglegt."
    },
    {

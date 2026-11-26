@@ -26,10 +26,10 @@
      "right": "Viele kennen die Vorhersage und gehen trotzdem spät los.",
      "wrong": [
       "Die meisten lesen vor der Wanderung keinen Wetterbericht.",
-      "Viele klettern auch bei dunklen Wolken an Felswänden."
+      "Die Kletterer hören bei dunklen Wolken sofort auf."
      ],
      "evidence": "In der Realität sieht es jedoch oft anders aus: Viele Besucher lesen den Wetterbericht zwar, brechen aber trotzdem erst gegen Mittag auf. Manche Kletterer suchen außerdem an senkrechten Felswänden den Nervenkitzel, auch wenn sich schon dunkle Wolken zeigen.",
-     "why": "Zwar ... trotzdem means many visitors do read the weather report but still leave around noon. Climbing under dark clouds is something only some climbers do (manche Kletterer), not many visitors.",
+     "why": "Zwar ... trotzdem means many visitors do read the weather report but still leave around noon. Some climbers (manche Kletterer) keep climbing even when dark clouds appear, so they do not all stop right away.",
      "trap": "flip",
      "words": [
       "W1889",

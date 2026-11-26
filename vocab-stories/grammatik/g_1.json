@@ -1,0 +1,1476 @@
+[
+ {
+  "id": "satz-hauptsatz",
+  "group": "Satzbau",
+  "title": "Der Hauptsatz: das Verb auf Position 2",
+  "level": "A1",
+  "summary": "In a German statement the conjugated verb always stands in position 2, and a second verb part goes to the very end. You need this in every sentence you write or say. Yes/no questions and requests start with the verb.",
+  "sections": [
+   {
+    "h": "Die Grundregel: das Verb auf Position 2",
+    "p": [
+     "In a statement the conjugated verb (the verb with the ending for the subject) is always the second element. It is the second element, not the second word. W-questions work the same way. Only yes/no questions and requests start with the verb.",
+     "Position 1 holds exactly one element. It can be the subject, a time, a place, an object or a word like leider. It can be long: Nach dem Kurs am Montagabend is one element.",
+     "If position 1 is not the subject, the subject usually comes right after the verb. This is called Inversion. The verb itself never moves. A short object pronoun may also stand before a noun subject: Gestern hat mich meine Chefin angerufen (see Die Reihenfolge im Satz).",
+     "Even a whole side clause can be position 1: Wenn ich Zeit habe, komme ich gern mit. (See Nebensätze: das Verb am Ende.)",
+     "Some words stand before position 1 and don't count: und, aber, oder, denn, sondern, and also ja, nein and the name of the person you speak to: Ja, ich komme. Frau Weber, ich habe eine Frage."
+    ],
+    "table": {
+     "head": [
+      "Position 1",
+      "Position 2: Verb",
+      "Rest"
+     ],
+     "rows": [
+      [
+       "Ich",
+       "arbeite",
+       "am Montag im Büro."
+      ],
+      [
+       "Am Montag",
+       "arbeite",
+       "ich im Büro."
+      ],
+      [
+       "Im Büro",
+       "arbeite",
+       "ich nur am Montag."
+      ],
+      [
+       "Leider",
+       "habe",
+       "ich am Montag keine Zeit."
+      ],
+      [
+       "Den Termin",
+       "habe",
+       "ich leider vergessen."
+      ],
+      [
+       "Wenn ich Zeit habe,",
+       "komme",
+       "ich gern mit."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Morgen fahre ich mit dem Zug nach Hamburg.",
+      "Tomorrow I'm taking the train to Hamburg."
+     ],
+     [
+      "Nach dem Kurs am Montagabend gehe ich ins Fitnessstudio.",
+      "After the class on Monday evening I go to the gym."
+     ],
+     [
+      "Zum Glück hat die Apotheke heute lange offen.",
+      "Luckily the pharmacy is open late today."
+     ]
+    ]
+   },
+   {
+    "h": "Die Satzklammer: zwei Verbteile",
+    "p": [
+     "Many sentences have two verb parts. The conjugated part stands in position 2. The second part goes to the very end of the clause. Everything else goes in between, as if inside a bracket. This is the Satzklammer.",
+     "You build a bracket with a modal verb (+ infinitive), the Perfekt (haben or sein + Partizip II) and a separable verb (the prefix goes to the end). werden (Futur, Passiv) and würde work the same way.",
+     "A modal verb with a separable verb: the infinitive stays in one piece at the end. Ich muss morgen früh aufstehen.",
+     "A side clause or a zu-infinitive comes after the closing verb part: Ich habe vergessen, dich anzurufen."
+    ],
+    "table": {
+     "head": [
+      "Position 1",
+      "Position 2",
+      "Mitte",
+      "Ende"
+     ],
+     "rows": [
+      [
+       "Ich",
+       "muss",
+       "morgen zum Arzt",
+       "gehen."
+      ],
+      [
+       "Wir",
+       "haben",
+       "gestern lange",
+       "gearbeitet."
+      ],
+      [
+       "Sie",
+       "ist",
+       "letzte Woche nach Wien",
+       "gefahren."
+      ],
+      [
+       "Der Zug",
+       "kommt",
+       "um 8 Uhr in Köln",
+       "an."
+      ],
+      [
+       "Ich",
+       "werde",
+       "Sie morgen",
+       "anrufen."
+      ],
+      [
+       "Ich",
+       "würde",
+       "gern einen Termin",
+       "vereinbaren."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Am Wochenende möchte ich meine Eltern besuchen.",
+      "This weekend I'd like to visit my parents."
+     ],
+     [
+      "Ich rufe Sie morgen Vormittag an.",
+      "I'll call you tomorrow morning."
+     ],
+     [
+      "Gestern bin ich viel zu spät aufgestanden.",
+      "Yesterday I got up far too late."
+     ]
+    ]
+   },
+   {
+    "h": "W-Fragen",
+    "p": [
+     "The question word stands in position 1, the verb in position 2, then the subject. A second verb part still goes to the end.",
+     "Question words: wer, was, wann, wo, wohin, woher, wie, warum, welcher. A question word with the words that belong to it (a preposition, a noun, lange) is one element in position 1: Um wie viel Uhr, Mit wem, Seit wann, Wie lange, Welchen Bus.",
+     "If wer or was is the subject, the verb simply follows: Wer kommt heute? Was ist passiert?"
+    ],
+    "ex": [
+     [
+      "Wann beginnt der Kurs?",
+      "When does the course start?"
+     ],
+     [
+      "Um wie viel Uhr kommt der Techniker morgen?",
+      "What time is the technician coming tomorrow?"
+     ],
+     [
+      "Wo kann ich das Formular abgeben?",
+      "Where can I hand in the form?"
+     ],
+     [
+      "Seit wann wohnen Sie in Berlin?",
+      "How long have you lived in Berlin?"
+     ]
+    ]
+   },
+   {
+    "h": "Ja/Nein-Fragen",
+    "p": [
+     "A yes/no question starts with the conjugated verb. The subject comes next. A second verb part still goes to the end.",
+     "In writing, always use this order. A statement with a question mark (Sie kommen morgen?) is only for checking or surprise in speech."
+    ],
+    "ex": [
+     [
+      "Haben Sie morgen Vormittag Zeit?",
+      "Do you have time tomorrow morning?"
+     ],
+     [
+      "Kann ich mit Karte bezahlen?",
+      "Can I pay by card?"
+     ],
+     [
+      "Ist das Zimmer noch frei?",
+      "Is the room still available?"
+     ],
+     [
+      "Hast du die Miete schon überwiesen?",
+      "Have you transferred the rent yet?"
+     ]
+    ]
+   },
+   {
+    "h": "Der Imperativsatz",
+    "p": [
+     "In a request or an instruction the verb stands in position 1. With Sie and wir, the pronoun follows the verb. With du and ihr there is no pronoun.",
+     "The separable prefix still goes to the end: Ruf mich an! bitte can stand in the middle (Ruf mich bitte an!) or at the very start (Bitte warten Sie hier.). It doesn't change the order.",
+     "The forms (gib, nimm, sei, seien Sie) are in the topic Imperativ."
+    ],
+    "ex": [
+     [
+      "Kommen Sie bitte herein.",
+      "Please come in."
+     ],
+     [
+      "Ruf mich bitte nach dem Termin an!",
+      "Please call me after the appointment!"
+     ],
+     [
+      "Seid bitte um 8 Uhr am Bahnhof.",
+      "Please be at the station at 8."
+     ],
+     [
+      "Machen wir eine Pause!",
+      "Let's take a break!"
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Leider ich kann am Freitag nicht kommen.",
+    "Leider kann ich am Freitag nicht kommen.",
+    "leider is in position 1, so the verb comes next and the subject follows it."
+   ],
+   [
+    "Ich muss gehen morgen zum Arzt.",
+    "Ich muss morgen zum Arzt gehen.",
+    "With a modal verb, the infinitive goes to the very end."
+   ],
+   [
+    "Ich habe gekauft ein neues Fahrrad.",
+    "Ich habe ein neues Fahrrad gekauft.",
+    "The Partizip II goes to the end of the clause."
+   ],
+   [
+    "Ich anrufe Sie morgen.",
+    "Ich rufe Sie morgen an.",
+    "In a main clause a separable verb splits: the verb is in position 2, the prefix at the end."
+   ],
+   [
+    "Wann du kommst nach Hause?",
+    "Wann kommst du nach Hause?",
+    "In a W-question the verb comes right after the question word, then the subject."
+   ],
+   [
+    "Sie können mir bitte helfen?",
+    "Können Sie mir bitte helfen?",
+    "A yes/no question starts with the conjugated verb."
+   ]
+  ],
+  "exam": "In Sprachbausteine Teil 1 the verb position often shows which word fits a gap. In Schreiben, verb position is part of Formale Richtigkeit, and varied sentence starts help the Kommunikative Gestaltung: start some sentences with a time word or Leider, then put the verb right after it.",
+  "items": [
+   {
+    "q": "Leider ___ am Donnerstag nicht zum Kurs kommen.",
+    "o": [
+     "ich kann",
+     "kann ich",
+     "ich können"
+    ],
+    "a": 1,
+    "why": "Leider fills position 1, so the verb kann comes next and the subject ich follows. ich kann would put the verb in position 3."
+   },
+   {
+    "q": "Ich möchte am Samstag mit meiner Familie einen Ausflug ___.",
+    "o": [
+     "machen",
+     "mache",
+     "gemacht"
+    ],
+    "a": 0,
+    "why": "möchte is a modal verb, so the second verb part is the infinitive at the end: machen. gemacht would need haben, not möchte."
+   },
+   {
+    "q": "Der Deutschkurs ___ um 18 Uhr an.",
+    "o": [
+     "anfängt",
+     "fängt",
+     "fangen"
+    ],
+    "a": 1,
+    "why": "anfangen is separable. In a main clause fängt stands in position 2 and an goes to the end. anfängt in one piece is for side clauses."
+   },
+   {
+    "q": "Wie lange ___ schon in Berlin?",
+    "o": [
+     "wohnst du",
+     "du wohnst",
+     "wohnt du"
+    ],
+    "a": 0,
+    "why": "In a W-question the verb comes right after the question word, then the subject: Wie lange wohnst du? du wohnst puts the verb in position 3, and wohnt is the wrong form for du."
+   },
+   {
+    "q": "Kannst du mich morgen vom Bahnhof ___?",
+    "o": [
+     "holen ab",
+     "abholst",
+     "abholen"
+    ],
+    "a": 2,
+    "why": "After the modal verb kannst, the infinitive goes to the end in one piece: abholen. holen ab splits a verb that must stay together here."
+   },
+   {
+    "q": "Die Heizung ist kaputt. Ruf bitte heute noch den Vermieter ___!",
+    "o": [
+     "anrufen",
+     "angerufen",
+     "an"
+    ],
+    "a": 2,
+    "why": "In the imperative the verb ruf stands in position 1 and the separable prefix an goes to the end. The infinitive anrufen doesn't fit after ruf."
+   }
+  ]
+ },
+ {
+  "id": "satz-nebensatz",
+  "group": "Satzbau",
+  "title": "Nebensätze: das Verb am Ende",
+  "level": "A2",
+  "summary": "A side clause (Nebensatz) starts with a word like weil, dass, wenn or ob, and its conjugated verb goes to the very end. You need side clauses to give reasons, conditions and opinions in emails and in the oral exam.",
+  "sections": [
+   {
+    "h": "Die Grundregel: das konjugierte Verb am Ende",
+    "p": [
+     "A side clause depends on a main clause. It starts with a connector like weil, dass, wenn, ob or obwohl, and the conjugated verb goes to the very end.",
+     "The subject usually comes right after the connector: weil ich, dass er, wenn wir. The rest keeps the normal middle order.",
+     "A comma always separates the side clause from the main clause."
+    ],
+    "table": {
+     "head": [
+      "Hauptsatz",
+      "Konnektor",
+      "Subjekt und Mitte",
+      "Verb am Ende"
+     ],
+     "rows": [
+      [
+       "Ich bleibe heute zu Hause,",
+       "weil",
+       "ich Fieber",
+       "habe."
+      ],
+      [
+       "Ich hoffe,",
+       "dass",
+       "es Ihnen gut",
+       "geht."
+      ],
+      [
+       "Sag mir bitte,",
+       "ob",
+       "du am Samstag Zeit",
+       "hast."
+      ],
+      [
+       "Wir grillen im Garten,",
+       "wenn",
+       "das Wetter schön",
+       "ist."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich bin froh, dass die Prüfung vorbei ist.",
+      "I'm glad that the exam is over."
+     ],
+     [
+      "Ich rufe dich an, wenn ich zu Hause bin.",
+      "I'll call you when I'm home."
+     ]
+    ]
+   },
+   {
+    "h": "Zwei Verbteile im Nebensatz",
+    "p": [
+     "If the side clause has two verb parts, both go to the end. The conjugated verb is the very last word: dass er kommen kann, weil er gekommen ist.",
+     "So the end of the side clause is: infinitive or Partizip II first, then the modal verb, haben, sein, werden or würde. Only for reading (B1: verstehen): a modal verb in the Perfekt puts haben before the two infinitives, as in weil ich gestern habe arbeiten müssen. When you write, use the Präteritum: weil ich gestern arbeiten musste."
+    ],
+    "table": {
+     "head": [
+      "Form",
+      "Hauptsatz",
+      "Nebensatz"
+     ],
+     "rows": [
+      [
+       "Modalverb",
+       "Er kann morgen kommen.",
+       "…, dass er morgen kommen kann."
+      ],
+      [
+       "Perfekt mit sein",
+       "Er ist gestern gekommen.",
+       "…, weil er gestern gekommen ist."
+      ],
+      [
+       "Perfekt mit haben",
+       "Sie hat die Rechnung bezahlt.",
+       "…, ob sie die Rechnung bezahlt hat."
+      ],
+      [
+       "Futur",
+       "Es wird morgen regnen.",
+       "…, dass es morgen regnen wird."
+      ],
+      [
+       "Passiv",
+       "Die Heizung wird repariert.",
+       "…, wenn die Heizung repariert wird."
+      ],
+      [
+       "würde",
+       "Ich würde gern kommen.",
+       "…, dass ich gern kommen würde."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Es tut mir leid, dass ich gestern nicht kommen konnte.",
+      "I'm sorry that I couldn't come yesterday."
+     ],
+     [
+      "Ich weiß nicht, ob ich das Formular richtig ausgefüllt habe.",
+      "I don't know if I filled out the form correctly."
+     ]
+    ]
+   },
+   {
+    "h": "Trennbare Verben im Nebensatz",
+    "p": [
+     "In a side clause a separable verb is not split. It stands in one piece at the end: weil er früh aufsteht (not: weil er steht früh auf).",
+     "With a modal verb the infinitive is one word too: dass ich dich morgen anrufen kann. In the Perfekt the Partizip has ge in the middle: weil der Zug spät angekommen ist."
+    ],
+    "ex": [
+     [
+      "Ich bin müde, weil ich jeden Tag um 5 Uhr aufstehe.",
+      "I'm tired because I get up at 5 every day."
+     ],
+     [
+      "Weißt du, wann der Film anfängt?",
+      "Do you know when the movie starts?"
+     ],
+     [
+      "Ruf mich an, wenn du am Bahnhof ankommst.",
+      "Call me when you arrive at the station."
+     ]
+    ]
+   },
+   {
+    "h": "Der Nebensatz zuerst: Verb, Verb",
+    "p": [
+     "A side clause can come first. Then the whole side clause is position 1 of the main clause.",
+     "So the main clause starts with its conjugated verb, and the subject comes after it. At the comma two verbs meet: Verb, Verb.",
+     "This is one of the most common mistakes in emails. Check every sentence that starts with wenn, weil, obwohl, als or falls."
+    ],
+    "table": {
+     "head": [
+      "Nebensatz (Position 1)",
+      "Verb",
+      "Rest"
+     ],
+     "rows": [
+      [
+       "Wenn ich Zeit habe,",
+       "komme",
+       "ich gern mit."
+      ],
+      [
+       "Weil mein Bus Verspätung hatte,",
+       "bin",
+       "ich zu spät gekommen."
+      ],
+      [
+       "Obwohl es geregnet hat,",
+       "sind",
+       "wir spazieren gegangen."
+      ],
+      [
+       "Falls Sie Fragen haben,",
+       "können",
+       "Sie mich gern anrufen."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Das Komma",
+    "p": [
+     "Between a main clause and a side clause there is always a comma, also before dass, ob and wenn. This is a fixed rule in German, not a matter of style.",
+     "If a side clause stands in the middle of a main clause, put a comma before and after it: Der Termin, den Sie vorgeschlagen haben, passt mir gut. (This is a relative clause, see Relativsätze.)",
+     "Two side clauses joined by und or oder need no comma between them: Ich bleibe zu Hause, weil ich krank bin und weil es regnet."
+    ]
+   },
+   {
+    "h": "Welche Wörter leiten einen Nebensatz ein?",
+    "p": [
+     "When these words start a side clause, the conjugated verb goes to the end. Most of them have their own topic in this section. Careful: some have a second job. während, seit and bis are also prepositions (während der Pause), and W-words in a direct question keep the verb in position 2 (Wann kommst du?)."
+    ],
+    "table": {
+     "head": [
+      "Bedeutung",
+      "Wörter"
+     ],
+     "rows": [
+      [
+       "Grund",
+       "weil, da"
+      ],
+      [
+       "Gegengrund",
+       "obwohl"
+      ],
+      [
+       "Bedingung",
+       "wenn, falls"
+      ],
+      [
+       "Zeit",
+       "als, wenn, während, bevor, nachdem, seit, seitdem, bis, sobald"
+      ],
+      [
+       "Ziel und Folge",
+       "damit, sodass"
+      ],
+      [
+       "Art und Weise",
+       "indem"
+      ],
+      [
+       "Inhalt",
+       "dass, ob"
+      ],
+      [
+       "Indirekte Frage",
+       "wer, was, wann, wo, warum, wie …"
+      ],
+      [
+       "Relativsatz",
+       "der, die, das, wo, was …"
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich komme nicht, weil ich bin krank.",
+    "Ich komme nicht, weil ich krank bin.",
+    "After weil the conjugated verb goes to the end."
+   ],
+   [
+    "Ich hoffe, dass du kannst kommen.",
+    "Ich hoffe, dass du kommen kannst.",
+    "The modal verb is the last word, after the infinitive."
+   ],
+   [
+    "Ich war nicht da, weil ich habe den Bus verpasst.",
+    "Ich war nicht da, weil ich den Bus verpasst habe.",
+    "In the Perfekt, haben or sein is the last word, after the Partizip II."
+   ],
+   [
+    "Ich bin müde, weil ich stehe jeden Tag früh auf.",
+    "Ich bin müde, weil ich jeden Tag früh aufstehe.",
+    "In a side clause a separable verb stays in one piece at the end."
+   ],
+   [
+    "Wenn ich Zeit habe, ich rufe dich an.",
+    "Wenn ich Zeit habe, rufe ich dich an.",
+    "The side clause is position 1, so the main clause starts with its verb: Verb, Verb."
+   ],
+   [
+    "Ich weiß dass er morgen kommt.",
+    "Ich weiß, dass er morgen kommt.",
+    "Always put a comma between a main clause and a side clause, also before dass."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often asks for the connector of a side clause (weil, dass, ob, wenn), and the verb at the end of the clause tells you that you need one. In Schreiben, a few correct side clauses show B1 range. Before you finish, check that the conjugated verb is the last word in each side clause.",
+  "items": [
+   {
+    "q": "Ich schreibe Ihnen, weil ich mich für den Deutschkurs ___.",
+    "o": [
+     "möchte anmelden",
+     "anmelden möchte",
+     "anmelden möchten"
+    ],
+    "a": 1,
+    "why": "After weil both verb parts go to the end, and the modal verb is the very last word: anmelden möchte. möchte anmelden is main-clause order, and möchten is the wrong form for ich."
+   },
+   {
+    "q": "Ich weiß nicht, ob der Zug pünktlich ___.",
+    "o": [
+     "ankommt",
+     "kommt an",
+     "ankommen"
+    ],
+    "a": 0,
+    "why": "ob starts a side clause, so the verb goes to the end and a separable verb stays in one piece: ankommt. kommt an is main-clause order."
+   },
+   {
+    "q": "Ich glaube, ___ der Termin am Montag besser passt.",
+    "o": [
+     "denn",
+     "deshalb",
+     "dass"
+    ],
+    "a": 2,
+    "why": "The verb passt is at the end, so the gap needs a word that starts a side clause: dass. After denn or deshalb the verb would stand in position 2."
+   },
+   {
+    "q": "Ich bin zu spät gekommen, weil ich den Bus ___.",
+    "o": [
+     "habe verpasst",
+     "verpasst habe",
+     "verpasst hat"
+    ],
+    "a": 1,
+    "why": "Perfekt in a side clause: the Partizip comes first and haben is the last word: verpasst habe. habe verpasst is main-clause order, and hat is the wrong form for ich."
+   },
+   {
+    "q": "Weil ich morgen einen Arzttermin habe, ___ leider nicht zur Arbeit kommen.",
+    "o": [
+     "ich kann",
+     "ich könnte",
+     "kann ich"
+    ],
+    "a": 2,
+    "why": "The weil clause is position 1 of the sentence, so the main clause starts with its verb: habe, kann ich. ich kann is the classic mistake here."
+   },
+   {
+    "q": "Ich bin froh, dass ich am Wochenende endlich ___ kann.",
+    "o": [
+     "ausschlafen",
+     "schlafe aus",
+     "ausgeschlafen"
+    ],
+    "a": 0,
+    "why": "kann is the last word of the dass clause. Before it comes the infinitive, and a separable infinitive is one word: ausschlafen. ausgeschlafen is a Partizip and doesn't go with kann."
+   }
+  ]
+ },
+ {
+  "id": "konnektoren",
+  "group": "Satzbau",
+  "title": "Konnektoren: und, aber, denn, deshalb, weil",
+  "level": "A2",
+  "summary": "Connectors link two ideas, and each one also decides the word order after it: normal order (denn), the verb right after it (deshalb) or the verb at the end (weil). The exam tests this often in the Sprachbausteine.",
+  "sections": [
+   {
+    "h": "Drei Gruppen im Vergleich",
+    "p": [
+     "Connectors fall into three groups. Two connectors can have the same meaning but a different word order. Always ask: where does the verb go after this word?"
+    ],
+    "table": {
+     "head": [
+      "Gruppe",
+      "Konnektoren",
+      "Danach folgt",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Position 0",
+       "und, aber, oder, denn, sondern",
+       "normaler Hauptsatz: Subjekt, Verb …",
+       "Ich bleibe heute zu Hause, denn ich bin krank."
+      ],
+      [
+       "Inversion",
+       "deshalb, trotzdem, dann, außerdem, sonst, danach",
+       "Verb, dann Subjekt …",
+       "Ich bin krank, deshalb bleibe ich heute zu Hause."
+      ],
+      [
+       "Verb am Ende",
+       "weil, obwohl, dass",
+       "Subjekt … Verb am Ende",
+       "Ich bleibe heute zu Hause, weil ich krank bin."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Position 0: und, aber, oder, denn, sondern",
+    "p": [
+     "These words join two main clauses. und, aber, oder and sondern can also join two words. They don't take a position, so the clause after them is a normal main clause with the verb in position 2.",
+     "Memory aid: ADUSO (aber, denn, und, sondern, oder).",
+     "Position 1 after them can also be something other than the subject: Ich habe heute keine Zeit, aber morgen kann ich kommen.",
+     "Put a comma before aber, denn and sondern. Before und and oder you usually don't need one.",
+     "After und and oder you can leave out a repeated subject: Ich gehe nach Hause und koche."
+    ],
+    "ex": [
+     [
+      "Wir nehmen den Zug, denn das Auto ist kaputt.",
+      "We're taking the train because the car is broken."
+     ],
+     [
+      "Ich habe am Montag keine Zeit, aber am Dienstag kann ich kommen.",
+      "I don't have time on Monday, but I can come on Tuesday."
+     ],
+     [
+      "Ich bezahle bar oder ich überweise das Geld.",
+      "I'll pay cash or I'll transfer the money."
+     ]
+    ]
+   },
+   {
+    "h": "Inversion: deshalb, trotzdem, dann, außerdem, sonst, danach",
+    "p": [
+     "These words are adverbs. They take position 1 themselves, so the verb comes right after them and the subject follows the verb.",
+     "Before them you can put a comma or a period. Both are correct.",
+     "They can also stand in the middle of the clause, after the verb. Then nothing changes: Ich bleibe deshalb zu Hause.",
+     "After und or aber they still take position 1: Ich bin müde und deshalb gehe ich früh ins Bett.",
+     "deswegen, darum and daher mean the same as deshalb. Careful: German also means so or therefore. English also is auch."
+    ],
+    "table": {
+     "head": [
+      "Wort",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "deshalb",
+       "that's why, so",
+       "Der Zug fällt aus, deshalb komme ich später."
+      ],
+      [
+       "trotzdem",
+       "still, anyway",
+       "Es regnet, trotzdem gehen wir spazieren."
+      ],
+      [
+       "dann",
+       "then",
+       "Zuerst kaufe ich ein, dann koche ich."
+      ],
+      [
+       "außerdem",
+       "also, besides",
+       "Die Wohnung ist hell. Außerdem ist sie günstig."
+      ],
+      [
+       "sonst",
+       "otherwise",
+       "Beeil dich, sonst verpasst du den Bus."
+      ],
+      [
+       "danach",
+       "after that",
+       "Ich habe bis 17 Uhr Kurs. Danach gehe ich einkaufen."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Verb am Ende: weil, obwohl, dass",
+    "p": [
+     "These words start a side clause, so the conjugated verb goes to the end. The details are in Nebensätze: das Verb am Ende.",
+     "obwohl and trotzdem are a pair, like weil and deshalb. obwohl stands before the problem (ich bin erkältet). trotzdem stands before the surprising result (ich gehe zur Arbeit)."
+    ],
+    "ex": [
+     [
+      "Ich gehe zur Arbeit, obwohl ich erkältet bin.",
+      "I'm going to work although I have a cold."
+     ],
+     [
+      "Ich bin erkältet, trotzdem gehe ich zur Arbeit.",
+      "I have a cold, but I'm going to work anyway."
+     ],
+     [
+      "Ich hoffe, dass Sie bald wieder gesund sind.",
+      "I hope you'll be well again soon."
+     ]
+    ]
+   },
+   {
+    "h": "Die typischen Fallen",
+    "p": [
+     "denn or weil? Both mean because. After denn the verb stays in position 2, after weil it goes to the end. A denn clause always comes second. To answer a warum question, use weil: Warum kommst du nicht? Weil ich arbeiten muss.",
+     "In casual speech you may hear weil with the verb in position 2. In writing and in the exam this is wrong.",
+     "deshalb or weil? They point in opposite directions. weil stands before the reason. deshalb stands before the result.",
+     "aber or sondern? Use sondern only after a negative (nicht, kein, nie), when the second part replaces the first. aber adds a contrast and keeps both parts true. After a negative you can still use aber if nothing is replaced: Das Zimmer ist nicht groß, aber es ist hell."
+    ],
+    "ex": [
+     [
+      "Ich bleibe zu Hause, weil ich krank bin.",
+      "I'm staying home because I'm sick. (weil + the reason)"
+     ],
+     [
+      "Ich bin krank, deshalb bleibe ich zu Hause.",
+      "I'm sick, so I'm staying home. (deshalb + the result)"
+     ],
+     [
+      "Der Kurs ist nicht am Montag, sondern am Mittwoch.",
+      "The course isn't on Monday but on Wednesday."
+     ],
+     [
+      "Der Kurs ist teuer, aber sehr gut.",
+      "The course is expensive but very good."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich bleibe zu Hause, weil ich bin krank.",
+    "Ich bleibe zu Hause, weil ich krank bin.",
+    "weil sends the verb to the end. For the verb in position 2, use denn: denn ich bin krank."
+   ],
+   [
+    "Ich bin krank, deshalb ich bleibe zu Hause.",
+    "Ich bin krank, deshalb bleibe ich zu Hause.",
+    "deshalb takes position 1, so the verb comes right after it."
+   ],
+   [
+    "Ich komme nicht mit, denn ich keine Zeit habe.",
+    "Ich komme nicht mit, denn ich habe keine Zeit.",
+    "denn is position 0. The clause after it keeps the verb in position 2."
+   ],
+   [
+    "Es regnet, weil wir zu Hause bleiben.",
+    "Es regnet, deshalb bleiben wir zu Hause.",
+    "weil gives the reason, deshalb gives the result. Or: Wir bleiben zu Hause, weil es regnet."
+   ],
+   [
+    "Ich wohne nicht in Berlin, aber in Potsdam.",
+    "Ich wohne nicht in Berlin, sondern in Potsdam.",
+    "After a negative, sondern replaces the wrong information. aber doesn't replace anything."
+   ],
+   [
+    "Zuerst kaufe ich ein und dann ich koche.",
+    "Zuerst kaufe ich ein und dann koche ich.",
+    "und is position 0, but dann takes position 1, so the verb comes right after dann."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 and Teil 2 often have a gap for a connector. Look at the verb in that clause: verb at the end means weil, obwohl or dass. Verb right after the gap means deshalb, trotzdem or another adverb. Subject and then verb means denn, aber, und or oder. In Schreiben, use connectors from all three groups to link your points.",
+  "items": [
+   {
+    "q": "Ich kann heute nicht zum Kurs kommen, ___ mein Kind krank ist.",
+    "o": [
+     "denn",
+     "weil",
+     "deshalb"
+    ],
+    "a": 1,
+    "why": "The verb ist is at the end, so only weil fits. denn would need mein Kind ist krank, with the verb in position 2."
+   },
+   {
+    "q": "Mein Zug hat Verspätung, ___ komme ich etwa 20 Minuten später.",
+    "o": [
+     "deshalb",
+     "weil",
+     "denn"
+    ],
+    "a": 0,
+    "why": "The verb komme comes right after the gap, so you need an adverb in position 1. Coming later is the result of the delay: deshalb. denn would need ich komme."
+   },
+   {
+    "q": "Ich nehme heute das Fahrrad, ___ mein Auto ist in der Werkstatt.",
+    "o": [
+     "weil",
+     "trotzdem",
+     "denn"
+    ],
+    "a": 2,
+    "why": "Normal order follows (mein Auto ist) and it is a reason: denn. weil would need the verb at the end: weil mein Auto in der Werkstatt ist."
+   },
+   {
+    "q": "Der Termin ist nicht am Freitag, ___ am Samstag.",
+    "o": [
+     "aber",
+     "sondern",
+     "oder"
+    ],
+    "a": 1,
+    "why": "After a negative (nicht am Freitag), sondern gives the right day instead of the wrong one. aber would not replace Friday."
+   },
+   {
+    "q": "Bitte melden Sie sich bis Freitag an, ___ ist der Kurs vielleicht schon voll.",
+    "o": [
+     "denn",
+     "obwohl",
+     "sonst"
+    ],
+    "a": 2,
+    "why": "The verb ist comes right after the gap, so you need an adverb in position 1, and the meaning is otherwise: sonst. denn would need der Kurs ist."
+   },
+   {
+    "q": "Die Wohnung ist schön, ___ sie ist leider zu teuer für uns.",
+    "o": [
+     "aber",
+     "sondern",
+     "trotzdem"
+    ],
+    "a": 0,
+    "why": "Normal order follows (sie ist) and it is a contrast with no negative before it: aber. sondern needs a negative, and trotzdem would need ist sie."
+   }
+  ]
+ },
+ {
+  "id": "zweiteilig",
+  "group": "Satzbau",
+  "title": "Zweiteilige Konnektoren",
+  "level": "B1",
+  "summary": "Two-part connectors (sowohl … als auch, weder … noch, je … desto and others) link two words or two clauses. You must use the right second part, and each part has its own word order. They are typical B1 grammar in Sprachbausteine, Schreiben and Sprechen.",
+  "sections": [
+   {
+    "h": "Überblick",
+    "p": [
+     "Each pair belongs together. Never mix the parts: sowohl goes with als auch, weder with noch, entweder with oder, nicht nur with sondern auch, je with desto (or umso). sowohl … wie auch is also correct, but als auch is much more common."
+    ],
+    "table": {
+     "head": [
+      "Konnektor",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "sowohl … als auch",
+       "both … and",
+       "Ich spreche sowohl Englisch als auch Deutsch."
+      ],
+      [
+       "weder … noch",
+       "neither … nor",
+       "Ich habe weder Zeit noch Lust."
+      ],
+      [
+       "entweder … oder",
+       "either … or",
+       "Wir treffen uns entweder am Montag oder am Dienstag."
+      ],
+      [
+       "nicht nur … sondern auch",
+       "not only … but also",
+       "Die Wohnung ist nicht nur hell, sondern auch ruhig."
+      ],
+      [
+       "zwar … aber",
+       "admittedly … but",
+       "Das Hotel ist zwar teuer, aber sehr schön."
+      ],
+      [
+       "je … desto",
+       "the … the (the sooner, the better)",
+       "Je öfter ich spreche, desto sicherer werde ich."
+      ],
+      [
+       "einerseits … andererseits",
+       "on the one hand … on the other hand",
+       "Einerseits ist die Stelle interessant, andererseits ist sie schlecht bezahlt."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Wörter und Satzteile verbinden",
+    "p": [
+     "sowohl … als auch and weder … noch usually join two words or phrases of the same kind: two nouns, two adjectives, two time words. entweder … oder can join words or whole clauses.",
+     "weder … noch is already negative. Don't add nicht or kein.",
+     "nicht nur … sondern auch adds a second point, often a stronger one.",
+     "Commas: no comma before als auch, noch or oder when they join words. Always a comma before sondern and aber."
+    ],
+    "ex": [
+     [
+      "Sie können sowohl bar als auch mit Karte bezahlen.",
+      "You can pay both in cash and by card."
+     ],
+     [
+      "Im Hotel gibt es weder WLAN noch einen Parkplatz.",
+      "The hotel has neither Wi-Fi nor a parking space."
+     ],
+     [
+      "Wir können entweder heute oder morgen telefonieren.",
+      "We can talk on the phone either today or tomorrow."
+     ],
+     [
+      "Er ist nicht nur mein Kollege, sondern auch ein guter Freund.",
+      "He's not only my colleague but also a good friend."
+     ]
+    ]
+   },
+   {
+    "h": "Ganze Sätze verbinden: die Wortstellung",
+    "p": [
+     "When the second part starts a full clause, check the word order after it. oder, aber and sondern are position 0, so a normal main clause follows. andererseits and desto + comparative take position 1, so the verb comes right after them.",
+     "einerseits at the start also takes position 1: Einerseits möchte ich in der Stadt wohnen.",
+     "entweder at the start usually takes position 1 too (Entweder nehmen wir den Bus). In speech you also hear the subject first (Entweder wir nehmen den Bus). Both are correct.",
+     "zwar usually stands in the middle of the first clause: Ich habe zwar wenig Zeit, aber ich helfe dir. In position 1 the verb comes right after it: Zwar habe ich wenig Zeit, aber ich helfe dir.",
+     "With nicht nur … sondern auch and two full clauses, auch moves into the middle of the second clause: …, sondern sie hat auch eine E-Mail geschrieben."
+    ],
+    "table": {
+     "head": [
+      "Erster Teil",
+      "Zweiter Teil",
+      "Wortstellung im zweiten Teil"
+     ],
+     "rows": [
+      [
+       "Entweder nehmen wir den Bus,",
+       "oder wir fahren mit dem Taxi.",
+       "oder: Position 0"
+      ],
+      [
+       "Ich habe zwar wenig Zeit,",
+       "aber ich helfe dir gern.",
+       "aber: Position 0"
+      ],
+      [
+       "Sie hat nicht nur angerufen,",
+       "sondern sie hat auch eine E-Mail geschrieben.",
+       "sondern: Position 0"
+      ],
+      [
+       "Einerseits möchte ich in der Stadt wohnen,",
+       "andererseits ist die Miete dort sehr hoch.",
+       "andererseits: Inversion"
+      ],
+      [
+       "Je früher Sie buchen,",
+       "desto günstiger ist der Flug.",
+       "desto + Komparativ: Inversion"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "je … desto",
+    "p": [
+     "je + comparative starts a side clause, so its verb goes to the end.",
+     "desto + comparative takes position 1 of the main clause. The verb comes right after it, then the subject.",
+     "The comparative stays right after je and desto, together with its noun: Je mehr Zeit ich habe, desto mehr Bücher lese ich.",
+     "umso works like desto: Je mehr ich lerne, umso sicherer werde ich. Without verbs the pair is a short fixed phrase: Je früher, desto besser."
+    ],
+    "table": {
+     "head": [
+      "je + Komparativ",
+      "Rest, Verb am Ende",
+      "desto + Komparativ",
+      "Verb",
+      "Rest"
+     ],
+     "rows": [
+      [
+       "Je länger",
+       "ich in Berlin wohne,",
+       "desto besser",
+       "gefällt",
+       "mir die Stadt."
+      ],
+      [
+       "Je mehr",
+       "du übst,",
+       "desto weniger Fehler",
+       "machst",
+       "du."
+      ],
+      [
+       "Je früher",
+       "wir losfahren,",
+       "desto eher",
+       "sind",
+       "wir da."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Meinung sagen: zwar … aber, einerseits … andererseits",
+    "p": [
+     "Both pairs help you weigh two sides, for example when you discuss a topic in Sprechen or give your opinion in Schreiben.",
+     "zwar … aber: you admit one point, and the more important point comes after aber.",
+     "einerseits … andererseits: two sides with the same weight. auf der einen Seite … auf der anderen Seite means the same and has the same word order."
+    ],
+    "ex": [
+     [
+      "Das Angebot ist zwar günstig, aber die Qualität ist nicht gut.",
+      "The offer is cheap, but the quality isn't good."
+     ],
+     [
+      "Einerseits ist Homeoffice praktisch, andererseits fehlen mir die Kollegen.",
+      "On the one hand working from home is practical, on the other hand I miss my colleagues."
+     ],
+     [
+      "Auf der einen Seite verdient man gut, auf der anderen Seite hat man wenig Freizeit.",
+      "On the one hand you earn well, on the other hand you have little free time."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich spreche sowohl Englisch und Deutsch.",
+    "Ich spreche sowohl Englisch als auch Deutsch.",
+    "sowohl always pairs with als auch."
+   ],
+   [
+    "Ich habe weder keine Zeit noch kein Geld.",
+    "Ich habe weder Zeit noch Geld.",
+    "weder … noch is already negative. Don't add kein or nicht."
+   ],
+   [
+    "Die Wohnung ist nicht nur hell, aber auch ruhig.",
+    "Die Wohnung ist nicht nur hell, sondern auch ruhig.",
+    "nicht nur pairs with sondern auch."
+   ],
+   [
+    "Je mehr übe ich, desto besser spreche ich.",
+    "Je mehr ich übe, desto besser spreche ich.",
+    "The je part is a side clause, so its verb goes to the end."
+   ],
+   [
+    "Je mehr ich übe, desto ich spreche besser.",
+    "Je mehr ich übe, desto besser spreche ich.",
+    "desto and the comparative stay together in position 1. Then comes the verb, then the subject."
+   ],
+   [
+    "Einerseits ich verdiene gut, andererseits ich habe wenig Freizeit.",
+    "Einerseits verdiene ich gut, andererseits habe ich wenig Freizeit.",
+    "einerseits and andererseits take position 1, so the verb comes right after them."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 can give one part of a pair and ask for the other (sowohl … als auch, weder … noch). In Sprechen Teil 2 and in Schreiben, zwar … aber and einerseits … andererseits help you give a balanced opinion, which shows B1 range.",
+  "items": [
+   {
+    "q": "Im Kurs lernen wir sowohl Grammatik ___ Wortschatz.",
+    "o": [
+     "als auch",
+     "und auch",
+     "sondern auch"
+    ],
+    "a": 0,
+    "why": "sowohl always pairs with als auch. sondern auch belongs to nicht nur, and und auch doesn't go with sowohl."
+   },
+   {
+    "q": "Leider habe ich am Wochenende weder Zeit ___ Lust auf eine Party.",
+    "o": [
+     "oder",
+     "noch",
+     "und"
+    ],
+    "a": 1,
+    "why": "weder pairs with noch. oder belongs to entweder, so weder … oder is wrong."
+   },
+   {
+    "q": "Je länger ich in Deutschland lebe, ___ verstehe ich die Leute.",
+    "o": [
+     "desto gut",
+     "besser",
+     "desto besser"
+    ],
+    "a": 2,
+    "why": "The second part needs desto + a comparative in position 1, then the verb: desto besser verstehe ich. gut is not a comparative, and besser alone lacks desto."
+   },
+   {
+    "q": "Die neue Wohnung ist nicht nur größer, ___ auch günstiger als die alte.",
+    "o": [
+     "aber",
+     "sondern",
+     "und"
+    ],
+    "a": 1,
+    "why": "nicht nur pairs with sondern auch. aber auch is the most common mistake here."
+   },
+   {
+    "q": "Wir können ___ am Montag oder am Mittwoch einen Termin machen.",
+    "o": [
+     "entweder",
+     "weder",
+     "sowohl"
+    ],
+    "a": 0,
+    "why": "oder pairs with entweder. weder needs noch, and sowohl needs als auch."
+   },
+   {
+    "q": "Einerseits ist die Stelle gut bezahlt, ___ muss ich jeden Tag zwei Stunden fahren.",
+    "o": [
+     "aber",
+     "sondern",
+     "andererseits"
+    ],
+    "a": 2,
+    "why": "The verb muss comes right after the gap, so you need a word in position 1: andererseits. aber is position 0 and would need aber ich muss."
+   }
+  ]
+ },
+ {
+  "id": "mittelfeld",
+  "group": "Satzbau",
+  "title": "Die Reihenfolge im Satz: TeKaMoLo und Objekte",
+  "level": "A2",
+  "summary": "Between the verb in position 2 and the end of the clause, words follow a usual order: pronouns early, time before place, and nicht late. This order makes your sentences sound natural and saves points in Schreiben.",
+  "sections": [
+   {
+    "h": "TeKaMoLo: Zeit, Grund, Art, Ort",
+    "p": [
+     "The middle of the sentence (Mittelfeld) is everything between the verb in position 2 and the second verb part or the end of the clause.",
+     "Extra information there usually comes in this order: time (wann?), reason (warum?), manner (wie?), place (wo? wohin?). The memory aid is TeKaMoLo: temporal, kausal, modal, lokal.",
+     "You rarely need all four. The most important part: time before place. English often has it the other way around.",
+     "TeKaMoLo is the usual order, not a strict law. Any of these parts can also go to position 1, and the others keep their order. Side clauses use the same order: …, weil ich morgen mit dem Zug nach Hamburg fahre."
+    ],
+    "table": {
+     "head": [
+      "Position 1",
+      "Verb",
+      "Te: wann?",
+      "Ka: warum?",
+      "Mo: wie?",
+      "Lo: wo? wohin?"
+     ],
+     "rows": [
+      [
+       "Ich",
+       "fahre",
+       "morgen",
+       "wegen eines Termins",
+       "mit dem Zug",
+       "nach Hamburg."
+      ],
+      [
+       "Er",
+       "kommt",
+       "heute",
+       "wegen des Streiks",
+       "zu Fuß",
+       "ins Büro."
+      ],
+      [
+       "Wir",
+       "frühstücken",
+       "am Sonntag",
+       "",
+       "gemütlich",
+       "auf dem Balkon."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich bin gestern wegen des Regens mit dem Bus zur Arbeit gefahren.",
+      "Yesterday I took the bus to work because of the rain."
+     ],
+     [
+      "Morgen fahre ich mit dem Fahrrad zum Kurs.",
+      "Tomorrow I'm riding my bike to class."
+     ]
+    ]
+   },
+   {
+    "h": "Zwei Objekte: Dativ und Akkusativ",
+    "p": [
+     "Verbs like geben, schicken, zeigen and erklären often have two objects: a person in the dative and a thing in the accusative (see Verben mit Dativ und Akkusativ).",
+     "Their order depends on whether they are nouns or pronouns. Two nouns: dative first. Two pronouns: accusative first. A pronoun and a noun: the pronoun first."
+    ],
+    "table": {
+     "head": [
+      "Regel",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "zwei Nomen: Dativ vor Akkusativ",
+       "Ich erkläre der Kollegin das Programm."
+      ],
+      [
+       "Pronomen vor Nomen",
+       "Ich erkläre ihr das Programm."
+      ],
+      [
+       "Pronomen vor Nomen",
+       "Ich erkläre es der Kollegin."
+      ],
+      [
+       "zwei Pronomen: Akkusativ vor Dativ",
+       "Ich erkläre es ihr."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Kannst du mir das Salz geben? Klar, ich gebe es dir.",
+      "Can you pass me the salt? Sure, I'll pass it to you."
+     ],
+     [
+      "Der Arzt hat mir ein Medikament verschrieben.",
+      "The doctor prescribed me some medicine."
+     ]
+    ]
+   },
+   {
+    "h": "Pronomen kommen früh",
+    "p": [
+     "Short unstressed pronouns (mich, dich, ihn, es, ihm, ihr, uns, Ihnen, sich …) come right after the verb in position 2, before time words and other information.",
+     "If the subject comes after the verb, a subject pronoun stands first: Morgen rufe ich dich an. Object pronouns may come before a noun subject: Gestern hat mich meine Chefin angerufen. Gestern hat meine Chefin mich angerufen is also correct.",
+     "Pronouns come early in side clauses too: …, weil ich es ihm gestern gesagt habe."
+    ],
+    "ex": [
+     [
+      "Ich schicke Ihnen die Unterlagen morgen.",
+      "I'll send you the documents tomorrow."
+     ],
+     [
+      "Können Sie es mir bitte noch einmal erklären?",
+      "Could you explain it to me again, please?"
+     ],
+     [
+      "Ich habe mich gestern für den Kurs angemeldet.",
+      "I signed up for the course yesterday."
+     ]
+    ]
+   },
+   {
+    "h": "Wo steht nicht?",
+    "p": [
+     "If nicht negates the whole sentence, it comes late in the middle field: after the objects and after time words like heute or am Montag.",
+     "But nicht comes before the parts that are closely tied to the verb: the second verb part, the separable prefix, a place or direction, words for how (gern, gut, schnell), an adjective after sein, and a verb's fixed preposition (sich interessieren für).",
+     "If you put nicht directly before another part, you negate only that part. This is for corrections with sondern: Ich komme nicht am Montag, sondern am Dienstag.",
+     "With a noun after ein or without an article, use kein: Ich habe keine Zeit. See Verneinung: nicht und kein."
+    ],
+    "table": {
+     "head": [
+      "nicht steht …",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "am Ende, wenn nichts folgt",
+       "Ich arbeite heute nicht."
+      ],
+      [
+       "nach Objekten und Pronomen",
+       "Ich kenne den Mann nicht."
+      ],
+      [
+       "vor dem zweiten Verbteil",
+       "Ich kann morgen nicht kommen."
+      ],
+      [
+       "vor der trennbaren Vorsilbe",
+       "Ich rufe dich heute nicht an."
+      ],
+      [
+       "vor Ort und Richtung (wo? wohin?)",
+       "Wir fahren dieses Jahr nicht nach Italien."
+      ],
+      [
+       "vor Wörtern für wie? (gern, gut, schnell)",
+       "Ich tanze nicht gern."
+      ],
+      [
+       "vor dem Adjektiv nach sein",
+       "Die Wohnung ist nicht teuer."
+      ],
+      [
+       "vor der festen Präposition des Verbs",
+       "Er interessiert sich nicht für Fußball."
+      ],
+      [
+       "direkt vor dem Teil, den man korrigiert",
+       "Ich komme nicht am Montag, sondern am Dienstag."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Checkliste für die E-Mail",
+    "p": [
+     "1. Verb in position 2 (at the end in a side clause), the second verb part at the end.",
+     "2. Pronouns right after the verb: subject, then accusative, then dative. Gestern hat er es mir gesagt.",
+     "3. Two nouns: dative before accusative.",
+     "4. Extra information: time, reason, manner, place.",
+     "5. nicht after objects and time words, but before the end part.",
+     "Noun objects can stand before or after a time word. Ich habe meiner Mutter gestern geholfen and Ich habe gestern meiner Mutter geholfen are both correct."
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich fahre nach Hamburg morgen.",
+    "Ich fahre morgen nach Hamburg.",
+    "Time comes before place."
+   ],
+   [
+    "Ich gebe ihm es morgen.",
+    "Ich gebe es ihm morgen.",
+    "With two pronouns, the accusative comes first."
+   ],
+   [
+    "Ich schicke die Unterlagen Ihnen heute.",
+    "Ich schicke Ihnen heute die Unterlagen.",
+    "A pronoun comes before a noun."
+   ],
+   [
+    "Ich kann nicht morgen kommen.",
+    "Ich kann morgen nicht kommen.",
+    "For a simple no, nicht goes after the time word. nicht morgen means not tomorrow but on another day."
+   ],
+   [
+    "Ich verstehe nicht das Wort.",
+    "Ich verstehe das Wort nicht.",
+    "nicht comes after the object."
+   ],
+   [
+    "Ich esse gern nicht Fisch.",
+    "Ich esse nicht gern Fisch.",
+    "nicht comes before gern."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 sometimes has a gap for a pronoun (es, ihm, ihr) in the middle of a sentence. In Schreiben, word order is part of Formale Richtigkeit: check time before place, pronouns right after the verb and nicht before the last verb part.",
+  "items": [
+   {
+    "q": "Das verstehe ich nicht. Kannst du ___ bitte noch einmal erklären?",
+    "o": [
+     "mir es",
+     "es mir",
+     "mich es"
+    ],
+    "a": 1,
+    "why": "With two pronouns, the accusative comes before the dative: es mir. mich is the wrong case, because erklären takes the person in the dative."
+   },
+   {
+    "q": "Haben Sie den Brief schon abgeschickt? Ja, ich habe ___ gestern geschickt.",
+    "o": [
+     "dem Vermieter ihn",
+     "ihm den Vermieter",
+     "ihn dem Vermieter"
+    ],
+    "a": 2,
+    "why": "The pronoun ihn (the letter) comes before the noun dem Vermieter. ihm den Vermieter would mean that you sent the landlord to someone."
+   },
+   {
+    "q": "Entschuldigung, ich habe ___ verstanden. Können Sie das bitte wiederholen?",
+    "o": [
+     "Ihre Frage nicht",
+     "nicht Ihre Frage",
+     "Ihre Frage nichts"
+    ],
+    "a": 0,
+    "why": "nicht comes after the object and before the Partizip at the end. nicht Ihre Frage would only fit a correction with sondern, and nichts means nothing, so it can't negate the verb."
+   },
+   {
+    "q": "Ich habe nächste Woche Urlaub und fliege ___.",
+    "o": [
+     "nach Wien am Montag",
+     "am Montag in Wien",
+     "am Montag nach Wien"
+    ],
+    "a": 2,
+    "why": "Time comes before place, and the direction nach Wien goes to the end of the middle field. nach Wien am Montag follows English order, and in Wien is a place, not a direction."
+   },
+   {
+    "q": "Leider kann ich ___ helfen.",
+    "o": [
+     "heute nicht Ihnen",
+     "Ihnen heute nicht",
+     "nicht Ihnen heute"
+    ],
+    "a": 1,
+    "why": "The pronoun Ihnen comes early, right after kann ich, then the time word, then nicht before the infinitive at the end. The other two put the pronoun too late."
+   },
+   {
+    "q": "Ich habe die Rechnung noch ___.",
+    "o": [
+     "nicht bezahlt",
+     "bezahlt nicht",
+     "nicht bezahlen"
+    ],
+    "a": 0,
+    "why": "nicht stands before the second verb part, and with habe that part is the Partizip: nicht bezahlt. bezahlt nicht moves the Partizip away from the end, and bezahlen doesn't go with habe."
+   }
+  ]
+ }
+]

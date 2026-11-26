@@ -19,7 +19,7 @@
    "q": "Lenas neues Konto kostet nichts, …",
    "right": "wenn sie dort jeden Monat ihren Lohn bekommt.",
    "wrong": [
-    "wenn sie es im Monat nur selten benutzt.",
+    "wenn sie es im Monat selten benutzt.",
     "aber nur im ersten Jahr, danach acht Euro im Monat."
    ],
    "evidence": "Es kostet nichts, solange Ihr Gehalt jeden Monat auf dieses Konto kommt. Bei dem anderen Konto ist der Preis abhängig davon, wie oft Sie es benutzen.",
@@ -53,7 +53,7 @@
     "Sie meint, dass ihre Krankenversicherung genug ist."
    ],
    "evidence": "Aber noch am selben Abend versichert sich Lena im Internet. Jetzt hat auch sie eine Haftpflichtversicherung.",
-   "why": "Lena laughs that Aylin is ebenso (just as) careful as her mother, but that same evening she insures herself (versichert sich) online and now has liability insurance.",
+   "why": "That same evening Lena insures herself (versichert sich) online and now has liability insurance. It costs only about 60 euros a year, and Aylin explains that it pays for damage to others, which health insurance does not.",
    "words": [
     "W2603",
     "W0569"

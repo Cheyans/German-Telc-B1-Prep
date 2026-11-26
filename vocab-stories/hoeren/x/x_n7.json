@@ -118,7 +118,7 @@
     "a": true,
     "at": "00:31",
     "ev": "Danach gibt es noch einen tollen Film im Kino.",
-    "why": "Lisa lists an exhibition and a new play, and after that a film in the cinema.",
+    "why": "Lisa lists an exhibition and a new play, and after that a movie at the movie theater.",
     "trap": "paraphrase",
     "w": [
      [
@@ -190,7 +190,7 @@
     "a": true,
     "at": "00:21",
     "ev": "Ja, ich bin gerade fertig geworden.",
-    "why": "Selma asks if the exam is over, and Nico says he has just finished. She feared they were too late.",
+    "why": "Lisa asks if the exam is over, and Nico says he has just finished. Lisa feared they were too late.",
     "trap": "when",
     "w": [
      [
@@ -456,7 +456,7 @@
     "a": false,
     "at": "00:10",
     "ev": "Das versteh ich nicht.",
-    "why": "Pepe warns that a loan will not be easy, and Ibrahim answers Das versteh ich nicht. The statement keeps verstehen but drops the nicht.",
+    "why": "Pepe warns that a loan will not be easy, and Ibrahim answers „Das versteh ich nicht“. The statement keeps „verstehen“ but drops the „nicht“.",
     "trap": "same-word",
     "w": [
      [
@@ -819,7 +819,7 @@
  },
  {
   "id": "NW76",
-  "intro": "Inge sitzt allein im Restaurant von Max und Tarek. Dann kommt Otto zu ihr.",
+  "intro": "Inge sitzt im Restaurant von Max und Tarek, wo auch ein paar Bekannte sind. Dann kommt Otto zu ihr.",
   "from": "00:00",
   "to": "03:26",
   "items": [

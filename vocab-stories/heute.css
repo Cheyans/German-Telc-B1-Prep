@@ -15,7 +15,7 @@
 .tasks .meta { color:var(--muted); font-size:14px; display:block; }
 .tasks .opt-l { font-weight:400; font-size:13px; color:var(--muted); }
 .wcard { margin:12px 0; padding:18px 16px; background:var(--card); border:1px solid var(--line); border-radius:12px; }
-.wfront { font-size:26px; font-weight:700; }
+.wfront { font-size:26px; font-weight:700; overflow-wrap:anywhere; hyphens:auto; }
 .wask { color:var(--muted); font-size:14px; margin:4px 0 12px; }
 .wback { border-top:1px solid var(--line); padding-top:10px; margin-bottom:10px; }
 .wback .dict { font-size:18px; font-weight:700; }
@@ -66,6 +66,10 @@ button.primary { background:var(--accent); border-color:var(--accent); font-weig
   .bar { padding:8px 10px; }
   .tabs { width:100%; justify-content:space-between; flex-wrap:nowrap; gap:4px; }
   .tabs button { font-size:14px; padding:7px 9px; }
+}
+@media (max-width: 360px) {
+  .tabs { flex-wrap:wrap; justify-content:flex-start; }
+  .tabs button { font-size:13px; padding:6px 7px; }
 }
 @media (pointer: coarse) {
   button, .btn, select { min-height:44px; }
@@ -185,3 +189,33 @@ button.danger { border-color:var(--bad); color:var(--bad); }
 .showev, .showad { font-size:14px; }
 .pickname { font-size:14px; margin-top:6px; min-height:1.2em; }
 .pickname:empty { display:none; }
+.gram #grq { width:100%; font:inherit; padding:8px 12px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--fg); margin:6px 0 12px; }
+.grgroup h3 { margin:18px 0 6px; }
+.grtopics { list-style:none; padding:0; margin:0; }
+.grtopics li { padding:8px 4px; border-bottom:1px solid var(--line); }
+.grtopics a { color:var(--fg); text-decoration:none; font-weight:600; cursor:pointer; }
+.grtopics a:hover { color:var(--accent); }
+.gsum { font-size:17px; }
+.gsec { margin:18px 0; }
+.gsec h3 { margin:0 0 6px; }
+.gsec p { margin:6px 0; line-height:1.6; }
+.gtwrap { overflow-x:auto; margin:8px 0; }
+.gt { border-collapse:collapse; font-size:15px; min-width:60%; }
+.gt th, .gt td { border:1px solid var(--line); padding:5px 8px; text-align:left; vertical-align:top; }
+.gt th { background:var(--card); }
+@media (max-width: 600px) {
+  .gt { font-size:13px; }
+  .gt th, .gt td { padding:4px 5px; }
+}
+.gex { list-style:none; padding:0; margin:8px 0; }
+.gex li { padding:4px 0; }
+.gex .en { display:block; color:var(--muted); font-size:14px; }
+.gmis { list-style:none; padding:0; margin:6px 0; }
+.gmis li { padding:6px 0; border-bottom:1px solid var(--line); display:grid; gap:2px; }
+.gno { color:var(--bad); text-decoration:line-through; }
+.gyes { color:var(--done); font-weight:600; }
+.gnote { color:var(--muted); font-size:14px; }
+.gexam { margin:16px 0; }
+.gtopic .qt .gap { display:inline-block; min-width:2.5em; border-bottom:2px solid var(--accent); text-align:center; color:var(--accent); font-weight:700; }
+.gtopic .qt .gap.filled { color:var(--done); border-bottom-color:var(--done); }
+.grnav { margin-top:22px; }

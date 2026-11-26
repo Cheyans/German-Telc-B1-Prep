@@ -1,277 +1,1024 @@
 [
- {"id": "NW45",
+ {
+  "id": "NW45",
   "intro": "Lisa sitzt mit Freunden zusammen, und es gibt Plätzchen. Sie muss eine Schulstunde zum Thema Umwelt vorbereiten.",
-  "from": "00:00", "to": "02:10",
+  "from": "00:00",
+  "to": "02:10",
   "items": [
-   {"s": "Die Plätzchen wurden gestern Abend gebacken.", "a": false, "at": "00:21",
+   {
+    "s": "Die Plätzchen wurden gestern Abend gebacken.",
+    "a": false,
+    "at": "00:21",
     "ev": "Hab ich heute Morgen frisch gebacken.",
     "why": "The cookies were baked fresh this morning, not last night. The joke that follows is about who baked them, not when.",
-    "trap": "when", "w": [["das Plätzchen", "cookie"], ["frisch gebacken", "freshly baked"]]},
-   {"s": "Lisa weiß schon genau, wie sie das Thema unterrichten will.", "a": false, "at": "00:59",
+    "trap": "when",
+    "w": [
+     [
+      "das Plätzchen",
+      "cookie"
+     ],
+     [
+      "frisch gebacken",
+      "freshly baked"
+     ]
+    ]
+   },
+   {
+    "s": "Lisa weiß schon genau, wie sie das Thema unterrichten will.",
+    "a": false,
+    "at": "00:59",
     "ev": "Aber ich weiß noch nicht, wie.",
     "why": "Lisa has to teach the topic tomorrow, but she says she does not know how yet. The „aber“ turns her sentence.",
-    "trap": "flip", "w": [["etwas im Unterricht behandeln", "to cover something in class"], ["der Umweltschutz", "environmental protection"]]},
-   {"s": "Im Gespräch heißt es, dass jeden Tag 130 Tierarten aussterben.", "a": true, "at": "01:17",
+    "trap": "flip",
+    "w": [
+     [
+      "etwas im Unterricht behandeln",
+      "to cover something in class"
+     ],
+     [
+      "der Umweltschutz",
+      "environmental protection"
+     ]
+    ]
+   },
+   {
+    "s": "Im Gespräch heißt es, dass jeden Tag 130 Tierarten aussterben.",
+    "a": true,
+    "at": "01:17",
     "ev": "dass jeden Tag 130 Tierarten aussterben.",
     "why": "A friend says 130 animal species die out every day, and insects count too. The number and „jeden Tag“ both match.",
-    "trap": "number", "w": [["aussterben", "to die out"], ["die Tierart", "animal species"], ["ausbeuten", "to exploit"]]},
-   {"s": "Lisa findet Zahlen und Statistiken für ihre Schüler zu abstrakt.", "a": true, "at": "01:31",
+    "trap": "number",
+    "w": [
+     [
+      "aussterben",
+      "to die out"
+     ],
+     [
+      "die Tierart",
+      "animal species"
+     ],
+     [
+      "ausbeuten",
+      "to exploit"
+     ]
+    ]
+   },
+   {
+    "s": "Lisa findet Zahlen und Statistiken für ihre Schüler zu abstrakt.",
+    "a": true,
+    "at": "01:31",
     "ev": "Doch, das ist viel zu abstrakt.",
     "why": "Lisa says statistics are far too abstract, because her students should get active themselves. The statement says the same in other words.",
-    "trap": "paraphrase", "w": [["das Umweltbewusstsein", "environmental awareness"], ["das Konsumverhalten", "consumer behavior"]]},
-   {"s": "Alle finden die Idee, eine Woche kein Plastik zu kaufen, super.", "a": false, "at": "01:46",
-    "ev": "Ach, das ist super? Das ist ultralangweilig!",
-    "why": "One person calls the plastic idea super, but another calls it ultra boring. So not everyone likes it.",
-    "trap": "overstate", "w": [["ultralangweilig", "super boring"], ["umweltschädlich", "harmful to the environment"], ["verzichten auf", "to do without"]]}
-  ]},
- {"id": "NW46",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "das Umweltbewusstsein",
+      "environmental awareness"
+     ],
+     [
+      "das Konsumverhalten",
+      "consumer behavior"
+     ]
+    ]
+   },
+   {
+    "s": "Lisa findet die Idee, eine Woche kein Plastik zu kaufen, langweilig.",
+    "a": false,
+    "at": "01:44",
+    "ev": "Ja, das ist super!",
+    "why": "Lisa calls the idea „super“ and later „toll“. Someone else calls it „ultralangweilig“, so the boring opinion is not hers.",
+    "trap": "who",
+    "w": [
+     [
+      "ultralangweilig",
+      "super boring"
+     ],
+     [
+      "umweltschädlich",
+      "harmful to the environment"
+     ],
+     [
+      "verzichten auf",
+      "to do without"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW46",
   "intro": "Lisa spricht mit ihrer Klasse über Plastik. Danach redet sie mit Nina.",
-  "from": "00:00", "to": "00:54",
+  "from": "00:00",
+  "to": "00:54",
   "items": [
-   {"s": "Die Schüler sollen nur eine Woche lang auf Plastik verzichten.", "a": true, "at": "00:08",
+   {
+    "s": "Die Schüler sollen nur eine Woche lang auf Plastik verzichten.",
+    "a": true,
+    "at": "00:08",
     "ev": "nicht euer ganzes Leben lang auf Plastik verzichten, sondern nur eine Woche.",
     "why": "Lisa says the class should not give up plastic for life, only for one week. The „nicht … sondern“ decides it.",
-    "trap": "change", "w": [["verzichten auf", "to do without"]]},
-   {"s": "Mit dem Wort „Kreislauf“ meint Lisa, dass Plastik recycelt wird.", "a": false, "at": "00:26",
+    "trap": "change",
+    "w": [
+     [
+      "verzichten auf",
+      "to do without"
+     ]
+    ]
+   },
+   {
+    "s": "Mit dem Wort „Kreislauf“ meint Lisa, dass Plastik recycelt wird.",
+    "a": false,
+    "at": "00:26",
     "ev": "dann werden wir krank davon. Das ist ein Kreislauf.",
     "why": "Lisa calls it a cycle because the plastic makes the fish sick, and then we get sick when we eat the fish. She never talks about recycling.",
-    "trap": "same-word", "w": [["der Kreislauf", "cycle"], ["die Umweltbelastung", "burden on the environment"]]},
-   {"s": "Frau Brunner verspricht, selbst auch mitzumachen.", "a": true, "at": "00:32",
+    "trap": "same-word",
+    "w": [
+     [
+      "der Kreislauf",
+      "cycle"
+     ],
+     [
+      "die Umweltbelastung",
+      "burden on the environment"
+     ]
+    ]
+   },
+   {
+    "s": "Frau Brunner verspricht, selbst auch mitzumachen.",
+    "a": true,
+    "at": "00:32",
     "ev": "Sie auch, Frau Brunner! Natürlich!",
     "why": "A student says „Sie auch, Frau Brunner!“ and she answers „Natürlich!“. So she promises to take part too.",
-    "trap": "paraphrase", "w": [["mitmachen", "to take part"]]},
-   {"s": "Nina hat ihrer Klasse versprochen, auf Plastik zu verzichten.", "a": false, "at": "00:42",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "mitmachen",
+      "to take part"
+     ]
+    ]
+   },
+   {
+    "s": "Lisa erinnert Nina an ein Versprechen.",
+    "a": false,
+    "at": "00:42",
     "ev": "Lisa, du hast deiner Klasse versprochen,",
-    "why": "Nina tells Lisa „du hast deiner Klasse versprochen“. The promise belongs to Lisa, not to Nina.",
-    "trap": "who", "w": [["versprechen", "to promise"]]},
-   {"s": "Am Ende möchte jemand andere Ideen hören.", "a": true, "at": "00:50",
+    "why": "Nina tells Lisa „du hast deiner Klasse versprochen“. Nina reminds Lisa of her promise, not the other way around.",
+    "trap": "who",
+    "w": [
+     [
+      "versprechen",
+      "to promise"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende möchte jemand andere Ideen hören.",
+    "a": true,
+    "at": "00:50",
     "ev": "Gegenvorschläge?",
     "why": "At the end someone asks „Gegenvorschläge?“, which means other suggestions. So someone wants to hear other ideas.",
-    "trap": "paraphrase", "w": [["der Gegenvorschlag", "counter-suggestion"], ["kein Zuckerschlecken sein", "to be no piece of cake"]]}
-  ]},
- {"id": "NW47",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Gegenvorschlag",
+      "counter-suggestion"
+     ],
+     [
+      "kein Zuckerschlecken sein",
+      "to be no piece of cake"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW47",
   "intro": "Lisa und Selma sitzen in einem Restaurant und unterhalten sich. Später kommt Yara dazu.",
-  "from": "00:00", "to": "01:46",
+  "from": "00:00",
+  "to": "01:46",
   "items": [
-   {"s": "Wegen der vielen Arbeit geht es mit der Brücke noch nicht voran.", "a": false, "at": "00:15",
+   {
+    "s": "Wegen der vielen Arbeit geht es mit der Brücke noch nicht voran.",
+    "a": false,
+    "at": "00:15",
     "ev": "Ich habe ziemlich viel zu tun, trotzdem bin ich schon weitergekommen.",
     "why": "She has a lot to do, but says she has still made progress with the bridge. The „trotzdem“ turns the sentence.",
-    "trap": "flip", "w": [["vorangehen", "to make progress"], ["weiterkommen", "to get further"], ["der Wettbewerb", "competition"]]},
-   {"s": "Einige andere machen bei der Idee mit den Solarzellen mit.", "a": true, "at": "00:28",
+    "trap": "flip",
+    "w": [
+     [
+      "vorangehen",
+      "to make progress"
+     ],
+     [
+      "weiterkommen",
+      "to get further"
+     ],
+     [
+      "der Wettbewerb",
+      "competition"
+     ]
+    ]
+   },
+   {
+    "s": "Einige andere machen bei der Idee mit den Solarzellen mit.",
+    "a": true,
+    "at": "00:28",
     "ev": "Das fanden ein paar andere gut und machen jetzt mit.",
     "why": "A few others liked the idea with the solar cells and are taking part now. „Einige“ matches „ein paar“.",
-    "trap": "paraphrase", "w": [["die Solarzelle", "solar cell"], ["mit Strom versorgen", "to supply with power"]]},
-   {"s": "Max muss heute nicht arbeiten.", "a": true, "at": "00:53",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Solarzelle",
+      "solar cell"
+     ],
+     [
+      "mit Strom versorgen",
+      "to supply with power"
+     ]
+    ]
+   },
+   {
+    "s": "Max muss heute nicht arbeiten.",
+    "a": true,
+    "at": "00:53",
     "ev": "Nein, der hat heute frei.",
     "why": "Tarek says Max has the day off today. So Max does not have to work.",
-    "trap": "paraphrase", "w": [["frei haben", "to have the day off"]]},
-   {"s": "Yara will den Flohmarkt erst nächste Woche machen.", "a": false, "at": "01:08",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "frei haben",
+      "to have the day off"
+     ]
+    ]
+   },
+   {
+    "s": "Yara will den Flohmarkt erst nächste Woche machen.",
+    "a": false,
+    "at": "01:08",
     "ev": "Ich will für morgen einen kleinen Flohmarkt für Flüchtlinge organisieren",
     "why": "Yara wants to organize the flea market for tomorrow, and at the end they say „bis morgen“. Next week is wrong.",
-    "trap": "when", "w": [["der Flohmarkt", "flea market"], ["der Flüchtling", "refugee"], ["vorbeibringen", "to drop off"]]},
-   {"s": "Lisa will ihren Eltern von Yaras Flohmarkt erzählen.", "a": false, "at": "01:18",
+    "trap": "when",
+    "w": [
+     [
+      "der Flohmarkt",
+      "flea market"
+     ],
+     [
+      "der Flüchtling",
+      "refugee"
+     ],
+     [
+      "vorbeibringen",
+      "to drop off"
+     ]
+    ]
+   },
+   {
+    "s": "Lisa will ihren Eltern von Yaras Flohmarkt erzählen.",
+    "a": false,
+    "at": "01:18",
     "ev": "Ich sag gleich meinen Schülern Bescheid und du deinen Eltern!",
     "why": "Lisa will tell her students, and Selma is to tell her parents. The statement mixes up the two people.",
-    "trap": "who", "w": [["Bescheid sagen", "to let someone know"]]}
-  ]},
- {"id": "NW48",
+    "trap": "who",
+    "w": [
+     [
+      "Bescheid sagen",
+      "to let someone know"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW48",
   "intro": "Auf einem Flohmarkt spricht ein Reporter mit der Veranstalterin.",
-  "from": "00:00", "to": "00:56",
+  "from": "00:00",
+  "to": "00:56",
   "items": [
-   {"s": "Der Reporter arbeitet für das „Tageblatt“.", "a": true, "at": "00:15",
+   {
+    "s": "Der Reporter arbeitet für das „Tageblatt“.",
+    "a": true,
+    "at": "00:15",
     "ev": "Ich bin vom Lokalteil des Tageblatts.",
     "why": "The reporter says he is from the local section of the „Tageblatt“. So he works for that newspaper.",
-    "trap": "paraphrase", "w": [["der Lokalteil", "local news section"], ["die Veranstalterin", "organizer (woman)"]]},
-   {"s": "Der Reporter sagt, dass auf dem Flohmarkt recycelt wird.", "a": false, "at": "00:23",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der Lokalteil",
+      "local news section"
+     ],
+     [
+      "die Veranstalterin",
+      "organizer (woman)"
+     ]
+    ]
+   },
+   {
+    "s": "Der Reporter sagt, dass auf dem Flohmarkt recycelt wird.",
+    "a": false,
+    "at": "00:23",
     "ev": "Ganz einfach: Man kann nicht immer alles neu kaufen. Hier wird recycelt.",
     "why": "The reporter only asks how she got the idea. The organizer is the one who answers „Hier wird recycelt“, so the fact is right but the person is wrong.",
-    "trap": "who", "w": [["recyceln", "to recycle"], ["den Besitzer wechseln", "to change owners"]]},
-   {"s": "Auf dem Flohmarkt kosten die Sachen ein paar Euro.", "a": false, "at": "00:33",
+    "trap": "who",
+    "w": [
+     [
+      "recyceln",
+      "to recycle"
+     ],
+     [
+      "den Besitzer wechseln",
+      "to change owners"
+     ]
+    ]
+   },
+   {
+    "s": "Auf dem Flohmarkt kosten die Sachen ein paar Euro.",
+    "a": false,
+    "at": "00:33",
     "ev": "Das Besondere hier ist ja, dass alles umsonst ist.",
     "why": "The reporter says the special thing here is that everything is free, and she explains why. A few euros would still be a price.",
-    "trap": "number", "w": [["umsonst", "free of charge"], ["das Besondere", "the special thing"]]},
-   {"s": "Die Veranstalterin vergleicht ihren Flohmarkt mit dem Wegwerfen von Sachen.", "a": true, "at": "00:37",
+    "trap": "number",
+    "w": [
+     [
+      "umsonst",
+      "free of charge"
+     ],
+     [
+      "das Besondere",
+      "the special thing"
+     ]
+    ]
+   },
+   {
+    "s": "Die Veranstalterin vergleicht ihren Flohmarkt mit dem Wegwerfen von Sachen.",
+    "a": true,
+    "at": "00:37",
     "ev": "Wenn Sie etwas wegwerfen, bekommen Sie doch auch kein Geld dafür, oder?",
     "why": "To explain why everything is free, she compares it to throwing things away: you get no money for that either.",
-    "trap": "paraphrase", "w": [["wegwerfen", "to throw away"]]},
-   {"s": "Am Ende muss die Veranstalterin nachfragen, was der Reporter wissen wollte.", "a": true, "at": "00:51",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "wegwerfen",
+      "to throw away"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende muss die Veranstalterin nachfragen, was der Reporter wissen wollte.",
+    "a": true,
+    "at": "00:51",
     "ev": "Entschuldigung, was wollten Sie noch wissen?",
     "why": "The reporter has to say her name again. She says sorry and asks what he still wanted to know.",
-    "trap": "none", "w": [["Was wollten Sie noch wissen?", "What else did you want to know?"]]}
-  ]},
- {"id": "NW49",
+    "trap": "none",
+    "w": [
+     [
+      "Was wollten Sie noch wissen?",
+      "What else did you want to know?"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW49",
   "intro": "Yara und ihre Freunde reden über eine Zeitung. Es geht um eine Annonce für Yaras Laden.",
-  "from": "00:00", "to": "01:13",
+  "from": "00:00",
+  "to": "01:13",
   "items": [
-   {"s": "Für die Annonce müsste Yara der Zeitung Geld bezahlen.", "a": false, "at": "00:15",
+   {
+    "s": "Für die Annonce müsste Yara der Zeitung Geld bezahlen.",
+    "a": false,
+    "at": "00:15",
     "ev": "die würden kostenlos ’ne Annonce für den Laden drucken.",
     "why": "The paper would print an ad for the shop for free. „Kostenlos“ means no money at all.",
-    "trap": "number", "w": [["die Annonce", "ad"], ["kostenlos", "free of charge"]]},
-   {"s": "Yara glaubt, dass der Reporter in sie verliebt ist.", "a": true, "at": "00:19",
+    "trap": "number",
+    "w": [
+     [
+      "die Annonce",
+      "ad"
+     ],
+     [
+      "kostenlos",
+      "free of charge"
+     ]
+    ]
+   },
+   {
+    "s": "Yara glaubt, dass der Reporter in sie verliebt ist.",
+    "a": true,
+    "at": "00:19",
     "ev": "Ich glaube, der Reporter hat sich in mich verknallt.",
     "why": "„Sich verknallen“ is casual German for falling in love. So Yara thinks the reporter has a crush on her.",
-    "trap": "paraphrase", "w": [["sich verknallen in", "to get a crush on"]]},
-   {"s": "Yara ist nicht sicher, in welchem Teil der Zeitung die Annonce erscheint.", "a": true, "at": "00:33",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich verknallen in",
+      "to get a crush on"
+     ]
+    ]
+   },
+   {
+    "s": "Yara ist nicht sicher, in welchem Teil der Zeitung die Annonce erscheint.",
+    "a": true,
+    "at": "00:33",
     "ev": "Die Annonce würde wahrscheinlich im Lokalteil erscheinen.",
     "why": "Yara names the local section but says „wahrscheinlich“, so she is not sure. She even adds that she does not decide it.",
-    "trap": "paraphrase", "w": [["die Rubrik", "newspaper section"], ["erscheinen", "to be published"]]},
-   {"s": "Jemand meint, im Sportteil wäre die Annonce besser.", "a": true, "at": "00:36",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Rubrik",
+      "newspaper section"
+     ],
+     [
+      "erscheinen",
+      "to be published"
+     ]
+    ]
+   },
+   {
+    "s": "Jemand meint, im Sportteil wäre die Annonce besser.",
+    "a": true,
+    "at": "00:36",
     "ev": "Sport wär besser.",
     "why": "Someone says „Sport wär besser“. It is a wish, not the plan, so the statement is right.",
-    "trap": "paraphrase", "w": [["platzieren", "to place"]]},
-   {"s": "Yara soll die Annonce selbst entwerfen.", "a": false, "at": "00:58",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "platzieren",
+      "to place"
+     ]
+    ]
+   },
+   {
+    "s": "Yara soll die Annonce selbst entwerfen.",
+    "a": false,
+    "at": "00:58",
     "ev": "Ich entwerfe dir noch heute eine Annonce",
     "why": "A friend offers to design the ad for Yara today. Yara only has to get in touch with the reporter.",
-    "trap": "who", "w": [["entwerfen", "to design, to draft"], ["sich bei jemandem melden", "to get in touch with someone"]]}
-  ]},
- {"id": "NW50",
+    "trap": "who",
+    "w": [
+     [
+      "entwerfen",
+      "to design, to draft"
+     ],
+     [
+      "sich bei jemandem melden",
+      "to get in touch with someone"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW50",
   "intro": "Yara besucht die Redaktion einer Zeitung. Ein Mann zeigt ihr, wie dort gearbeitet wird.",
-  "from": "00:00", "to": "01:17",
+  "from": "00:00",
+  "to": "01:17",
   "items": [
-   {"s": "Die Reporter recherchieren erst, wenn die Idee besprochen ist.", "a": true, "at": "00:19",
+   {
+    "s": "Die Reporter recherchieren erst, wenn die Idee besprochen ist.",
+    "a": true,
+    "at": "00:19",
     "ev": "Erst dann beginnen die Reporter zu recherchieren und Interviews zu machen.",
     "why": "First an idea is proposed and discussed with the editors in charge. Only then do the reporters start research and interviews.",
-    "trap": "when", "w": [["recherchieren", "to research"], ["die Redaktionsleitung", "editorial management"]]},
-   {"s": "Zum Schluss fasst die Redaktionsleitung alle Artikel zusammen.", "a": false, "at": "00:28",
+    "trap": "when",
+    "w": [
+     [
+      "recherchieren",
+      "to research"
+     ],
+     [
+      "die Redaktionsleitung",
+      "editorial management"
+     ]
+    ]
+   },
+   {
+    "s": "Zum Schluss fasst die Redaktionsleitung alle Artikel zusammen.",
+    "a": false,
+    "at": "00:28",
     "ev": "Zum Schluss werden dann alle Artikel zusammengefasst von den Grafikern.",
     "why": "At the end the graphic designers put all the articles together. The editorial management only comes up at the start, when an idea is discussed.",
-    "trap": "who", "w": [["der Grafiker", "graphic designer"], ["zusammenfassen", "here: to put together"], ["lektorieren", "to copy-edit"]]},
-   {"s": "Der Mann wünscht sich für sein Team weniger Arbeit.", "a": false, "at": "00:40",
+    "trap": "who",
+    "w": [
+     [
+      "der Grafiker",
+      "graphic designer"
+     ],
+     [
+      "zusammenfassen",
+      "here: to put together"
+     ],
+     [
+      "lektorieren",
+      "to copy-edit"
+     ]
+    ]
+   },
+   {
+    "s": "Der Mann wünscht sich für sein Team weniger Arbeit.",
+    "a": false,
+    "at": "00:40",
     "ev": "Wir sind alle Profis. Und wir wollen’s auch gar nicht anders.",
     "why": "Yara says it sounds like a lot of work. He agrees, but says they are all pros and do not want it any other way.",
-    "trap": "negation", "w": [["der Profi", "professional"]]},
-   {"s": "Yara muss für ihre Anzeige nichts bezahlen.", "a": true, "at": "00:52",
+    "trap": "negation",
+    "w": [
+     [
+      "der Profi",
+      "professional"
+     ]
+    ]
+   },
+   {
+    "s": "Yara muss für ihre Anzeige nichts bezahlen.",
+    "a": true,
+    "at": "00:52",
     "ev": "dass die Anzeige kostenlos abgedruckt wird.",
     "why": "Yara thanks him because the ad is printed for free. So she pays nothing for it.",
-    "trap": "paraphrase", "w": [["abdrucken", "to print"], ["einen Gefallen tun", "to do someone a favor"], ["etwas zu schätzen wissen", "to appreciate something"]]},
-   {"s": "Der Mann lädt Yara zu einem Abendessen ein.", "a": false, "at": "01:04",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "abdrucken",
+      "to print"
+     ],
+     [
+      "einen Gefallen tun",
+      "to do someone a favor"
+     ],
+     [
+      "etwas zu schätzen wissen",
+      "to appreciate something"
+     ]
+    ]
+   },
+   {
+    "s": "Der Mann lädt Yara zu einem Abendessen ein.",
+    "a": false,
+    "at": "01:04",
     "ev": "Wir können ja mal ’n Kaffee trinken gehen, wenn Sie wollen.",
     "why": "He suggests going for a coffee sometime, not dinner. He even offers to pay.",
-    "trap": "none", "w": [["mal ’n Kaffee trinken gehen", "to go for a coffee sometime"]]}
-  ]},
- {"id": "NW51",
+    "trap": "none",
+    "w": [
+     [
+      "mal ’n Kaffee trinken gehen",
+      "to go for a coffee sometime"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW51",
   "intro": "Yara erzählt Freunden von ihrem Besuch bei der Zeitung. Danach hält ein Mann eine Präsentation.",
-  "from": "00:00", "to": "01:34",
+  "from": "00:00",
+  "to": "01:34",
   "items": [
-   {"s": "Yara ist mit dem Mann von der Zeitung Kaffee trinken gegangen.", "a": false, "at": "00:11",
+   {
+    "s": "Yara ist mit dem Mann von der Zeitung Kaffee trinken gegangen.",
+    "a": false,
+    "at": "00:11",
     "ev": "Wieso hast du’s nicht gemacht?",
     "why": "The man wanted to have coffee with her, but a friend asks why she did not do it. So she did not go.",
-    "trap": "when", "w": [["sich schämen", "to be embarrassed"], ["die Titelseite", "front page"]]},
-   {"s": "Jemand glaubt, dass die Annonce Yara helfen wird.", "a": true, "at": "00:22",
+    "trap": "when",
+    "w": [
+     [
+      "sich schämen",
+      "to be embarrassed"
+     ],
+     [
+      "die Titelseite",
+      "front page"
+     ]
+    ]
+   },
+   {
+    "s": "Jemand glaubt, dass die Annonce Yara helfen wird.",
+    "a": true,
+    "at": "00:22",
     "ev": "die Annonce war trotzdem ’n guter Deal. Sie wird dir helfen.",
     "why": "A friend says nobody reads newspapers anymore, but adds that the ad was still a good deal and will help her. The „trotzdem“ is the key.",
-    "trap": "flip", "w": [["heutzutage", "nowadays"], ["kein Wunder", "no wonder"]]},
-   {"s": "Eine Frau liest am liebsten in der Mittagspause Zeitung.", "a": false, "at": "00:35",
+    "trap": "flip",
+    "w": [
+     [
+      "heutzutage",
+      "nowadays"
+     ],
+     [
+      "kein Wunder",
+      "no wonder"
+     ]
+    ]
+   },
+   {
+    "s": "Yara liest am liebsten in der Mittagspause Zeitung.",
+    "a": false,
+    "at": "00:35",
     "ev": "Ich lese am liebsten morgens.",
     "why": "She likes reading best in the morning with a cup of coffee, or in the evening before bed. Lunch is the wrong time.",
-    "trap": "when", "w": [["das Schlafengehen", "going to bed"]]},
-   {"s": "Herr González möchte lieber Pepe genannt werden.", "a": true, "at": "01:08",
+    "trap": "when",
+    "w": [
+     [
+      "das Schlafengehen",
+      "going to bed"
+     ]
+    ]
+   },
+   {
+    "s": "Herr González möchte lieber Pepe genannt werden.",
+    "a": true,
+    "at": "01:08",
     "ev": "Aber bitte nennen Sie mich Pepe.",
     "why": "He introduces himself as José González but asks people to call him Pepe.",
-    "trap": "paraphrase", "w": [["jemanden herzlich begrüßen", "to warmly welcome someone"]]},
-   {"s": "Pepes Firma entwickelt Apps, aber keine Internetseiten.", "a": false, "at": "01:16",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "jemanden herzlich begrüßen",
+      "to warmly welcome someone"
+     ]
+    ]
+   },
+   {
+    "s": "Die Firma von Herrn González entwickelt Apps, aber keine Internetseiten.",
+    "a": false,
+    "at": "01:16",
     "ev": "Wir entwickeln für Sie nicht nur Apps und Internetseiten,",
     "why": "He says they develop apps and websites, and even ideas for more readers. So websites are part of the offer.",
-    "trap": "same-word", "w": [["vollständig", "complete"], ["die Leserzahl", "number of readers"], ["auf der Hand liegen", "to be obvious"]]}
-  ]},
- {"id": "NW52",
+    "trap": "same-word",
+    "w": [
+     [
+      "vollständig",
+      "complete"
+     ],
+     [
+      "die Leserzahl",
+      "number of readers"
+     ],
+     [
+      "auf der Hand liegen",
+      "to be obvious"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW52",
   "intro": "Otto und Thomas treffen sich. Thomas arbeitet bei einer Zeitung.",
-  "from": "00:00", "to": "01:52",
+  "from": "00:00",
+  "to": "01:52",
   "items": [
-   {"s": "Thomas glaubt, dass seine Zeitung bald die größte in der Stadt ist.", "a": true, "at": "00:15",
+   {
+    "s": "Thomas glaubt, dass seine Zeitung bald die größte in der Stadt ist.",
+    "a": true,
+    "at": "00:15",
     "ev": "größer als jede andere Zeitung in der Stadt.",
     "why": "Thomas says his paper will soon be bigger than any other paper in town. That means the biggest.",
-    "trap": "paraphrase", "w": [["soziale Netzwerke", "social networks"]]},
-   {"s": "Thomas versteht sofort, worum Otto ihn bitten will.", "a": false, "at": "00:46",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "soziale Netzwerke",
+      "social networks"
+     ]
+    ]
+   },
+   {
+    "s": "Thomas versteht sofort, worum Otto ihn bitten will.",
+    "a": false,
+    "at": "00:46",
     "ev": "Das ist es nicht …",
     "why": "Thomas says „Ich weiß“ and guesses that Otto wants a new name for his ad. Otto answers „Das ist es nicht“, so Thomas guessed wrong.",
-    "trap": "change", "w": [["die Bitte", "request"], ["die Kontaktanzeige", "personal ad"]]},
-   {"s": "Otto sagt, dass er sich wirklich verliebt hat.", "a": true, "at": "01:19",
+    "trap": "change",
+    "w": [
+     [
+      "die Bitte",
+      "request"
+     ],
+     [
+      "die Kontaktanzeige",
+      "personal ad"
+     ]
+    ]
+   },
+   {
+    "s": "Otto sagt, dass er sich wirklich verliebt hat.",
+    "a": true,
+    "at": "01:19",
     "ev": "Ich habe mich total verliebt, Thomas. Und zwar echt.",
     "why": "Otto says he has fallen totally in love, „und zwar echt“. That is why he wants no more personal ads.",
-    "trap": "paraphrase", "w": [["sich verlieben", "to fall in love"], ["und zwar echt", "and for real"]]},
-   {"s": "Thomas und Otto kennen sich seit zehn Jahren.", "a": false, "at": "01:38",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich verlieben",
+      "to fall in love"
+     ],
+     [
+      "und zwar echt",
+      "and for real"
+     ]
+    ]
+   },
+   {
+    "s": "Thomas und Otto kennen sich seit zehn Jahren.",
+    "a": false,
+    "at": "01:38",
     "ev": "Wir kennen uns jetzt seit 15 Jahren, Otto.",
     "why": "They have known each other for 15 years. Ten years is how long Thomas has placed personal ads for Otto.",
-    "trap": "number", "w": [["eine Anzeige schalten", "to place an ad"]]},
-   {"s": "Thomas will Otto bei seiner Bitte nicht helfen.", "a": false, "at": "01:46",
+    "trap": "number",
+    "w": [
+     [
+      "eine Anzeige schalten",
+      "to place an ad"
+     ]
+    ]
+   },
+   {
+    "s": "Thomas will Otto bei seiner Bitte nicht helfen.",
+    "a": false,
+    "at": "01:46",
     "ev": "Den Gefallen tu ich dir sehr gerne, mein Freund!",
     "why": "Thomas says he is very happy to do Otto this favor. So he will help.",
-    "trap": "negation", "w": [["einen Gefallen tun", "to do someone a favor"]]}
-  ]},
- {"id": "NW53",
+    "trap": "negation",
+    "w": [
+     [
+      "einen Gefallen tun",
+      "to do someone a favor"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW53",
   "intro": "Sanitäter kommen in ein Restaurant, weil sie gerufen wurden. Die Leute dort erklären, was passiert ist.",
-  "from": "00:00", "to": "01:01",
+  "from": "00:00",
+  "to": "01:01",
   "items": [
-   {"s": "Das Ganze passierte abends im Restaurant.", "a": false, "at": "00:24",
+   {
+    "s": "Das Ganze passierte abends im Restaurant.",
+    "a": false,
+    "at": "00:24",
     "ev": "Es war normaler Betrieb zur Mittagszeit.",
     "why": "Max says it was a normal lunchtime in the restaurant, not the evening.",
-    "trap": "when", "w": [["der Betrieb", "business, activity"], ["das Missverständnis", "misunderstanding"]]},
-   {"s": "Nico saß im hinteren Teil des Restaurants.", "a": true, "at": "00:27",
+    "trap": "when",
+    "w": [
+     [
+      "der Betrieb",
+      "business, activity"
+     ],
+     [
+      "das Missverständnis",
+      "misunderstanding"
+     ]
+    ]
+   },
+   {
+    "s": "Nico saß im hinteren Teil des Restaurants.",
+    "a": true,
+    "at": "00:27",
     "ev": "Nico saß im hinteren Bereich.",
     "why": "Max says Nico was sitting in the back area. „Teil“ and „Bereich“ mean the same here.",
-    "trap": "paraphrase", "w": [["der hintere Bereich", "the back area"]]},
-   {"s": "Nach dem Wasser war Inges Husten ganz weg.", "a": false, "at": "00:39",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "der hintere Bereich",
+      "the back area"
+     ]
+    ]
+   },
+   {
+    "s": "Nach dem Wasser war Inges Husten ganz weg.",
+    "a": false,
+    "at": "00:39",
     "ev": "Inge trank das Wasser und der Husten wurde etwas besser.",
     "why": "After the water the cough only got a little better. Later she even had another coughing fit.",
-    "trap": "overstate", "w": [["husten", "to cough"], ["ganz rot werden", "to turn all red"]]},
-   {"s": "Inge ging auf die Toilette, weil sie sich frisch machen wollte.", "a": true, "at": "00:41",
+    "trap": "overstate",
+    "w": [
+     [
+      "husten",
+      "to cough"
+     ],
+     [
+      "ganz rot werden",
+      "to turn all red"
+     ]
+    ]
+   },
+   {
+    "s": "Inge ging auf die Toilette, weil sie sich frisch machen wollte.",
+    "a": true,
+    "at": "00:41",
     "ev": "ging aber auf Toilette, um sich frisch zu machen.",
     "why": "Inge smiled again right away but went to the bathroom to freshen up. She says so herself: „Ich geh mich schnell frisch machen.“",
-    "trap": "paraphrase", "w": [["sich frisch machen", "to freshen up"]]},
-   {"s": "Auch in der Küche hat man den zweiten Hustenanfall gehört.", "a": false, "at": "00:52",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich frisch machen",
+      "to freshen up"
+     ]
+    ]
+   },
+   {
+    "s": "Auch in der Küche hat man den zweiten Hustenanfall gehört.",
+    "a": false,
+    "at": "00:52",
     "ev": "Davon hatten wir gar nichts mitbekommen, weil die Tiegelwurst angebrannt ist.",
     "why": "The people in the kitchen noticed nothing because the Tiegelwurst got burnt. Only Nico heard the second coughing fit.",
-    "trap": "who", "w": [["mitbekommen", "to notice"], ["der Hustenanfall", "coughing fit"], ["anbrennen", "to burn (food)"]]}
-  ]},
- {"id": "NW54",
+    "trap": "who",
+    "w": [
+     [
+      "mitbekommen",
+      "to notice"
+     ],
+     [
+      "der Hustenanfall",
+      "coughing fit"
+     ],
+     [
+      "anbrennen",
+      "to burn (food)"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW54",
   "intro": "Sanitäter sind in einem Restaurant, und die Leute dort erklären ihnen ein Missverständnis. Auch Nico und Inge sind dabei.",
-  "from": "00:00", "to": "01:09",
+  "from": "00:00",
+  "to": "01:09",
   "items": [
-   {"s": "Inge sagt, dass es ihr leidtut.", "a": false, "at": "00:19",
+   {
+    "s": "Inge sagt, dass es ihr leidtut.",
+    "a": false,
+    "at": "00:19",
     "ev": "Es tut mir leid, ich war ängstlich.",
     "why": "Nico is the one who says „Es tut mir leid“, because he was scared for Inge. Inge does not apologize, she answers „Du bist herrlich, Nico!“.",
-    "trap": "who", "w": [["ängstlich", "scared, anxious"], ["wörtlich nehmen", "to take literally"], ["umgangssprachlich", "colloquial"]]},
-   {"s": "Inge findet Nico wunderbar.", "a": true, "at": "00:24",
+    "trap": "who",
+    "w": [
+     [
+      "ängstlich",
+      "scared, anxious"
+     ],
+     [
+      "wörtlich nehmen",
+      "to take literally"
+     ],
+     [
+      "umgangssprachlich",
+      "colloquial"
+     ]
+    ]
+   },
+   {
+    "s": "Inge findet Nico wunderbar.",
+    "a": true,
+    "at": "00:24",
     "ev": "Du bist herrlich, Nico!",
     "why": "Inge answers Nico with „Du bist herrlich, Nico!“, and „herrlich“ means wonderful. So she is not angry with him, even though the paramedics came for nothing.",
-    "trap": "paraphrase", "w": [["herrlich", "wonderful, delightful"]]},
-   {"s": "Jemand meint, so ein Missverständnis passiert Leuten, die die Sprache nicht kennen.", "a": true, "at": "00:34",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "herrlich",
+      "wonderful, delightful"
+     ]
+    ]
+   },
+   {
+    "s": "Jemand meint, so ein Missverständnis passiert Leuten, die die Sprache nicht kennen.",
+    "a": true,
+    "at": "00:34",
     "ev": "Das hätte jedem passieren können. Also, jedem, der die Sprache nicht kennt.",
     "why": "First someone says it could have happened to anyone. Then it is narrowed down to anyone who does not know the language.",
-    "trap": "change", "w": [["keine böse Absicht", "no bad intention"]]},
-   {"s": "Jemand lobt Nico, weil er sich Sorgen um Inge gemacht hat.", "a": true, "at": "00:40",
+    "trap": "change",
+    "w": [
+     [
+      "keine böse Absicht",
+      "no bad intention"
+     ]
+    ]
+   },
+   {
+    "s": "Jemand lobt Nico, weil er sich Sorgen um Inge gemacht hat.",
+    "a": true,
+    "at": "00:40",
     "ev": "Er hat Zivilcourage bewiesen! Er hatte sich Sorgen gemacht.",
-    "why": "Someone says they should actually be grateful to Nico: he showed civil courage and was worried. That is praise, even though the others first call it all embarrassing.",
-    "trap": "paraphrase", "w": [["die Zivilcourage", "civil courage"], ["dankbar", "grateful"], ["es gut meinen", "to mean well"]]},
-   {"s": "Am Ende lässt sich Inge von den Sanitätern untersuchen.", "a": false, "at": "00:56",
+    "why": "Someone says they should actually be grateful to Nico: he had the courage to step in and was worried. That is praise, even though the others first call it all embarrassing.",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "die Zivilcourage",
+      "the courage to step in"
+     ],
+     [
+      "dankbar",
+      "grateful"
+     ],
+     [
+      "es gut meinen",
+      "to mean well"
+     ]
+    ]
+   },
+   {
+    "s": "Am Ende lässt sich Inge von den Sanitätern untersuchen.",
+    "a": false,
+    "at": "00:56",
     "ev": "Mir geht’s gut!",
     "why": "The paramedics offer to check her throat, but Inge says she is fine. Then they say goodbye.",
-    "trap": "none", "w": [["verlegen", "embarrassed, shy"], ["der Hals", "throat"]]}
-  ]},
- {"id": "NW55",
+    "trap": "none",
+    "w": [
+     [
+      "verlegen",
+      "embarrassed, shy"
+     ],
+     [
+      "der Hals",
+      "throat"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "NW55",
   "intro": "Es geht um eine Einladung zum Essen bei Familie Al-Pascha. Später sind Yara und Nico dort zu Gast.",
-  "from": "00:00", "to": "01:58",
+  "from": "00:00",
+  "to": "01:58",
   "items": [
-   {"s": "Die Familie Al-Pascha hat zum Mittagessen eingeladen.", "a": false, "at": "00:12",
+   {
+    "s": "Die Familie Al-Pascha hat zum Mittagessen eingeladen.",
+    "a": false,
+    "at": "00:12",
     "ev": "Die Al-Paschas haben uns für heute Abend zum Essen eingeladen.",
     "why": "The Al-Paschas invited them for dinner tonight, „für heute Abend“, not for lunch.",
-    "trap": "when", "w": [["das Dankeschön", "thank-you"]]},
-   {"s": "Nico informiert sich über gutes Benehmen in Syrien.", "a": true, "at": "00:35",
+    "trap": "when",
+    "w": [
+     [
+      "das Dankeschön",
+      "thank-you"
+     ]
+    ]
+   },
+   {
+    "s": "Nico informiert sich über gutes Benehmen in Syrien.",
+    "a": true,
+    "at": "00:35",
     "ev": "Ich erkundige mich nur nach Benimmregeln in Syrien.",
     "why": "Nico says he is looking up rules of good manners in Syria. Something embarrassing already happened to him today.",
-    "trap": "paraphrase", "w": [["sich erkundigen nach", "to inquire about"], ["die Benimmregel", "rule of etiquette"]]},
-   {"s": "Aya ist die Tochter der Familie Al-Pascha.", "a": false, "at": "01:10",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich erkundigen nach",
+      "to inquire about"
+     ],
+     [
+      "die Benimmregel",
+      "rule of etiquette"
+     ]
+    ]
+   },
+   {
+    "s": "Aya ist die Tochter der Familie Al-Pascha.",
+    "a": false,
+    "at": "01:10",
     "ev": "Ich bin Aya. Meine Frau.",
     "why": "Aya is introduced as „meine Frau“, the wife. The daughter is Selma.",
-    "trap": "who", "w": [["die Einladung", "invitation"]]},
-   {"s": "Nach der Begrüßung schlägt jemand vor, sich zu duzen.", "a": true, "at": "01:30",
+    "trap": "who",
+    "w": [
+     [
+      "die Einladung",
+      "invitation"
+     ]
+    ]
+   },
+   {
+    "s": "Nach der Begrüßung schlägt jemand vor, sich zu duzen.",
+    "a": true,
+    "at": "01:30",
     "ev": "Wir können uns gerne duzen.",
     "why": "Someone offers „Wir können uns gerne duzen“, so they can all say „du“ to each other.",
-    "trap": "paraphrase", "w": [["sich duzen", "to say du to each other"]]},
-   {"s": "Nicos Frage nach der Familie wird zuerst nicht verstanden.", "a": true, "at": "01:44",
+    "trap": "paraphrase",
+    "w": [
+     [
+      "sich duzen",
+      "to say du to each other"
+     ]
+    ]
+   },
+   {
+    "s": "Nicos Frage nach der Familie wird zuerst nicht verstanden.",
+    "a": true,
+    "at": "01:44",
     "ev": "Welcher Familie?",
     "why": "The answer to Nico's question is „Welcher Familie?“, so at first nobody knows which family he means. Nico has to explain that he means their family.",
-    "trap": "negation", "w": [["das Befinden", "well-being"]]}
-  ]}
+    "trap": "negation",
+    "w": [
+     [
+      "das Befinden",
+      "well-being"
+     ]
+    ]
+   }
+  ]
+ }
 ]

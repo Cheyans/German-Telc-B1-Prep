@@ -52,9 +52,31 @@ if not os.path.exists(ann_path):
 if any(os.path.getmtime(p) > os.path.getmtime(ann_path) for p in inputs):
     print("WARNING: stories, sets or quizzes changed after annotated.json, run annotate.py again")
 ann = json.load(open(ann_path, encoding="utf-8"))
+ALIAS = {"W2426": "W0241", "W1121": "W1120", "W1130": "W1129", "W1132": "W1131", "W1797": "W0776", "W1266": "W0762", "W2869": "W2819"}
+ID_LIST = re.compile(r"[WGXR]\d{3,4}(?:,[WGXR]\d{3,4})*")
+
+
+def alias_segs(o):
+    if isinstance(o, list):
+        if len(o) >= 2 and isinstance(o[0], str) and isinstance(o[1], str) and ID_LIST.fullmatch(o[1]):
+            ids = []
+            for i in o[1].split(","):
+                i = ALIAS.get(i, i)
+                if i not in ids:
+                    ids.append(i)
+            o[1] = ",".join(ids)
+        for x in o:
+            alias_segs(x)
+    elif isinstance(o, dict):
+        for x in o.values():
+            alias_segs(x)
+
+
+alias_segs(ann)
 
 entries = {e["id"]: e for e in json.load(open(f"{BASE}/final_entries.json", encoding="utf-8"))}
 glosses = {}
+display_fix = json.load(open(f"{BASE}/glosses/display_fix.json", encoding="utf-8")) if os.path.exists(f"{BASE}/glosses/display_fix.json") else {}
 for path in sorted(glob.glob(f"{BASE}/glosses/agent_*.json")) + sorted(glob.glob(f"{BASE}/glosses/basics_P*.json")):
     glosses.update(json.load(open(path, encoding="utf-8")))
 
@@ -229,8 +251,8 @@ for path in sorted(glob.glob(f"{BASE}/offlist/gloss_*.json")):
             cands = [e for e in lemma_map.get(w.lower(), []) if e["id"] not in ("W2818", "W0943")] if w else []
             if cands:
                 pick = next((e for e in cands if art and e["text"].startswith(art + " ")), cands[0])
-                item["id"] = pick["id"]
-                used.setdefault(pick["id"], set())
+                item["id"] = ALIAS.get(pick["id"], pick["id"])
+                used.setdefault(item["id"], set())
         off[form] = item
 
 words = {}
@@ -241,7 +263,7 @@ for i in sorted(used):
         if x.get("de"):
             w["de"] = x["de"]
     elif e:
-        w = {"d": display(e), "g": glosses.get(i, ""), "l": e["level"]}
+        w = {"d": display_fix.get(i) or display(e), "g": glosses.get(i, ""), "l": e["level"]}
         if e["level"] == "B1":
             w["s"] = sorted(used[i])
     else:
@@ -269,7 +291,7 @@ for nn, info in tracks_t.items():
     H = json.load(open(fp, encoding="utf-8"))
     for t in H["tasks"]:
         tid = f"H{nn}" + ("ab"[t["part"] - 1] if info["teil"] == 2 else "")
-        htasks[tid] = {"id": tid, "book": "T", "teil": info["teil"], "mt": info["mt"], "part": t["part"],
+        htasks[tid] = {"id": tid, "book": "T", "teil": info["teil"], "mt": info["mt"], "part": t["part"], "page": info["page"],
                        "head": f"Modelltest {info['mt']}, Teil {info['teil']}" + (f" ({t['part']}. Hälfte)" if info["teil"] == 2 else ""),
                        "src": f"Testbuch S. {info['page']} · Audio {nn}", "title": re.sub(r"\s*\([12]\. Hälfte\)\s*$", "", t["title"]), "intro": t["intro"], "from": t["from"], "to": t["to"],
                        "audios": [{"n": nn, "url": info["url"], "lab": f"Audio {nn} öffnen (allango)"}],
@@ -322,6 +344,15 @@ for path in sorted(glob.glob(f"{SBDIR}/sb_*.json")):
     for x in json.load(open(path, encoding="utf-8")):
         if x["id"] in sb_verified or os.environ.get("SB_PREVIEW"):
             sbsets[x["id"]] = {k: x[k] for k in ("id", "kind", "theme", "title", "text", "gaps", "words") if k in x}
+GRDIR = os.environ.get("GR_DIR", f"{BASE}/grammatik")
+gr_plan = json.load(open(f"{BASE}/grammatik/plan.json", encoding="utf-8"))
+gr_verified = set(json.load(open(f"{GRDIR}/verified.json", encoding="utf-8"))) if os.path.exists(f"{GRDIR}/verified.json") else set()
+gr_all = {}
+for path in sorted(glob.glob(f"{GRDIR}/g_*.json")):
+    for x in json.load(open(path, encoding="utf-8")):
+        gr_all[x["id"]] = x
+gram = [{k: gr_all[p["id"]][k] for k in ("id", "group", "title", "level", "summary", "sections", "mistakes", "exam", "items") if k in gr_all[p["id"]]}
+        for p in gr_plan if p["id"] in gr_all and (p["id"] in gr_verified or os.environ.get("GR_PREVIEW"))]
 LVDIR = f"{BASE}/lesen/own"
 lv_verified = set(json.load(open(f"{LVDIR}/verified.json", encoding="utf-8"))) if os.path.exists(f"{LVDIR}/verified.json") else set()
 lvsets = {}
@@ -380,8 +411,74 @@ for n, P in pr.items():
             if b.get("part") == part:
                 collect_ids(b, acc)
         partwords[n + part] = sorted(acc, key=lambda i: wrank[i])
+WORD_RE = re.compile(r"[A-Za-zÄÖÜäöüß]+(?:-[A-Za-zÄÖÜäöüß]+)*")
+SKIP_KEYS = {"why", "focus", "p", "note", "en", "summary", "exam", "g", "id", "part", "type", "kind", "a", "at", "to", "media", "url", "get",
+             "pdf", "page", "n", "tr", "level", "group", "trap", "lvl", "reg", "min", "src", "file", "audio", "key", "pages", "set", "onum", "tag"}
+offwords = {}
+
+
+def off_key(form):
+    for c in (form, form.lower(), form[:1].upper() + form[1:]):
+        if c in off:
+            return c
+    return None
+
+
+def scan_text(text, kind, ref):
+    for m in WORD_RE.finditer(text):
+        k = off_key(m.group(0))
+        if not k:
+            continue
+        o = off[k]
+        if o.get("k") != "word" or o.get("id"):
+            continue
+        e = offwords.setdefault(o["d"], {"d": o["d"], "g": o["g"], "s": set(), "p": set(), "t": set()})
+        e[kind].add(ref)
+
+
+def scan_any(o, kind, ref):
+    if isinstance(o, str):
+        scan_text(o, kind, ref)
+    elif isinstance(o, list):
+        if len(o) >= 2 and isinstance(o[0], str) and isinstance(o[1], str) and (ID_LIST.fullmatch(o[1]) or o[1] == ""):
+            return
+        if len(o) == 2 and all(isinstance(x, str) for x in o) and re.search(r"[a-z]{3,} [a-z]{2,}", o[1]) and not re.search(r"[äöüß]", o[1]):
+            scan_text(o[0], kind, ref)
+            return
+        for x in o:
+            scan_any(x, kind, ref)
+    elif isinstance(o, dict):
+        for k, v in o.items():
+            if k not in SKIP_KEYS:
+                scan_any(v, kind, ref)
+
+
+for st in stories:
+    for para in st["p"]:
+        for seg in para:
+            if isinstance(seg, str):
+                scan_text(seg, "s", st["n"])
+for n, P in pr.items():
+    scan_any(P.get("blocks", []), "p", n)
+for sid, S in (sbsets or {}).items():
+    scan_any(S, "t", "l:" + sid)
+for lid, L in (lvsets or {}).items():
+    scan_any(L, "t", "l:" + lid)
+for T in list(hoeren or []) + list(hlinked or []):
+    if isinstance(T, dict) and T.get("id"):
+        scan_any({k: v for k, v in T.items() if k not in ("w",)}, "t", "h:" + T["id"])
+for M in mail or []:
+    scan_any({k: M.get(k) for k in ("from", "mail", "points", "theme")}, "t", "m:" + M["id"])
+for T in gram or []:
+    scan_any({"sections": [{"h": x.get("h"), "table": x.get("table"), "ex": x.get("ex")} for x in T.get("sections", [])], "mistakes": [m[:2] for m in T.get("mistakes", [])], "items": [{"q": i["q"], "o": i["o"]} for i in T.get("items", [])]}, "t", "g:" + T["id"])
+offlist = sorted(({"d": e["d"], "g": e["g"], "s": sorted(e["s"]), "p": sorted(e["p"]), "t": sorted(e["t"])} for e in offwords.values()), key=lambda e: e["d"].lower())
+
+if os.path.exists(f"{BASE}/plan_frozen.json"):
+    frozen = json.load(open(f"{BASE}/plan_frozen.json", encoding="utf-8"))
+    wfreq = frozen["wfreq"] + [i for i in wfreq if i not in set(frozen["wfreq"]) and ALIAS.get(i, i) == i]
+    partwords = {k: frozen["partwords"].get(k, v) for k, v in partwords.items()}
 grader = {k: open(f"{MDIR}/{f}", encoding="utf-8").read().strip() for k, f in (("full", "grader_full.txt"), ("mini", "grader_mini.txt"), ("flag", "flag_first.txt"))}
-data = {"stories": stories, "words": words, "quiz": quiz, "syn": syn, "pr": pr, "pq": pq, "off": off, "hoeren": hoeren, "hlinked": hlinked, "site": SITE_URL, "mail": mail, "sb": sbsets, "lv": lvsets, "rlinked": rlinked, "rlx": rlx, "rlp": rlp, "lx": lx, "wfreq": wfreq, "partwords": partwords, "grader": grader, "built": datetime.date.today().isoformat()}
+data = {"stories": stories, "words": words, "quiz": quiz, "syn": syn, "pr": pr, "pq": pq, "off": off, "hoeren": hoeren, "hlinked": hlinked, "site": SITE_URL, "mail": mail, "sb": sbsets, "lv": lvsets, "gram": gram, "rlinked": rlinked, "rlx": rlx, "rlp": rlp, "lx": lx, "wfreq": wfreq, "partwords": partwords, "alias": ALIAS, "offlist": offlist, "grader": grader, "built": datetime.date.today().isoformat()}
 payload = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
 page = r"""<!DOCTYPE html>
@@ -405,6 +502,8 @@ main { max-width:760px; margin:0 auto; padding:16px 16px 140px; }
 .progress { height:8px; background:var(--line); border-radius:4px; overflow:hidden; margin:8px 0 18px; }
 .progress div { height:100%; background:var(--done); }
 .toc { list-style:none; padding:0; margin:0; }
+.vh { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+label.btn:focus-within, .toc li:focus-visible { outline:2px solid var(--accent, #2563eb); outline-offset:2px; }
 .toc li { display:flex; align-items:center; gap:12px; padding:12px; margin:8px 0; background:var(--card); border:1px solid var(--line); border-radius:10px; cursor:pointer; }
 .toc .num { font-weight:700; color:var(--muted); width:2.2em; }
 .toc .tt { flex:1; }
@@ -525,6 +624,7 @@ article .flash { background:var(--flash); }
 .rfb .opt { min-width:6.5em; text-align:center; }
 .lvl-X { color:var(--sC); border-color:var(--sC); }
 .lvl-AT { color:var(--sR); border-color:var(--sR); }
+.lvl-off { font-weight:400; font-style:italic; }
 .lvl-off { color:var(--muted); border-style:dashed; }
 .saverow { margin:22px 0 6px; padding-top:12px; border-top:1px solid var(--line); display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
 .saverow label.btn { display:inline-block; }
@@ -543,7 +643,7 @@ article .flash { background:var(--flash); }
   <button id="bDay">Heute</button>
   <button id="bToc">Themen</button>
   <button id="bIdx">Wortliste</button>
-  <button id="bSyn">Satzbau</button>
+  <button id="bSyn">Grammatik</button>
   <button id="bHelp" title="How to use this page">Hilfe</button>
   </nav>
 </div></header>
@@ -557,9 +657,50 @@ article .flash { background:var(--flash); }
 (function () {
   var DATA = JSON.parse(document.getElementById("data").textContent);
   var KEY = "b1VocabStories_v1";
-  var state = { read: {}, en: false, last: null, quiz: {}, syn: false, drill: {}, ver: {}, pread: {}, pq: {}, welcomed: false, srs: {}, look: {}, plan: {}, hres: {}, mails: {}, rres: {} };
+  var state = { read: {}, en: false, last: null, quiz: {}, syn: false, drill: {}, ver: {}, pread: {}, pq: {}, welcomed: false, srs: {}, look: {}, plan: {}, hres: {}, mails: {}, rres: {}, gram: {} };
   var lastRaw = null;
-  function loadState(raw) { try { if (raw === undefined) raw = localStorage.getItem(KEY); lastRaw = raw; var s = JSON.parse(raw || "{}"); state.read = s.read || {}; state.en = !!s.en; state.last = s.last || null; state.quiz = s.quiz || {}; state.syn = !!s.syn; state.drill = s.drill || {}; state.ver = s.ver || {}; state.pread = s.pread || {}; state.pq = s.pq || {}; state.welcomed = !!s.welcomed; state.mark = s.mark || null; state.srs = s.srs || {}; state.look = s.look || {}; state.plan = s.plan || {}; state.hres = s.hres || {}; state.mails = s.mails || {}; state.rres = s.rres || {}; state.pa = !!s.pa; state.lastSave = s.lastSave || null; } catch (e) {} }
+  function loadState(raw) { try { if (raw === undefined) raw = localStorage.getItem(KEY); lastRaw = raw; var s = JSON.parse(raw || "{}"); state.read = s.read || {}; state.en = !!s.en; state.last = s.last || null; state.quiz = s.quiz || {}; state.syn = !!s.syn; state.drill = s.drill || {}; state.ver = s.ver || {}; state.pread = s.pread || {}; state.pq = s.pq || {}; state.welcomed = !!s.welcomed; state.mark = s.mark || null; state.srs = s.srs || {}; state.look = s.look || {}; state.plan = s.plan || {}; state.hres = s.hres || {}; state.mails = s.mails || {}; state.rres = s.rres || {}; state.gram = s.gram || {}; state.pa = !!s.pa; state.lastSave = s.lastSave || null; } catch (e) {} cleanState(state); migrateAlias(); }
+  function finite(x) { return typeof x === "number" && isFinite(x); }
+  function cleanArr(a) { return Array.isArray(a) ? a.map(function (x) { return x === true ? 1 : finite(x) ? x : 0; }) : null; }
+  function cleanObj(v) {
+    if ("r" in v && !finite(v.r)) { var r = cleanArr(v.r); if (r) v.r = r; else delete v.r; }
+    ["s", "n", "k"].forEach(function (f) { if (f in v && !finite(v[f])) delete v[f]; });
+    ["d", "t"].forEach(function (f) { if (f in v && typeof v[f] !== "string") delete v[f]; });
+    if ("d" in v && !/^\d{4}-\d\d-\d\d$/.test(v.d)) delete v.d;
+    return v;
+  }
+  function cleanMap(o, fn) {
+    if (!o || typeof o !== "object" || Array.isArray(o)) return {};
+    Object.keys(o).forEach(function (k) { var v = fn(o[k]); if (v === undefined) delete o[k]; else o[k] = v; });
+    return o;
+  }
+  function cleanState(st) {
+    var res = function (v) { return v && typeof v === "object" && !Array.isArray(v) ? cleanObj(v) : typeof v === "boolean" ? v : undefined; };
+    ["quiz", "drill", "hres", "rres", "gram", "mails"].forEach(function (k) { st[k] = cleanMap(st[k], res); });
+    st.pq = cleanMap(st.pq, function (v) { return v && typeof v === "object" ? cleanMap(v, function (a) { return cleanArr(a) || undefined; }) : undefined; });
+    st.srs = cleanMap(st.srs, function (v) { return Array.isArray(v) && v.length >= 3 && v.slice(0, 3).every(finite) ? v.slice(0, 3) : undefined; });
+    st.look = cleanMap(st.look, function (v) { return finite(v) ? v : undefined; });
+    ["read", "pread"].forEach(function (k) { st[k] = cleanMap(st[k], function (v) { return v ? true : undefined; }); });
+    st.ver = cleanMap(st.ver, function (v) { return v === "p" || v === "l" ? v : undefined; });
+    if (st.last != null && !/^\d{1,3}$/.test(String(st.last))) st.last = null;
+    if (st.lastSave != null && !/^\d{4}-\d\d-\d\d$/.test(String(st.lastSave))) st.lastSave = null;
+    if (st.mark != null && ["b1", "en", "syn", "none"].indexOf(st.mark) < 0) st.mark = null;
+    var pl = st.plan && typeof st.plan === "object" && !Array.isArray(st.plan) ? st.plan : {};
+    ["w0", "size"].forEach(function (f) { if (f in pl && !finite(pl[f])) delete pl[f]; });
+    if (pl.cur && !(typeof pl.cur === "object" && finite(pl.cur.k) && typeof pl.cur.d === "string" && /^\d{4}-\d\d-\d\d$/.test(pl.cur.d))) delete pl.cur;
+    pl.log = cleanMap(pl.log, function (L) {
+      return L && typeof L === "object" && !Array.isArray(L) ? cleanMap(L, function (v) { return typeof v === "boolean" || finite(v) ? v : v && typeof v === "object" && !Array.isArray(v) ? cleanObj(v) : typeof v === "string" && /^[\w .:\/-]{0,40}$/.test(v) ? v : undefined; }) : undefined;
+    });
+    st.plan = pl;
+    return st;
+  }
+  function migrateAlias() {
+    var A = DATA.alias || {};
+    ["srs", "look"].forEach(function (k) {
+      var o = state[k] || {};
+      Object.keys(A).forEach(function (d) { if (o[d] !== undefined) { if (o[A[d]] === undefined) o[A[d]] = o[d]; delete o[d]; } });
+    });
+  }
   loadState();
   var storeOk = (function () { try { localStorage.setItem(KEY + "_t", "1"); localStorage.removeItem(KEY + "_t"); return true; } catch (e) { return false; } })();
   var SYN = {
@@ -612,13 +753,14 @@ article .flash { background:var(--flash); }
     var blob = new Blob([JSON.stringify(data, null, 1)], { type: "application/json" });
     var a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
-    a.download = "b1-fortschritt-" + new Date().toISOString().slice(0, 10) + ".json";
+    a.download = "b1-fortschritt-" + todayStr() + ".json";
     document.body.appendChild(a);
     a.click();
     setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
   }
 
   function mergeState(s) {
+    cleanState(s);
     ["read", "pread"].forEach(function (k) { var o = s[k] || {}; Object.keys(o).forEach(function (n) { if (o[n]) state[k][n] = true; }); });
     ["quiz", "drill", "ver"].forEach(function (k) { var o = s[k] || {}; Object.keys(o).forEach(function (n) { if (state[k][n] === undefined) state[k][n] = o[n]; }); });
     var pqs = s.pq || {};
@@ -632,14 +774,14 @@ article .flash { background:var(--flash); }
     Object.keys(ss).forEach(function (k) { var a = state.srs[k], b = ss[k]; if (!a || (b[1] > a[1] && b[0] >= 1)) state.srs[k] = b; });
     var lk = s.look || {};
     Object.keys(lk).forEach(function (k) { if (!state.look[k] || lk[k] > state.look[k]) state.look[k] = lk[k]; });
-    ["hres", "mails", "rres"].forEach(function (k) { var o = s[k] || {}; Object.keys(o).forEach(function (n) { if (state[k][n] === undefined || (o[n].done && !state[k][n].done)) state[k][n] = o[n]; }); });
+    ["hres", "mails", "rres", "gram"].forEach(function (k) { var o = s[k] || {}; if (!state[k]) state[k] = {}; Object.keys(o).forEach(function (n) { if (state[k][n] === undefined || (o[n].done && !state[k][n].done)) state[k][n] = o[n]; }); });
     var pl = s.plan || {};
     if (!state.plan || typeof state.plan !== "object") state.plan = {};
     if (typeof state.plan.size !== "number" && typeof pl.size === "number") state.plan.size = pl.size;
     state.plan.log = state.plan.log || {};
     Object.keys(pl.log || {}).forEach(function (d) { var a = state.plan.log[d] || {}, b = pl.log[d]; Object.keys(b).forEach(function (k) { if (a[k] === undefined) a[k] = b[k]; }); state.plan.log[d] = a; });
-    if (typeof state.plan.w0 !== "number" && typeof pl.w0 === "number") state.plan.w0 = pl.w0;
-    mergeCur(pl.cur);
+    mergeCur(pl.cur, pl.w0);
+    migrateAlias();
   }
 
   function importProgress(file, done) {
@@ -657,7 +799,7 @@ article .flash { background:var(--flash); }
     r.readAsText(file);
   }
 
-  var SITE = DATA.site || "", lastAt = "#/heute", AT_RE = /^#\/(heute|tag|story|lesen|hoeren|schreiben|woerter|satzbau)(\/|$)/, LINK_MAX = 30000;
+  var SITE = DATA.site || "", lastAt = "#/heute", AT_RE = /^#\/(heute|tag|story|lesen|hoeren|schreiben|woerter|satzbau|grammatik)(\/|$)/, LINK_MAX = 30000;
   function b64u(bytes) {
     var s = "";
     for (var i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
@@ -770,7 +912,7 @@ article .flash { background:var(--flash); }
   }
 
   function progressTools(noReset) {
-    return '<div class="saverow"><button id="saveProg" title="Lädt eine kleine Sicherungsdatei herunter">Fortschritt sichern</button><label class="btn" title="Eine Sicherungsdatei auswählen">Fortschritt laden<input type="file" id="loadProg" accept=".json,application/json" style="display:none"></label><span class="hint" id="progMsg"></span></div>' + shareHtml() + pasteHtml()
+    return '<div class="saverow"><button id="saveProg" title="Lädt eine kleine Sicherungsdatei herunter">Fortschritt sichern</button><label class="btn" title="Eine Sicherungsdatei auswählen">Fortschritt laden<input type="file" id="loadProg" class="vh" accept=".json,application/json"></label><span class="hint" id="progMsg"></span></div>' + shareHtml() + pasteHtml()
       + '<p class="hint">' + (state.lastSave ? "Zuletzt gesichert: " + state.lastSave.split("-").reverse().join(".") + ". " : "Noch nie gesichert. ") + "Version vom " + DATA.built.split("-").reverse().join(".") + ". " + (/^https?:$/.test(location.protocol) ? "Auf der Website kommt jede neue Version von selbst." : "Neue Version bekommen? Vorher „Fortschritt sichern“, dann in der neuen Datei „Fortschritt laden“.") + ' Details unter „Hilfe“.</p>' + (noReset ? "" : '<p class="hint"><a href="#" class="toReset">Fortschritt zurücksetzen …</a></p>');
   }
 
@@ -798,7 +940,7 @@ article .flash { background:var(--flash); }
   function each(list, fn) { Array.prototype.forEach.call(list, fn); }
   function byNum(n) { for (var i = 0; i < DATA.stories.length; i++) if (DATA.stories[i].n === n) return i; return -1; }
   function readCount() { var c = 0; DATA.stories.forEach(function (s) { if (state.read[s.n]) c++; }); return c; }
-  function total(r) { return r.reduce(function (a, b) { return a + b; }, 0); }
+  function total(r) { return Array.isArray(r) ? r.reduce(function (a, b) { return a + (b === true ? 1 : typeof b === "number" && isFinite(b) ? b : 0); }, 0) : 0; }
   function markOf() { return state.mark || (state.syn ? "syn" : state.en ? "en" : "b1"); }
   function setMark(m) {
     state.mark = m; state.en = m === "en"; state.syn = m === "syn";
@@ -834,6 +976,7 @@ article .flash { background:var(--flash); }
     else if (v === "lesen" && m[1]) showReadTask(m[1]);
     else if (v === "wortliste") showIndex();
     else if (v === "satzbau") { if (m[1] === "uebung") showSynDrill(); else showSyntax(); }
+    else if (v === "grammatik") showGrammar(m[1]);
     else if (v === "hilfe") showHelp();
     else if (v === "zuruecksetzen") showReset();
     else if (v === "sync" && m[1]) importLink(m.slice(1).join("/"));
@@ -852,7 +995,7 @@ article .flash { background:var(--flash); }
   function setNav(id) { each(document.querySelectorAll(".tabs button"), function (b) { b.classList.toggle("cur", b.id === id); if (b.id === id) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current"); }); }
   function isB1(ids) { return ids.split(",").some(function (i) { var w = DATA.words[i]; return w && (w.l === "B1" || w.l === "X" || w.l === "AT"); }); }
   function glossOf(id) { var go = curVer === "p" && DATA.pr[current] ? DATA.pr[current].go : null; return (go && go[id]) || (DATA.words[id] || {}).g || ""; }
-  function lvlName(l) { return l === "X" ? "extra" : l; }
+  function lvlName(l) { return l === "X" ? "extra" : l === "off" ? "nicht auf der Liste" : l; }
   function verOf(n) { return DATA.pr[n] ? state.ver[n] || "p" : "l"; }
   function pqTotal(n) { var r = state.pq[n] || {}, a = 0, c = 0; ["A", "B"].forEach(function (k) { if (r[k]) { a += total(r[k]); c += r[k].length; } }); return c ? a + "/" + c : ""; }
 
@@ -884,7 +1027,7 @@ article .flash { background:var(--flash); }
       if (flag === "r") return '<span class="n' + r.cls + '"' + r.attr + ' data-form="' + esc(form) + '">' + esc(form) + "</span>";
       var bold = flag !== "c" && isB1(ids);
       var g = bold ? glossOf(ids.split(",")[0]) : "";
-      return '<span class="' + (bold ? "w" : "b") + r.cls + '"' + r.attr + ' data-id="' + ids + '" data-f="' + flag + '" data-form="' + esc(form) + '">' + esc(form) + (bold ? '<span class="gl">(' + esc(g) + ")</span>" : "") + "</span>";
+      return '<span class="' + (bold ? "w" : "b") + r.cls + '"' + r.attr + ' data-id="' + ids + '" data-f="' + flag + '"' + (flag === "v" && seg[3] ? ' data-sv="' + esc(seg[3]) + '"' : "") + ' data-form="' + esc(form) + '">' + esc(form) + (bold ? '<span class="gl">(' + esc(g) + ")</span>" : "") + "</span>";
     }).join("");
   }
 
@@ -905,7 +1048,7 @@ article .flash { background:var(--flash); }
     var vt = Array.prototype.map.call(verbs, function (x) { return x.getAttribute("data-form") || x.textContent; }).join(" … ");
     each(verbs, function (x) { x.classList.add("synsel"); });
     el.classList.add("synsel");
-    return '<div class="synbox sb-' + kt + '"><b>' + esc(info.name) + "</b><div>" + esc(info.rule) + "</div>" + (vt ? "<div>Verb hier: <b>" + esc(vt) + "</b></div>" : "") + '<a class="synmore" data-key="' + esc(key) + '" data-kt="' + kt + '">Mehr dazu in „Satzbau“</a></div>';
+    return '<div class="synbox sb-' + kt + '"><b>' + esc(info.name) + "</b><div>" + esc(info.rule) + "</div>" + (vt ? "<div>Verb hier: <b>" + esc(vt) + "</b></div>" : "") + '<a href="#" class="synmore" data-key="' + esc(key) + '" data-kt="' + kt + '">Mehr dazu in „Grammatik“</a></div>';
   }
 
   function verbBox(el) {
@@ -927,11 +1070,14 @@ article .flash { background:var(--flash); }
       var q = state.quiz[s.n], Q = DATA.quiz[s.n], P = DATA.pr[s.n], pt = pqTotal(s.n);
       var lc = '<span class="chip lchip' + (state.read[s.n] ? " done" : "") + '">Leicht' + (state.read[s.n] ? " ✓" : "") + (q && q.r && Q ? " · Quiz " + total(q.r) + "/" + Q.length : "") + "</span>";
       var pc = P ? '<span class="chip pchip' + (state.pread[s.n] ? " done" : "") + '">Prüfung' + (state.pread[s.n] ? " ✓" : "") + (pt ? " · Quiz " + pt : "") + "</span>" : "";
-      h += '<li data-n="' + s.n + '"><span class="num">' + s.n + '</span><span class="tt"><b>' + esc(s.t) + '</b><span class="meta chips">' + lc + pc + "</span></span></li>";
+      h += '<li data-n="' + s.n + '" tabindex="0" role="link"><span class="num">' + s.n + '</span><span class="tt"><b>' + esc(s.t) + '</b><span class="meta chips">' + lc + pc + "</span></span></li>";
     });
     h += "</ul>" + progressTools() + "</article>";
     main.innerHTML = h;
-    each(main.querySelectorAll(".toc li"), function (li) { li.addEventListener("click", function () { showStory(li.getAttribute("data-n")); }); });
+    each(main.querySelectorAll(".toc li"), function (li) {
+      li.addEventListener("click", function () { showStory(li.getAttribute("data-n")); });
+      li.addEventListener("keydown", function (ev) { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); showStory(li.getAttribute("data-n")); } });
+    });
     wireProgressTools(showToc);
     window.scrollTo(0, 0);
   }
@@ -954,7 +1100,7 @@ article .flash { background:var(--flash); }
     document.getElementById("resetPlan").addEventListener("click", function (ev) {
       ev.stopPropagation();
       if (!window.confirm("Den Tagesplan wirklich zurücksetzen? Wörter üben, Hören, Schreiben und die Lerntage werden gelöscht.")) return;
-      state.srs = {}; state.look = {}; state.plan = { size: plan().size, log: {} }; state.hres = {}; state.mails = {}; sess = null;
+      state.srs = {}; state.look = {}; state.plan = { size: plan().size, log: {} }; state.hres = {}; state.mails = {}; state.rres = {}; sess = null;
       save();
       showDay();
     });
@@ -1004,9 +1150,9 @@ article .flash { background:var(--flash); }
       + "<li>Click your answers. Nothing shows right or wrong yet, and you can change your mind. When every question has an answer, <b>Antworten prüfen</b> turns on.</li>"
       + "<li>Then you see everything at once: green is right, red is your wrong pick. Each question shows the sentence from the text that proves the answer and a short reason in English. <b>Stelle im Text zeigen</b> jumps to that spot. <b>Nochmal von vorn</b> starts again.</li>"
       + "<li>Your scores show in <b>Themen</b>, so you can see which topics need another round.</li></ul>";
-    h += "<h3>Satzbau and Wortliste</h3><ul>"
-      + "<li><b>Satzbau</b> lists the connectors that move the verb (<i>weil, deshalb, trotzdem, obwohl</i> …), with example sentences from the stories, and a 20-gap drill like the Sprachbausteine. <b>Markieren: Satzbau</b> colors these words in the texts and boxes the verb they move.</li>"
-      + "<li><b>Wortliste</b> searches the whole word list in German or English. The numbers after a word link to where it appears: <b>05</b> is Leicht story 5, <b>P05</b> is the Prüfung version of topic 5.</li></ul>";
+    h += "<h3>Grammatik and Wortliste</h3><ul>"
+      + "<li><b>Grammatik</b> has the grammar up to B1 that the exam needs, one topic per page: the rule, tables, examples, typical mistakes, a tip for the exam and a short test with 6 tasks like the Sprachbausteine. Search at the top, for example <i>Perfekt</i>, <i>weil</i> or <i>Dativ</i>. Under <b>Satzbau</b>, the <b>Konnektoren-Liste</b> shows the connectors that move the verb (<i>weil, deshalb, trotzdem, obwohl</i> …) with example sentences from the stories, and a 20-gap drill. <b>Markieren: Satzbau</b> colors these words in the texts and boxes the verb they move.</li>"
+      + "<li><b>Wortliste</b> searches the whole word list in German or English. The numbers after a word link to where it appears: <b>05</b> is Leicht story 5, <b>P05</b> is the Prüfung version of topic 5, and <b>Tag 57</b> is a task of that day. Words marked <i>nicht auf der Liste</i> appear in the texts and tasks but are not on the B1 list: it is enough to understand them.</li></ul>";
     h += "<h3>Your progress</h3><ul>"
       + "<li>Read marks, quiz scores and settings are saved automatically <b>in this browser on this device</b>. There's no account, nothing is uploaded, and the page works offline. Only Hören and the email feedback need the internet.</li>"
       + "<li>A different browser or device starts fresh. Clearing your browser data deletes the progress.</li>"
@@ -1323,6 +1469,7 @@ article .flash { background:var(--flash); }
     } else {
       var ids = el.getAttribute("data-id"), flag = el.getAttribute("data-f") || "", seen = {};
       if (flag === "c") h += '<div class="more">Zusammengesetztes Wort. Diese Teile stehen auf der Liste:</div>';
+      if (el.hasAttribute("data-sv")) h += '<div class="more">Hier Teil des trennbaren Verbs <b>' + esc(el.getAttribute("data-sv")) + '</b>. Das ganze Verb steht nicht auf der Liste. Das Grundverb:</div>';
       ids.split(",").forEach(function (id) { h += entryHtml(id, seen); });
       var w = DATA.words[ids.split(",")[0]], where = w && (curVer === "p" ? w.ps : w.s);
       if (flag !== "c" && where) {
@@ -1340,7 +1487,7 @@ article .flash { background:var(--flash); }
     cBody.innerHTML = h;
     wireStar(cBody);
     var more = cBody.querySelector(".synmore");
-    if (more) more.addEventListener("click", function (ev) { ev.stopPropagation(); showSyntax(more.getAttribute("data-key"), more.getAttribute("data-kt")); });
+    if (more) more.addEventListener("click", function (ev) { ev.preventDefault(); ev.stopPropagation(); showSyntax(more.getAttribute("data-key"), more.getAttribute("data-kt")); });
     card.style.display = "block";
     openWord = el;
     placeCard(el);
@@ -1368,7 +1515,7 @@ article .flash { background:var(--flash); }
     var out = "", last = 0;
     marks.forEach(function (m) { if (m[0] < last) return; out += esc(s.slice(last, m[0])) + '<b class="' + m[2] + '">' + esc(s.slice(m[0], m[1])) + "</b>"; last = m[1]; });
     out += esc(s.slice(last));
-    return '<div class="ex">„' + out + '“ <a class="exgo" data-n="' + ex.n + '" data-p="' + ex.p + '">→ Geschichte ' + ex.n + "</a></div>";
+    return '<div class="ex">„' + out + '“ <a href="#" class="exgo" data-n="' + ex.n + '" data-p="' + ex.p + '">→ Geschichte ' + ex.n + "</a></div>";
   }
 
   function examplesFor(it) {
@@ -1393,7 +1540,7 @@ article .flash { background:var(--flash); }
     setRoute("#/satzbau/uebung");
     current = null; hideCard(); setNav("bSyn");
     var D = DATA.syn.drill.texts;
-    var h = '<article class="syn drill"><h2>Übung: Welches Wort passt?</h2><p><a id="backSyn">← zurück zu Satzbau</a></p>';
+    var h = '<article class="syn drill"><h2>Übung: Welches Wort passt?</h2><p><a href="#" id="backSyn">← zurück zu Satzbau</a></p>';
     h += '<p class="hint">Like Sprachbausteine Teil 1: pick a, b or c. Look at the conjugated verb first. Is it at the end (A), right after the gap (C), in normal order after the subject (B)? Or does a noun come right after the gap (E, a preposition)? If all three options fit the word order, check the meaning. A wrong answer gets flagged, and you try again.</p>';
     D.forEach(function (t, ti) {
       var mail = esc(t.text).replace(/\{(\d+)\}/g, function (m, n) { return '<span class="gap" id="gap-' + n + '">(' + n + ") ______</span>"; }).replace(/\n/g, "<br>");
@@ -1451,7 +1598,7 @@ article .flash { background:var(--flash); }
   function showSyntax(focusKey, focusType) {
     setRoute("#/satzbau");
     current = null; hideCard(); setNav("bSyn");
-    var h = '<article class="syn"><h2>Satzbau: Konnektoren und Verbposition</h2>';
+    var h = '<article class="syn"><div class="dayback"><a href="#" class="toGrIdx">← Grammatik</a></div><h2>Satzbau: Konnektoren und Verbposition</h2>';
     h += '<p class="hint">Every word here changes, or doesn\'t change, where the verb goes. Each one shows its type, meaning and level, plus real sentences from the stories. Tap a link to open the story. <button class="small synT">Satzbau: ' + (state.syn ? "an" : "aus") + "</button> colors these words in the stories, and the verb each one moves gets a box.</p>";
     var dr = DATA.syn.drill.texts.map(function (t, i) { var r = state.drill[i]; return r ? total(r.r) + "/" + t.gaps.length : null; }).filter(Boolean);
     h += '<p><button id="drillGo">Übung: 20 Lücken wie in den Sprachbausteinen</button>' + (dr.length ? ' <span class="hint">Letztes Ergebnis: ' + dr.join(" · ") + "</span>" : "") + "</p>";
@@ -1478,9 +1625,11 @@ article .flash { background:var(--flash); }
     h += "</article>";
     main.innerHTML = h;
     wireSynToggles();
+    wireGr();
     document.getElementById("drillGo").addEventListener("click", function (ev) { ev.stopPropagation(); showSynDrill(); });
     each(main.querySelectorAll(".exgo"), function (a) {
       a.addEventListener("click", function (ev) {
+        ev.preventDefault();
         ev.stopPropagation();
         setSyn(true);
         showStory(a.getAttribute("data-n"), "l");
@@ -1509,7 +1658,23 @@ article .flash { background:var(--flash); }
   function showIndex() {
     setRoute("#/wortliste");
     current = null; hideCard(); setNav("bIdx");
-    var list = Object.keys(DATA.words).map(function (id) { var w = DATA.words[id]; return { id: id, d: w.d, g: w.g, l: w.l, s: w.s || [], ps: w.ps || [], k: w.d.replace(/^(\(sich\)|sich|der|die|das)(\/(der|die|das))?\s+/i, "").replace(/^[-(…\s]+/, "").toLowerCase() }; });
+    function keyOf(d) { return d.replace(/^\((der|die|das|sich)\)\s+/i, "").replace(/^(\(sich\)|sich|der|die|das)(\/(der|die|das))?\s+/i, "").replace(/^[-(…\s]+/, "").toLowerCase(); }
+    var list = Object.keys(DATA.words).map(function (id) { var w = DATA.words[id]; return { id: id, d: w.d, g: w.g, l: w.l, s: w.s || [], ps: w.ps || [], t: [], k: keyOf(w.d) }; });
+    var nOff = 0;
+    (DATA.offlist || []).forEach(function (o) { nOff++; list.push({ id: "", d: o.d, g: o.g, l: "off", s: o.s || [], ps: o.p || [], t: o.t || [], k: keyOf(o.d) }); });
+    function refLink(r) {
+      var D = tagData(), t = r.charAt(0), id = r.slice(2), k = 0, href = "", lab = "";
+      if (t === "l") { k = D.xi[id] || 0; href = "#/lesen/" + id; }
+      else if (t === "h") { k = D.hi[id] || 0; href = "#/hoeren/" + id; }
+      else if (t === "m") { k = D.mi[id] || 0; href = "#/schreiben/" + id; }
+      else if (t === "g") { href = "#/grammatik/" + id; lab = "Grammatik"; }
+      if (!href) return null;
+      return { k: k || 9999, h: '<a href="' + esc(href) + '" class="tref">' + esc(lab || (k ? "Tag " + k : id)) + "</a>" };
+    }
+    function refLinks(t) {
+      var r = t.map(refLink).filter(Boolean).sort(function (a, b) { return a.k - b.k; });
+      return r.slice(0, 6).map(function (x) { return x.h; }).join(" ") + (r.length > 6 ? " …" : "");
+    }
     list.sort(function (a, b) { return a.k.localeCompare(b.k, "de"); });
     main.innerHTML = '<input id="search" type="search" placeholder="Wort suchen (Deutsch oder Englisch) …"><div class="hint" id="cnt"></div><ul class="idx" id="idx"></ul>';
     var q = document.getElementById("search");
@@ -1531,11 +1696,12 @@ article .flash { background:var(--flash); }
         var w = x.w;
         c++;
         if (c > 400) return;
-        h += '<li><span class="lvl lvl-' + w.l + '">' + lvlName(w.l) + '</span> <span class="d">' + esc(w.d) + '</span> <span class="g">= ' + esc(w.g) + "</span>" + w.s.map(function (n) { return '<a data-n="' + n + '" data-ver="l">' + n + "</a>"; }).join("") + w.ps.filter(function (n) { return DATA.pr[n]; }).map(function (n) { return '<a data-n="' + n + '" data-ver="p">P' + n + "</a>"; }).join("") + "</li>";
+        h += '<li><span class="lvl lvl-' + w.l + '">' + lvlName(w.l) + '</span> <span class="d">' + esc(w.d) + '</span> <span class="g">= ' + esc(w.g) + "</span> " + w.s.map(function (n) { return '<a href="#" data-n="' + n + '" data-ver="l">' + n + "</a>"; }).join(" ") + " " + w.ps.filter(function (n) { return DATA.pr[n]; }).map(function (n) { return '<a href="#" data-n="' + n + '" data-ver="p">P' + n + "</a>"; }).join(" ") + (w.t.length ? " " + refLinks(w.t) : "") + "</li>";
       });
       document.getElementById("idx").innerHTML = h;
-      document.getElementById("cnt").textContent = c + " Wörter" + (c > 400 ? " (die ersten 400 werden gezeigt)" : "");
-      each(document.querySelectorAll("#idx a"), function (a) { a.addEventListener("click", function () { showStory(a.getAttribute("data-n"), a.getAttribute("data-ver")); }); });
+      document.getElementById("cnt").textContent = c + " Wörter" + (c > 400 ? " (die ersten 400 werden gezeigt)" : "") + (t ? "" : ", davon " + nOff + " nicht auf der B1-Liste: Sie kommen in den Texten und Aufgaben vor, du musst sie aber nicht aktiv lernen.");
+      each(document.querySelectorAll("#idx a[data-n]"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); showStory(a.getAttribute("data-n"), a.getAttribute("data-ver")); }); });
+      each(document.querySelectorAll("#idx a.tref"), function (a) { a.addEventListener("click", function (ev) { ev.preventDefault(); setRoute(a.getAttribute("href")); renderRoute(); }); });
     }
     q.addEventListener("input", function () { lastQuery = q.value; draw(); });
     draw();
@@ -1544,7 +1710,7 @@ article .flash { background:var(--flash); }
 
   document.getElementById("bToc").addEventListener("click", showToc);
   document.getElementById("bIdx").addEventListener("click", showIndex);
-  document.getElementById("bSyn").addEventListener("click", function () { showSyntax(); });
+  document.getElementById("bSyn").addEventListener("click", function () { showGrammar(); });
   document.getElementById("bHelp").addEventListener("click", showHelp);
   document.getElementById("cardX").addEventListener("click", function (ev) { ev.stopPropagation(); hideCard(); });
   document.addEventListener("click", function (ev) { if (!card.contains(ev.target)) hideCard(); });

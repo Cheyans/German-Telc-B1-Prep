@@ -70,11 +70,11 @@
     },
     {
      "t": 2,
-     "s": "Bis Leipzig gibt es im Bistro kein warmes Essen.",
+     "s": "Bis Leipzig kann man im Bistro nur Snacks und Kuchen essen.",
      "a": true,
      "at": "02:50",
      "ev": "Warme Speisen können wir Ihnen leider erst ab Leipzig anbieten",
-     "why": "Hot meals are only on offer from Leipzig, because the bistro gets new stock there. So until Leipzig there is no hot food.",
+     "why": "Until Leipzig the bistro has only snacks like chips and chocolate, and cake. Hot meals („warme Speisen“) come only from Leipzig, where it gets new stock, so here nur is right.",
      "trap": "paraphrase",
      "w": [
       [
@@ -178,7 +178,7 @@
      "w": [
       [
        "das Gewinnspiel",
-       "prize draw"
+       "prize drawing, contest"
       ],
       [
        "das Badetier",
@@ -186,7 +186,7 @@
       ],
       [
        "der Einkaufsgutschein",
-       "shopping voucher"
+       "gift certificate"
       ]
      ]
     },

@@ -10,6 +10,7 @@ async page => {
   await page.evaluate(() => { const v = {}; for (let i = 1; i <= 28; i++) v[String(i).padStart(2, "0")] = "l"; localStorage.setItem("b1VocabStories_v1", JSON.stringify({ ver: v })); });
   await page.reload();
   await page.click("#bSyn");
+  await page.click(".toSyn");
   const sec = await page.evaluate(() => ({ groups: document.querySelectorAll(".syn details").length, items: document.querySelectorAll(".syn li").length, ex: document.querySelectorAll(".syn .ex").length, fam: document.querySelectorAll("table.fam tr").length, weil: !!document.getElementById("it-A-weil") }));
   ok("Satzbau section: groups, words, examples, families table", sec.groups === 9 && sec.items >= 100 && sec.ex > 80 && sec.fam === 15 && sec.weil, JSON.stringify(sec));
   const exw = await page.$eval("#it-A-weil", e => e.innerText.replace(/\s+/g, " ").slice(0, 200));
@@ -52,6 +53,7 @@ async page => {
   await page.reload();
   ok("toggle state is saved", await page.evaluate(() => !document.body.classList.contains("showsyn")));
   await page.click("#bSyn");
+  await page.click(".toSyn");
   await page.click("#drillGo");
   const dq = await page.evaluate(() => ({ q: document.querySelectorAll(".drill .qq").length, gaps: document.querySelectorAll(".drill .gap").length, mails: document.querySelectorAll(".drill .mail").length }));
   ok("drill: 2 emails, 20 gaps, 20 questions", dq.q === 20 && dq.gaps === 20 && dq.mails === 2, JSON.stringify(dq));

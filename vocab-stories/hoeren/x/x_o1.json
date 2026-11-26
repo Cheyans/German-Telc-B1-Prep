@@ -39,7 +39,7 @@
     "a": true,
     "at": "01:50",
     "ev": "Na, eigentlich mach alles ich, ich bin zu Haus",
-    "why": "She says she does everything because she is at home: cooking, washing up, ironing and the child. Her husband maybe does the dishes and the garden, so „fast die ganze Hausarbeit“ is right.",
+    "why": "She says she does everything because she is at home: cooking, doing the dishes, ironing and looking after the child. Her husband maybe does the dishes and the garden, so „fast die ganze Hausarbeit“ is right.",
     "trap": "paraphrase",
     "w": [
      [
@@ -67,7 +67,7 @@
      ],
      [
       "der Abwasch",
-      "the washing-up"
+      "the dishes"
      ]
     ]
    },
@@ -633,7 +633,7 @@
     "a": false,
     "at": "23:30",
     "ev": "die modischen City-Hosen für Herren … nur 10 Euro",
-    "why": "The fashionable City trousers are „für Herren“: they are for men and cost 10 euros. The ad starts with skirts and pullovers, but the trousers come after „für Sie, meine Herren“.",
+    "why": "The fashionable City pants are „für Herren“: they are for men and cost 10 euros. The ad starts with skirts and pullovers, but the pants come after „für Sie, meine Herren“.",
     "trap": "who",
     "w": [
      [
@@ -749,7 +749,7 @@
     "a": false,
     "at": "02:56",
     "ev": "noch immer Muscheln von unserem Italien-Urlaub von vor 5 Jahren",
-    "why": "The shells are from a holiday in Italy five years ago, not from last year.",
+    "why": "The shells are from a vacation in Italy five years ago, not from last year.",
     "trap": "when",
     "w": [
      [
@@ -1150,7 +1150,7 @@
     "a": false,
     "at": "19:55",
     "ev": "Bitte ruf mich auf meinem Handy an. Die Nummer hast du ja.",
-    "why": "Oliver asks Celine to call his mobile, but he doesn't say the number. He says she already has it.",
+    "why": "Oliver asks Celine to call his cell phone, but he doesn't say the number. He says she already has it.",
     "trap": "same-word",
     "w": [
      [
@@ -1188,7 +1188,7 @@
     "a": false,
     "at": "21:18",
     "ev": "von dort mit den Buslinien 38 und 52 weiter zum Hauptbahnhof",
-    "why": "From the Hauptmarkt you take bus 38 or 52. Tram 18 starts at the Stadtbibliothek, for people on line 2.",
+    "why": "From the Hauptmarkt you take bus 38 or 52. Tram 18 is for people on line 2, who change to it at the Stadtbibliothek.",
     "trap": "number",
     "w": [
      [
@@ -1212,7 +1212,7 @@
     "w": [
      [
       "das Freizeitzentrum",
-      "leisure center"
+      "recreation center"
      ],
      [
       "wieder geöffnet",

@@ -141,7 +141,7 @@
      ],
      [
       "das Altenheim",
-      "care home"
+      "nursing home"
      ]
     ]
    },
@@ -208,7 +208,7 @@
     ]
    },
    {
-    "s": "Yara nimmt Pepes faires Angebot gern an.",
+    "s": "Yara nimmt Pepes faires Angebot sofort an.",
     "a": false,
     "at": "00:38",
     "ev": "Nein! … Ich meine: nein.",
@@ -275,7 +275,7 @@
  },
  {
   "id": "NW15",
-  "intro": "Lisa und Nina treffen sich und gehen zusammen zu einem Termin beim Frauenarzt. Unterwegs sprechen sie über ihren Stress.",
+  "intro": "Lisa und Nina treffen sich und gehen zusammen zu einem Termin beim Frauenarzt. Vorher sprechen sie über ihren Stress.",
   "from": "00:00",
   "to": "01:23",
   "items": [
@@ -494,7 +494,7 @@
     ]
    },
    {
-    "s": "Selma möchte am liebsten in einem technischen Fach arbeiten.",
+    "s": "Selma möchte am liebsten ein technisches Fach studieren.",
     "a": false,
     "at": "00:54",
     "ev": "Eigentlich macht mir kreative Arbeit mehr Spaß.",
@@ -702,7 +702,7 @@
   "to": "01:31",
   "items": [
    {
-    "s": "Die letzten Wochen mit dem Bruder waren schwierig.",
+    "s": "Die letzten Wochen mit Nicos Bruder waren schwierig.",
     "a": false,
     "at": "00:12",
     "ev": "Die letzten Wochen waren ... großartig mit ihm.",
@@ -716,11 +716,11 @@
     ]
    },
    {
-    "s": "Das Bewerbungsgespräch für das Praktikum ist morgen.",
+    "s": "Selma hatte das Bewerbungsgespräch heute Nachmittag.",
     "a": false,
     "at": "00:39",
     "ev": "Heute Vormittag.",
-    "why": "Selma already had the interview this morning and has the acceptance. It is not still to come.",
+    "why": "Selma had the interview heute Vormittag, so this morning, not in the afternoon.",
     "trap": "when",
     "w": [
      [
@@ -870,7 +870,7 @@
     "a": true,
     "at": "00:07",
     "ev": "Und bald fahren wir gemeinsam in den Urlaub!",
-    "why": "Inge says they will soon go on holiday together. It is a plan, not a past trip.",
+    "why": "Inge says they will soon go on vacation together. It is a plan, not a past trip.",
     "trap": "when",
     "w": [
      [
@@ -884,7 +884,7 @@
     "a": false,
     "at": "00:24",
     "ev": "Na, viele Männer sind unsensibel",
-    "why": "Inge says many men are insensitive. Only Jacques is different, in her view.",
+    "why": "Inge says many men are insensitive. In her view, Jacques is not like most men.",
     "trap": "same-word",
     "w": [
      [
@@ -916,7 +916,7 @@
     "a": false,
     "at": "01:04",
     "ev": "Wie bitte? Ein Fahrradhändler? So ein Quatsch! Das ist Jacques!",
-    "why": "Nico says the man on the photo is Otto, Yara's bike dealer. Inge repeats „Fahrradhändler“ only to call it nonsense, because for her it is Jacques.",
+    "why": "Nico says the man in the photo is Otto, Yara's bike dealer. Inge repeats „Fahrradhändler“ only to call it nonsense, because for her it is Jacques.",
     "trap": "who",
     "w": [
      [
@@ -939,7 +939,7 @@
     "w": [
      [
       "frech",
-      "cheeky"
+      "sassy, rude"
      ],
      [
       "So ein Quatsch!",

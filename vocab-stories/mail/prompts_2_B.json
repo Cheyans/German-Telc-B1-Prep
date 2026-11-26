@@ -5,7 +5,7 @@
   "reg": "du",
   "theme": "Sprachtandem",
   "from": "Anzeige von Jule im Internet",
-  "mail": "Tandempartnerin oder Tandempartner gesucht! Ich heiße Jule, bin 24 und studiere in Graz Medizin. Ich möchte mein Englisch verbessern oder Spanisch lernen. Dafür helfe ich dir gern mit deinem Deutsch. Wir könnten uns einmal pro Woche treffen, zum Beispiel in einem Café. Hast du Lust? Dann schreib mir!",
+  "mail": "Tandempartnerin oder Tandempartner gesucht! Ich heiße Jule, bin 24 und studiere in Graz Medizin. Ich möchte mein Englisch verbessern oder Spanisch lernen. Dafür helfe ich dir gern beim Deutschlernen. Wir könnten uns einmal pro Woche treffen, zum Beispiel in einem Café. Hast du Lust? Dann schreib mir!",
   "points": [
    "Schreiben Sie, welche Sprachen Sie sprechen.",
    "Erklären Sie, warum Sie eine Tandempartnerin suchen.",
@@ -147,7 +147,7 @@
   ],
   "focus": [
    "Family is du, also a child: Lieber Leon, … Liebe Grüße. No Sie or Ihnen.",
-   "gefallen + Dativ: Dein Spiel gefällt mir super! Ich habe es gestern ausprobiert (Perfekt of a separable verb).",
+   "gefallen + Dativ: Dein Spiel gefällt mir super! Ich habe es gestern ausprobiert (separable, but -ieren verbs take no ge-: ausprobiert, not ausgeprobiert).",
    "Opinion: Ich finde, dass eine Stunde am Tag genug ist (verb last). zu viel with a verb, zu viele with a plural noun: zu viele Stunden.",
    "Suggestion: Wollen wir am Samstag zusammen Fahrrad fahren? (modal, infinitive last)"
   ]
@@ -369,7 +369,7 @@
   "points": [
    "Bedanken Sie sich für die Zeit im Praktikum.",
    "Berichten Sie, was Sie im Praktikum gelernt haben.",
-   "Antworten Sie auf die Frage und begründen Sie Ihre Antwort."
+   "Sagen Sie, ob Sie ab Juli weiterarbeiten möchten, und warum (nicht)."
   ],
   "focus": [
    "Your mentor stays Sie: Lieber Herr Wendt, … Viele Grüße. Capital Sie / Ihnen to the last line.",

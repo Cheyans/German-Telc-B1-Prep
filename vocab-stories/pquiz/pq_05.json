@@ -72,11 +72,11 @@
      "q": "Was erzählt die Krankenschwester Aylin Demir?",
      "right": "Eine Frau kam nach langem Husten für fünf Tage ins Krankenhaus.",
      "wrong": [
-      "Sie selbst ist drei Wochen lang mit Husten ins Büro gegangen.",
-      "Eine junge Mutter hat fünf Tage lang im Krankenhaus gearbeitet."
+      "Sie selbst ist drei Wochen lang mit Husten zur Arbeit gegangen.",
+      "Eine junge Mutter musste drei Wochen lang im Krankenhaus bleiben."
      ],
      "evidence": "„Letzte Woche haben wir eine junge Mutter aufgenommen, die drei Wochen lang mit Husten im Büro gesessen hatte. Die Patientin musste fünf Tage bei uns behandelt werden.“",
-     "why": "A young mother who had coughed at the office for three weeks was treated in Aylin's hospital for five days. The patient (Patientin) went to work sick, not Aylin. The mother was treated there and did not work there.",
+     "why": "A young mother who had coughed at the office for three weeks was treated in Aylin's hospital for five days. The patient (Patientin) went to work sick, not Aylin. She coughed at the office for three weeks, but she was treated in the hospital for five days.",
      "trap": "who",
      "words": [
       "W1373",

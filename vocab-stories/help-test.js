@@ -16,7 +16,7 @@ async page => {
   ok("the intro has no personal practice-test wording", !/Übungstests nicht kanntest/.test(intro) && /zweimal/.test(intro), intro.slice(0, 120));
   await page.click("#openHelp");
   const help = await page.evaluate(() => ({ h2: (document.querySelector(".help h2") || {}).textContent, h3: [...document.querySelectorAll(".help h3")].map(x => x.textContent) }));
-  const want = ["What this is", "Getting started", "Reading and looking up words", "The quizzes work like the exam", "Satzbau and Wortliste", "Your progress", "Getting a newer version", "A good routine", "Opening the file"];
+  const want = ["What this is", "Getting started", "Reading and looking up words", "The quizzes work like the exam", "Grammatik and Wortliste", "Your progress", "Getting a newer version", "A good routine", "Opening the file"];
   ok("the guide opens with all its sections", help.h2 === "How to use this page" && want.every(w => help.h3.includes(w)), JSON.stringify(help.h3));
   ok("the guide has the backup buttons and the version date", await page.evaluate(() => !!document.querySelector(".help #saveProg") && !!document.querySelector(".help #loadProg") && /Version vom/.test(document.querySelector(".help").innerText)));
   await page.click("#bDay");

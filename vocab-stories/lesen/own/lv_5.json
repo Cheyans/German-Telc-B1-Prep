@@ -4,7 +4,7 @@
   "kind": "lv2",
   "theme": "Reparieren statt wegwerfen",
   "title": "Kaputt heißt nicht gleich Müll",
-  "text": "Jeden ersten Samstag im Monat wird es im Gemeindehaus der Bamberger Gartenstadt laut. Hier wird geschraubt, gelötet und genäht. Seit drei Jahren gibt es in dem Stadtteil ein Reparatur-Café. Wer einen kaputten Toaster, eine Lampe oder eine zerrissene Jacke hat, kann vorbeikommen und den Gegenstand mit Hilfe von Ehrenamtlichen reparieren.\n\nDie Idee hatte Mehmet Yıldız, ein Elektriker in Rente. „Es hat mich immer geärgert, wenn Nachbarn Geräte weggeworfen haben, die nur einen kleinen Fehler hatten“, erzählt er. Heute helfen ihm zwölf Freiwillige, darunter eine Schneiderin, ein Fahrradmechaniker und zwei Informatikstudenten.\n\nDie Reparatur selbst ist kostenlos. Bezahlen muss man nur Ersatzteile, wenn welche nötig sind. Viele Besucher werfen am Ende trotzdem ein paar Euro in die Spendendose. Von diesem Geld kauft das Team neues Werkzeug. Besonders wichtig ist ihm eine Regel: Niemand gibt sein Gerät einfach ab. „Die Leute bleiben am Tisch und machen mit. So lernen sie etwas für das nächste Mal.“\n\nNicht alles lässt sich retten. Etwa sechs von zehn Reparaturen gelingen, schätzt das Team. Schwierig wird es vor allem bei modernen Geräten, deren Teile verklebt statt verschraubt sind. Bei manchen Handys kann man nicht einmal den Akku wechseln, ohne das Gehäuse zu beschädigen. Außerdem fehlen oft passende Ersatzteile.\n\nDie Stadt unterstützt das Projekt inzwischen und stellt den Raum kostenlos zur Verfügung. Seit diesem Jahr gibt es außerdem einen Reparaturbonus: Wer ein Elektrogerät in einer Fachwerkstatt reparieren lässt, bekommt die Hälfte der Kosten zurück, höchstens 100 Euro im Jahr.\n\nLena Hoffmann ist an diesem Samstag mit einer alten Nähmaschine gekommen. „Die Maschine hat meiner Oma gehört“, sagt sie. „Eine neue wäre billiger gewesen, aber für mich ist das keine Frage des Geldes.“ Nach einer Stunde läuft die Maschine wieder.\n\nAm Abend zählt das Team 31 Gegenstände, die nicht im Müll gelandet sind. Das Beispiel aus Bamberg zeigt, dass Reparieren mehr ist als Sparen: Es schont Rohstoffe, und die Menschen lernen dabei voneinander.",
+  "text": "Jeden ersten Samstag im Monat wird es im Gemeindehaus der Bamberger Gartenstadt laut. Hier wird geschraubt, gelötet und genäht. Seit drei Jahren gibt es in dem Stadtteil ein Reparatur-Café. Wer einen kaputten Toaster, eine Lampe oder eine zerrissene Jacke hat, kann vorbeikommen und den Gegenstand mit Hilfe von Ehrenamtlichen reparieren.\n\nDie Idee hatte Mehmet Yıldız, ein Elektriker in Rente. „Es hat mich immer geärgert, wenn Nachbarn Geräte weggeworfen haben, die nur einen kleinen Fehler hatten“, erzählt er. Heute helfen ihm zwölf Freiwillige, darunter eine Schneiderin, ein Fahrradmechaniker und zwei Informatikstudenten.\n\nDie Reparatur selbst ist kostenlos. Bezahlen muss man nur Ersatzteile, wenn welche nötig sind. Viele Besucher werfen am Ende trotzdem ein paar Euro in die Spendendose. Von diesem Geld kauft das Team neues Werkzeug. Besonders wichtig ist ihm eine Regel: Niemand gibt sein Gerät einfach ab. „Die Leute bleiben am Tisch und machen mit. So lernen sie etwas für das nächste Mal.“\n\nNicht alles lässt sich retten. Etwa sechs von zehn Reparaturen gelingen, schätzt das Team. Schwierig wird es vor allem bei modernen Geräten, deren Teile verklebt statt verschraubt sind. Bei manchen Handys kann man nicht einmal den Akku wechseln, ohne das Gehäuse zu beschädigen. Außerdem fehlen oft passende Ersatzteile.\n\nDie Stadt unterstützt das Projekt inzwischen und stellt den Raum kostenlos zur Verfügung. Seit diesem Jahr gibt es außerdem einen Reparaturbonus: Wer ein Elektrogerät in einer Fachwerkstatt reparieren lässt, bekommt die Hälfte der Kosten zurück, höchstens 100 Euro im Jahr.\n\nJulia Lehner ist an diesem Samstag mit einer alten Nähmaschine gekommen. „Die Maschine hat meiner Oma gehört“, sagt sie. „Eine neue wäre billiger gewesen, aber für mich ist das keine Frage des Geldes.“ Nach einer Stunde läuft die Maschine wieder.\n\nAm Abend zählt das Team 31 Gegenstände, die nicht im Müll gelandet sind. Das Beispiel aus Bamberg zeigt, dass Reparieren mehr ist als Sparen: Es schont Rohstoffe, und die Menschen lernen dabei voneinander.",
   "items": [
    {
     "q": "Was müssen die Besucher im Reparatur-Café bezahlen?",
@@ -40,14 +40,14 @@
     "ev": "Wer ein Elektrogerät in einer Fachwerkstatt reparieren lässt, bekommt die Hälfte der Kosten zurück, höchstens 100 Euro im Jahr."
    },
    {
-    "q": "Lena Hoffmann ist mit ihrer Nähmaschine gekommen, weil …",
+    "q": "Julia Lehner möchte ihre alte Nähmaschine im Reparatur-Café reparieren, weil …",
     "o": [
      "eine neue Maschine für sie zu teuer wäre.",
      "sie dort selbst nähen lernen möchte.",
      "die Maschine früher ihrer Großmutter gehört hat."
     ],
     "a": 2,
-    "why": "Lena says the machine belonged to her grandma. She also says a new one would have been cheaper, so the price is not her reason.",
+    "why": "Julia says the machine belonged to her grandma. She also says a new one would have been cheaper, so the price is not her reason.",
     "ev": "Die Maschine hat meiner Oma gehört"
    },
    {
@@ -190,14 +190,14 @@
   ],
   "texts": [
    {
-    "text": "Auf dem Weihnachtsmarkt in Wels wird es in diesem Jahr an zwei Nachmittagen pro Woche ruhiger. Jeden Dienstag und Donnerstag von 14 bis 16 Uhr gibt es keine Musik und keine Durchsagen, und die Lichter an den Ständen leuchten schwächer. Die Idee kam von einem Elternverein: Viele Menschen mit Autismus, aber auch ältere Leute fühlen sich im Lärm und Gedränge unwohl. „Jetzt können auch sie den Markt genießen“, sagt Organisatorin Aylin Demir. Geöffnet ist der Markt wie jedes Jahr vom 20. November bis 23. Dezember.",
+    "text": "Auf dem Weihnachtsmarkt in Wels wird es in diesem Jahr an zwei Nachmittagen pro Woche ruhiger. Jeden Dienstag und Donnerstag von 14 bis 16 Uhr gibt es keine Musik und keine Durchsagen, und die Lichter an den Ständen leuchten schwächer. Die Idee kam von einem Elternverein: Viele Menschen mit Autismus, aber auch ältere Leute fühlen sich im Lärm und Gedränge unwohl. „Jetzt können auch sie den Markt genießen“, sagt Organisatorin Claudia Moser. Geöffnet ist der Markt wie jedes Jahr vom 20. November bis 23. Dezember.",
     "a": 8,
     "why": "The text is about two quiet afternoons a week with no music and dimmer lights: headline i. Headline a is wrong because the market opens on the same dates as every year."
    },
    {
     "text": "In der Nacht auf Sonntag haben junge Leute aus Haidbach den Maibaum des Nachbardorfs Lindenau heimlich aus einer Scheune mitgenommen. Nach altem Brauch muss Lindenau den Baum jetzt zurückkaufen. Am Montag haben sich die beiden Dörfer geeinigt: Lindenau bezahlt mit 100 Litern Bier und einem Essen für alle Helfer. Danach bringen die Haidbacher den Baum zurück. Am 1. Mai wird er wie geplant auf dem Dorfplatz aufgestellt. Mit 28 Metern ist er etwas kleiner als der Baum vom letzten Jahr.",
     "a": 2,
-    "why": "Young people secretly took the neighbouring village's maypole, and it comes back for beer and a meal: headline c. Headline f is wrong because this tree is a bit smaller than last year's."
+    "why": "Young people secretly took the neighboring village's maypole, and it comes back for beer and a meal: headline c. Headline f is wrong because this tree is a bit smaller than last year's."
    },
    {
     "text": "Nach dem Erntedankfest am Sonntag war der Altar der Pfarrkirche in Gersthofen voll mit Äpfeln, Kartoffeln, Kürbissen und Brot. Wie jedes Jahr hatten Familien aus der Gemeinde und Bauern aus der Umgebung die Gaben gebracht. Wegen des trockenen Sommers war die Ernte zwar kleiner als sonst, trotzdem kamen fast 400 Kilo zusammen. Am Montag holte die Tafel alles ab. Dort bekommen Menschen mit wenig Geld Lebensmittel für einen kleinen Betrag. „Gerade jetzt, wo alles teurer wird, ist das eine große Hilfe“, sagt Helfer Jonas Okafor.",
@@ -259,7 +259,7 @@
    {
     "q": "Felix Brandt empfiehlt, …",
     "o": [
-     "über längere Zeit Schlaftabletten zu nehmen.",
+     "bei Schlafproblemen über längere Zeit Schlaftabletten zu nehmen.",
      "kurz vor dem Schlafengehen Sport zu machen.",
      "bei langem Wachliegen aufzustehen, statt im Bett zu bleiben."
     ],
@@ -354,22 +354,22 @@
    {
     "s": "Ihr Sohn ist 15 Jahre alt und möchte in den Ferien im Ausland Englisch lernen.",
     "a": 9,
-    "why": "Ad j: two weeks of English in Malta for teenagers aged 14 to 17 in the Easter holidays. The other English ads are not abroad."
+    "why": "Ad j: two weeks of English in Malta for teenagers aged 14 to 17 during the Easter break. The other English ads are not abroad."
    },
    {
     "s": "Sie möchten sich abends unter der Woche mit Menschen aus vielen Ländern in verschiedenen Sprachen unterhalten, ohne sich anzumelden.",
     "a": 0,
-    "why": "Ad a: a free language café on Thursday evenings, with several languages and no registration. The tandem in ad f is only at the weekend and with one person."
+    "why": "Ad a: a free language café on Thursday evenings, with several languages and no registration. The tandem in ad f is only on weekends and with one person."
    },
    {
     "s": "Sie möchten Italienisch lernen und können dafür jemandem beim Deutschsprechen helfen. Sie haben nur am Wochenende Zeit.",
     "a": 5,
-    "why": "Ad f: Giulia offers Italian, wants help with her German and meets at the weekend. The language café in ad a has no Italian and is on Thursdays."
+    "why": "Ad f: Giulia offers Italian, wants help with her German and meets on weekends. The language café in ad a has no Italian and is on Thursdays."
    },
    {
     "s": "Ihr Sohn ist in der 7. Klasse und hat Probleme in Französisch. Er soll zu Hause Unterricht bekommen.",
     "a": 1,
-    "why": "Ad b: French tutoring for school years 5 to 10, and the student comes to your home. The language café in ad a has French, but it is a meeting, not lessons at home."
+    "why": "Ad b: French tutoring for grades 5 to 10, and the student comes to your home. The language café in ad a has French, but it is a meeting, not lessons at home."
    },
    {
     "s": "Sie möchten im August Japanisch lernen. Sie haben aber nur nachmittags Zeit, weil Sie vormittags arbeiten.",
@@ -419,12 +419,12 @@
    {
     "text": "Auf dem Gelände eines alten Güterbahnhofs nahe der Innenstadt von Darmstadt entsteht bis 2029 ein neues Wohnviertel für 3.000 Menschen. Das Besondere: Zwischen den Häusern gibt es keine Straßen für Autos, sondern Wege für Fußgänger und Fahrräder, Spielplätze und viele Bäume. Wer ein Auto hat, darf es trotzdem behalten. Er muss es aber in einem Parkhaus am Rand des Viertels abstellen. Ein Platz dort kostet 90 Euro im Monat. Für Einkäufe kann man Lastenräder ausleihen.",
     "a": 7,
-    "why": "Cars must stay in a car park at the edge of the new district: headline h. Headline a is wrong because people may keep their own car."
+    "why": "Cars must stay in a parking garage at the edge of the new district: headline h. Headline a is wrong because people may keep their own car."
    },
    {
     "text": "Im Ortskern von Rothenbach im Westerwald stehen 14 alte Häuser leer. Damit das Dorf nicht nur am Rand wächst, will der Gemeinderat keine neuen Baugebiete mehr planen. Stattdessen bekommen Familien mit Kindern Geld, wenn sie ein altes Haus im Zentrum kaufen und renovieren: 5.000 Euro und zusätzlich 1.000 Euro für jedes Kind. Außerdem bezahlt die Gemeinde eine Beratung durch einen Architekten. Zwei Familien haben das Angebot schon genutzt.",
     "a": 8,
-    "why": "The village gives families money when they buy and renovate an old house in the centre: headline i. Headline e is wrong because the council wants no new building areas."
+    "why": "The village gives families money when they buy and renovate an old house in the village center: headline i. Headline e is wrong because the council wants no new building areas."
    },
    {
     "text": "Ein Altbau im Leipziger Stadtteil Connewitz gehört seit Oktober den Menschen, die darin wohnen. Als die Besitzerin das Haus mit seinen zwölf Wohnungen verkaufen wollte, hatten die Mieter Angst vor viel höheren Mieten. Deshalb gründeten sie eine Genossenschaft und sammelten Geld: Jeder Haushalt zahlte einen Anteil, den Rest gab eine Bank als Kredit. Jetzt bleiben die Mieten stabil, und wichtige Entscheidungen treffen alle Bewohner gemeinsam bei einem Treffen im Monat.",
@@ -459,7 +459,7 @@
      "mussten in Hamburg lange auf den nächsten Zug warten."
     ],
     "a": 0,
-    "why": "For the children the holiday already started in the sleeping car, so they loved the trip. It was the father who hardly slept, not the children.",
+    "why": "For the children the vacation already started in the sleeping car, so they loved the trip. It was the father who hardly slept, not the children.",
     "ev": "Für sie hat der Urlaub schon im Schlafwagen angefangen"
    },
    {
@@ -470,7 +470,7 @@
      "die Familie unterwegs keine Übernachtung bezahlen musste."
     ],
     "a": 2,
-    "why": "Rania says they save a night in a hotel and nobody has to drive for twelve hours. The text says the train cost much more than petrol, so option a is wrong.",
+    "why": "Rania says they save a night in a hotel and nobody has to drive for twelve hours. The text says the train cost much more than gas for the car, so option a is wrong.",
     "ev": "Dafür sparen wir eine Hotelnacht, und niemand muss zwölf Stunden am Steuer sitzen"
    },
    {
@@ -488,11 +488,11 @@
     "q": "Was ist die wichtigste Aussage des Textes?",
     "o": [
      "Mit dem Zug reist man heute schneller und billiger als früher.",
-     "Nachtzüge sind vor allem für Familien mit Kindern das Richtige.",
+     "Nachtzüge sind vor allem für Familien mit kleinen Kindern die beste Art, in den Urlaub zu fahren.",
      "Eine Zugreise ist vor allem für Menschen richtig, die auch die Fahrt selbst genießen wollen."
     ],
     "a": 2,
-    "why": "The end of the text says people who see the journey as part of the holiday will be happy on the train. The text never says the train is faster or cheaper.",
+    "why": "The end of the text says people who see the journey as part of the vacation will be happy on the train. The text never says the train is faster or cheaper.",
     "ev": "Wer aber die Reise selbst als Teil des Urlaubs sieht, wird mit dem Zug glücklich."
    }
   ]

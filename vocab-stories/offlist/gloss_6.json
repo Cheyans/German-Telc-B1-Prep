@@ -1,0 +1,1092 @@
+{
+ "Abiturient": {
+  "d": "der Abiturient, -en",
+  "g": "high school graduate (college-track)",
+  "k": "word"
+ },
+ "Ablage": {
+  "d": "die Ablage, -n",
+  "g": "filing (office work)",
+  "k": "word"
+ },
+ "Abonnentinnen": {
+  "d": "die Abonnentin, -nen",
+  "g": "subscriber (female)",
+  "k": "word",
+  "base": "Abonnement"
+ },
+ "Abteil": {
+  "d": "das Abteil, -e",
+  "g": "compartment (on a train)",
+  "k": "word"
+ },
+ "Abwasch": {
+  "d": "der Abwasch",
+  "g": "the dishes, dishwashing",
+  "k": "word"
+ },
+ "Abzüge": {
+  "d": "der Abzug, ¨-e",
+  "g": "deduction (from pay)",
+  "k": "word"
+ },
+ "Acker": {
+  "d": "der Acker, ¨-",
+  "g": "field, farmland",
+  "k": "word"
+ },
+ "Action": {
+  "d": "die Action",
+  "g": "action, excitement",
+  "k": "word"
+ },
+ "Akrobatik": {
+  "d": "die Akrobatik",
+  "g": "acrobatics",
+  "k": "word"
+ },
+ "Al-Paschas": {
+  "d": "Al-Pascha",
+  "g": "a family name (the Al-Pascha family)",
+  "k": "name"
+ },
+ "Allergie": {
+  "d": "die Allergie, -n",
+  "g": "allergy",
+  "k": "word"
+ },
+ "Altar": {
+  "d": "der Altar, ¨-e",
+  "g": "altar",
+  "k": "word"
+ },
+ "Anerkennung": {
+  "d": "die Anerkennung",
+  "g": "appreciation, recognition",
+  "k": "word"
+ },
+ "Anfängerinnen": {
+  "d": "die Anfängerin, -nen",
+  "g": "beginner (female)",
+  "k": "word"
+ },
+ "Ankauf": {
+  "d": "der Ankauf, ¨-e",
+  "g": "buying, purchase (of used goods)",
+  "k": "word"
+ },
+ "Ankündigung": {
+  "d": "die Ankündigung, -en",
+  "g": "announcement",
+  "k": "word"
+ },
+ "Anzahlung": {
+  "d": "die Anzahlung, -en",
+  "g": "deposit, down payment",
+  "k": "word"
+ },
+ "Arbeiterjungs": {
+  "d": "der Arbeiterjunge, -n (ugs. Pl.: die Arbeiterjungs)",
+  "g": "working-class boy",
+  "k": "word"
+ },
+ "Architektur": {
+  "d": "die Architektur",
+  "g": "architecture",
+  "k": "word"
+ },
+ "Atmosphäre": {
+  "d": "die Atmosphäre, -n",
+  "g": "atmosphere, ambience",
+  "k": "word"
+ },
+ "Atmung": {
+  "d": "die Atmung",
+  "g": "breathing",
+  "k": "word"
+ },
+ "Aufbau": {
+  "d": "der Aufbau",
+  "g": "setup, setting up",
+  "k": "word"
+ },
+ "Aufmerksamkeit": {
+  "d": "die Aufmerksamkeit",
+  "g": "attention",
+  "k": "word"
+ },
+ "Ausbau": {
+  "d": "der Ausbau",
+  "g": "expansion, building out",
+  "k": "word"
+ },
+ "Ausleihe": {
+  "d": "die Ausleihe, -n",
+  "g": "borrowing, rental",
+  "k": "word"
+ },
+ "Australier": {
+  "d": "der Australier, -",
+  "g": "Australian (man)",
+  "k": "word"
+ },
+ "Auszug": {
+  "d": "der Auszug, ¨-e",
+  "g": "moving out",
+  "k": "word"
+ },
+ "Autismus": {
+  "d": "der Autismus",
+  "g": "autism",
+  "k": "word"
+ },
+ "Backstube": {
+  "d": "die Backstube, -n",
+  "g": "bakehouse, bakery kitchen",
+  "k": "word"
+ },
+ "Bamberger": {
+  "d": "Bamberger (Adj.)",
+  "g": "of Bamberg (a city in Bavaria)",
+  "k": "word"
+ },
+ "Barrierefrei": {
+  "d": "barrierefrei",
+  "g": "accessible, step-free",
+  "k": "word"
+ },
+ "Bauarbeiters": {
+  "d": "der Bauarbeiter, -",
+  "g": "construction worker",
+  "k": "word"
+ },
+ "Bayern-Frauen": {
+  "d": "die Bayern-Frauen",
+  "g": "FC Bayern Munich women's team",
+  "k": "name"
+ },
+ "Becken": {
+  "d": "das Becken, -",
+  "g": "pool, swimming pool",
+  "k": "word"
+ },
+ "Befragung": {
+  "d": "die Befragung, -en",
+  "g": "survey",
+  "k": "word"
+ },
+ "Begegnung": {
+  "d": "die Begegnung, -en",
+  "g": "encounter, meeting",
+  "k": "word"
+ },
+ "Behinderungen": {
+  "d": "die Behinderung, -en",
+  "g": "traffic delays, disruptions",
+  "k": "word"
+ },
+ "Bergführer": {
+  "d": "der Bergführer, -",
+  "g": "mountain guide",
+  "k": "word"
+ },
+ "Berufsverkehrs": {
+  "d": "der Berufsverkehr",
+  "g": "rush-hour traffic",
+  "k": "word"
+ },
+ "Berufswechsel": {
+  "d": "der Berufswechsel, -",
+  "g": "career change",
+  "k": "word"
+ },
+ "Bessere": {
+  "d": "gut, besser",
+  "g": "better",
+  "k": "word"
+ },
+ "Beton": {
+  "d": "der Beton",
+  "g": "concrete",
+  "k": "word"
+ },
+ "Bewertung": {
+  "d": "die Bewertung, -en",
+  "g": "review, rating",
+  "k": "word"
+ },
+ "Bibliothekarin": {
+  "d": "die Bibliothekarin, -nen",
+  "g": "librarian (female)",
+  "k": "word"
+ },
+ "Bildungsministerium": {
+  "d": "das Bildungsministerium, Bildungsministerien",
+  "g": "ministry of education",
+  "k": "word"
+ },
+ "Bistro": {
+  "d": "das Bistro, -s",
+  "g": "bistro (café car on a train)",
+  "k": "word"
+ },
+ "Blumenbeete": {
+  "d": "das Blumenbeet, -e",
+  "g": "flower bed",
+  "k": "word"
+ },
+ "Blutabnahme": {
+  "d": "die Blutabnahme, -n",
+  "g": "blood draw, blood test",
+  "k": "word"
+ },
+ "Bordbistro": {
+  "d": "das Bordbistro, -s",
+  "g": "onboard café car (train)",
+  "k": "word"
+ },
+ "Brauch": {
+  "d": "der Brauch, ¨-e",
+  "g": "custom, tradition",
+  "k": "word"
+ },
+ "Braucht": {
+  "d": "brauchen",
+  "g": "to need",
+  "k": "word"
+ },
+ "Bremer": {
+  "d": "Bremer (Adj.)",
+  "g": "of Bremen (a city)",
+  "k": "word"
+ },
+ "Bräuche": {
+  "d": "der Brauch, ¨-e",
+  "g": "custom, tradition",
+  "k": "word"
+ },
+ "Bändern": {
+  "d": "das Band, ¨-er",
+  "g": "ribbon",
+  "k": "word",
+  "base": ""
+ },
+ "Bässe": {
+  "d": "der Bass, ¨-e",
+  "g": "bass (singer)",
+  "k": "word"
+ },
+ "Bürokratie": {
+  "d": "die Bürokratie",
+  "g": "bureaucracy, red tape",
+  "k": "word"
+ },
+ "Chanukka": {
+  "d": "Chanukka",
+  "g": "Hanukkah (Jewish festival of lights)",
+  "k": "name"
+ },
+ "Charme": {
+  "d": "der Charme",
+  "g": "charm",
+  "k": "word"
+ },
+ "Chinesisch": {
+  "d": "(das) Chinesisch",
+  "g": "Chinese (language)",
+  "k": "word"
+ },
+ "Christkindel": {
+  "d": "das Christkindel (österr., südd.)",
+  "g": "Christmas (Austrian, southern German)",
+  "k": "word"
+ },
+ "Cocktails": {
+  "d": "der Cocktail, -s",
+  "g": "cocktail",
+  "k": "word"
+ },
+ "DDR-Produkte": {
+  "d": "das DDR-Produkt, -e",
+  "g": "product made in East Germany",
+  "k": "word"
+ },
+ "Dampflok": {
+  "d": "die Dampflok, -s (kurz für: Dampflokomotive)",
+  "g": "steam locomotive",
+  "k": "word"
+ },
+ "Delphin": {
+  "d": "SV Delphin",
+  "g": "name of a swim club (dolphin)",
+  "k": "name"
+ },
+ "Demotapes": {
+  "d": "das Demotape, -s",
+  "g": "demo tape",
+  "k": "word"
+ },
+ "Diagramme": {
+  "d": "das Diagramm, -e",
+  "g": "chart, diagram",
+  "k": "word"
+ },
+ "Disco": {
+  "d": "die Disco, -s",
+  "g": "disco, dance club",
+  "k": "word"
+ },
+ "Dolmetscher": {
+  "d": "der Dolmetscher, -",
+  "g": "interpreter",
+  "k": "word"
+ },
+ "Dom": {
+  "d": "der Dom, -e",
+  "g": "cathedral",
+  "k": "word"
+ },
+ "Dortmunder": {
+  "d": "Dortmunder (Adj.)",
+  "g": "of Dortmund (a city)",
+  "k": "word"
+ },
+ "Drama": {
+  "d": "das Drama, Dramen",
+  "g": "drama, big deal",
+  "k": "word"
+ },
+ "Dyachuk": {
+  "d": "Dyachuk",
+  "g": "a surname (Ukrainian tennis player)",
+  "k": "name"
+ },
+ "Dünen": {
+  "d": "die Düne, -n",
+  "g": "dune, sand dune",
+  "k": "word"
+ },
+ "Ehrenamtliches": {
+  "d": "(etwas) Ehrenamtliches",
+  "g": "some volunteer work",
+  "k": "word"
+ },
+ "Einbau": {
+  "d": "der Einbau",
+  "g": "installation, putting in",
+  "k": "word"
+ },
+ "Einstellungen": {
+  "d": "die Einstellung, -en",
+  "g": "settings",
+  "k": "word"
+ },
+ "Eintägiger": {
+  "d": "eintägig",
+  "g": "one-day",
+  "k": "word"
+ },
+ "Elektrik": {
+  "d": "die Elektrik",
+  "g": "electrics, wiring",
+  "k": "word"
+ },
+ "Elternsprecherin": {
+  "d": "die Elternsprecherin, -nen",
+  "g": "parent representative (female)",
+  "k": "word"
+ },
+ "Energiesparen": {
+  "d": "das Energiesparen",
+  "g": "saving energy",
+  "k": "word"
+ },
+ "Engagement": {
+  "d": "das Engagement, -s",
+  "g": "involvement, commitment",
+  "k": "word"
+ },
+ "Englisch-Treff": {
+  "d": "der Englisch-Treff, -s",
+  "g": "English conversation meetup",
+  "k": "word"
+ },
+ "Erwartungen": {
+  "d": "die Erwartung, -en",
+  "g": "expectation",
+  "k": "word"
+ },
+ "Erzieherin": {
+  "d": "die Erzieherin, -nen",
+  "g": "preschool teacher (female)",
+  "k": "word"
+ },
+ "Erzieherinnen": {
+  "d": "die Erzieherin, -nen",
+  "g": "preschool teacher (female)",
+  "k": "word"
+ },
+ "Etikett": {
+  "d": "das Etikett, -en",
+  "g": "label, shipping label",
+  "k": "word"
+ },
+ "Excel": {
+  "d": "Excel",
+  "g": "a spreadsheet program (Microsoft)",
+  "k": "name"
+ },
+ "Fachinformatikers": {
+  "d": "der Fachinformatiker, -",
+  "g": "IT specialist",
+  "k": "word"
+ },
+ "Fahrpreises": {
+  "d": "der Fahrpreis, -e",
+  "g": "fare",
+  "k": "word"
+ },
+ "Fahrzeiten": {
+  "d": "die Fahrzeit, -en",
+  "g": "travel time",
+  "k": "word"
+ },
+ "Fallschirmsprung": {
+  "d": "der Fallschirmsprung, ¨-e",
+  "g": "parachute jump, skydive",
+  "k": "word"
+ },
+ "Falsches": {
+  "d": "(etwas) Falsches",
+  "g": "something wrong",
+  "k": "word",
+  "base": "falsch"
+ },
+ "Favoritin": {
+  "d": "die Favoritin, -nen",
+  "g": "favorite to win (female)",
+  "k": "word"
+ },
+ "Fenstergriffe": {
+  "d": "der Fenstergriff, -e",
+  "g": "window handle",
+  "k": "word"
+ },
+ "Filmklassiker": {
+  "d": "der Filmklassiker, -",
+  "g": "classic movie",
+  "k": "word"
+ },
+ "Filmliebhaber": {
+  "d": "der Filmliebhaber, -",
+  "g": "movie lover, film buff",
+  "k": "word"
+ },
+ "Finanzen": {
+  "d": "die Finanzen (Pl.)",
+  "g": "finances",
+  "k": "word"
+ },
+ "Formeln": {
+  "d": "die Formel, -n",
+  "g": "formula (in spreadsheets)",
+  "k": "word"
+ },
+ "Forscherinnen": {
+  "d": "die Forscherin, -nen",
+  "g": "researcher (female)",
+  "k": "word"
+ },
+ "Fotoalbum": {
+  "d": "das Fotoalbum, Fotoalben",
+  "g": "photo album",
+  "k": "word"
+ },
+ "Freiwilligen": {
+  "d": "der/die Freiwillige, -n",
+  "g": "volunteer",
+  "k": "word",
+  "base": "freiwillig"
+ },
+ "Frühjahrsputz": {
+  "d": "der Frühjahrsputz",
+  "g": "spring cleaning, spring cleanup",
+  "k": "word"
+ },
+ "frühmorgens": {
+  "d": "frühmorgens",
+  "g": "early in the morning",
+  "k": "word"
+ },
+ "Frühschicht": {
+  "d": "die Frühschicht, -en",
+  "g": "early shift, morning shift",
+  "k": "word"
+ },
+ "Frühstückskorb": {
+  "d": "der Frühstückskorb, ¨-e",
+  "g": "breakfast basket",
+  "k": "word"
+ },
+ "Fußballerinnen": {
+  "d": "die Fußballerin, -nen",
+  "g": "soccer player (female)",
+  "k": "word"
+ },
+ "Fürther": {
+  "d": "die Fürther Straße",
+  "g": "a street in Nuremberg",
+  "k": "name"
+ },
+ "Gaben": {
+  "d": "die Gabe, -n",
+  "g": "offering, gift",
+  "k": "word"
+ },
+ "Gedränge": {
+  "d": "das Gedränge",
+  "g": "crowding, crush of people",
+  "k": "word"
+ },
+ "Gehäuse": {
+  "d": "das Gehäuse, -",
+  "g": "case, casing",
+  "k": "word"
+ },
+ "Gehör": {
+  "d": "nach Gehör",
+  "g": "by ear",
+  "k": "word",
+  "base": ""
+ },
+ "Gelände": {
+  "d": "das Gelände, -",
+  "g": "site, grounds",
+  "k": "word"
+ },
+ "Gemüselasagne": {
+  "d": "die Gemüselasagne",
+  "g": "vegetable lasagna",
+  "k": "word"
+ },
+ "Genossenschaft": {
+  "d": "die Genossenschaft, -en",
+  "g": "cooperative, co-op",
+  "k": "word"
+ },
+ "Geprüfte": {
+  "d": "prüfen",
+  "g": "tested, checked",
+  "k": "word"
+ },
+ "Gespenster": {
+  "d": "das Gespenst, -er",
+  "g": "ghost",
+  "k": "word"
+ },
+ "Gestohlener": {
+  "d": "stehlen",
+  "g": "stolen",
+  "k": "word"
+ },
+ "gestresst": {
+  "d": "stressen",
+  "g": "stressed (out)",
+  "k": "word"
+ },
+ "Gewinner": {
+  "d": "der Gewinner, -",
+  "g": "winner",
+  "k": "word"
+ },
+ "Glasbehältern": {
+  "d": "der Glasbehälter, -",
+  "g": "glass container, glass jar",
+  "k": "word"
+ },
+ "Gleichberechtigung": {
+  "d": "die Gleichberechtigung",
+  "g": "equal rights, gender equality",
+  "k": "word"
+ },
+ "Gluten": {
+  "d": "das Gluten",
+  "g": "gluten",
+  "k": "word"
+ },
+ "Grafikern": {
+  "d": "der Grafiker, -",
+  "g": "graphic designer",
+  "k": "word"
+ },
+ "Granatium": {
+  "d": "Granatium",
+  "g": "a garnet museum in Carinthia, Austria",
+  "k": "name"
+ },
+ "Grundlagen": {
+  "d": "die Grundlage, -n",
+  "g": "basics, fundamentals",
+  "k": "word"
+ },
+ "Gründung": {
+  "d": "die Gründung, -en",
+  "g": "founding",
+  "k": "word"
+ },
+ "Güterbahnhofs": {
+  "d": "der Güterbahnhof, ¨-e",
+  "g": "freight yard, freight station",
+  "k": "word"
+ },
+ "Hab": {
+  "d": "haben (ugs.: hab statt habe)",
+  "g": "to have (informal: I have)",
+  "k": "word"
+ },
+ "Haidbacher": {
+  "d": "der Haidbacher, -",
+  "g": "villager from Haidbach",
+  "k": "word"
+ },
+ "Hattet": {
+  "d": "haben",
+  "g": "to have (you all had)",
+  "k": "word"
+ },
+ "Hefezopf": {
+  "d": "der Hefezopf, ¨-e",
+  "g": "braided sweet yeast bread",
+  "k": "word"
+ },
+ "Hellgrün": {
+  "d": "das Hellgrün (hellgrün)",
+  "g": "light green",
+  "k": "word"
+ },
+ "Herstellung": {
+  "d": "die Herstellung",
+  "g": "production, making",
+  "k": "word"
+ },
+ "hilfsbereit": {
+  "d": "hilfsbereit",
+  "g": "helpful, willing to help",
+  "k": "word"
+ },
+ "Hirsch": {
+  "d": "Zum Goldenen Hirsch",
+  "g": "restaurant name (the Golden Stag)",
+  "k": "name"
+ },
+ "Hobbyfotografinnen": {
+  "d": "die Hobbyfotografin, -nen",
+  "g": "amateur photographer (female)",
+  "k": "word"
+ },
+ "Holzstangen": {
+  "d": "die Holzstange, -n",
+  "g": "wooden pole",
+  "k": "word"
+ },
+ "Hostel": {
+  "d": "das Hostel, -s",
+  "g": "hostel",
+  "k": "word"
+ },
+ "Hotelbesitzer": {
+  "d": "der Hotelbesitzer, -",
+  "g": "hotel owner",
+  "k": "word"
+ },
+ "Hotline": {
+  "d": "die Hotline, -s",
+  "g": "hotline, customer service line",
+  "k": "word"
+ },
+ "humorvoller": {
+  "d": "humorvoll",
+  "g": "humorous, with a sense of humor",
+  "k": "word"
+ },
+ "Hundebesitzer": {
+  "d": "der Hundebesitzer, -",
+  "g": "dog owner",
+  "k": "word"
+ },
+ "Ibrahim": {
+  "d": "Ibrahim",
+  "g": "a man's name (Selma's father)",
+  "k": "name"
+ },
+ "Idiot": {
+  "d": "der Idiot, -en",
+  "g": "idiot",
+  "k": "word"
+ },
+ "Informatik": {
+  "d": "die Informatik",
+  "g": "computer science",
+  "k": "word"
+ },
+ "Innsbrucker": {
+  "d": "Innsbrucker (Adj.)",
+  "g": "of Innsbruck (Austria)",
+  "k": "word"
+ },
+ "Installateur": {
+  "d": "der Installateur, -e",
+  "g": "plumber",
+  "k": "word"
+ },
+ "Internettarif": {
+  "d": "der Internettarif, -e",
+  "g": "internet plan",
+  "k": "word"
+ },
+ "Investors": {
+  "d": "der Investor, -en",
+  "g": "investor",
+  "k": "word"
+ },
+ "Japanischen": {
+  "d": "der Japanische Kulturverein",
+  "g": "name of a Japanese cultural club",
+  "k": "name"
+ },
+ "joggen": {
+  "d": "joggen",
+  "g": "to jog",
+  "k": "word"
+ },
+ "Joggen": {
+  "d": "das Joggen",
+  "g": "jogging",
+  "k": "word"
+ },
+ "Jonglieren": {
+  "d": "das Jonglieren",
+  "g": "juggling",
+  "k": "word"
+ },
+ "Jungs": {
+  "d": "der Junge, -n (ugs. Pl.: die Jungs)",
+  "g": "boys, guys (informal)",
+  "k": "word"
+ },
+ "Kanu": {
+  "d": "das Kanu, -s",
+  "g": "canoe",
+  "k": "word"
+ },
+ "Kater": {
+  "d": "der Kater, -",
+  "g": "tomcat, male cat",
+  "k": "word"
+ },
+ "Kellerkabarett": {
+  "d": "das Kellerkabarett, -s",
+  "g": "cellar cabaret (satirical comedy club)",
+  "k": "word"
+ },
+ "Kiessees": {
+  "d": "der Kiessee, -n",
+  "g": "gravel-pit lake",
+  "k": "word"
+ },
+ "Kinderchor": {
+  "d": "der Kinderchor, ¨-e",
+  "g": "children's choir",
+  "k": "word"
+ },
+ "Kinderturnen": {
+  "d": "das Kinderturnen",
+  "g": "children's gymnastics",
+  "k": "word"
+ },
+ "Klage": {
+  "d": "die Klage, -n",
+  "g": "lawsuit",
+  "k": "word"
+ },
+ "Kleidertausch": {
+  "d": "der Kleidertausch",
+  "g": "clothing swap",
+  "k": "word"
+ },
+ "Kleinere": {
+  "d": "klein, kleiner",
+  "g": "smaller",
+  "k": "word"
+ },
+ "Kleinmühlen": {
+  "d": "Kleinmühlen",
+  "g": "a village in the Eifel region",
+  "k": "name"
+ },
+ "Kloster": {
+  "d": "das Kloster, ¨-",
+  "g": "convent, monastery",
+  "k": "word"
+ },
+ "Kohlensäure": {
+  "d": "die Kohlensäure",
+  "g": "carbonation, fizz",
+  "k": "word"
+ },
+ "Kram": {
+  "d": "der Kram",
+  "g": "stuff, odds and ends (informal)",
+  "k": "word"
+ },
+ "Krankenhauspersonals": {
+  "d": "das Krankenhauspersonal",
+  "g": "hospital staff",
+  "k": "word"
+ },
+ "Kratzer": {
+  "d": "der Kratzer, -",
+  "g": "scratch",
+  "k": "word"
+ },
+ "Kreuzschnitt": {
+  "d": "der Kreuzschnitt, -e",
+  "g": "cross-shaped cut",
+  "k": "word"
+ },
+ "Krimidinner": {
+  "d": "das Krimidinner, -",
+  "g": "murder mystery dinner",
+  "k": "word"
+ },
+ "Kräutern": {
+  "d": "das Kraut, ¨-er",
+  "g": "herb",
+  "k": "word"
+ },
+ "Kräuter": {
+  "d": "das Kraut, ¨-er",
+  "g": "herb",
+  "k": "word"
+ },
+ "Kröten": {
+  "d": "die Kröte, -n",
+  "g": "toad",
+  "k": "word"
+ },
+ "Kundenberaterin": {
+  "d": "die Kundenberaterin, -nen",
+  "g": "customer advisor (female)",
+  "k": "word"
+ },
+ "Kurioses": {
+  "d": "(etwas) Kurioses",
+  "g": "curiosities, odd things",
+  "k": "word"
+ },
+ "Kürbissen": {
+  "d": "der Kürbis, -se",
+  "g": "pumpkin",
+  "k": "word"
+ },
+ "Labrador": {
+  "d": "der Labrador, -e",
+  "g": "Labrador retriever (dog)",
+  "k": "word"
+ },
+ "Ladenbesitzerin": {
+  "d": "die Ladenbesitzerin, -nen",
+  "g": "store owner (female)",
+  "k": "word"
+ },
+ "Ladung": {
+  "d": "die Ladung, -en",
+  "g": "load, cargo",
+  "k": "word"
+ },
+ "Leidenschaft": {
+  "d": "die Leidenschaft, -en",
+  "g": "passion",
+  "k": "word"
+ },
+ "Lesefests": {
+  "d": "das Lesefest, -e",
+  "g": "reading festival",
+  "k": "word"
+ },
+ "Lesungen": {
+  "d": "die Lesung, -en",
+  "g": "reading (by an author)",
+  "k": "word"
+ },
+ "Leuchter": {
+  "d": "der Leuchter, -",
+  "g": "candelabrum (here a menorah)",
+  "k": "word"
+ },
+ "Linden": {
+  "d": "Linden Versicherung",
+  "g": "name of an insurance company",
+  "k": "name"
+ },
+ "Linzer": {
+  "d": "Linzer (Adj.)",
+  "g": "of Linz (a city in Austria)",
+  "k": "word"
+ },
+ "Loddenheide": {
+  "d": "Loddenheide",
+  "g": "an area of Münster",
+  "k": "name"
+ },
+ "Länger": {
+  "d": "lang, länger",
+  "g": "longer",
+  "k": "word"
+ },
+ "Lärmbelästigung": {
+  "d": "die Lärmbelästigung, -en",
+  "g": "noise nuisance",
+  "k": "word"
+ },
+ "Lügerei": {
+  "d": "die Lügerei, -en",
+  "g": "(constant) lying",
+  "k": "word"
+ },
+ "Makler": {
+  "d": "der Makler, -",
+  "g": "real estate agent",
+  "k": "word"
+ },
+ "Maltes": {
+  "d": "Malte",
+  "g": "a man's first name",
+  "k": "name"
+ },
+ "Manege": {
+  "d": "Manege frei",
+  "g": "circus school name (circus ring)",
+  "k": "name"
+ },
+ "Marketing": {
+  "d": "das Marketing",
+  "g": "marketing",
+  "k": "word"
+ },
+ "Maschinenbauunternehmens": {
+  "d": "das Maschinenbauunternehmen, -",
+  "g": "mechanical engineering company",
+  "k": "word"
+ },
+ "Mathe-Stunden": {
+  "d": "die Mathe-Stunde, -n",
+  "g": "math class, math lesson",
+  "k": "word"
+ },
+ "Mechatronikerin": {
+  "d": "die Mechatronikerin, -nen",
+  "g": "mechatronics technician (female)",
+  "k": "word"
+ },
+ "Medienpädagogin": {
+  "d": "die Medienpädagogin, -nen",
+  "g": "media educator (female)",
+  "k": "word"
+ },
+ "Meditation": {
+  "d": "die Meditation, -en",
+  "g": "meditation",
+  "k": "word"
+ },
+ "Melodien": {
+  "d": "die Melodie, -n",
+  "g": "melody, tune",
+  "k": "word"
+ },
+ "Minh": {
+  "d": "Minh",
+  "g": "a first name (Vietnamese)",
+  "k": "name"
+ },
+ "Mitlaufen": {
+  "d": "mitlaufen",
+  "g": "to run along, to join in",
+  "k": "word"
+ },
+ "Motivation": {
+  "d": "die Motivation",
+  "g": "motivation",
+  "k": "word"
+ },
+ "Museumsführer": {
+  "d": "der Museumsführer, -",
+  "g": "museum guide (person)",
+  "k": "word"
+ },
+ "Mäusejagd": {
+  "d": "Mäusejagd",
+  "g": "computer game name (mouse hunt)",
+  "k": "name"
+ },
+ "Mühlteich": {
+  "d": "der Mühlteich, -e",
+  "g": "mill pond",
+  "k": "word"
+ },
+ "Mülleimer": {
+  "d": "der Mülleimer, -",
+  "g": "trash can",
+  "k": "word"
+ },
+ "Müllsammeln": {
+  "d": "das Müllsammeln",
+  "g": "picking up litter",
+  "k": "word"
+ },
+ "Nachbardorfs": {
+  "d": "das Nachbardorf, ¨-er",
+  "g": "neighboring village",
+  "k": "word"
+ },
+ "Nachtfahrten": {
+  "d": "die Nachtfahrt, -en",
+  "g": "night run (late-night buses)",
+  "k": "word"
+ },
+ "Nachtwächter": {
+  "d": "der Nachtwächter, -",
+  "g": "night watchman",
+  "k": "word"
+ },
+ "Neubau": {
+  "d": "der Neubau, -ten",
+  "g": "new building, new construction",
+  "k": "word"
+ },
+ "Not": {
+  "d": "Not leidend (auch: notleidend)",
+  "g": "in need, needy",
+  "k": "word"
+ },
+ "Oberdeck": {
+  "d": "das Oberdeck, -s",
+  "g": "upper deck (of a bus)",
+  "k": "word"
+ },
+ "Ortskern": {
+  "d": "der Ortskern, -e",
+  "g": "village center, town center",
+  "k": "word"
+ },
+ "Osterferien": {
+  "d": "die Osterferien (Pl.)",
+  "g": "Easter vacation, Easter break",
+  "k": "word"
+ },
+ "Pacht": {
+  "d": "die Pacht, -en",
+  "g": "lease, rent (for land)",
+  "k": "word"
+ }
+}

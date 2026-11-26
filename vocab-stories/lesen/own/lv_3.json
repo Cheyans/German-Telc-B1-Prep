@@ -58,7 +58,7 @@
    {
     "s": "Ihr Sohn ist 16 Jahre alt und möchte am Wochenende etwas Geld verdienen. Erfahrung hat er noch keine.",
     "a": 10,
-    "why": "Ad k is at the weekend and welcomes pupils from 16. Ad a is also at the weekend, but you must be at least 18."
+    "why": "Ad k is on weekends and welcomes students from age 16. Ad a is also on weekends, but you must be at least 18."
    },
    {
     "s": "Sie arbeiten montags bis freitags ab 9 Uhr in einem Büro. Vor der Arbeit möchten Sie noch zwei oder drei Stunden jobben.",
@@ -68,7 +68,7 @@
    {
     "s": "Sie studieren Englisch und möchten Schülern helfen. Weil Sie weit außerhalb der Stadt wohnen, wollen Sie aber nur von zu Hause arbeiten.",
     "a": 2,
-    "why": "Ad c is tutoring for pupils, and you can teach online from home. Ad h is also work from home, but it is phone surveys, not helping pupils."
+    "why": "Ad c is tutoring for school students, and you can teach online from home. Ad h is also work from home, but it is phone surveys, not helping students."
    },
    {
     "s": "Tagsüber kümmern Sie sich um Ihre Kinder. Abends möchten Sie von zu Hause aus arbeiten. Sie haben einen eigenen Laptop.",
@@ -78,12 +78,12 @@
    {
     "s": "Sie haben vom 15. bis 21. März Urlaub und möchten nur in dieser Zeit etwas dazuverdienen. Sie sprechen gut Englisch.",
     "a": 5,
-    "why": "Ad f is a job for only three days, 17 to 19 March, and needs good English. Ad i also needs English, but it runs from April to October."
+    "why": "Ad f is a job for only three days, March 17 to 19, and needs good English. Ad i also needs English, but it runs from April to October."
    },
    {
     "s": "Sie möchten älteren Menschen helfen, zum Beispiel beim Einkaufen oder auf dem Weg zum Arzt. Ein Auto haben Sie aber nicht.",
     "a": -1,
-    "why": "Ad j is the only one about helping older people, but you need a driving licence and your own car. So no ad fits: x."
+    "why": "Ad j is the only one about helping older people, but you need a driver's license and your own car. So no ad fits: x."
    },
    {
     "s": "Ihre Freundin hat zwei Jahre in einem Café bedient. Jetzt sucht sie wieder so einen Job, aber nur abends unter der Woche.",
@@ -98,7 +98,7 @@
    {
     "s": "Sie suchen einen Job in einem Geschäft, am Samstag und am Sonntag, aber nur vormittags. Erfahrung haben Sie noch keine.",
     "a": 0,
-    "why": "Ad a is a shop job on Saturday and Sunday from 6 to 12, and no experience is needed. Ad k is also at the weekend, but from 14 to 20, not in the morning."
+    "why": "Ad a is a shop job on Saturday and Sunday from 6 to 12, and no experience is needed. Ad k is also on weekends, but from 14 to 20, not in the morning."
    },
    {
     "s": "Sie möchten gern mit Kindern arbeiten, haben aber nur abends Zeit. Früher haben Sie oft auf Ihre kleinen Nichten aufgepasst.",
@@ -121,7 +121,7 @@
    "Keine Starts mehr nach 22 Uhr am Flughafen Bremen",
    "Kurze Reisen: Der Zug ist beliebter als das Flugzeug",
    "Neue Brücke zwischen Augsburg und Ulm ist fertig",
-   "Mehr Platz für Fahrräder im Zug am Bodensee",
+   "Mehr Platz für Fahrräder im Regionalzug",
    "Fluggesellschaften zahlen mehr für verlorene Koffer"
   ],
   "texts": [
@@ -167,7 +167,7 @@
      "an Tagen, die zu ihren Arbeitszeiten passen."
     ],
     "a": 2,
-    "why": "She cannot take a fixed weekly task because of her shifts, so she picks her own dates. Tuesday is only what she says she could never do.",
+    "why": "She cannot take a fixed weekly task because of her shifts, so she picks her own dates. Option a is wrong: she says she could never take a fixed task every Tuesday.",
     "ev": "Den Termin sucht sie sich selbst aus, je nachdem, wie ihre Schichten liegen."
    },
    {
@@ -285,7 +285,7 @@
    {
     "s": "Für Ihren Umzug möchten Sie selbst einen Transporter fahren. Sie sind 25 Jahre alt und haben den Führerschein seit einem Jahr.",
     "a": -1,
-    "why": "Ad c rents vans, but you must have had your licence for three years, and you have had it for one. So no ad fits: x."
+    "why": "Ad c rents vans, but you must have had your license for three years, and you have had it for one. So no ad fits: x."
    },
    {
     "s": "Es ist Sonntagabend, und in Ihrem Bad ist ein Wasserrohr kaputt. Sie brauchen sofort jemanden, der hilft.",
@@ -300,12 +300,12 @@
    {
     "s": "Ihre Mutter zieht in ein Seniorenheim und nimmt fast nichts mit. Ihre alte Wohnung soll ganz leer werden.",
     "a": 10,
-    "why": "Ad k empties whole flats and passes good furniture on. Ad a moves furniture to a new flat, but your mother takes almost nothing with her."
+    "why": "Ad k empties whole apartments and passes good furniture on. Ad a moves furniture to a new apartment, but your mother takes almost nothing with her."
    },
    {
     "s": "Sie haben schon einen Transporter gemietet. Für Samstag suchen Sie noch Helfer, die Ihre Möbel in den vierten Stock tragen.",
     "a": 1,
-    "why": "Ad b only carries, works on Saturdays and goes up to the fifth floor without a lift. Ad a also carries furniture, but only Monday to Friday."
+    "why": "Ad b only carries, works on Saturdays and goes up to the fifth floor without an elevator. Ad a also carries furniture, but only Monday to Friday."
    },
    {
     "s": "Die Wände in Ihrem Wohnzimmer sollen eine neue Farbe bekommen. Sie wollen danach aber nicht selbst putzen und aufräumen.",
@@ -315,12 +315,12 @@
    {
     "s": "Sie ziehen nächsten Monat aus. Bevor Sie die Schlüssel zurückgeben, muss die alte Wohnung ganz sauber sein, aber Sie haben keine Zeit.",
     "a": 3,
-    "why": "Ad d cleans your old flat when you move out, so you can hand it back. Ad e only offers weekly cleaning, not a one-time job."
+    "why": "Ad d cleans your old apartment when you move out, so you can hand it back. Ad e only offers weekly cleaning, not a one-time job."
    },
    {
     "s": "Ihr Wasserkocher funktioniert nicht mehr. Sie möchten ihn nicht wegwerfen, sondern reparieren. Kosten darf das aber nichts.",
     "a": 11,
-    "why": "At the repair meeting in ad l, volunteers help you fix electrical devices for free. Ad g only offers a free trip to you, and the work itself costs money."
+    "why": "At the repair meeting in ad l, volunteers help you fix electrical devices for free. Ad g only says that coming to your home in Linz is free, not the repair."
    }
   ]
  },
@@ -384,7 +384,7 @@
      "die meisten Kinder schon in der Nachbarstadt spielen."
     ],
     "a": 1,
-    "why": "The chairman says they have enough pitches and balls, but no coaches. Only some parents go to the next town, not most children.",
+    "why": "The chairman says they have enough fields and balls, but no coaches. Only some parents go to the next town, not most children.",
     "ev": "Was uns fehlt, sind Trainerinnen und Trainer."
    },
    {
@@ -417,14 +417,14 @@
      "möchte bald allein eine Mannschaft übernehmen."
     ],
     "a": 1,
-    "why": "She now coaches the youngest team together with a father. She played handball, not football, and says she would never have done it alone.",
+    "why": "She now coaches the youngest team together with a father. She played handball, not soccer, and says she would never have done it alone.",
     "ev": "Inzwischen betreut sie mit einem Vater zusammen die jüngste Mannschaft des Vereins."
    },
    {
     "q": "Was ist die wichtigste Aussage des Textes?",
     "o": [
      "Vereine finden mehr Trainer, wenn sie ihnen die Aufgabe leichter machen.",
-     "Jugendliche ab 16 sollen allein Mannschaften trainieren.",
+     "Jugendliche ab 16 sollen in Zukunft allein eine eigene Mannschaft trainieren.",
      "Ohne Geld will heute niemand mehr Trainer werden."
     ],
     "a": 0,
@@ -497,7 +497,7 @@
    {
     "s": "Ihre Tochter ist elf. In den Herbstferien möchte sie etwas Neues lernen und am Ende vor Publikum auftreten.",
     "a": 11,
-    "why": "Ad l is a circus course in the autumn holidays for ages 8 to 12, with a show on the last day. Ad b is a holiday programme too, but in summer and only up to age 10."
+    "why": "Ad l is a circus course during fall break for ages 8 to 12, with a show on the last day. Ad b is a vacation program too, but in summer and only up to age 10."
    },
    {
     "s": "Ihr Sohn wird im Mai sieben. Er möchte mit acht Freunden in einer Kletterhalle Geburtstag feiern.",
@@ -507,7 +507,7 @@
    {
     "s": "Ihr Sohn ist zehn und singt gern. Er möchte zusammen mit anderen Kindern Musik machen, aber es soll nichts kosten.",
     "a": 3,
-    "why": "Ad d is a free choir for children from 6 to 12. Ad c is also music, but it costs 65 euros a month and is a one-to-one lesson, not with other children."
+    "why": "Ad d is a free choir for children from 6 to 12. Ad c is also music, but it costs 65 euros a month and is a one-on-one lesson, not with other children."
    },
    {
     "s": "Sie möchten mit Ihrem vierjährigen Sohn an einem Vormittag pro Woche zusammen etwas Kreatives machen.",
@@ -517,12 +517,12 @@
    {
     "s": "Sie arbeiten von 9 bis 15 Uhr. Für Ihre achtjährige Tochter suchen Sie in den Sommerferien eine Woche Betreuung mit Mittagessen.",
     "a": 1,
-    "why": "Ad b is a forest week in the summer holidays from 8 to 16 Uhr, with lunch, for ages 6 to 10. Ad l also fits her age, but it is in the autumn holidays."
+    "why": "Ad b is a forest week during summer vacation from 8 to 16 Uhr, with lunch, for ages 6 to 10. Ad l also fits her age, but it is during fall break."
    },
    {
     "s": "Ihr Sohn ist zwölf und interessiert sich sehr für Technik. Er hat samstags Zeit, aber keinen eigenen Laptop.",
     "a": 6,
-    "why": "Ad g is a robot course for ages 10 to 14 on Saturdays, and laptops are provided. Ad l is also for his age, but it is circus in the holidays, not technology."
+    "why": "Ad g is a robot course for ages 10 to 14 on Saturdays, and laptops are provided. Ad l is also for his age, but it is circus during school vacation, not technology."
    },
    {
     "s": "Ihre Tochter ist neun und möchte ein Instrument lernen. Bevor Sie bezahlen, soll sie ausprobieren, ob es ihr Spaß macht.",
@@ -537,7 +537,7 @@
    {
     "s": "Ihre Tochter ist sechs und liebt Pferde. Sie möchte am Wochenende reiten lernen, am liebsten in einer kleinen Gruppe.",
     "a": 10,
-    "why": "Ad k teaches riding from age 6 at weekends in small groups. Ad a is also for a six-year-old on Saturdays, but it is swimming."
+    "why": "Ad k teaches riding from age 6 on weekends in small groups. Ad a is also for a six-year-old on Saturdays, but it is swimming."
    }
   ]
  }

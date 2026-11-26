@@ -42,7 +42,7 @@
      "right": "Er war in höchstens zwanzig Minuten da.",
      "wrong": [
       "Er kam erst nach mehr als zwanzig Minuten.",
-      "Er musste weit von der Straße weg fahren."
+      "Er musste Paul weit weg von der Straße abholen."
      ],
      "evidence": "Der Krankenwagen war innerhalb von zwanzig Minuten da, weil der Unfall nicht weit von der Straße passiert war.",
      "why": "Innerhalb von zwanzig Minuten means within twenty minutes, so it took twenty minutes at most. The accident happened not far from the road.",

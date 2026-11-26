@@ -23,11 +23,11 @@
      "q": "Was erzählt Lena Hoffmann über die Telefonate mit ihrer Oma?",
      "right": "Die Oma will bei jedem Anruf wissen, ob Lena genug isst.",
      "wrong": [
-      "Die Oma will bei jedem Anruf wissen, ob Lena schon einen Freund hat.",
+      "Die Oma fragt selten, ob Lena genug isst.",
       "Die Oma will bei jedem Anruf wissen, wann Lena wieder nach Hamburg kommt."
      ],
      "evidence": "„Wir telefonieren jeden Sonntag, und jedes Mal fragt sie, ob ich genug esse.“",
-     "why": "Jedes Mal means every time, so on every call Oma asks if Lena eats enough. All three are typical grandma questions, but Lena names only this one.",
+     "why": "Jedes Mal means every time, so on every call Oma asks if Lena eats enough. She asks every time, not seldom (selten), and Lena mentions no question about when she comes back to Hamburg.",
      "trap": "paraphrase",
      "words": [
       "W1229"

@@ -1,0 +1,2044 @@
+[
+ {
+  "id": "negation",
+  "group": "Satzbau",
+  "title": "Verneinung: nicht und kein",
+  "level": "A1",
+  "summary": "German has two main words for no and not: kein replaces ein (or no article) before a noun, and nicht negates everything else. You need both in every email and conversation, and the place of nicht in the sentence is a classic trap.",
+  "sections": [
+   {
+    "h": "kein oder nicht?",
+    "p": [
+     "Use kein when the positive sentence has ein or no article before the noun. kein takes the same endings as ein.",
+     "Use nicht for everything else: verbs, adjectives, adverbs, names, pronouns, and nouns with der, die, das, mein or dieser.",
+     "Many everyday phrases use kein: keine Zeit, keine Lust, keine Ahnung, keinen Hunger, keine Angst, kein Problem.",
+     "A few fixed pairs of verb and noun often take nicht: Ich kann nicht Auto fahren. With languages, kein is normal: Ich spreche kein Spanisch."
+    ],
+    "table": {
+     "head": [
+      "Positiv",
+      "Negativ",
+      "Regel"
+     ],
+     "rows": [
+      [
+       "Ich habe ein Auto.",
+       "Ich habe kein Auto.",
+       "ein + Nomen → kein"
+      ],
+      [
+       "Ich habe Zeit.",
+       "Ich habe keine Zeit.",
+       "Nomen ohne Artikel → kein"
+      ],
+      [
+       "Wir haben Kinder.",
+       "Wir haben keine Kinder.",
+       "Plural ohne Artikel → keine"
+      ],
+      [
+       "Ich kenne den Arzt.",
+       "Ich kenne den Arzt nicht.",
+       "der, die, das → nicht"
+      ],
+      [
+       "Das ist mein Koffer.",
+       "Das ist nicht mein Koffer.",
+       "mein, dein, dieser → nicht"
+      ],
+      [
+       "Er arbeitet heute.",
+       "Er arbeitet heute nicht.",
+       "Verb → nicht"
+      ],
+      [
+       "Die Wohnung ist teuer.",
+       "Die Wohnung ist nicht teuer.",
+       "Adjektiv → nicht"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Das ist kein Problem.",
+      "That's no problem."
+     ],
+     [
+      "Tut mir leid, ich habe heute keine Zeit.",
+      "Sorry, I don't have time today."
+     ],
+     [
+      "Das ist nicht unser Bus.",
+      "That's not our bus."
+     ]
+    ]
+   },
+   {
+    "h": "kein: die Endungen",
+    "p": [
+     "kein has the same endings as ein. In the plural, where ein has no form, kein ends like die, die, den, der: keine, keine, keinen, keiner.",
+     "Without a noun, kein works as a pronoun: Hast du einen Stift? Nein, ich habe keinen. Where the article has no ending, the pronoun gets one: keiner for a der word as the subject, keins for a das word. Ist hier ein Arzt? Nein, hier ist keiner. Hast du ein Ticket? Nein, ich habe keins. See the topic on man, jemand and niemand."
+    ],
+    "table": {
+     "head": [
+      "Kasus",
+      "maskulin",
+      "feminin",
+      "neutral",
+      "Plural"
+     ],
+     "rows": [
+      [
+       "Nominativ",
+       "kein Termin",
+       "keine Antwort",
+       "kein Zimmer",
+       "keine Kinder"
+      ],
+      [
+       "Akkusativ",
+       "keinen Termin",
+       "keine Antwort",
+       "kein Zimmer",
+       "keine Kinder"
+      ],
+      [
+       "Dativ",
+       "keinem Termin",
+       "keiner Antwort",
+       "keinem Zimmer",
+       "keinen Kindern"
+      ],
+      [
+       "Genitiv",
+       "keines Termins",
+       "keiner Antwort",
+       "keines Zimmers",
+       "keiner Kinder"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Wir haben leider keinen Parkplatz für Gäste.",
+      "Unfortunately we have no parking space for guests."
+     ],
+     [
+      "Ich habe noch keine Antwort bekommen.",
+      "I haven't received an answer yet."
+     ],
+     [
+      "In keinem Zimmer gibt es einen Fernseher.",
+      "None of the rooms has a TV."
+     ]
+    ]
+   },
+   {
+    "h": "Wo steht nicht?",
+    "p": [
+     "To negate the whole sentence, put nicht near the end. It comes after the conjugated verb, the subject, the objects and most time words (heute, morgen, am Montag).",
+     "But nicht comes before the parts that close the sentence: the infinitive or Partizip II at the end, a separable prefix, an adjective after sein, a place or direction, and a fixed preposition (warten auf).",
+     "nicht also comes before words that say how: nicht gut, nicht gern, nicht so schnell.",
+     "In a side clause, nicht stays before the verbs at the end: …, weil ich heute nicht kommen kann.",
+     "To negate just one part, put nicht right before it and give the right version with sondern: Ich komme nicht am Montag, sondern am Dienstag."
+    ],
+    "table": {
+     "head": [
+      "Satz",
+      "nicht steht …"
+     ],
+     "rows": [
+      [
+       "Ich verstehe die Frage nicht.",
+       "am Ende, nach dem Objekt"
+      ],
+      [
+       "Ich kann heute nicht kommen.",
+       "vor dem Infinitiv"
+      ],
+      [
+       "Ich habe die E-Mail nicht gelesen.",
+       "vor dem Partizip II"
+      ],
+      [
+       "Ich rufe dich heute nicht an.",
+       "vor dem trennbaren Präfix"
+      ],
+      [
+       "Die Wohnung ist nicht groß.",
+       "vor dem Adjektiv nach sein"
+      ],
+      [
+       "Er wohnt nicht in Berlin.",
+       "vor dem Ort oder der Richtung"
+      ],
+      [
+       "Ich warte nicht auf den Bus.",
+       "vor der festen Präposition"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich komme nicht am Montag, sondern am Dienstag.",
+      "I'm not coming on Monday, but on Tuesday."
+     ],
+     [
+      "Ich schreibe Ihnen, weil ich am Freitag nicht kommen kann.",
+      "I'm writing to you because I can't come on Friday."
+     ],
+     [
+      "Ich esse nicht gern Fisch.",
+      "I don't like eating fish."
+     ]
+    ]
+   },
+   {
+    "h": "nichts, niemand, nie, nirgends",
+    "p": [
+     "These words are already negative. Don't add nicht or kein to them: Niemand hat angerufen.",
+     "nichts never changes. niemand has case endings: niemanden (Akkusativ), niemandem (Dativ). In speech people often drop them. More in the topic on man, jemand and niemand.",
+     "To make a negative stronger, add gar or überhaupt: Ich habe gar keine Zeit. Das gefällt mir überhaupt nicht."
+    ],
+    "table": {
+     "head": [
+      "positiv",
+      "negativ",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "etwas",
+       "nichts",
+       "Ich habe heute nichts gekauft."
+      ],
+      [
+       "jemand",
+       "niemand",
+       "Niemand hat angerufen."
+      ],
+      [
+       "immer, oft, manchmal",
+       "nie",
+       "Ich fahre nie mit dem Auto zur Arbeit."
+      ],
+      [
+       "irgendwo, überall",
+       "nirgends (nirgendwo)",
+       "Ich finde meinen Schlüssel nirgends."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich habe niemanden gesehen.",
+      "I didn't see anyone."
+     ],
+     [
+      "Es gibt hier nichts zu essen.",
+      "There's nothing to eat here."
+     ],
+     [
+      "Wir haben nirgends einen Parkplatz gefunden.",
+      "We didn't find a parking space anywhere."
+     ]
+    ]
+   },
+   {
+    "h": "noch nicht, noch nie, nicht mehr, kein … mehr",
+    "p": [
+     "The word in the question decides the negative answer. schon becomes noch nicht. noch becomes nicht mehr, and with a noun kein … mehr.",
+     "mehr comes after the noun: kein Geld mehr, keine Zeit mehr, keinen Platz mehr."
+    ],
+    "table": {
+     "head": [
+      "positiv",
+      "negativ",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "schon",
+       "noch nicht",
+       "Ist das Paket schon da? Nein, noch nicht."
+      ],
+      [
+       "schon einmal",
+       "noch nie",
+       "Warst du schon einmal in Wien? Nein, noch nie."
+      ],
+      [
+       "schon ein, eine",
+       "noch kein, keine",
+       "Hast du schon eine Wohnung? Nein, noch keine."
+      ],
+      [
+       "noch",
+       "nicht mehr",
+       "Arbeitest du noch bei der Post? Nein, nicht mehr."
+      ],
+      [
+       "noch + Nomen",
+       "kein … mehr",
+       "Gibt es noch Karten? Nein, es gibt keine Karten mehr."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich habe den Vertrag noch nicht unterschrieben.",
+      "I haven't signed the contract yet."
+     ],
+     [
+      "Der Drucker funktioniert nicht mehr.",
+      "The printer doesn't work anymore."
+     ],
+     [
+      "Wir haben leider keine Zimmer mehr frei.",
+      "Unfortunately we have no rooms left."
+     ]
+    ]
+   },
+   {
+    "h": "Ja, nein oder doch?",
+    "p": [
+     "After a normal question, answer ja or nein.",
+     "After a negative question (with nicht or kein), nein agrees with the negative. doch says the opposite: yes, it is so.",
+     "doch also contradicts a negative statement: Du hast nicht angerufen. Doch, ich habe dich gestern angerufen.",
+     "To agree with a negative statement, say Ich auch nicht (me neither): Ich mag keinen Kaffee. Ich auch nicht."
+    ],
+    "table": {
+     "head": [
+      "Frage",
+      "positive Antwort",
+      "negative Antwort"
+     ],
+     "rows": [
+      [
+       "Kommst du mit?",
+       "Ja, ich komme mit.",
+       "Nein, ich komme nicht mit."
+      ],
+      [
+       "Kommst du nicht mit?",
+       "Doch, ich komme mit.",
+       "Nein, ich komme nicht mit."
+      ],
+      [
+       "Hast du keinen Hunger?",
+       "Doch, ich habe Hunger.",
+       "Nein, ich habe keinen Hunger."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich habe nicht Zeit.",
+    "Ich habe keine Zeit.",
+    "A noun without an article is negated with kein, not nicht."
+   ],
+   [
+    "Ich nicht kann morgen kommen.",
+    "Ich kann morgen nicht kommen.",
+    "The verb stays in position 2. nicht goes later, before the infinitive at the end."
+   ],
+   [
+    "Ich kenne nicht den Mann.",
+    "Ich kenne den Mann nicht.",
+    "To negate the whole sentence, nicht comes after the object. nicht den Mann only works with a contrast: nicht den Mann, sondern die Frau."
+   ],
+   [
+    "Ich habe nicht etwas gegessen.",
+    "Ich habe nichts gegessen.",
+    "not + something is one word in German: nichts."
+   ],
+   [
+    "Ich habe kein mehr Geld.",
+    "Ich habe kein Geld mehr.",
+    "mehr comes after the noun: kein Geld mehr."
+   ],
+   [
+    "Kommst du nicht mit? Ja, ich komme mit.",
+    "Kommst du nicht mit? Doch, ich komme mit.",
+    "To answer yes to a negative question, say doch, not ja."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often gives kein, nicht and nichts as options, or asks for the right form of kein (keinen, keinem). In the Schreiben email you need negation to refuse or cancel politely: Leider kann ich am Montag nicht kommen. Tip: before you write nicht, check for a noun with ein or no article, because then you need kein.",
+  "items": [
+   {
+    "q": "Am Freitag haben wir leider ___ Termin mehr frei.",
+    "o": [
+     "nicht",
+     "keinen",
+     "kein"
+    ],
+    "a": 1,
+    "why": "The positive would be einen Termin, so you negate with kein. Termin is masculine and the object of haben, so you need the accusative form keinen. kein is the nominative."
+   },
+   {
+    "q": "Entschuldigung, aber das ist ___ Ihr Platz. Ich habe ihn reserviert.",
+    "o": [
+     "nicht",
+     "kein",
+     "keinen"
+    ],
+    "a": 0,
+    "why": "Ihr is a possessive, like mein. A noun with a possessive is negated with nicht: nicht Ihr Platz. kein only replaces ein or a missing article."
+   },
+   {
+    "q": "Ich habe zweimal geklingelt, aber ___ hat die Tür aufgemacht.",
+    "o": [
+     "niemand",
+     "kein",
+     "nie"
+    ],
+    "a": 0,
+    "why": "The gap is the subject of hat and means no person: niemand. kein needs a noun after it (kein Mensch), and nie means never."
+   },
+   {
+    "q": "Im Kühlschrank ist ___ mehr. Wir müssen einkaufen.",
+    "o": [
+     "nicht",
+     "kein",
+     "nichts"
+    ],
+    "a": 2,
+    "why": "The sentence needs a subject that means nothing: nichts mehr (nothing left). kein needs a noun after it (kein Käse mehr), and nicht cannot be the subject."
+   },
+   {
+    "q": "Ich wohne seit Mai ___ in Köln. Ich bin nach Bonn gezogen.",
+    "o": [
+     "noch nicht",
+     "nicht mehr",
+     "nie"
+    ],
+    "a": 1,
+    "why": "The person lived in Köln before, but not now: nicht mehr (not anymore). noch nicht means not yet, which does not fit because the move is already done."
+   },
+   {
+    "q": "Hast du am Wochenende keine Zeit? ___, am Sonntag habe ich Zeit.",
+    "o": [
+     "Ja",
+     "Nein",
+     "Doch"
+    ],
+    "a": 2,
+    "why": "The question is negative and the answer says the opposite (I do have time), so you need doch. Nein would agree that there is no time. Ja does not work after a negative question, even though English says yes here."
+   }
+  ]
+ },
+ {
+  "id": "praesens",
+  "group": "Verben",
+  "title": "Präsens",
+  "level": "A1",
+  "summary": "The Präsens is the tense for now, for habits and, with a time word, for the future. You need its endings in every sentence you write or say.",
+  "sections": [
+   {
+    "h": "Die Endungen",
+    "p": [
+     "Take the infinitive, remove -en (or -n), and add the ending for the person. The forms for wir, sie and Sie look like the infinitive (except sein: wir sind).",
+     "Verbs on -eln and -ern only add -n for wir and sie: wir ändern, sie sammeln. With -eln, ich drops an e: ich sammle."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "Endung",
+      "machen",
+      "wohnen",
+      "lernen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "-e",
+       "mache",
+       "wohne",
+       "lerne"
+      ],
+      [
+       "du",
+       "-st",
+       "machst",
+       "wohnst",
+       "lernst"
+      ],
+      [
+       "er, sie, es",
+       "-t",
+       "macht",
+       "wohnt",
+       "lernt"
+      ],
+      [
+       "wir",
+       "-en",
+       "machen",
+       "wohnen",
+       "lernen"
+      ],
+      [
+       "ihr",
+       "-t",
+       "macht",
+       "wohnt",
+       "lernt"
+      ],
+      [
+       "sie, Sie",
+       "-en",
+       "machen",
+       "wohnen",
+       "lernen"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Wir lernen jeden Abend eine Stunde Deutsch.",
+      "We study German for an hour every evening."
+     ],
+     [
+      "Was machst du am Wochenende?",
+      "What are you doing this weekend?"
+     ]
+    ]
+   },
+   {
+    "h": "Verben mit Vokalwechsel",
+    "p": [
+     "Many irregular verbs change their vowel, but only in the du and er, sie, es forms. ich, wir, ihr and sie keep the vowel of the infinitive: ich spreche, ihr sprecht.",
+     "Learn the er form with each new verb: fahren, er fährt. Dictionaries and word lists show it.",
+     "More verbs like this. e → i: treffen, vergessen, werfen, sterben. e → ie: empfehlen, stehlen. a → ä: anfangen, einladen, gefallen, lassen, waschen.",
+     "With a vowel change there is no extra e, and a stem on -t gets no second t: du hältst, er hält, es gilt."
+    ],
+    "table": {
+     "head": [
+      "Wechsel",
+      "Infinitiv",
+      "ich",
+      "du",
+      "er, sie, es"
+     ],
+     "rows": [
+      [
+       "e → i",
+       "sprechen",
+       "spreche",
+       "sprichst",
+       "spricht"
+      ],
+      [
+       "e → i",
+       "geben",
+       "gebe",
+       "gibst",
+       "gibt"
+      ],
+      [
+       "e → i",
+       "helfen",
+       "helfe",
+       "hilfst",
+       "hilft"
+      ],
+      [
+       "e → i",
+       "nehmen",
+       "nehme",
+       "nimmst",
+       "nimmt"
+      ],
+      [
+       "e → i",
+       "essen",
+       "esse",
+       "isst",
+       "isst"
+      ],
+      [
+       "e → ie",
+       "sehen",
+       "sehe",
+       "siehst",
+       "sieht"
+      ],
+      [
+       "e → ie",
+       "lesen",
+       "lese",
+       "liest",
+       "liest"
+      ],
+      [
+       "a → ä",
+       "fahren",
+       "fahre",
+       "fährst",
+       "fährt"
+      ],
+      [
+       "a → ä",
+       "schlafen",
+       "schlafe",
+       "schläfst",
+       "schläft"
+      ],
+      [
+       "a → ä",
+       "halten",
+       "halte",
+       "hältst",
+       "hält"
+      ],
+      [
+       "au → äu",
+       "laufen",
+       "laufe",
+       "läufst",
+       "läuft"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Fährst du morgen mit dem Zug nach Hamburg?",
+      "Are you taking the train to Hamburg tomorrow?"
+     ],
+     [
+      "Die Ärztin spricht sehr schnell.",
+      "The doctor speaks very fast."
+     ],
+     [
+      "Nimmst du den Bus oder das Fahrrad?",
+      "Are you taking the bus or the bike?"
+     ]
+    ]
+   },
+   {
+    "h": "Verben auf -t, -d und auf -s, -ß, -z",
+    "p": [
+     "If the stem ends in -t or -d, add an e before the endings -st and -t, so you can hear them: du arbeitest, er arbeitet, ihr arbeitet.",
+     "Some stems on a consonant + m or n do the same: öffnen (du öffnest), rechnen (er rechnet), regnen (es regnet). But there is no extra e after l, r or h, or when the stem ends in mm or nn: du lernst, du wohnst, du kommst, du kennst.",
+     "If the stem ends in -s, -ß or -z (also -tz), the du form adds only -t: du heißt, du reist, du tanzt, du sitzt. This also works with a vowel change: du isst, du liest, du vergisst."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "arbeiten",
+      "finden",
+      "öffnen",
+      "heißen",
+      "tanzen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "arbeite",
+       "finde",
+       "öffne",
+       "heiße",
+       "tanze"
+      ],
+      [
+       "du",
+       "arbeitest",
+       "findest",
+       "öffnest",
+       "heißt",
+       "tanzt"
+      ],
+      [
+       "er, sie, es",
+       "arbeitet",
+       "findet",
+       "öffnet",
+       "heißt",
+       "tanzt"
+      ],
+      [
+       "wir",
+       "arbeiten",
+       "finden",
+       "öffnen",
+       "heißen",
+       "tanzen"
+      ],
+      [
+       "ihr",
+       "arbeitet",
+       "findet",
+       "öffnet",
+       "heißt",
+       "tanzt"
+      ],
+      [
+       "sie, Sie",
+       "arbeiten",
+       "finden",
+       "öffnen",
+       "heißen",
+       "tanzen"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Wie heißt du?",
+      "What's your name?"
+     ],
+     [
+      "Mein Mann arbeitet im Krankenhaus.",
+      "My husband works at the hospital."
+     ],
+     [
+      "Es regnet schon den ganzen Tag.",
+      "It has been raining all day."
+     ]
+    ]
+   },
+   {
+    "h": "sein, haben, werden, wissen",
+    "p": [
+     "These four verbs are irregular. Learn them by heart: sein and haben also build the Perfekt, and werden builds the Futur and the Passiv.",
+     "wissen means to know a fact. ich and er have the same form, without an ending: ich weiß, er weiß. The modal verbs work the same way (ich kann, er kann). For people and places, use kennen: Ich kenne Herrn Weber.",
+     "Don't mix up ihr seid (you are) and seit (since). They sound the same."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "sein",
+      "haben",
+      "werden",
+      "wissen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "bin",
+       "habe",
+       "werde",
+       "weiß"
+      ],
+      [
+       "du",
+       "bist",
+       "hast",
+       "wirst",
+       "weißt"
+      ],
+      [
+       "er, sie, es",
+       "ist",
+       "hat",
+       "wird",
+       "weiß"
+      ],
+      [
+       "wir",
+       "sind",
+       "haben",
+       "werden",
+       "wissen"
+      ],
+      [
+       "ihr",
+       "seid",
+       "habt",
+       "werdet",
+       "wisst"
+      ],
+      [
+       "sie, Sie",
+       "sind",
+       "haben",
+       "werden",
+       "wissen"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Hast du heute Abend Zeit?",
+      "Are you free tonight?"
+     ],
+     [
+      "Mein Sohn wird im Mai zehn.",
+      "My son turns ten in May."
+     ],
+     [
+      "Weißt du, wann der Kurs beginnt?",
+      "Do you know when the course starts?"
+     ]
+    ]
+   },
+   {
+    "h": "Wann benutzt man das Präsens?",
+    "p": [
+     "German has only one present tense. Ich koche can mean I cook or I am cooking. To stress now, add gerade: Ich koche gerade.",
+     "Use it for habits and facts: Ich gehe jeden Morgen joggen.",
+     "Use it for the future when a time word makes the time clear: Morgen rufe ich den Vermieter an. This is the normal way to talk about plans. Futur I with werden is in the topic Zukunft.",
+     "With seit or schon, the Präsens says that something started in the past and is still true. English uses I have been: Ich lerne seit zwei Jahren Deutsch."
+    ],
+    "ex": [
+     [
+      "Ich koche gerade, ich rufe dich gleich zurück.",
+      "I'm cooking right now, I'll call you right back."
+     ],
+     [
+      "Der Kurs beginnt jeden Montag um 18 Uhr.",
+      "The course starts every Monday at 6 p.m."
+     ],
+     [
+      "Nächste Woche ziehe ich in eine neue Wohnung.",
+      "Next week I'm moving into a new apartment."
+     ],
+     [
+      "Ich arbeite seit April bei einer Bank.",
+      "I have been working at a bank since April."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Du arbeitst zu viel.",
+    "Du arbeitest zu viel.",
+    "A stem on -t or -d needs an e before the ending: du arbeitest, er arbeitet."
+   ],
+   [
+    "Wie heißst du?",
+    "Wie heißt du?",
+    "After -s, -ß or -z, the du form only adds -t."
+   ],
+   [
+    "Er fahrt morgen nach Wien.",
+    "Er fährt morgen nach Wien.",
+    "fahren changes a to ä in the du and er, sie, es forms."
+   ],
+   [
+    "Ich spriche gut Englisch.",
+    "Ich spreche gut Englisch.",
+    "The vowel change is only for du and er, sie, es. ich keeps the e."
+   ],
+   [
+    "Er weißt das nicht.",
+    "Er weiß das nicht.",
+    "wissen has no -t in the er, sie, es form: er weiß."
+   ],
+   [
+    "Ich habe seit fünf Jahren in Berlin gewohnt.",
+    "Ich wohne seit fünf Jahren in Berlin.",
+    "If it is still true now, German uses seit with the Präsens, not the Perfekt."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often has a verb gap where only one form fits the subject, for example fährt, fahrt or fahren. In Schreiben every sentence needs the right ending, so check the subject and the verb of each sentence before you finish. Use seit with the Präsens for things that are still true.",
+  "items": [
+   {
+    "q": "Der Bus ___ direkt vor unserem Haus.",
+    "o": [
+     "haltet",
+     "hält",
+     "halten"
+    ],
+    "a": 1,
+    "why": "halten changes a to ä for er, sie, es, and because the stem ends in t there is no extra t: der Bus hält. haltet is the ihr form."
+   },
+   {
+    "q": "Du ___ immer so schnell. Hast du keine Zeit?",
+    "o": [
+     "isst",
+     "esst",
+     "essen"
+    ],
+    "a": 0,
+    "why": "essen changes e to i for du, and after the s of the stem du adds only -t: du isst. esst is the ihr form."
+   },
+   {
+    "q": "___ ihr schon, wann die Party anfängt?",
+    "o": [
+     "Weißt",
+     "Wissen",
+     "Wisst"
+    ],
+    "a": 2,
+    "why": "The ihr form of wissen is wisst. Weißt is the du form, and Wissen is for wir, sie and Sie."
+   },
+   {
+    "q": "Ich ___ morgen mit meiner Chefin über den Urlaub.",
+    "o": [
+     "sprichst",
+     "spreche",
+     "spricht"
+    ],
+    "a": 1,
+    "why": "The vowel change e to i is only for du and er, sie, es. With ich the verb keeps its e: ich spreche."
+   },
+   {
+    "q": "Meine Tochter ___ im Mai acht Jahre alt.",
+    "o": [
+     "werdet",
+     "wirst",
+     "wird"
+    ],
+    "a": 2,
+    "why": "werden is irregular: er, sie, es wird. wirst is the du form and werdet the ihr form."
+   },
+   {
+    "q": "Ich ___ seit drei Jahren in Hamburg und fühle mich hier sehr wohl.",
+    "o": [
+     "wohne",
+     "wohnte",
+     "wohnst"
+    ],
+    "a": 0,
+    "why": "For something that started in the past and is still true, German uses seit with the Präsens: ich wohne seit … wohnte is past and does not fit fühle mich hier wohl."
+   }
+  ]
+ },
+ {
+  "id": "trennbar",
+  "group": "Verben",
+  "title": "Trennbare und untrennbare Verben",
+  "level": "A1",
+  "summary": "Many verbs start with a prefix. Separable prefixes (an, auf, ein, mit …) split off and go to the end of a main clause, while inseparable prefixes (be-, ver-, er- …) always stay on the verb.",
+  "sections": [
+   {
+    "h": "Trennbare Verben im Hauptsatz",
+    "p": [
+     "In a main clause, the verb is in position 2 and the prefix goes to the very end of the clause. The two parts make a bracket around the middle of the sentence.",
+     "Common separable prefixes: ab, an, auf, aus, bei, ein, fest, los, mit, nach, vor, weg, weiter, zu, zurück, zusammen. Also fern, statt, teil and kennen: fernsehen, stattfinden, teilnehmen, kennenlernen.",
+     "With a modal verb, the verb goes to the end as one word: Ich muss morgen früh aufstehen. In questions and in the Imperativ, the prefix also goes to the end: Kommst du heute Abend mit? Ruf mich an!"
+    ],
+    "table": {
+     "head": [
+      "Infinitiv",
+      "Hauptsatz"
+     ],
+     "rows": [
+      [
+       "anrufen",
+       "Ich rufe dich morgen an."
+      ],
+      [
+       "aufstehen",
+       "Wir stehen um sechs Uhr auf."
+      ],
+      [
+       "einkaufen",
+       "Am Samstag kaufe ich ein."
+      ],
+      [
+       "ausfüllen",
+       "Sie füllt das Formular aus."
+      ],
+      [
+       "mitkommen",
+       "Kommst du heute Abend mit?"
+      ],
+      [
+       "stattfinden",
+       "Der Kurs findet im Raum 12 statt."
+      ],
+      [
+       "teilnehmen",
+       "Ich nehme am Deutschkurs teil."
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Der Zug kommt um 15 Uhr in Köln an.",
+      "The train arrives in Cologne at 3 p.m."
+     ],
+     [
+      "Kannst du mich morgen vom Bahnhof abholen?",
+      "Can you pick me up from the station tomorrow?"
+     ]
+    ]
+   },
+   {
+    "h": "Im Nebensatz",
+    "p": [
+     "In a side clause (weil, dass, wenn, ob …), the verb goes to the end. There the prefix and the verb are one word again: …, weil ich früh aufstehe.",
+     "With a modal verb or in the Perfekt, this one word comes just before the modal or the auxiliary at the end: …, weil ich früh aufstehen muss. …, weil ich früh aufgestanden bin."
+    ],
+    "table": {
+     "head": [
+      "Satz",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Hauptsatz",
+       "Ich stehe jeden Tag um sechs auf."
+      ],
+      [
+       "mit Modalverb",
+       "Ich muss jeden Tag um sechs aufstehen."
+      ],
+      [
+       "Perfekt",
+       "Ich bin heute um sechs aufgestanden."
+      ],
+      [
+       "Nebensatz",
+       "Ich bin müde, weil ich jeden Tag um sechs aufstehe."
+      ],
+      [
+       "Nebensatz mit Modalverb",
+       "Ich bin müde, weil ich jeden Tag um sechs aufstehen muss."
+      ],
+      [
+       "Nebensatz im Perfekt",
+       "Ich bin müde, weil ich um sechs aufgestanden bin."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Untrennbare Verben",
+    "p": [
+     "These prefixes never split off: be-, emp-, ent-, er-, ge-, miss-, ver-, zer-. The verb stays one word in every kind of sentence: Ich verstehe dich. Verstehst du mich?",
+     "Stress tells you which kind you have. A separable prefix is stressed: in anrufen you stress an. An inseparable prefix is never stressed: in verstehen you stress steh."
+    ],
+    "table": {
+     "head": [
+      "Präfix",
+      "Verben",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "be-",
+       "bekommen, bezahlen, besuchen",
+       "Ich bezahle mit Karte."
+      ],
+      [
+       "emp-",
+       "empfehlen",
+       "Ich empfehle Ihnen das Hotel am Markt."
+      ],
+      [
+       "ent-",
+       "entscheiden, entschuldigen",
+       "Entschuldigen Sie die Verspätung."
+      ],
+      [
+       "er-",
+       "erklären, erzählen, erreichen",
+       "Er erklärt mir die Aufgabe."
+      ],
+      [
+       "ge-",
+       "gefallen, gehören, gewinnen",
+       "Das Fahrrad gehört meiner Schwester."
+      ],
+      [
+       "ver-",
+       "verstehen, verkaufen, vergessen",
+       "Wir verkaufen unser altes Auto."
+      ],
+      [
+       "zer-",
+       "zerstören, zerbrechen",
+       "Der Sturm zerstört viele Bäume."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Partizip II und zu",
+    "p": [
+     "Separable verbs put ge between the prefix and the stem. The rest follows the base verb: rufen, gerufen, so anrufen, angerufen. kaufen, gekauft, so einkaufen, eingekauft.",
+     "Inseparable verbs have no ge at all: verstanden, bezahlt, bekommen, erklärt.",
+     "With zu, separable verbs put zu in the middle, all in one word: anzurufen, aufzustehen, mitzukommen. Inseparable verbs put zu before the verb: zu verstehen, zu bezahlen.",
+     "There is no ge either if the base verb has none: vorbereiten, vorbereitet (because of be-), ausprobieren, ausprobiert (because of -ieren). zu still goes in the middle: vorzubereiten, auszuprobieren.",
+     "haben or sein depends on the meaning of the whole verb, so check each verb: ich bin aufgestanden, ich habe angerufen, ich habe bekommen. See the topic Perfekt."
+    ],
+    "table": {
+     "head": [
+      "Form",
+      "trennbar",
+      "untrennbar"
+     ],
+     "rows": [
+      [
+       "Infinitiv",
+       "anrufen, aufstehen",
+       "verstehen, bezahlen"
+      ],
+      [
+       "Präsens",
+       "Ich rufe an. Ich stehe auf.",
+       "Ich verstehe. Ich bezahle."
+      ],
+      [
+       "Partizip II",
+       "angerufen, aufgestanden",
+       "verstanden, bezahlt"
+      ],
+      [
+       "zu + Infinitiv",
+       "anzurufen, aufzustehen",
+       "zu verstehen, zu bezahlen"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich habe Sie gestern angerufen, aber Sie waren nicht da.",
+      "I called you yesterday, but you weren't there."
+     ],
+     [
+      "Haben Sie meine Frage verstanden?",
+      "Did you understand my question?"
+     ],
+     [
+      "Ich habe vergessen, den Termin abzusagen.",
+      "I forgot to cancel the appointment."
+     ]
+    ]
+   },
+   {
+    "h": "Präfixe mit zwei Möglichkeiten: um, über, unter, wieder",
+    "p": [
+     "A few prefixes can be separable or inseparable: durch, über, um, unter, wieder. For B1, learn the common verbs one by one.",
+     "umsteigen (change trains) and umziehen (move house) are separable. übersetzen (translate), überweisen (transfer money), unterschreiben (sign) and wiederholen (repeat) are inseparable, so they have no ge.",
+     "übersetzen can even be both. In the sense of translate it is inseparable: Ich habe den Text übersetzt. The separable übersetzen (take across a river) is rare."
+    ],
+    "table": {
+     "head": [
+      "Verb",
+      "Art",
+      "Präsens",
+      "Perfekt"
+     ],
+     "rows": [
+      [
+       "umsteigen",
+       "trennbar",
+       "Ich steige in Köln um.",
+       "Ich bin in Köln umgestiegen."
+      ],
+      [
+       "umziehen",
+       "trennbar",
+       "Wir ziehen im Mai um.",
+       "Wir sind im Mai umgezogen."
+      ],
+      [
+       "übersetzen",
+       "untrennbar",
+       "Ich übersetze den Brief.",
+       "Ich habe den Brief übersetzt."
+      ],
+      [
+       "überweisen",
+       "untrennbar",
+       "Ich überweise die Miete.",
+       "Ich habe die Miete überwiesen."
+      ],
+      [
+       "unterschreiben",
+       "untrennbar",
+       "Sie unterschreibt den Vertrag.",
+       "Sie hat den Vertrag unterschrieben."
+      ],
+      [
+       "wiederholen",
+       "untrennbar",
+       "Er wiederholt die Frage.",
+       "Er hat die Frage wiederholt."
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich anrufe dich morgen.",
+    "Ich rufe dich morgen an.",
+    "In a main clause the prefix goes to the end."
+   ],
+   [
+    "Ich habe dich gestern geanrufen.",
+    "Ich habe dich gestern angerufen.",
+    "ge goes between the prefix and the stem: an + ge + rufen."
+   ],
+   [
+    "Ich habe die Frage geverstanden.",
+    "Ich habe die Frage verstanden.",
+    "Inseparable verbs (be-, ver-, er- …) take no ge in the Partizip II."
+   ],
+   [
+    "Ich bin müde, weil ich um fünf stehe auf.",
+    "Ich bin müde, weil ich um fünf aufstehe.",
+    "In a side clause the verb goes to the end and the prefix joins it again."
+   ],
+   [
+    "Ich habe vergessen, dich zu anrufen.",
+    "Ich habe vergessen, dich anzurufen.",
+    "With a separable verb, zu goes between prefix and stem, all in one word: anzurufen."
+   ],
+   [
+    "Der Kurs stattfindet am Montag.",
+    "Der Kurs findet am Montag statt.",
+    "stattfinden is separable: findet … statt."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 often asks for a Partizip II (angerufen, verstanden, vorbereitet) or a zu form (anzurufen). In Schreiben, check the end of each main clause: is the prefix there? Exam verbs to know: anmelden, absagen, ausfüllen, stattfinden, teilnehmen, vorbereiten, unterschreiben.",
+  "items": [
+   {
+    "q": "Der Deutschkurs ___ jeden Dienstag im Raum 204 statt.",
+    "o": [
+     "finden",
+     "findet",
+     "stattfindet"
+    ],
+    "a": 1,
+    "why": "stattfinden is separable. In a main clause findet is in position 2 and statt goes to the end. stattfindet is the form for a side clause: …, dass der Kurs stattfindet."
+   },
+   {
+    "q": "Ich bin oft müde, weil ich jeden Tag um fünf Uhr ___.",
+    "o": [
+     "stehe auf",
+     "aufstehen",
+     "aufstehe"
+    ],
+    "a": 2,
+    "why": "In a side clause with weil, the verb goes to the end and the prefix joins it again: aufstehe. stehe auf is the order of a main clause."
+   },
+   {
+    "q": "Ich habe Sie gestern zweimal ___, aber Sie waren nicht da.",
+    "o": [
+     "angerufen",
+     "anrufen",
+     "anruft"
+    ],
+    "a": 0,
+    "why": "The Perfekt needs the Partizip II. With a separable verb, ge goes between prefix and stem: an + ge + rufen = angerufen. anrufen is the infinitive."
+   },
+   {
+    "q": "Vergiss bitte nicht, den Termin beim Zahnarzt ___.",
+    "o": [
+     "absagen",
+     "abgesagt",
+     "abzusagen"
+    ],
+    "a": 2,
+    "why": "After vergessen you need zu + infinitive. With a separable verb, zu goes in the middle, all in one word: abzusagen. absagen alone has no zu."
+   },
+   {
+    "q": "Ich habe mich gut auf die Prüfung ___.",
+    "o": [
+     "vorbereitet",
+     "vorbereite",
+     "vorbereiten"
+    ],
+    "a": 0,
+    "why": "The Perfekt needs the Partizip II. vorbereiten has two prefixes, vor and be-, and be- blocks the ge: vorbereitet, not vorgebereitet."
+   },
+   {
+    "q": "Es ist wichtig, die Rechnung pünktlich ___.",
+    "o": [
+     "bezahlen",
+     "zu bezahlen",
+     "bezahlt"
+    ],
+    "a": 1,
+    "why": "Es ist wichtig needs zu + infinitive. bezahlen is inseparable, so zu stands before it as a separate word: zu bezahlen. Only separable verbs put zu in the middle."
+   }
+  ]
+ },
+ {
+  "id": "modalverben",
+  "group": "Verben",
+  "title": "Modalverben",
+  "level": "A1",
+  "summary": "Modal verbs (können, müssen, dürfen, sollen, wollen, mögen and möchte) say if you can, must, may or want to do something. The modal verb is in position 2, and the main verb goes to the end as an infinitive without zu.",
+  "sections": [
+   {
+    "h": "Die Satzklammer: Modalverb + Infinitiv",
+    "p": [
+     "The modal verb is conjugated and stands in position 2. The main verb goes to the end of the clause in the infinitive, without zu.",
+     "In a side clause, the modal verb goes to the very end, after the infinitive: …, weil ich morgen arbeiten muss.",
+     "In speech the infinitive is sometimes left out when the meaning is clear: Ich muss jetzt los. Ich will nach Hause. Kannst du Deutsch?"
+    ],
+    "table": {
+     "head": [
+      "Satzart",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "Aussage",
+       "Ich muss morgen früh arbeiten."
+      ],
+      [
+       "W-Frage",
+       "Wann können Sie zu uns kommen?"
+      ],
+      [
+       "Ja/Nein-Frage",
+       "Darf ich hier parken?"
+      ],
+      [
+       "trennbares Verb",
+       "Ich muss morgen früh aufstehen."
+      ],
+      [
+       "Nebensatz",
+       "Ich komme nicht, weil ich arbeiten muss."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Präsens: können, müssen, dürfen, wollen, sollen",
+    "p": [
+     "ich and er, sie, es have the same form and no ending: ich kann, er kann. Most modal verbs also change their vowel in the singular: können, ich kann. sollen keeps its o: ich soll.",
+     "The plural forms are regular: wir können, ihr könnt, sie können."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "können",
+      "müssen",
+      "dürfen",
+      "wollen",
+      "sollen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "kann",
+       "muss",
+       "darf",
+       "will",
+       "soll"
+      ],
+      [
+       "du",
+       "kannst",
+       "musst",
+       "darfst",
+       "willst",
+       "sollst"
+      ],
+      [
+       "er, sie, es",
+       "kann",
+       "muss",
+       "darf",
+       "will",
+       "soll"
+      ],
+      [
+       "wir",
+       "können",
+       "müssen",
+       "dürfen",
+       "wollen",
+       "sollen"
+      ],
+      [
+       "ihr",
+       "könnt",
+       "müsst",
+       "dürft",
+       "wollt",
+       "sollt"
+      ],
+      [
+       "sie, Sie",
+       "können",
+       "müssen",
+       "dürfen",
+       "wollen",
+       "sollen"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "mögen und möchte",
+    "p": [
+     "mögen means to like. It usually has a noun, not an infinitive: Ich mag meine neue Wohnung. Magst du Fisch? To say you like doing something, use gern: Ich koche gern.",
+     "möchte means would like. It is the polite way to say what you want, and you use it like a modal verb: Ich möchte einen Termin vereinbaren.",
+     "möchte comes from mögen (it is a Konjunktiv II form), but you learn it as its own verb. It has no past form of its own. For the past, use wollte: Ich wollte dich anrufen."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "mögen",
+      "möchte"
+     ],
+     "rows": [
+      [
+       "ich",
+       "mag",
+       "möchte"
+      ],
+      [
+       "du",
+       "magst",
+       "möchtest"
+      ],
+      [
+       "er, sie, es",
+       "mag",
+       "möchte"
+      ],
+      [
+       "wir",
+       "mögen",
+       "möchten"
+      ],
+      [
+       "ihr",
+       "mögt",
+       "möchtet"
+      ],
+      [
+       "sie, Sie",
+       "mögen",
+       "möchten"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Was bedeuten die Modalverben?",
+    "p": [
+     "Soll ich …? offers help or asks what the other person wants: Soll ich das Fenster zumachen?",
+     "Darf ich …? and Kann ich …? ask for permission. Darf ich sounds more polite."
+    ],
+    "table": {
+     "head": [
+      "Modalverb",
+      "Bedeutung",
+      "Beispiel"
+     ],
+     "rows": [
+      [
+       "können",
+       "can, be able to, it is possible",
+       "Kannst du mir beim Umzug helfen?"
+      ],
+      [
+       "dürfen",
+       "may, be allowed to",
+       "Darf ich das Fenster öffnen?"
+      ],
+      [
+       "müssen",
+       "must, have to, it is necessary",
+       "Ich muss morgen zum Arzt gehen."
+      ],
+      [
+       "sollen",
+       "be supposed to, should: another person wants it (an order, advice, a rule)",
+       "Der Arzt sagt, ich soll mehr schlafen."
+      ],
+      [
+       "wollen",
+       "want to, plan to (a firm wish)",
+       "Wir wollen im Sommer nach Italien fahren."
+      ],
+      [
+       "möchte",
+       "would like to (polite)",
+       "Ich möchte ein Zimmer reservieren."
+      ],
+      [
+       "mögen",
+       "like",
+       "Ich mag meine Kollegen."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "nicht müssen oder nicht dürfen? möchte oder will?",
+    "p": [
+     "nicht dürfen means it is not allowed. nicht müssen means it is not necessary. English must not is nicht dürfen, and English don't have to is nicht müssen.",
+     "Instead of nicht müssen you can say nicht brauchen + zu: Sie brauchen nicht zu kommen.",
+     "ich will sounds very direct when you ask for something. In shops, offices and emails, use ich möchte or ich hätte gern.",
+     "ich will is not the future. Ich will morgen anrufen means I want to call tomorrow. For I will, use the Präsens or werden: Ich rufe morgen an. Ich werde morgen anrufen."
+    ],
+    "table": {
+     "head": [
+      "Deutsch",
+      "English"
+     ],
+     "rows": [
+      [
+       "Hier darf man nicht parken.",
+       "You must not park here."
+      ],
+      [
+       "Sie müssen heute nicht kommen.",
+       "You don't have to come today."
+      ],
+      [
+       "Sie brauchen heute nicht zu kommen.",
+       "You don't have to come today."
+      ],
+      [
+       "Ich möchte bitte zwei Brötchen.",
+       "I'd like two rolls, please."
+      ],
+      [
+       "Ich will Pilotin werden.",
+       "I want to be a pilot."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Präteritum: konnte, musste, durfte, wollte, sollte",
+    "p": [
+     "In the past, modal verbs normally use the Präteritum, also in speaking and in emails. The umlaut goes away: können, konnte. müssen, musste. dürfen, durfte.",
+     "mögen becomes mochte. möchte has no past form, so use wollte.",
+     "Don't confuse konnte (could, in the past) with könnte (could, polite or unreal): Könnten Sie mir helfen? sollte can also give advice: Du solltest zum Arzt gehen. Both are in the topic Konjunktiv II.",
+     "The Perfekt of modal verbs (Ich habe nicht kommen können) is less common. B1: verstehen."
+    ],
+    "table": {
+     "head": [
+      "Person",
+      "können",
+      "müssen",
+      "dürfen",
+      "wollen",
+      "sollen"
+     ],
+     "rows": [
+      [
+       "ich",
+       "konnte",
+       "musste",
+       "durfte",
+       "wollte",
+       "sollte"
+      ],
+      [
+       "du",
+       "konntest",
+       "musstest",
+       "durftest",
+       "wolltest",
+       "solltest"
+      ],
+      [
+       "er, sie, es",
+       "konnte",
+       "musste",
+       "durfte",
+       "wollte",
+       "sollte"
+      ],
+      [
+       "wir",
+       "konnten",
+       "mussten",
+       "durften",
+       "wollten",
+       "sollten"
+      ],
+      [
+       "ihr",
+       "konntet",
+       "musstet",
+       "durftet",
+       "wolltet",
+       "solltet"
+      ],
+      [
+       "sie, Sie",
+       "konnten",
+       "mussten",
+       "durften",
+       "wollten",
+       "sollten"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Ich konnte gestern leider nicht zum Kurs kommen.",
+      "Unfortunately I couldn't come to class yesterday."
+     ],
+     [
+      "Wir mussten eine Stunde auf den Bus warten.",
+      "We had to wait an hour for the bus."
+     ],
+     [
+      "Als Kind durfte ich nicht lange fernsehen.",
+      "As a child I wasn't allowed to watch TV for long."
+     ]
+    ]
+   }
+  ],
+  "mistakes": [
+   [
+    "Ich muss morgen zu arbeiten.",
+    "Ich muss morgen arbeiten.",
+    "There is no zu after a modal verb."
+   ],
+   [
+    "Mein Kollege musst heute länger arbeiten.",
+    "Mein Kollege muss heute länger arbeiten.",
+    "Modal verbs have no ending for er, sie, es: er muss, er kann, er will."
+   ],
+   [
+    "Ich will kaufen eine neue Jacke.",
+    "Ich will eine neue Jacke kaufen.",
+    "The infinitive goes to the end of the clause."
+   ],
+   [
+    "Hier musst du nicht rauchen.",
+    "Hier darfst du nicht rauchen.",
+    "For something forbidden, use nicht dürfen. nicht müssen only means it is not necessary."
+   ],
+   [
+    "Ich will bitte einen Termin.",
+    "Ich möchte bitte einen Termin.",
+    "ich will sounds rude in a request. Use möchte or hätte gern."
+   ],
+   [
+    "Ich konnte nicht kommen, weil ich musste arbeiten.",
+    "Ich konnte nicht kommen, weil ich arbeiten musste.",
+    "In a side clause, the modal verb goes to the very end, after the infinitive."
+   ]
+  ],
+  "exam": "Sprachbausteine Teil 1 tests the modal verb that fits the meaning (muss, darf, kann) and its form, often in the Präteritum (konnte, musste). In the Schreiben email you need modal verbs in almost every sentence: Leider kann ich nicht kommen. Könnten Sie mir sagen, …? Check that the infinitive is at the end.",
+  "items": [
+   {
+    "q": "In der Bibliothek ___ man nicht laut telefonieren. Das ist verboten.",
+    "o": [
+     "muss",
+     "darf",
+     "will"
+    ],
+    "a": 1,
+    "why": "It is forbidden, so you need nicht dürfen: man darf nicht. man muss nicht would only mean that it is not necessary."
+   },
+   {
+    "q": "Sie ___ den Antrag nicht persönlich abgeben. Beides ist möglich: im Büro oder online.",
+    "o": [
+     "müssen",
+     "dürfen",
+     "können"
+    ],
+    "a": 0,
+    "why": "Beides ist möglich shows that coming in person is fine but not necessary: nicht müssen. dürfen nicht would mean it is forbidden."
+   },
+   {
+    "q": "Gestern ___ ich leider nicht zum Kurs kommen, weil ich krank war.",
+    "o": [
+     "kann",
+     "könnte",
+     "konnte"
+    ],
+    "a": 2,
+    "why": "Gestern needs the past, and the Präteritum of können is konnte. könnte with umlaut is Konjunktiv II (could, would be able to), not the past."
+   },
+   {
+    "q": "Ich ___ meine neuen Kollegen sehr. Sie sind alle nett.",
+    "o": [
+     "möchte",
+     "mag",
+     "muss"
+    ],
+    "a": 1,
+    "why": "To like a person or thing, use mögen: ich mag. möchte means would like and needs something you want to have or do."
+   },
+   {
+    "q": "Ich schreibe Ihnen, weil ich meinen Termin am Montag leider ___.",
+    "o": [
+     "muss absagen",
+     "absagen müssen",
+     "absagen muss"
+    ],
+    "a": 2,
+    "why": "In a side clause with weil, the modal verb goes to the very end, after the infinitive: absagen muss. muss absagen is the order of a main clause, and müssen does not fit the subject ich."
+   },
+   {
+    "q": "___ ihr am Samstag mitkommen? Wir fahren an den See.",
+    "o": [
+     "Könnt",
+     "Können",
+     "Kannst"
+    ],
+    "a": 0,
+    "why": "The ihr form of können is könnt. Können is for wir, sie and Sie, and Kannst is for du."
+   }
+  ]
+ },
+ {
+  "id": "imperativ",
+  "group": "Verben",
+  "title": "Imperativ",
+  "level": "A1",
+  "summary": "The Imperativ is the verb form for instructions, requests and advice: Komm!, Kommt!, Kommen Sie! You need it with friends, in instructions and on signs, and you should know when a polite question works better.",
+  "sections": [
+   {
+    "h": "Die Formen: du, ihr, Sie, wir",
+    "p": [
+     "du: use the stem of the verb, usually without an ending and without du: komm, mach, geh. Stems on -t or -d, and verbs like öffnen, add an e: warte, antworte, öffne. Verbs on -eln, -ern and -igen also end in e: sammle, ändere, entschuldige.",
+     "ihr: use the ihr form without ihr: kommt, macht, wartet.",
+     "Sie: use the Sie form with Sie after the verb: Kommen Sie! Warten Sie bitte!",
+     "wir: the wir form with wir after it makes a suggestion: Gehen wir! In speech you also hear Lass uns gehen! (Lasst uns, when you say ihr to the others.)",
+     "haben: Hab keine Angst! Habt Geduld! Haben Sie keine Angst!",
+     "The exclamation mark is common but not a must. In an email a period is friendlier: Bitte rufen Sie mich an."
+    ],
+    "table": {
+     "head": [
+      "Infinitiv",
+      "du",
+      "ihr",
+      "Sie",
+      "wir"
+     ],
+     "rows": [
+      [
+       "gehen",
+       "Geh!",
+       "Geht!",
+       "Gehen Sie!",
+       "Gehen wir!"
+      ],
+      [
+       "machen",
+       "Mach!",
+       "Macht!",
+       "Machen Sie!",
+       "Machen wir!"
+      ],
+      [
+       "warten",
+       "Warte!",
+       "Wartet!",
+       "Warten Sie!",
+       "Warten wir!"
+      ],
+      [
+       "sein",
+       "Sei!",
+       "Seid!",
+       "Seien Sie!",
+       "Seien wir!"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Sei bitte pünktlich!",
+      "Please be on time!"
+     ],
+     [
+      "Seien Sie vorsichtig, der Boden ist nass.",
+      "Be careful, the floor is wet."
+     ],
+     [
+      "Machen wir eine kurze Pause!",
+      "Let's take a short break!"
+     ]
+    ]
+   },
+   {
+    "h": "du-Form mit Vokalwechsel: gib, nimm, lies",
+    "p": [
+     "Verbs that change e to i or ie in the du form keep that change in the du Imperativ: du gibst, gib! du liest, lies!",
+     "One exception: werden keeps its e (du wirst, but werde!): Werde bald wieder gesund!",
+     "Verbs that change a to ä do not: du fährst, but fahr! du schläfst, but schlaf!",
+     "The ihr and Sie forms never change their vowel: Gebt! Geben Sie!"
+    ],
+    "table": {
+     "head": [
+      "Infinitiv",
+      "du-Form",
+      "Imperativ du",
+      "Imperativ ihr"
+     ],
+     "rows": [
+      [
+       "geben",
+       "du gibst",
+       "Gib!",
+       "Gebt!"
+      ],
+      [
+       "nehmen",
+       "du nimmst",
+       "Nimm!",
+       "Nehmt!"
+      ],
+      [
+       "helfen",
+       "du hilfst",
+       "Hilf!",
+       "Helft!"
+      ],
+      [
+       "sprechen",
+       "du sprichst",
+       "Sprich!",
+       "Sprecht!"
+      ],
+      [
+       "essen",
+       "du isst",
+       "Iss!",
+       "Esst!"
+      ],
+      [
+       "vergessen",
+       "du vergisst",
+       "Vergiss!",
+       "Vergesst!"
+      ],
+      [
+       "lesen",
+       "du liest",
+       "Lies!",
+       "Lest!"
+      ],
+      [
+       "sehen",
+       "du siehst",
+       "Sieh!",
+       "Seht!"
+      ],
+      [
+       "fahren",
+       "du fährst",
+       "Fahr!",
+       "Fahrt!"
+      ],
+      [
+       "schlafen",
+       "du schläfst",
+       "Schlaf!",
+       "Schlaft!"
+      ]
+     ]
+    },
+    "ex": [
+     [
+      "Nimm doch einen Regenschirm mit!",
+      "Why don't you take an umbrella?"
+     ],
+     [
+      "Vergiss deinen Pass nicht!",
+      "Don't forget your passport!"
+     ],
+     [
+      "Lies bitte zuerst die Aufgabe.",
+      "Please read the task first."
+     ]
+    ]
+   },
+   {
+    "h": "Trennbare und reflexive Verben",
+    "p": [
+     "The verb comes first. A separable prefix goes to the end: Ruf mich an! Füllen Sie bitte das Formular aus.",
+     "Reflexive verbs need the right pronoun: dich for du, euch for ihr, sich for Sie."
+    ],
+    "table": {
+     "head": [
+      "Infinitiv",
+      "du",
+      "ihr",
+      "Sie"
+     ],
+     "rows": [
+      [
+       "anrufen",
+       "Ruf mich an!",
+       "Ruft mich an!",
+       "Rufen Sie mich an!"
+      ],
+      [
+       "mitkommen",
+       "Komm mit!",
+       "Kommt mit!",
+       "Kommen Sie mit!"
+      ],
+      [
+       "sich beeilen",
+       "Beeil dich!",
+       "Beeilt euch!",
+       "Beeilen Sie sich!"
+      ],
+      [
+       "sich setzen",
+       "Setz dich!",
+       "Setzt euch!",
+       "Setzen Sie sich!"
+      ],
+      [
+       "sich anmelden",
+       "Melde dich an!",
+       "Meldet euch an!",
+       "Melden Sie sich an!"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "bitte, mal, doch",
+    "p": [
+     "bitte makes any Imperativ more polite. It can go after the verb and its pronouns, at the start or at the end: Rufen Sie mich bitte an. Bitte rufen Sie mich an.",
+     "mal makes a request sound casual and small: Komm mal her! Schau mal!",
+     "doch makes a suggestion friendly and encouraging: Komm doch mit! With a sharp voice it can sound impatient: Hör doch zu!",
+     "More about these little words in the topic Kleine Wörter."
+    ],
+    "ex": [
+     [
+      "Ruf mich doch morgen mal an!",
+      "Why don't you give me a call tomorrow?"
+     ],
+     [
+      "Setzen Sie sich bitte, Frau Kaya.",
+      "Please have a seat, Ms. Kaya."
+     ],
+     [
+      "Schau mal, da kommt unser Bus!",
+      "Look, here comes our bus!"
+     ]
+    ]
+   },
+   {
+    "h": "Höflich bitten: Könnten Sie …?",
+    "p": [
+     "With Sie, Imperativ + bitte is fine for instructions, forms and signs. When you ask a stranger for a favor or write a formal email, a question sounds friendlier.",
+     "Useful forms: Können Sie …? Könnten Sie …? Würden Sie …? Ich wäre Ihnen dankbar, wenn Sie … könnten. See the topic Konjunktiv II.",
+     "Signs, recipes and instructions often use the infinitive instead: Bitte nicht rauchen! Die Zwiebeln klein schneiden. B1: verstehen."
+    ],
+    "table": {
+     "head": [
+      "direkt",
+      "mit bitte",
+      "sehr höflich"
+     ],
+     "rows": [
+      [
+       "Schließen Sie das Fenster!",
+       "Schließen Sie bitte das Fenster.",
+       "Könnten Sie bitte das Fenster schließen?"
+      ],
+      [
+       "Gib mir das Salz!",
+       "Gib mir bitte das Salz.",
+       "Kannst du mir bitte das Salz geben?"
+      ],
+      [
+       "Schicken Sie mir die Rechnung!",
+       "Bitte schicken Sie mir die Rechnung.",
+       "Würden Sie mir bitte die Rechnung schicken?"
+      ]
+     ]
+    }
+   }
+  ],
+  "mistakes": [
+   [
+    "Gibst mir bitte das Buch!",
+    "Gib mir bitte das Buch!",
+    "The du Imperativ has no -st and no du."
+   ],
+   [
+    "Nehm den Bus!",
+    "Nimm den Bus!",
+    "Verbs with e to i keep the change in the du Imperativ: nimm, gib, hilf."
+   ],
+   [
+    "Fähr vorsichtig!",
+    "Fahr vorsichtig!",
+    "There is no a to ä change in the Imperativ: fahr, schlaf, lauf."
+   ],
+   [
+    "Sind Sie bitte pünktlich!",
+    "Seien Sie bitte pünktlich!",
+    "sein has its own Imperativ forms: sei, seid, seien Sie."
+   ],
+   [
+    "Anrufen Sie mich bitte!",
+    "Rufen Sie mich bitte an!",
+    "The verb comes first and the separable prefix goes to the end."
+   ],
+   [
+    "Kommen bitte morgen um neun!",
+    "Kommen Sie bitte morgen um neun!",
+    "The Sie form always needs Sie after the verb."
+   ]
+  ],
+  "exam": "Sprachbausteine may ask for the right Imperativ form (gib, nimm, seien Sie). In the Schreiben email, a polite question is better than a bare Imperativ: Könnten Sie mir bitte … schicken? In Sprechen Teil 3 (planning together), make suggestions with doch or lass uns: Lass uns doch am Freitag gehen!",
+  "items": [
+   {
+    "q": "Paul, ___ mir bitte mal das Salz!",
+    "o": [
+     "gibst",
+     "gib",
+     "gebt"
+    ],
+    "a": 1,
+    "why": "With du, the Imperativ drops -st and du but keeps the change e to i: gib. gebt is the ihr form, for several people."
+   },
+   {
+    "q": "Kinder, ___ bitte leise, das Baby schläft!",
+    "o": [
+     "seid",
+     "sind",
+     "seien"
+    ],
+    "a": 0,
+    "why": "You say ihr to several children, so you need the ihr Imperativ of sein: seid. sind is not an Imperativ form, and seien goes with Sie or wir."
+   },
+   {
+    "q": "Herr Braun, ___ Sie mich bitte morgen zurück.",
+    "o": [
+     "ruft",
+     "ruf",
+     "rufen"
+    ],
+    "a": 2,
+    "why": "The Sie Imperativ is the infinitive form with Sie after it: Rufen Sie … zurück. ruft is the ihr form, and ruf is the du form."
+   },
+   {
+    "q": "Anna, es ist glatt. ___ bitte langsam!",
+    "o": [
+     "Fahr",
+     "Fährst",
+     "Fährt"
+    ],
+    "a": 0,
+    "why": "The change a to ä is only in the Präsens (du fährst). The du Imperativ has no umlaut and no -st: Fahr!"
+   },
+   {
+    "q": "Ihr seid spät dran. ___ euch, der Zug fährt gleich!",
+    "o": [
+     "Beeil",
+     "Beeilt",
+     "Beeilen"
+    ],
+    "a": 1,
+    "why": "For ihr, the Imperativ is the ihr form with euch: Beeilt euch! Beeil goes with du (Beeil dich!), and Beeilen with Sie (Beeilen Sie sich!)."
+   },
+   {
+    "q": "___ bitte zuerst den ganzen Text, dann beantworte die Fragen.",
+    "o": [
+     "Liest",
+     "Lest",
+     "Lies"
+    ],
+    "a": 2,
+    "why": "beantworte shows that you speak to one person with du. lesen changes e to ie, and the du Imperativ drops -st: Lies! Lest is for ihr."
+   }
+  ]
+ }
+]
