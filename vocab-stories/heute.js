@@ -719,7 +719,7 @@
   }
   function xHowto(T) {
     var multi = !!(T.texts && T.texts.length), off = T.src !== "nicos" ? " Die Aufnahme nennt dazwischen die Nummern der Originalaufgaben. Hier gelten die Aussagen unten." : "";
-    if (T.media.kind === "video") return "Lies zuerst die Aussagen. Dann schau das Video einmal ganz an, ohne Pause, und entscheide dabei. Prüf erst danach.";
+    if (T.src === "nicos") return "Wie in der Prüfung hörst du nur den Ton, ohne Bild. Lies zuerst die Aussagen. Dann hör die ganze Folge einmal, ohne Pause, und entscheide dabei. Prüf erst danach.";
     if (multi) return "Lies zuerst alle Aussagen. " + (T.plays === 2 ? "Jeder Text kommt zweimal: Entscheide beim ersten Hören, prüf beim zweiten." : "Dann hör die fünf Texte ohne Pause, jeden nur einmal, wie in der Prüfung. Entscheide beim Hören.") + off;
     return "Lies zuerst alle Aussagen. " + (T.plays === 2 ? "Die Aufnahme kommt zweimal: Entscheide beim ersten Hören, prüf beim zweiten." : "Du hörst alles nur einmal, also ohne Pause durchhören.") + off;
   }
@@ -795,8 +795,8 @@
       (T.orig || []).forEach(function (o) { L.push(aOut(o.url, esc(o.lab)) + ": die Originalaufgaben, DW zeigt dir die Lösungen"); });
       if (T.trurl) L.push(aOut(T.trurl, "Transkripte bei DW") + " unter „Extras“");
       if (T.ex) L.push(aOut(T.ex, "Die Übungen von DW zu dieser Folge"));
-      if (T.ms) L.push(aOut(T.ms, "Das Manuskript zum Video") + ": der ganze Text zum Nachlesen");
-      if (T.src === "nicos" && T.url) L.push(aOut(T.url, "Die ganze Lektion bei DW"));
+      if (T.ms) L.push(aOut(T.ms, "Das Manuskript zur Folge") + ": der ganze Text zum Nachlesen");
+      if (T.src === "nicos" && T.url) L.push(aOut(T.url, "Die ganze Lektion bei DW") + ": dort siehst du die Folge auch als Video");
       if (T.tip) L.push(aOut(T.tip.url, esc(T.tip.lab)) + ": kurze Übungen, wie man die Aufgabe löst");
       var nic = T.src === "nicos";
       box.innerHTML = '<details class="pbox orig"><summary>' + (nic ? "Mehr von DW zu dieser Folge" : "Die Originalaufgaben (" + SRC_NAME[T.src] + ")") + '</summary><p class="hint">' + (nic ? "DW hat zu jeder Folge eigene Übungen und den Text zum Nachlesen." : "Zur gleichen Aufnahme gibt es im Original eigene Aufgaben. Mach sie zusätzlich, wenn du willst: Der Knopf oben spielt den richtigen Teil.") + "</p><ul>" + L.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul></details>";

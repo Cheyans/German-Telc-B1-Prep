@@ -43,7 +43,7 @@ async page => {
   const nw = D.L.find(x => x.src === "nicos");
   await open("#/hoeren/" + nw.id);
   let m = await media();
-  ok("a Nicos Weg lesson plays its DW video right in the page", m && m.tag === "VIDEO" && m.src === nw.media.url && /tvdownloaddw-a\.akamaihd\.net\/Events\/mp4\/nicosweg\/.+_sd\.mp4$/.test(m.src), JSON.stringify(m));
+  ok("a Nicos Weg lesson plays only the sound of its DW video, like the exam", m && m.tag === "AUDIO" && !(await page.$("#xmediabox video")) && m.src === nw.media.url && /tvdownloaddw-a\.akamaihd\.net\/Events\/mp4\/nicosweg\/.+_sd\.mp4$/.test(m.src), JSON.stringify(m));
   ok("… with " + nw.items.length + " richtig/falsch statements", (await page.$$("#hq .qq.rq")).length === nw.items.length);
   const nwl = await page.$$eval("#xorig a", l => l.map(a => [a.textContent, a.href, a.target]));
   ok("the DW box links the lesson's own exercises, its manuscript and the lesson, in a new tab", nwl.length === 3 && nwl.every(x => x[2] === "_blank") && nwl[0][1] === nw.ex && /\/lm$/.test(nwl[1][1]) && nwl[2][1] === nw.url, JSON.stringify(nwl.map(x => x[1])));

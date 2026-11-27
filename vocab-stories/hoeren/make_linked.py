@@ -52,8 +52,8 @@ for k, (href, parts) in enumerate(rows, 1):
     title = parts[0] if parts else "Lektion"
     topic = " · ".join(dict.fromkeys(parts[1:3])) if len(parts) > 1 else ""
     m = nm[i]
-    nw.append(dict(id=i, src="nicos", set="DW: Nicos Weg B1", part=f"Lektion {k} von {len(rows)}: {title}", what=topic, task="Ein Video aus dem DW-Kurs. Richtig oder falsch?", plays=1,
-                   media={"kind": "video", "url": m["mp4"]}, url=q(href), ex=m["ex"], ms=m["ms"], min=10))
+    nw.append(dict(id=i, src="nicos", set="DW: Nicos Weg B1", part=f"Lektion {k} von {len(rows)}: {title}", what=topic, task="Eine Folge aus dem DW-Kurs, nur zum Hören. Richtig oder falsch?", plays=1,
+                   media={"kind": "audio", "url": m["mp4"]}, url=q(href), ex=m["ex"], ms=m["ms"], min=10))
 ORDER = ["DWT1", "DWT2", "DWT3", "TB1", "TB2", "TB3", "OE1", "OE2", "OE3", "TS1", "TS2", "TS3", "G1E1", "G1E2", "G1E3", "G1E4", "OJ1", "OJ2", "OJ3",
          "TP1", "TP2", "TP3", "G2E1", "G2E2", "G2E3", "G2E4", "G1J1", "G1J2", "G1J3", "G1J4", "G2J1", "G2J2", "G2J3", "G2J4"]
 assert sorted(ORDER) == sorted(exam), set(exam) ^ set(ORDER)
